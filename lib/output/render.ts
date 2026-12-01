@@ -22,6 +22,16 @@ import { REPORT_LOCALE, sources } from "../sources/registry";
 import { getReportTz } from "../utils";
 import { REPORT_CSS, THEME_BOOTSTRAP_SCRIPT } from "./styles";
 import { CLIENT_SCRIPT } from "./client";
+import {
+  buildCalendarData,
+  daysBetween,
+  festivalsOn,
+  holidayOn,
+  nextFestival,
+  nextHoliday,
+  toCalendarPayload,
+  type CalendarData,
+} from "./calendar";
 import type { Category, SourceDef } from "../sources/types";
 import { V2EX_OFF_TOPIC_RE } from "../sources/v2ex";
 import { pairingViolation } from "./pairing";
@@ -88,6 +98,24 @@ const TEXTS_ZH = {
   topPicks: "重点速递",
   backToTop: "回到顶部",
   ariaTablist: "内容板块",
+  calendarOpen: "查看日历与节日",
+  calendarTitle: "节日日历",
+  calendarTodayFestival: "当天节日",
+  calendarCurrentHoliday: "当前假期",
+  calendarNextFestival: "下个节日",
+  calendarNextHoliday: "下个法定假期",
+  calendarNone: "无",
+  calendarNoData: "暂无数据",
+  calendarDay: "{n} 天",
+  calendarDays: "{n} 天",
+  calendarHolidayProgress: "第 {n} 天 / 共 {total} 天",
+  calendarRangeSeparator: "至",
+  calendarPrevMonth: "上个月",
+  calendarNextMonth: "下个月",
+  calendarClose: "关闭",
+  calendarLegendFestival: "节日",
+  calendarLegendHoliday: "法定假期",
+  calendarWeekdays: "一,二,三,四,五,六,日",
 };
 
 const TEXTS_EN: typeof TEXTS_ZH = {
@@ -140,6 +168,24 @@ const TEXTS_EN: typeof TEXTS_ZH = {
   topPicks: "Top stories",
   backToTop: "Back to top",
   ariaTablist: "Sections",
+  calendarOpen: "View calendar and festivals",
+  calendarTitle: "Festival calendar",
+  calendarTodayFestival: "Festival today",
+  calendarCurrentHoliday: "Current holiday",
+  calendarNextFestival: "Next festival",
+  calendarNextHoliday: "Next public holiday",
+  calendarNone: "None",
+  calendarNoData: "No data",
+  calendarDay: "{n} day",
+  calendarDays: "{n} days",
+  calendarHolidayProgress: "Day {n} of {total}",
+  calendarRangeSeparator: "to",
+  calendarPrevMonth: "Previous month",
+  calendarNextMonth: "Next month",
+  calendarClose: "Close",
+  calendarLegendFestival: "Festival",
+  calendarLegendHoliday: "Public holiday",
+  calendarWeekdays: "Mon,Tue,Wed,Thu,Fri,Sat,Sun",
 };
 
 const STR = REPORT_LOCALE === "en" ? TEXTS_EN : TEXTS_ZH;
@@ -696,12 +742,99 @@ function weekdayOf(date: string): string {
   }
 }
 
+function calendarRow(label: string, value: string): string {
+  return `<div class="cal-row"><span class="cal-row-label">${label}</span><span class="cal-row-value">${value}</span></div>`;
+}
+
+function renderCalendarDialog(date: string, data: CalendarData): string {
+  const locale = REPORT_LOCALE;
+  const todayNames = festivalsOn(data, date, locale);
+  const holiday = holidayOn(data, date);
+  if (holiday && !todayNames.includes(holiday.name[locale])) {
+    todayNames.push(holiday.name[locale]);
+  }
+
+  const rows = [
+    calendarRow(
+      STR.calendarTodayFestival,
+      todayNames.length ? escapeHtml(todayNames.join(" · ")) : STR.calendarNone,
+    ),
+  ];
+
+  if (holiday) {
+    const day = daysBetween(holiday.start, date) + 1;
+    const total = daysBetween(holiday.start, holiday.end) + 1;
+    const progress = STR.calendarHolidayProgress
+      .replace("{n}", String(day))
+      .replace("{total}", String(total));
+    rows.push(
+      calendarRow(
+        STR.calendarCurrentHoliday,
+        `${escapeHtml(holiday.name[locale])} · ${progress}`,
+      ),
+    );
+  }
+
+  const upcoming = nextFestival(data, date, locale);
+  rows.push(
+    calendarRow(
+      STR.calendarNextFestival,
+      upcoming
+        ? `${escapeHtml(upcoming.names.join(" · "))} · ${upcoming.date} · ${(upcoming.days === 1 ? STR.calendarDay : STR.calendarDays).replace("{n}", String(upcoming.days))}`
+        : STR.calendarNoData,
+    ),
+  );
+
+  const next = nextHoliday(data, date, locale);
+  rows.push(
+    calendarRow(
+      STR.calendarNextHoliday,
+      next
+        ? `${escapeHtml(next.name)} · ${next.start} ${STR.calendarRangeSeparator} ${next.end} · ${(next.days === 1 ? STR.calendarDay : STR.calendarDays).replace("{n}", String(next.days))}`
+        : STR.calendarNoData,
+    ),
+  );
+
+  const weekdays = STR.calendarWeekdays
+    .split(",")
+    .map((label) => `<span>${label}</span>`)
+    .join("");
+  const payload = JSON.stringify(toCalendarPayload(data, locale)).replace(
+    /</g,
+    "\\u003c",
+  );
+
+  return `<dialog class="date-calendar" id="date-calendar" data-date="${date}" aria-labelledby="date-calendar-title">
+  <div class="cal-head">
+    <h2 class="cal-title" id="date-calendar-title">${STR.calendarTitle}</h2>
+    <button type="button" class="cal-close" data-cal-close aria-label="${STR.calendarClose}">×</button>
+  </div>
+  <div class="cal-summary">
+    ${rows.join("\n    ")}
+  </div>
+  <div class="cal-nav">
+    <button type="button" class="cal-nav-btn" data-cal-prev aria-label="${STR.calendarPrevMonth}">‹</button>
+    <span class="cal-month" data-cal-month></span>
+    <button type="button" class="cal-nav-btn" data-cal-next aria-label="${STR.calendarNextMonth}">›</button>
+  </div>
+  <div class="cal-weekdays" aria-hidden="true">${weekdays}</div>
+  <div class="cal-grid" data-cal-grid></div>
+  <div class="cal-legend">
+    <span><i class="cal-key cal-key-festival"></i>${STR.calendarLegendFestival}</span>
+    <span><i class="cal-key cal-key-holiday"></i>${STR.calendarLegendHoliday}</span>
+  </div>
+  <p class="cal-selected" data-cal-selected data-empty="${STR.calendarNone}" aria-live="polite"></p>
+  <script type="application/json" id="calendar-data">${payload}</script>
+</dialog>`;
+}
+
 export function renderHtml(
   report: DailyReport,
   raw: RawByCategory,
   date: string,
 ): string {
   const trading = report.trading;
+  const calendarData = buildCalendarData(Number(date.slice(0, 4)));
 
   const sumItems = (subs: SubGroup[]) =>
     subs.reduce(
@@ -835,7 +968,7 @@ ${THEME_BOOTSTRAP_SCRIPT}
 
   <header class="report-header">
     <div>
-      <h1 class="report-title">${date}<span class="date-weekday">${weekdayOf(date)}</span></h1>
+      <h1 class="report-title"><button type="button" class="date-trigger" data-calendar-open aria-haspopup="dialog" aria-controls="date-calendar" aria-expanded="false" title="${STR.calendarOpen}">${date}<span class="date-weekday">${weekdayOf(date)}</span><span class="date-trigger-caret" aria-hidden="true">▾</span></button></h1>
     </div>
     <div class="stat-strip">
       <div class="stat"><span class="stat-label">${STR.statArticles}</span><span class="stat-value">${totalArticles}</span></div>
@@ -843,6 +976,8 @@ ${THEME_BOOTSTRAP_SCRIPT}
       <div class="stat"><span class="stat-label">${STR.statGenerated}</span><span class="stat-value">${generatedAt.slice(-5)}</span></div>
     </div>
   </header>
+
+  ${renderCalendarDialog(date, calendarData)}
 
   ${heroHtml ? `<section class="hero-card">\n  ${heroHtml}\n</section>` : ""}
   ${briefsHtml}

@@ -162,6 +162,149 @@ export const CLIENT_SCRIPT = String.raw`<script>
   }
 
   (function () {
+    var dialog = document.getElementById("date-calendar");
+    var trigger = document.querySelector("[data-calendar-open]");
+    var dataNode = document.getElementById("calendar-data");
+    if (!dialog || !trigger || !dataNode) return;
+
+    var data;
+    try { data = JSON.parse(dataNode.textContent); } catch (e) { return; }
+    var festivalMap = data.festivals || {};
+    var holidays = data.holidays || [];
+    var minYear = data.minYear;
+    var maxYear = data.maxYear;
+    var reportDate = dialog.getAttribute("data-date") || "";
+    var selected = "";
+    var view = null;
+    var grid = dialog.querySelector("[data-cal-grid]");
+    var monthLabel = dialog.querySelector("[data-cal-month]");
+    var prevBtn = dialog.querySelector("[data-cal-prev]");
+    var nextBtn = dialog.querySelector("[data-cal-next]");
+    var selectedNode = dialog.querySelector("[data-cal-selected]");
+
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    function key(y, m, d) { return y + "-" + pad(m) + "-" + pad(d); }
+    function holidayFor(date) {
+      for (var i = 0; i < holidays.length; i++) {
+        if (date >= holidays[i].start && date <= holidays[i].end) return holidays[i];
+      }
+      return null;
+    }
+
+    function showSelected(date) {
+      var names = (festivalMap[date] || []).slice();
+      var hol = holidayFor(date);
+      if (hol && names.indexOf(hol.name) < 0) names.push(hol.name);
+      selectedNode.textContent = date + " · " + (names.length
+        ? names.join(" · ")
+        : selectedNode.getAttribute("data-empty"));
+      selectedNode.classList.toggle("is-empty", !names.length);
+    }
+
+    function markSelected(date) {
+      var days = grid.querySelectorAll(".cal-day");
+      for (var i = 0; i < days.length; i++) {
+        days[i].classList.toggle("is-selected", days[i].getAttribute("data-date") === date);
+      }
+    }
+
+    function dayCell(date) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "cal-day";
+      btn.setAttribute("data-date", date);
+      btn.textContent = String(Number(date.slice(8)));
+
+      var names = festivalMap[date] || [];
+      var hol = holidayFor(date);
+      var title = names.join(" · ") || (hol ? hol.name : "");
+      if (names.length) {
+        btn.classList.add("is-festival");
+        var dot = document.createElement("i");
+        dot.className = "cal-dot";
+        dot.setAttribute("aria-hidden", "true");
+        btn.appendChild(dot);
+      }
+      if (hol) btn.classList.add("is-holiday");
+      if (title) {
+        btn.setAttribute("title", title);
+        btn.setAttribute("aria-label", date + " " + title);
+      }
+      if (date === reportDate) {
+        btn.classList.add("is-report");
+        btn.setAttribute("aria-current", "date");
+      }
+      if (date === selected) btn.classList.add("is-selected");
+
+      btn.addEventListener("click", function () {
+        selected = date;
+        markSelected(date);
+        showSelected(date);
+      });
+      return btn;
+    }
+
+    function render() {
+      var y = view.getFullYear();
+      var m = view.getMonth();
+      monthLabel.textContent = y + "-" + pad(m + 1);
+      grid.textContent = "";
+      var lead = (new Date(y, m, 1).getDay() + 6) % 7;
+      var count = new Date(y, m + 1, 0).getDate();
+      for (var i = 0; i < lead; i++) {
+        var blank = document.createElement("span");
+        blank.className = "cal-day is-empty";
+        blank.setAttribute("aria-hidden", "true");
+        grid.appendChild(blank);
+      }
+      for (var d = 1; d <= count; d++) grid.appendChild(dayCell(key(y, m + 1, d)));
+      prevBtn.disabled = y <= minYear && m === 0;
+      nextBtn.disabled = y >= maxYear && m === 11;
+      showSelected(selected || reportDate);
+    }
+
+    function open() {
+      if (!selected) selected = reportDate;
+      var y = Number(selected.slice(0, 4));
+      var m = Number(selected.slice(5, 7)) - 1;
+      if (y < minYear) { y = minYear; m = 0; }
+      if (y > maxYear) { y = maxYear; m = 11; }
+      view = new Date(y, m, 1);
+      render();
+      markSelected(selected);
+      if (dialog.showModal) dialog.showModal();
+      else dialog.setAttribute("open", "");
+      trigger.setAttribute("aria-expanded", "true");
+    }
+
+    function close() {
+      if (dialog.close) dialog.close();
+      else dialog.removeAttribute("open");
+      trigger.setAttribute("aria-expanded", "false");
+    }
+
+    trigger.addEventListener("click", function () {
+      if (dialog.open) close();
+      else open();
+    });
+    dialog.addEventListener("click", function (event) {
+      if (event.target === dialog) close();
+    });
+    dialog.addEventListener("close", function () {
+      trigger.setAttribute("aria-expanded", "false");
+    });
+    dialog.querySelector("[data-cal-close]").addEventListener("click", close);
+    prevBtn.addEventListener("click", function () {
+      view.setMonth(view.getMonth() - 1);
+      render();
+    });
+    nextBtn.addEventListener("click", function () {
+      view.setMonth(view.getMonth() + 1);
+      render();
+    });
+  })();
+
+  (function () {
     var slots = Array.prototype.slice.call(document.querySelectorAll(".more-slot"));
     if (!slots.length || !window.IntersectionObserver || !window.fetch) return;
     function setHint(slot, left) {
