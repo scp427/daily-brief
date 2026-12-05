@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-11-30T03:40:09.731Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 209,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Post-quantum cryptography is breaking government censors",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T17:12:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T20:18:12.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Would you reconsider your Tufte CSS sidenotes?",
+      "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T16:39:03.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A decades-old bug in Knuth's long division",
+      "url": "https://kolja.rs/algorithm-d/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T18:48:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "category": "tech",
+      "excerpt": "Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book \"Quantum Computing for Software Engineers\". I'm not a physicist; my backgr",
+      "publishedAt": "2026-11-29T13:00:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Knuth: Moratorium on Bug Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-28T21:55:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Go proposal tracker",
+      "url": "https://antonz.org/go-proposals/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T13:12:06.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A `fork(2)` in the road",
+      "url": "https://brandur.org/fragments/fork-in-the-road",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T23:37:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T16:16:40.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I ported my Vulkan game engine to macOS in one day",
+      "url": "https://gamesbymason.com/blog/2026/porting-nyc-to-macos/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T22:36:51.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Gram 3.6.1 released",
+      "url": "https://gram-editor.com/posts/release-3.6.1/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T23:39:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "BugStage - Git web server and discussions board for single-maintainers",
+      "url": "https://bugstage.dev",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T03:00:00.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "If you want failover to work, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T18:55:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Atari Homebrew Awards Cancelled",
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-28T15:50:53.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Verified Garbage: An experimental formally verified cryptography library",
+      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T00:41:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How I came to write THAT paper with Leslie Lamport",
+      "url": "https://lawrencecpaulson.github.io/2026/08/21/Lamport.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T04:29:21.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Everyone Here Is a Person",
+      "url": "https://fireborn.mataroa.blog/blog/everyone-here-is-a-person/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T15:22:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Minimum Square Partridge Packing with MiniZinc",
+      "url": "https://zayenz.se/blog/post/minimizing-partridge-packing/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T10:40:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Donkey Sentences and ML Modules",
+      "url": "https://pithlessly.github.io/donkey-sentences-and-modules",
+      "category": "tech",
+      "excerpt": "This is a cool observation of Christine's that builds on another post, the introduction to 1ML, which may also be of interest. Comments",
+      "publishedAt": "2026-11-29T18:29:09.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Reimplementing game servers for fun and giggles (2023)",
+      "url": "https://media.ccc.de/v/trans-tech-tent-55005-reimplementing-gam#t=711",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T14:59:19.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Native regions: a borrow-checked sublanguage inside Clojure",
+      "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-28T20:50:35.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-28T09:19:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "AT Protocol Spaces: A Field Guide",
+      "url": "https://atproto.how/atproto-spaces-field-guide",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T07:49:03.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+      "url": "https://yawn.net/blog/mte-for-mastodon/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-28T19:57:07.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Optimistic Update vs. Immediate Intent",
+      "url": "https://romshark.github.io/ux-immediate-intent/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-28T14:14:55.000Z"
+    }
+  ]
+}

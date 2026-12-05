@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-04T11:13:37.500Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 99,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
+      "category": "politics",
+      "excerpt": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
+      "publishedAt": "2026-12-04T05:01:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+      "category": "politics",
+      "excerpt": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
+      "publishedAt": "2026-12-04T05:01:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+      "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+      "category": "politics",
+      "excerpt": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
+      "publishedAt": "2026-12-04T09:31:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+      "category": "politics",
+      "excerpt": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+      "publishedAt": "2026-12-03T13:48:13.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "category": "politics",
+      "excerpt": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+      "publishedAt": "2026-12-04T07:45:53.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+      "category": "politics",
+      "excerpt": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
+      "publishedAt": "2026-12-03T20:21:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+      "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+      "category": "politics",
+      "excerpt": "Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.",
+      "publishedAt": "2026-12-03T21:02:45.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+      "url": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Narendra Modi of India has the path to a bigger Parliament he wanted, conquering an opposition that had gained momentum from widespread youth protests.",
+      "publishedAt": "2026-12-03T15:37:40.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+      "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+      "category": "politics",
+      "excerpt": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+      "publishedAt": "2026-12-04T06:28:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+      "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+      "category": "politics",
+      "excerpt": "The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.",
+      "publishedAt": "2026-12-03T15:18:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
+      "url": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+      "category": "politics",
+      "excerpt": "The attack on Haruka Yanase, 19, has shocked Japan and prompted some calls for stricter immigration controls.",
+      "publishedAt": "2026-12-03T17:55:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+      "category": "politics",
+      "excerpt": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
+      "publishedAt": "2026-12-03T17:34:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+      "category": "politics",
+      "excerpt": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
+      "publishedAt": "2026-12-03T23:31:14.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+      "category": "politics",
+      "excerpt": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
+      "publishedAt": "2026-12-03T15:05:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "category": "politics",
+      "excerpt": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+      "publishedAt": "2026-12-04T10:02:55.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+      "category": "politics",
+      "excerpt": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
+      "publishedAt": "2026-12-03T21:57:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Prepping Goes Mainstream",
+      "url": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
+      "category": "politics",
+      "excerpt": "It was once the domain of fringe survivalists. Now, everyday families are keeping emergency stockpiles in case of widespread disruptions.",
+      "publishedAt": "2026-12-04T05:36:48.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Just How Hot Could It Get?",
+      "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
+      "category": "politics",
+      "excerpt": "Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.",
+      "publishedAt": "2026-12-03T18:50:45.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
+      "url": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
+      "category": "politics",
+      "excerpt": "“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.",
+      "publishedAt": "2026-12-04T09:25:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
+      "category": "politics",
+      "excerpt": "The sale price was more than double what the auction house had expected for the serving bowl, which was made in the 1730s and weighs about 44 pounds.",
+      "publishedAt": "2026-12-03T06:09:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Aftermath of a Strike in Central Kyiv",
+      "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+      "category": "politics",
+      "excerpt": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according to Ukrainian officials. Constant Méheut reports from the sc",
+      "publishedAt": "2026-12-03T10:31:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+      "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+      "category": "politics",
+      "excerpt": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
+      "publishedAt": "2026-12-02T21:31:22.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Where Chinese A.I. Goes From Here",
+      "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
+      "category": "politics",
+      "excerpt": "As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.",
+      "publishedAt": "2026-12-03T05:48:44.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
+      "publishedAt": "2026-12-03T15:29:46.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+      "category": "politics",
+      "excerpt": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
+      "publishedAt": "2026-12-03T07:33:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
+      "category": "politics",
+      "excerpt": "A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criticism and debate in Britain.",
+      "publishedAt": "2026-12-02T19:15:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+      "category": "politics",
+      "excerpt": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+      "publishedAt": "2026-12-03T19:21:14.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
+      "category": "politics",
+      "excerpt": "Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.",
+      "publishedAt": "2026-12-02T20:34:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "category": "politics",
+      "excerpt": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
+      "publishedAt": "2026-12-02T18:23:29.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+      "category": "politics",
+      "excerpt": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
+      "publishedAt": "2026-12-02T18:56:34.000Z"
+    }
+  ]
+}

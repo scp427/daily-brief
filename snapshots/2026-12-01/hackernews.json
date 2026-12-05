@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-01T11:08:44.469Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 541,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "category": "tech",
+      "excerpt": "676 points · 334 comments",
+      "publishedAt": "2026-11-30T22:55:32.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "category": "tech",
+      "excerpt": "57 points · 22 comments",
+      "publishedAt": "2026-12-01T08:46:34.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "category": "tech",
+      "excerpt": "439 points · 298 comments",
+      "publishedAt": "2026-11-30T22:58:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "category": "tech",
+      "excerpt": "172 points · 39 comments",
+      "publishedAt": "2026-12-01T03:08:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "category": "tech",
+      "excerpt": "167 points · 58 comments",
+      "publishedAt": "2026-12-01T08:51:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "category": "tech",
+      "excerpt": "176 points · 100 comments",
+      "publishedAt": "2026-12-01T00:50:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "category": "tech",
+      "excerpt": "477 points · 186 comments",
+      "publishedAt": "2026-11-30T19:48:01.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "category": "tech",
+      "excerpt": "272 points · 135 comments",
+      "publishedAt": "2026-11-30T23:00:42.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Chez Scheme from a Clojurian Perspective",
+      "url": "https://get-aksh.com/blog/chez-from-a-clojurian-perspective",
+      "category": "tech",
+      "excerpt": "15 points · 16 comments",
+      "publishedAt": "2026-11-29T04:30:22.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "url": "https://adventofpuzzles.io/",
+      "category": "tech",
+      "excerpt": "246 points · 60 comments",
+      "publishedAt": "2026-12-01T00:01:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "C++ Needs to Catch Up, and Fast",
+      "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+      "category": "tech",
+      "excerpt": "111 points · 92 comments",
+      "publishedAt": "2026-12-01T08:18:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://usb2shell.com/",
+      "category": "tech",
+      "excerpt": "277 points · 125 comments",
+      "publishedAt": "2026-11-30T21:26:04.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-model...",
+      "publishedAt": "2026-11-30T13:35:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing",
+      "url": "https://github.com/Th0rgal/satmux",
+      "category": "tech",
+      "excerpt": "122 points · 15 comments",
+      "publishedAt": "2026-11-29T09:50:16.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
+      "url": "https://bel.belfortlabs.com/",
+      "category": "tech",
+      "excerpt": "190 points · 79 comments",
+      "publishedAt": "2026-11-30T22:27:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Exponential Rise of Agent Instruction Files",
+      "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+      "category": "tech",
+      "excerpt": "4 points · 0 comments",
+      "publishedAt": "2026-11-29T14:10:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "category": "tech",
+      "excerpt": "132 points · 22 comments",
+      "publishedAt": "2026-12-01T01:34:31.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+      "url": "https://retrocomputing.stackexchange.com/questions/15611",
+      "category": "tech",
+      "excerpt": "98 points · 26 comments",
+      "publishedAt": "2026-12-01T00:27:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "category": "tech",
+      "excerpt": "260 points · 401 comments",
+      "publishedAt": "2026-11-30T18:49:06.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Writing a paper is no longer a signal",
+      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "category": "tech",
+      "excerpt": "249 points · 216 comments",
+      "publishedAt": "2026-11-30T21:27:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Netflix turns low-fidelity media into production-grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "category": "tech",
+      "excerpt": "194 points · 147 comments",
+      "publishedAt": "2026-11-30T18:56:37.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "category": "tech",
+      "excerpt": "227 points · 185 comments",
+      "publishedAt": "2026-11-30T18:11:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+      "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+      "category": "tech",
+      "excerpt": "52 points · 28 comments",
+      "publishedAt": "2026-12-01T02:45:29.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "category": "tech",
+      "excerpt": "309 points · 54 comments",
+      "publishedAt": "2026-11-30T16:45:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "category": "tech",
+      "excerpt": "892 points · 439 comments",
+      "publishedAt": "2026-11-30T12:24:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "RIP, Kovacs",
+      "url": "https://aphyr.com/posts/432-rip-kovacs",
+      "category": "tech",
+      "excerpt": "10 points · 1 comments",
+      "publishedAt": "2026-12-01T07:10:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "category": "tech",
+      "excerpt": "168 points · 77 comments",
+      "publishedAt": "2026-11-30T19:18:14.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Reading unreadable tapes: A universal reader for mini QIC cartridges",
+      "url": "https://dmitrybrant.com/2026/11/28/mini-qic-universal-reader",
+      "category": "tech",
+      "excerpt": "21 points · 0 comments",
+      "publishedAt": "2026-11-29T02:47:05.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Camera Caps Kenyans Are Paid to Wear While Going About Daily Lives",
+      "url": "https://www.tuko.co.ke/people/family/647605-nairobi-mysterious-camera-caps-kenyans-paid-wear-daily-lives/",
+      "category": "tech",
+      "excerpt": "47 points · 22 comments",
+      "publishedAt": "2026-11-29T00:03:16.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Philip Emanuel Weidmann has died",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "category": "tech",
+      "excerpt": "522 points · 230 comments",
+      "publishedAt": "2026-11-30T19:15:22.000Z"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-11-30T03:40:11.527Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 16,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Spain's conservative party wins, but will need far-right to govern",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+      "category": "society",
+      "excerpt": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+      "publishedAt": "2026-11-29T22:23:49.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+      "category": "society",
+      "excerpt": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
+      "publishedAt": "2026-11-29T18:18:29.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "College Board says hackers likely used AI to access student accounts",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+      "category": "society",
+      "excerpt": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
+      "publishedAt": "2026-11-29T16:32:50.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "category": "society",
+      "excerpt": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "publishedAt": "2026-11-29T13:31:15.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
+      "category": "society",
+      "excerpt": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
+      "publishedAt": "2026-11-29T12:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+      "category": "society",
+      "excerpt": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+      "publishedAt": "2026-11-29T11:46:08.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "category": "society",
+      "excerpt": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+      "publishedAt": "2026-11-29T11:29:44.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "5 ways states could expand voting access after Democrats' election gains",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+      "category": "society",
+      "excerpt": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+      "publishedAt": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Spaniards vote in contentious election that could see far-right gains",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+      "category": "society",
+      "excerpt": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+      "publishedAt": "2026-11-29T09:38:16.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Beach Boys co-founder Mike Love dies",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+      "category": "society",
+      "excerpt": "Love sang lead vocals on songs like \"Surfin' U.S.A.\" and \"California Girls\" for the Beach Boys. He was 85.",
+      "publishedAt": "2026-11-29T06:29:30.000Z"
+    }
+  ]
+}

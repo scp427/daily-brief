@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-11-30T03:40:11.026Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 9,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "publishedAt": "2026-11-30T02:40:09.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "publishedAt": "2026-11-29T23:19:35.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "publishedAt": "2026-11-30T03:37:32.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "publishedAt": "2026-11-30T02:00:50.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "publishedAt": "2026-11-29T17:36:28.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "publishedAt": "2026-11-29T21:00:57.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "publishedAt": "2026-11-29T14:47:03.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "publishedAt": "2026-11-29T14:09:46.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "publishedAt": "2026-11-29T21:25:49.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "The Beach Boys co-founder Mike Love dies aged 85",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+      "publishedAt": "2026-11-29T10:50:34.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+      "publishedAt": "2026-11-29T02:00:28.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "publishedAt": "2026-11-29T05:44:25.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "publishedAt": "2026-11-28T16:53:20.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "publishedAt": "2026-11-29T02:17:31.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "publishedAt": "2026-11-28T19:54:16.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "publishedAt": "2026-11-29T02:28:05.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "publishedAt": "2026-11-28T18:01:05.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "publishedAt": "2026-11-28T10:34:58.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+      "publishedAt": "2026-11-28T20:57:51.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "publishedAt": "2026-11-28T11:35:34.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+      "publishedAt": "2026-11-28T14:10:01.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
+      "publishedAt": "2026-11-28T07:31:14.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "publishedAt": "2026-11-29T00:15:37.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Why Spain's election is so important",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
+      "publishedAt": "2026-11-29T08:41:47.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+      "url": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "\"Hello, Mummy. I love you so much\", Princess Charlotte tells her mother in a motivational voice note featured in a new BBC documentary.",
+      "publishedAt": "2026-11-29T12:45:33.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Severe Thanksgiving storms leave roads flooded and trees fallen",
+      "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
+      "publishedAt": "2026-11-27T16:46:47.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+      "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "publishedAt": "2026-11-30T00:01:40.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "publishedAt": "2026-11-28T23:14:55.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+      "publishedAt": "2026-11-29T00:58:01.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
+      "publishedAt": "2026-11-29T00:01:11.000Z"
+    }
+  ]
+}

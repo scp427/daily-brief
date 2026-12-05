@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-03T10:36:25.683Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 194,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bitcoin plunges 11% as quantum security worries grow",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "category": "finance",
+      "excerpt": "Cryptocurrencies are built on cryptography. The industry has been concerned about advancements in AI or quantum computing that could undermine that.",
+      "publishedAt": "2026-12-03T10:35:27.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+      "category": "finance",
+      "excerpt": "Jensen Huang disputed lawmakers' claims about chip diversion by Megaspeed and denied sharing sensitive information with Alice Huang.",
+      "publishedAt": "2026-12-03T03:51:36.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+      "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+      "category": "finance",
+      "excerpt": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
+      "publishedAt": "2026-12-03T05:47:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+      "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html",
+      "category": "finance",
+      "excerpt": "Russia urged foreign governments to evacuate their diplomatic missions from Kyiv, as Ukraine called on allies to speed up air-defense support.",
+      "publishedAt": "2026-12-03T10:25:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "category": "finance",
+      "excerpt": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+      "publishedAt": "2026-12-03T10:00:54.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+      "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+      "category": "finance",
+      "excerpt": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+      "publishedAt": "2026-12-03T05:43:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+      "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "category": "finance",
+      "excerpt": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+      "publishedAt": "2026-12-02T23:16:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "category": "finance",
+      "excerpt": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+      "publishedAt": "2026-12-03T09:16:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+      "category": "finance",
+      "excerpt": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
+      "publishedAt": "2026-12-03T02:27:22.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
+      "url": "https://www.cnbc.com/2026/12/02/warren-buffett-investing-compounding.html",
+      "category": "finance",
+      "excerpt": "The \"Oracle of Omaha\" was famous for his stock-picking skills, but he said individual investors can still get rich with a diversified approach.",
+      "publishedAt": "2026-12-03T00:13:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+      "category": "finance",
+      "excerpt": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+      "publishedAt": "2026-12-03T00:39:07.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
+      "url": "https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html",
+      "category": "finance",
+      "excerpt": "Despite concerns about an AI bubble, billionaires are ramping up their bets on stocks and infrastructure, according to a new survey of 111 billionaires by UBS.",
+      "publishedAt": "2026-12-03T10:28:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+      "url": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
+      "category": "finance",
+      "excerpt": "The \"Mad Money\" host analyzed Berkshire Hathaway's equity portfolio in the wake of Warren Buffett's death.",
+      "publishedAt": "2026-12-02T23:34:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+      "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "category": "finance",
+      "excerpt": "Snowflake is expanding in artificial intelligence, and it's bringing its software to the Oracle cloud next.",
+      "publishedAt": "2026-12-02T21:37:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "category": "finance",
+      "excerpt": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+      "publishedAt": "2026-12-03T02:44:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+      "url": "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html",
+      "category": "finance",
+      "excerpt": "Amazon and Flipkart are investing heavily to compete with the growing popularity of under-10-minute delivery startups in India and to remain relevant to customers",
+      "publishedAt": "2026-12-03T08:37:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+      "url": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+      "category": "finance",
+      "excerpt": "Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.",
+      "publishedAt": "2026-12-02T21:05:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Why Boeing is rising again — and what could drive its next leg higher",
+      "url": "https://www.cnbc.com/investingclub/2026/12/02/why-boeing-is-rising-again-and-what-could-drive-its-next-leg-higher.html",
+      "category": "finance",
+      "excerpt": "After a bruising stretch for the stock, it has started to dawn on investors \"that the orders are huge,\" Jim Cramer said.",
+      "publishedAt": "2026-12-02T21:04:05.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+      "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "category": "finance",
+      "excerpt": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+      "publishedAt": "2026-12-02T22:36:39.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+      "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+      "category": "finance",
+      "excerpt": "Trump has sought to block renewable energy, particularly wind power, while expanding oil and gas production since taking office.",
+      "publishedAt": "2026-12-02T20:25:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The 'VIX' just did something it hasn't done in 40 years",
+      "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+      "category": "finance",
+      "excerpt": "The VIX just has an historic decline. Here's what the market has done under previous collapses",
+      "publishedAt": "2026-12-02T21:20:04.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+      "url": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
+      "category": "finance",
+      "excerpt": "The Justice Department has withheld about 3 million pages of documents related to sex offender Jeffrey Epstein, citing various reasons.",
+      "publishedAt": "2026-12-02T18:15:59.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Mike Khouw: This pandemic darling looks poised for a comeback.",
+      "url": "https://www.cnbc.com/2026/12/02/mike-khouw-this-pandemic-darling-looks-poised-for-a-comeback.html",
+      "category": "finance",
+      "excerpt": "Greater engagement and AI could power shares of PayPal, says Mike Khouw",
+      "publishedAt": "2026-12-02T18:05:59.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+      "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+      "category": "finance",
+      "excerpt": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+      "publishedAt": "2026-12-02T17:39:37.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "category": "finance",
+      "excerpt": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+      "publishedAt": "2026-12-02T15:25:52.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Here's why apartment rents heated up during the slowest month of the year",
+      "url": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
+      "category": "finance",
+      "excerpt": "November is traditionally the slowest month for apartment rentals, but rents are gaining, now positive annually for the second month in a row.",
+      "publishedAt": "2026-12-02T18:28:27.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
+      "url": "https://www.cnbc.com/2026/12/02/blackrock-exchange-traded-interval-fund.html",
+      "category": "finance",
+      "excerpt": "The firm is gearing up to launch three investing strategies on a new fund chassis, known as an exchange-traded interval fund.",
+      "publishedAt": "2026-12-02T15:07:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+      "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+      "category": "finance",
+      "excerpt": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
+      "publishedAt": "2026-12-02T14:40:14.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "category": "finance",
+      "excerpt": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
+      "publishedAt": "2026-12-02T22:46:46.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
+      "url": "https://www.cnbc.com/2026/12/02/jpmorgans-chief-climate-advisor-on-extreme-weather-and-real-estate.html",
+      "category": "finance",
+      "excerpt": "Sarah Kapnick, JPMorgan’s global head of Climate Advisory, joins the Property Play Podcast to discuss how extreme weather is reshaping property values.",
+      "publishedAt": "2026-12-02T15:40:20.000Z"
+    }
+  ]
+}

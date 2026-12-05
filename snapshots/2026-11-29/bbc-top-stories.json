@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-11-29T03:12:13.210Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 14,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+      "publishedAt": "2026-11-28T21:22:56.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+      "publishedAt": "2026-11-29T00:00:53.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+      "publishedAt": "2026-11-28T22:03:14.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+      "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+      "publishedAt": "2026-11-29T02:37:22.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+      "url": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+      "publishedAt": "2026-11-28T16:18:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Pupils to learn financial literacy and how to spot misinformation",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gqwv21n3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The national curriculum overhaul will also see compulsory citizenship lessons for primary school pupils.",
+      "publishedAt": "2026-11-29T00:28:45.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ministers consider new funding to support terror victims",
+      "url": "https://www.bbc.co.uk/news/articles/cmrlgzx8dw3jo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The PM has promised to improve financial support offered to victims, with a new compensation scheme as one option.",
+      "publishedAt": "2026-11-29T00:00:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+      "publishedAt": "2026-11-29T00:06:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The backlash over 'fake' assistance dogs",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "More people are using medical assistance dogs - but it's creating tensions",
+      "publishedAt": "2026-11-29T00:42:38.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Christmas menu 2026 makeover: From picky bits to pistachio tiramisu",
+      "url": "https://www.bbc.co.uk/food/articles/cxe89zqpepvvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Vol-au-vents are back, tiramisu is rivalling trifle and lobster is no longer reserved for special occasions. From nostalgic party food to affordable luxury ingredients, these are the festive food trends shaping Christmas celebrations this year",
+      "publishedAt": "2026-11-29T00:33:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+      "publishedAt": "2026-11-28T01:12:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "publishedAt": "2026-11-28T23:14:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'Harry meets King' and 'Plea to vax kids'",
+      "url": "https://www.bbc.co.uk/news/articles/c5kg7zdjr8k0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Prince Harry makes \"secret visit alone\" to King Charles and a plea to vaccinate children lead Sunday's papers.",
+      "publishedAt": "2026-11-29T00:27:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "November to end with heavy rain but drought continues into winter for many",
+      "url": "https://www.bbc.co.uk/weather/articles/c9j3klnnv4kyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Met Office has issued yellow weather warnings for some western parts of the country into the new week.",
+      "publishedAt": "2026-11-29T00:54:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "publishedAt": "2026-11-28T19:54:16.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Man arrested on suspicion of murdering girl, 16",
+      "url": "https://www.bbc.co.uk/news/articles/ckq5vj3ldpx5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The girl was found at a property in east London on Friday afternoon after fears about her welfare.",
+      "publishedAt": "2026-11-28T22:23:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "I can't picture myself getting married as a disabled woman",
+      "url": "https://www.bbc.co.uk/news/articles/crwy43ew9d27o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Charlotte Rowe says a lack of representation left her feeling excluded from the wedding industry.",
+      "publishedAt": "2026-11-29T01:43:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "More than 50 Labour MPs and peers call for new assisted dying legislation",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkgjze48p2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The MPs and peers are calling for new assisted dying legislation within the next decade.",
+      "publishedAt": "2026-11-28T19:33:02.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "publishedAt": "2026-11-28T18:01:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Jilted bride who went ahead with her wedding alone finally walks down the aisle",
+      "url": "https://www.bbc.co.uk/news/articles/cxp80yln85nyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Guests burst into applause as Swansea bride Kayley Stead, jilted in 2022, finally says \"I do\".",
+      "publishedAt": "2026-11-25T06:06:26.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Bellingham's backing of reporter praised after viral clip",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5d3078zro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A clip of Jude Bellingham preventing someone from interrupting a reporter has gone viral.",
+      "publishedAt": "2026-11-26T06:25:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Robotic exoskeleton helps boy, 7, take first steps",
+      "url": "https://www.bbc.co.uk/news/articles/c6m2517m8804o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Seeing Ellison Fishwick, who has a condition affecting strength, walk was amazing, his family says.",
+      "publishedAt": "2026-11-27T12:09:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Why I don't always tell potential employers I'm dyslexic",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgjynynero?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Many dyslexic people say it harms their confidence, a report about experiences in the workplace suggests.",
+      "publishedAt": "2026-11-24T00:00:47.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+      "publishedAt": "2026-11-28T19:36:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Pochettino's Man Utd in crisis after Brentford battering",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
+      "publishedAt": "2026-11-28T20:00:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
+      "publishedAt": "2026-11-28T17:04:43.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Difficult to be positive after Brentford loss - Pochettino",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
+      "publishedAt": "2026-11-28T17:42:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "England's inability to switch attack tracks exposed by savvy All Blacks",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Up against some wild conditions and a determined and canny All Blacks side, England looked one-dimensional in defeat.",
+      "publishedAt": "2026-11-28T21:27:40.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Russell beats champion Antonelli to Qatar pole",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
+      "publishedAt": "2026-11-28T19:17:57.000Z"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-11-30T03:40:10.973Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 308,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
+      "publishedAt": "2026-11-30T03:14:50.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Japanese companies hit by surge in cyber attacks",
+      "url": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Hundreds of AI-enhanced data breaches take popular apps and websites offline as per capita rate eclipses US",
+      "publishedAt": "2026-11-29T21:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
+      "url": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Growers urge Congress to approve year-round sales of E15 as producers struggle to cover farm input costs",
+      "publishedAt": "2026-11-29T16:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Margaret Atwood takes on trading titan in flap over ‘bird sushi’ radio tower",
+      "url": "https://www.ft.com/content/4b9127cc-6c87-433d-821e-54b307de681e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Author says Donald Wilson’s plan to speed up data transmission threatens a key migratory habitat on Canadian island",
+      "publishedAt": "2026-11-29T15:52:17.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Switzerland votes to ease strict arms export laws",
+      "url": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
+      "publishedAt": "2026-11-29T14:57:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Democrats to target tax loophole beloved by US tech billionaires",
+      "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Jensen Huang, Elon Musk, Satya Nadella and Lisa Su have all used the ‘grantor retained annuity trusts’ that could be shut down",
+      "publishedAt": "2026-11-29T12:01:40.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "url": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Investors seek assurance that firms will adapt to the technology with new billing practices",
+      "publishedAt": "2026-11-29T05:01:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK housebuilders embark on share buyback spree",
+      "url": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence",
+      "publishedAt": "2026-11-29T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Geely aims to more than double UK sales despite trade barrier threat",
+      "url": "https://www.ft.com/content/85cca83f-8a68-40df-9372-6bc92e391562?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Chinese conglomerate aims to increase dealerships to 140 in Britain by mid-2027 as it rolls out new models",
+      "publishedAt": "2026-11-29T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+      "url": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
+      "publishedAt": "2026-11-29T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
+      "url": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival",
+      "publishedAt": "2026-11-29T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+      "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+      "category": "finance",
+      "excerpt": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+      "publishedAt": "2026-11-29T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+      "publishedAt": "2026-11-29T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Forget fintechs: it’s Victorian building societies driving UK competition",
+      "url": "https://www.ft.com/content/0c8b61ec-8b46-44b9-a521-ba34783f11b3?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "It is not surprising that challengers have found it hard to catch up with big banks established generations before them",
+      "publishedAt": "2026-11-29T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Legal regulator ‘looking at’ conduct of solicitors linked to Walliams and Brand",
+      "url": "https://www.ft.com/content/987572c0-a07e-42ec-840c-bfb4511ce0d5?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Watchdog says it will pursue allegations of ‘abuse of power’ despite suffering court defeats in other cases involving similar charges",
+      "publishedAt": "2026-11-29T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "China’s green energy trading revolution",
+      "url": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+      "publishedAt": "2026-11-29T01:16:40.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK Department for Work and Pensions hit by cyber attack",
+      "url": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Agency says it has taken most of its online services down while it investigates",
+      "publishedAt": "2026-11-28T17:33:49.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The Russian billionaire with a secret stake in Tether",
+      "url": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+      "publishedAt": "2026-11-28T17:00:05.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Argentina loses bid to halt Falklands oil drilling",
+      "url": "https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "UN-backed court rejects Javier Milei’s attempt to stymie the islands’ nascent offshore oil industry",
+      "publishedAt": "2026-11-28T14:07:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The NBA sets sights on Europe’s arenas",
+      "url": "https://www.ft.com/content/d65da83d-afec-4f32-8e25-65a8a566d649?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Plus, the executive trying to heal French football, and more",
+      "publishedAt": "2026-11-28T09:13:37.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+      "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "At least six vessels have been victims of ‘double tapping’ in the past two months",
+      "publishedAt": "2026-11-28T05:00:41.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "England’s post-Brexit fishing windfall swept up by Dutch tycoon",
+      "url": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Smaller operators initially won a quarter of quotas, but their share dwindled to less than 1 per cent in 2025",
+      "publishedAt": "2026-11-28T05:00:41.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US military repelled drones at RAF base",
+      "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month",
+      "publishedAt": "2026-11-28T05:00:41.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Why Jensen Huang’s daily therapy sets a healthy example",
+      "url": "https://www.ft.com/content/cc26cc08-6d49-4e33-933c-6ccd5e8064e4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Seeking to alleviate mental health problems is one more global challenge tech innovators could take on",
+      "publishedAt": "2026-11-28T05:00:32.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Sadiq Khan backs plan to pedestrianise London’s Regent Street",
+      "url": "https://www.ft.com/content/605c45de-1cdc-43b6-85d1-59fda64f5bf0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The success of the Oxford Street traffic ban has led to calls for the wider transformation of the West End",
+      "publishedAt": "2026-11-28T05:00:32.000Z"
+    }
+  ]
+}

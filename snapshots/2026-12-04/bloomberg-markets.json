@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-04T11:13:36.989Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 309,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Slide as OpenAI Report Revives Payoff Fears: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "Stocks fell as the artificial intelligence trade suffered a fresh blow from a report that OpenAI is falling short of revenue goals, while the continued selloff in cryptocurrencies compounded the risk-off mood.",
+      "publishedAt": "2026-12-03T22:25:57.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Heavy Rains Hurt Arabica Prospects in Brazil’s Coffee Heartland",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/heavy-rains-hurt-arabica-prospects-in-brazil-s-coffee-heartland",
+      "category": "finance",
+      "excerpt": "Excessive Brazilian rains that initially appeared beneficial for arabica coffee flowering have instead damaged prospects for the next crop, with key growing regions in the world’s top supplier facing steep losses.",
+      "publishedAt": "2026-12-04T11:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Beijing HyperStrong CEO Highlights Overseas Strategy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/beijing-hyperstrong-ceo-on-catl-parnership-video",
+      "category": "finance",
+      "excerpt": "Chinese energy-storage firm, Beijing HyperStrong, is ramping up its global ambitions, saying it expects overseas markets to account for half its revenue by around 2029. CEO, Jianhui Zhang, told Bloomberg’s Annabelle Droulers exclusively about the company’s growth prospects in China, Europe, and the ",
+      "publishedAt": "2026-12-04T00:41:20.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 4",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+      "category": "finance",
+      "excerpt": "Oil fell as trading volumes thinned and more analysts joined the chorus forecasting a glut.",
+      "publishedAt": "2026-12-03T23:02:34.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Platinum Market Tightens as Dip-Buyers Snap Up Limited Supply",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/platinum-market-tightens-as-dip-buyers-snap-up-limited-supply",
+      "category": "finance",
+      "excerpt": "The platinum market is showing signs of tightness as Chinese buyers rebuild inventories and traders rein in lending at year-end, just months after a protracted supply crunch eased.",
+      "publishedAt": "2026-12-04T10:36:12.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Brasília em Off",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/brasilia-em-off-video",
+      "category": "finance",
+      "excerpt": "Martha Beck conta sobre o cálculo de Lula para a escolha de Trabuco. Edição de Rafaela Duarte. (Source: Bloomberg)",
+      "publishedAt": "2026-12-04T10:26:49.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Traders Eye Jobs Data as Test for Rate Volatility, Fed Path",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
+      "category": "finance",
+      "excerpt": "A softer-than-forecast employment report looms as a potential fresh trigger for rate volatility in the bond market that would force traders to reassess their Federal Reserve expectations for 2027.",
+      "publishedAt": "2026-12-04T00:21:01.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "How 23/5 Stock Market Trading Could Reshape Financial Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/how-23-5-stock-market-trading-could-reshape-financial-markets",
+      "category": "finance",
+      "excerpt": "For years, an overwhelming share of trading in US stocks happened on the big exchanges during daytime market hours. Powerhouses like the New York Stock Exchange and Nasdaq Inc. offered after-hours trading sessions, but activity was generally light.",
+      "publishedAt": "2026-12-04T10:00:27.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bridgewater China Mulls New Tools as Macro Funds Post Losses",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bridgewater-china-mulls-new-tools-as-macro-funds-post-losses",
+      "category": "finance",
+      "excerpt": "Bridgewater Associates’ China arm is developing new trading tools to boost returns after joining other macro hedge funds in the country in slipping to an annual loss near the end of a volatile 2026.",
+      "publishedAt": "2026-12-04T09:57:53.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "The Mishal Husain Show: Brand’s Trial Reveals Lack Of Progress Since MeToo",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/brand-s-trial-reveals-lack-of-progress-since-metoo-video",
+      "category": "finance",
+      "excerpt": "“It was like the bad old days.” Leading UK lawyer Helena Kennedy says Russell Brand’s trial reveals how little has changed since the Harvey Weinstein revelations and MeToo movement. (Source: Bloomberg)",
+      "publishedAt": "2026-12-04T09:55:19.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "European Stocks Steady as OpenAI Slowdown Hits Tech Sentiment",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
+      "category": "finance",
+      "excerpt": "European stocks were steady after a report that OpenAI is trailing a revenue goal renewed concerns about the durability of the artificial intelligence trade.",
+      "publishedAt": "2026-12-04T08:11:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "RBI Delivers Surprise Jumbo Rate Hike as Inflation Bites",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/insight-with-haslinda-amin-12-4-2026-video",
+      "category": "finance",
+      "excerpt": "\"Insight with Haslinda Amin\" is a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
+      "publishedAt": "2026-12-04T09:40:36.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Warburg-Backed Super-App MoMo Said to Consider Vietnam IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/warburg-backed-super-app-momo-is-said-to-consider-vietnam-ipo",
+      "category": "finance",
+      "excerpt": "Vietnamese fintech company and super-app MoMo is considering a domestic initial public offering and has reached out to banks about working on the potential share sale, according to people familiar with the matter.",
+      "publishedAt": "2026-12-04T08:57:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "UK Housebuilding Posts Sharpest Drop in Almost a Year, PMI Shows",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/uk-housebuilding-posts-sharpest-drop-in-almost-a-year-pmi-shows",
+      "category": "finance",
+      "excerpt": "Britain’s homebuilding slump deepened in November, according to a closely watched survey that laid bare the impact of higher interest rates and plunging demand.",
+      "publishedAt": "2026-12-04T09:30:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India’s RBI Backs Listing of Large Shadow Lenders to Cut Risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-backs-listing-of-large-shadow-lenders-to-cut-risks",
+      "category": "finance",
+      "excerpt": "Listing in the stock market would strengthen the financial resilience and lower the risk of failures among India’s large shadow lenders, according to central bank Governor Sanjay Malhotra.",
+      "publishedAt": "2026-12-04T09:26:49.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bing Gordon on the Gamification of Everything",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bing-gordon-on-the-gamification-of-everything",
+      "category": "finance",
+      "excerpt": "The former head of Electronic Arts on how video games changed the world.",
+      "publishedAt": "2026-12-04T09:00:26.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Odd Lots: Gordon on the Gamification of Everything (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-04/odd-lots-gordon-on-the-gamification-of-everything-podcast",
+      "category": "finance",
+      "excerpt": "The games Electronic Arts released during Bing Gordon’s tenure as chief creative officer are pretty legendary — The Sims and Madden to name just two. Gordon believes video games have a lot to teach us about life and business, and today he talks to us about his long career in video game development a",
+      "publishedAt": "2026-12-04T09:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Swiss Re Announces Weaker Profit Target on Margin Pressure",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/swiss-re-plans-1-billion-additional-share-buyback",
+      "category": "finance",
+      "excerpt": "Swiss Re AG Chief Executive Officer Andreas Berger announced a disappointing profit target for next year, blaming margin pressures.",
+      "publishedAt": "2026-12-04T06:50:33.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Grifols Set for Worst Week Since 2024 as CEO Exit Raises Concern",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/grifols-set-for-worst-week-since-2024-as-ceo-exit-raises-concern",
+      "category": "finance",
+      "excerpt": "It’s been a rough week for investors in Grifols SA as the abrupt exit of the Spanish blood plasma firm’s CEO flipped a year of gains to one of losses.",
+      "publishedAt": "2026-12-04T08:34:19.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Kospi Reversal Sets Stage For Deeper Slide: Market Analysis",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/kospi-reversal-sets-stage-for-deeper-slide-mliv-video",
+      "category": "finance",
+      "excerpt": "Anna Edwards, Guy Johnson, Tom Mackenzie and David Savage break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "publishedAt": "2026-12-04T08:31:15.000Z"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-05T03:47:12.440Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 150,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bitcoin faces a race against time to prepare for quantum threat",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "category": "finance",
+      "excerpt": "The challenge for Bitcoin is not just cracking the quantum problem, but getting its decentralized community to agree on a solution and put it into action.",
+      "publishedAt": "2026-12-04T21:28:07.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "category": "finance",
+      "excerpt": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+      "publishedAt": "2026-12-04T22:49:55.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "category": "finance",
+      "excerpt": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "publishedAt": "2026-12-04T20:51:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "category": "finance",
+      "excerpt": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
+      "publishedAt": "2026-12-04T21:11:46.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "category": "finance",
+      "excerpt": "Prosecutors sought a prison term of five years for John Bolton, the former Trump White House advisor who once served as U.S. ambassador to the United Nations.",
+      "publishedAt": "2026-12-04T20:44:17.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "How cryptography guards what matters most: Visualization",
+      "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
+      "category": "finance",
+      "excerpt": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+      "publishedAt": "2026-12-04T17:38:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "category": "finance",
+      "excerpt": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "publishedAt": "2026-12-04T20:52:36.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "category": "finance",
+      "excerpt": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+      "publishedAt": "2026-12-04T19:08:18.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "category": "finance",
+      "excerpt": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "publishedAt": "2026-12-04T22:03:36.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+      "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
+      "category": "finance",
+      "excerpt": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
+      "publishedAt": "2026-12-04T14:00:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+      "url": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+      "category": "finance",
+      "excerpt": "Are zero-sugar foods and beverages actually sugar-free and healthier? Here's what nutrition experts say about the sweetener found in many of those products.",
+      "publishedAt": "2026-12-04T19:53:37.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+      "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "category": "finance",
+      "excerpt": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
+      "publishedAt": "2026-12-04T21:24:04.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "category": "finance",
+      "excerpt": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end. But there are key things to know, experts say.",
+      "publishedAt": "2026-12-04T20:25:04.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "category": "finance",
+      "excerpt": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+      "publishedAt": "2026-12-04T21:05:59.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "category": "finance",
+      "excerpt": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+      "publishedAt": "2026-12-04T15:52:20.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+      "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+      "category": "finance",
+      "excerpt": "CNBC’s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport’s 11 teams averaging $5.4 billion.",
+      "publishedAt": "2026-12-04T11:57:37.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-04T19:49:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "category": "finance",
+      "excerpt": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "publishedAt": "2026-12-04T02:13:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "category": "finance",
+      "excerpt": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+      "publishedAt": "2026-12-04T16:50:00.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "category": "finance",
+      "excerpt": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
+      "publishedAt": "2026-12-04T19:28:52.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "category": "finance",
+      "excerpt": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
+      "publishedAt": "2026-12-04T21:42:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Potential government shutdown could derail holiday travel",
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "category": "finance",
+      "excerpt": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "publishedAt": "2026-12-04T19:44:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+      "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+      "category": "finance",
+      "excerpt": "Elon Musk donated roughly $515 million trying to keep Republicans in power in 2026. Now, even the billionaire is questioning whether it was worth it.",
+      "publishedAt": "2026-12-04T17:20:07.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+      "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "category": "finance",
+      "excerpt": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+      "publishedAt": "2026-12-04T13:39:52.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+      "category": "finance",
+      "excerpt": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
+      "publishedAt": "2026-12-04T15:02:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+      "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "category": "finance",
+      "excerpt": "Buffett could have made more money by investing in stocks instead of buying his home, but he doesn't regret the purchase.",
+      "publishedAt": "2026-12-04T20:11:40.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+      "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+      "category": "finance",
+      "excerpt": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
+      "publishedAt": "2026-12-04T23:34:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "category": "finance",
+      "excerpt": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+      "publishedAt": "2026-12-04T13:58:13.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
+      "url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
+      "category": "finance",
+      "excerpt": "Connecticut Attorney General William Tong urged Yale to disclose prediction market holdings and avoid investments in companies he said violate state law.",
+      "publishedAt": "2026-12-04T18:21:51.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "category": "finance",
+      "excerpt": "Wealthy investors have rushed into tax-aware long short portfolios. Competition for assets among rival brokers follows Schwab and Fidelity changes.",
+      "publishedAt": "2026-12-04T17:53:54.000Z"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-11-30T03:40:10.694Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 230,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Sumitomo Mitsui DS’s Kunibe Looks to Add French Bonds After Exit",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/sumitomo-mitsui-ds-s-kunibe-looks-to-add-french-bonds-after-exit",
+      "category": "finance",
+      "excerpt": "Sumitomo Mitsui DS Asset Management’s Shinji Kunibe is looking to add French government bonds through the year-end, reversing a move to exit the debt earlier as he turns more constructive on the market.",
+      "publishedAt": "2026-11-30T03:21:06.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Blackstone Said to Near ShyaHsin Sale to CPE at $1 Billion Value",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-said-to-near-shyahsin-sale-to-cpe-at-1-billion-value",
+      "category": "finance",
+      "excerpt": "Asian private equity firm CPE is nearing a deal to buy Blackstone Inc.-backed ShyaHsin Packaging, according to people familiar with the situation.",
+      "publishedAt": "2026-11-30T03:10:12.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Edges Higher as Risk Appetite Recovers Before US Jobs Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
+      "category": "finance",
+      "excerpt": "Gold edged higher as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
+      "publishedAt": "2026-11-29T23:58:25.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Asian Stocks, Nasdaq Futures Rise as AI Rebounds: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "Asian stocks climbed alongside US equity-index futures as the rebound in the artificial intelligence trade gathered momentum, helping global equities build on their best week in three years.",
+      "publishedAt": "2026-11-29T22:03:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "South Korean Stocks Climb as Market Rescue Fund to Expand Size",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund",
+      "category": "finance",
+      "excerpt": "South Korean stocks advanced as authorities and financial firms agreed to expand the $8 billion market stabilization fund to better respond to heightened volatility.",
+      "publishedAt": "2026-11-30T00:09:43.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "RBI’s Rate Decision Key Test for Indian Stock Market and Rupee",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/rbi-s-rate-decision-key-test-for-indian-market-and-rupee-video",
+      "category": "finance",
+      "excerpt": "India’s rupee is now Asia’s best-performing currency. But this week brings an important test: the RBI’s monetary policy decision. Here’s what Bloomberg's Abhishek Vishnoi is watching in the markets this week. (Source: Bloomberg)",
+      "publishedAt": "2026-11-30T02:24:23.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/nifty-bulls-hedge-bets-as-india-rate-hike-ai-trade-revival-risks-loom",
+      "category": "finance",
+      "excerpt": "The Nifty and India’s volatility index have been rising together more closely than at any time since December 2023.",
+      "publishedAt": "2026-11-30T02:36:35.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Nov. 30",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+      "category": "finance",
+      "excerpt": "Oil headed for its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut.",
+      "publishedAt": "2026-11-29T23:08:36.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China’s Factory Activity Extends Decline as Slowdown Spreads",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-s-factory-activity-extends-decline-as-economic-woes-mount",
+      "category": "finance",
+      "excerpt": "China’s factory activity contracted for the second straight month, a sign that a broader slowdown in the economy is becoming entrenched.",
+      "publishedAt": "2026-11-30T01:34:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India’s Little-Known Funds Score Big With Old Economy Stock Bets",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/small-mutual-funds-outshine-in-india-with-winning-niche-bets",
+      "category": "finance",
+      "excerpt": "Smaller mutual funds are beating their bigger rivals in India this year, with managers finding winners beyond the country’s largest companies.",
+      "publishedAt": "2026-11-30T01:45:20.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Apollo Tubes Calls Board Meeting After Pushback on Tata Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/apollo-tubes-calls-board-meeting-after-pushback-on-tata-deal",
+      "category": "finance",
+      "excerpt": "India’s APL Apollo Tubes Ltd. has called a board meeting to consider its next moves after a plan to sell control of the company to Tata Steel Ltd. triggered fierce pushback from minority investors.",
+      "publishedAt": "2026-11-30T01:23:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
+      "category": "finance",
+      "excerpt": "India’s economy is set to deliver another quarter of near-8% growth, extending a run of strong expansion that faces a test from rising interest rates and persistent inflation.",
+      "publishedAt": "2026-11-30T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Japan’s Factory Output Unexpectedly Dips After Inventory Buildup",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/japan-s-factory-output-unexpectedly-falls-in-october",
+      "category": "finance",
+      "excerpt": "Japan’s factory production unexpectedly fell following a build up in inventory in the previous month, and a decline in the output of volatile items.",
+      "publishedAt": "2026-11-29T23:59:21.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Service Charge Bills for London Flats Top £3,000 for First Time",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/service-charge-bills-for-london-flats-top-3-000-for-first-time",
+      "category": "finance",
+      "excerpt": "Service charges on London apartments rose 5.4% in 2026, according to data from real estate agent Hamptons, topping £3,000 ($3,930) a year on average for the first time.",
+      "publishedAt": "2026-11-30T00:01:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/philippine-peso-support-from-rate-hikes-is-fading-analysts-say",
+      "category": "finance",
+      "excerpt": "The Philippine peso may weaken beyond its all-time low in coming months as a slowing economy limits the central bank’s scope to raise interest rates, according to analysts.",
+      "publishedAt": "2026-11-29T23:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
+      "category": "finance",
+      "excerpt": "Thailand’s central bank plans to lower interest-rate caps on some loan products next year as part of a broader push to tackle household debt and strengthen oversight of non-bank lenders, Governor Vitai Ratanakorn said.",
+      "publishedAt": "2026-11-29T23:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Microchip Technology to Spin Off, List Data Center-Focused Unit",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+      "category": "finance",
+      "excerpt": "Microchip Technology Inc. said Sunday it will spin off its data center-focused business unit as a separate, publicly traded company.",
+      "publishedAt": "2026-11-29T22:01:23.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
+      "category": "finance",
+      "excerpt": "BlackRock Inc.’s Japan team sees higher Japanese government bond yields drawing greater global investor interest in one of the world’s largest sovereign debt markets.",
+      "publishedAt": "2026-11-29T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+      "category": "finance",
+      "excerpt": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates.",
+      "publishedAt": "2026-11-29T20:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside",
+      "category": "finance",
+      "excerpt": "After weeks of brushing aside warnings — from investors, economists and even some of his closest advisers — as Brazil’s financial markets cratered, President Luiz Inacio Lula da Silva couldn’t afford to stand by any longer.",
+      "publishedAt": "2026-11-29T20:00:00.000Z"
+    }
+  ]
+}

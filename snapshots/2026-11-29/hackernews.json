@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-11-29T03:12:12.409Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 294,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "category": "tech",
+      "excerpt": "211 points · 92 comments",
+      "publishedAt": "2026-11-28T22:12:15.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "category": "tech",
+      "excerpt": "1164 points · 445 comments",
+      "publishedAt": "2026-11-28T11:51:27.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "category": "tech",
+      "excerpt": "140 points · 78 comments",
+      "publishedAt": "2026-11-28T21:41:36.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "category": "tech",
+      "excerpt": "Hey all!For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay",
+      "publishedAt": "2026-11-28T20:19:37.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Lua as a Query Language",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "category": "tech",
+      "excerpt": "38 points · 10 comments",
+      "publishedAt": "2026-11-29T00:09:06.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "category": "tech",
+      "excerpt": "305 points · 192 comments",
+      "publishedAt": "2026-11-28T20:07:37.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "category": "tech",
+      "excerpt": "13 points · 2 comments",
+      "publishedAt": "2026-11-29T02:24:23.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "category": "tech",
+      "excerpt": "928 points · 359 comments",
+      "publishedAt": "2026-11-28T10:37:40.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Computer Disease (2020)",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "category": "tech",
+      "excerpt": "208 points · 79 comments",
+      "publishedAt": "2026-11-28T17:12:25.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "url": "https://github.com/Zabaca/peat",
+      "category": "tech",
+      "excerpt": "47 points · 8 comments",
+      "publishedAt": "2026-11-28T22:39:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "category": "tech",
+      "excerpt": "687 points · 283 comments",
+      "publishedAt": "2026-11-28T15:55:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "category": "tech",
+      "excerpt": "164 points · 98 comments",
+      "publishedAt": "2026-11-28T17:53:53.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "category": "tech",
+      "excerpt": "6 points · 0 comments",
+      "publishedAt": "2026-11-25T13:23:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "url": "https://archive95.net/",
+      "category": "tech",
+      "excerpt": "Hi, my name is Ian and I&#x27;m the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored",
+      "publishedAt": "2026-11-28T21:17:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tilapia are multi-jawed monsters",
+      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+      "category": "tech",
+      "excerpt": "60 points · 8 comments",
+      "publishedAt": "2026-11-25T14:20:08.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "category": "tech",
+      "excerpt": "66 points · 7 comments",
+      "publishedAt": "2026-11-26T18:25:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "category": "tech",
+      "excerpt": "22 points · 3 comments",
+      "publishedAt": "2026-11-26T21:08:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "category": "tech",
+      "excerpt": "53 points · 22 comments",
+      "publishedAt": "2026-11-28T20:47:38.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "category": "tech",
+      "excerpt": "86 points · 32 comments",
+      "publishedAt": "2026-11-25T02:06:32.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "category": "tech",
+      "excerpt": "275 points · 89 comments",
+      "publishedAt": "2026-11-28T11:57:04.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A World of Maps, Folded Flat",
+      "url": "https://www.chartography.net/p/a-world-of-maps-folded-flat",
+      "category": "tech",
+      "excerpt": "11 points · 1 comments",
+      "publishedAt": "2026-11-26T12:01:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "category": "tech",
+      "excerpt": "Hi HN - I made a small daily puzzle&#x2F;trivia&#x2F;real-world knowledge game where you have to drag the Venn diagram to match the data. It&#x27;s a test of your intuition about real-world stats and data! Please check it out:https:&#x2F;&#x2F;trost.co&#x2F;venndetta&#x2F;Every puzzle comes from a p",
+      "publishedAt": "2026-11-28T21:47:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
+      "url": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+      "category": "tech",
+      "excerpt": "40 points · 22 comments",
+      "publishedAt": "2026-11-29T00:57:07.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "category": "tech",
+      "excerpt": "1047 points · 417 comments",
+      "publishedAt": "2026-11-28T11:42:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Diablo II",
+      "url": "https://www.filfre.net/2026/11/diablo-ii/",
+      "category": "tech",
+      "excerpt": "264 points · 98 comments",
+      "publishedAt": "2026-11-28T09:54:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Language Modeling Is Compression [pdf]",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "category": "tech",
+      "excerpt": "77 points · 16 comments",
+      "publishedAt": "2026-11-28T20:03:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat",
+      "category": "tech",
+      "excerpt": "Hi guys,Made a quick way of messaging your agents when you&#x27;re out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone&#x2F;tablet.It&#x27;s free, no account is needed and it&#x27;s en",
+      "publishedAt": "2026-11-28T18:17:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Physics Breakthrough Simulator",
+      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+      "category": "tech",
+      "excerpt": "164 points · 61 comments",
+      "publishedAt": "2026-11-28T14:52:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Nightmare mode: simulating disk failures",
+      "url": "https://antithesis.com/blog/2026/nightmare-mode/",
+      "category": "tech",
+      "excerpt": "31 points · 4 comments",
+      "publishedAt": "2026-11-26T18:13:10.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "category": "tech",
+      "excerpt": "109 points · 85 comments",
+      "publishedAt": "2026-11-28T14:09:39.000Z"
+    }
+  ]
+}

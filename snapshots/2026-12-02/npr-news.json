@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-02T06:05:17.110Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 32,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "MLB locks out its players in salary cap fight that risks 2027 season",
+      "url": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
+      "category": "society",
+      "excerpt": "Major League Baseball locked out its players in pursuit of a salary cap the union vows to fight, starting the sport's 10th work stoppage in a dispute that threatens opening day and the 2027 season.",
+      "publishedAt": "2026-12-02T05:29:32.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "FAA head details causes behind November national ground stop",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+      "category": "society",
+      "excerpt": "The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation's air traffic control system. The transportation secretary will do the same today before a Senate committee.",
+      "publishedAt": "2026-12-02T00:05:37.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+      "category": "society",
+      "excerpt": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.",
+      "publishedAt": "2026-12-01T23:33:52.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Legendary investor Warren Buffett dies",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+      "category": "society",
+      "excerpt": "Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
+      "publishedAt": "2026-12-01T23:20:45.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+      "category": "society",
+      "excerpt": "A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate.",
+      "publishedAt": "2026-12-01T23:14:12.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+      "category": "society",
+      "excerpt": "The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.",
+      "publishedAt": "2026-12-01T23:06:41.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
+      "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
+      "category": "society",
+      "excerpt": "Michael Caine has died. He sprang to fame in Alfie in 1966, and went on to star in dozens and dozens of films.",
+      "publishedAt": "2026-12-01T19:23:43.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+      "category": "society",
+      "excerpt": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
+      "publishedAt": "2026-12-01T18:10:24.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "category": "society",
+      "excerpt": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
+      "publishedAt": "2026-12-01T12:12:59.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How NPR's journalism sparked real-world impact in 2026",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6054057/npr-journalism-impact-stories",
+      "category": "society",
+      "excerpt": "NPR reporting sparked congressional probes, exposed predatory companies and preserved history as it's being erased. Here is how our journalism made an impact this year.",
+      "publishedAt": "2026-12-01T12:07:11.000Z"
+    }
+  ]
+}

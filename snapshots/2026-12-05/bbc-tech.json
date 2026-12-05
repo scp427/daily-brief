@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-tech",
+  "fetchedAt": "2026-12-05T03:47:12.290Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 293,
+  "items": [
+    {
+      "sourceId": "bbc-tech",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "publishedAt": "2026-12-05T02:08:26.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "publishedAt": "2026-12-04T21:14:42.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+      "publishedAt": "2026-12-04T18:26:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+      "publishedAt": "2026-12-04T12:41:08.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Game companies told to do more to protect children from loot boxes",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The government says agreements with game companies are not working, but stops short of legislation.",
+      "publishedAt": "2026-12-04T10:31:29.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+      "publishedAt": "2026-12-04T10:09:32.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Why people see totally different social media comments",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "publishedAt": "2026-12-04T00:14:54.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "publishedAt": "2026-12-03T18:53:03.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "What is the threat to online security and how worried should we be?",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+      "publishedAt": "2026-12-03T17:33:59.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "publishedAt": "2026-12-03T14:55:41.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "publishedAt": "2026-12-03T00:52:38.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "publishedAt": "2026-12-03T00:31:07.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "publishedAt": "2026-12-03T00:08:05.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "publishedAt": "2026-12-01T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Experts from around the world plot the progress of AI development every five years.",
+      "publishedAt": "2026-11-24T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Video gaming is huge - it's more lucrative than the movies and music combined.",
+      "publishedAt": "2026-11-17T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyv?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
+      "publishedAt": "2026-11-10T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+      "publishedAt": "2026-12-05T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "publishedAt": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
+      "publishedAt": "2026-11-21T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
+      "publishedAt": "2026-11-14T01:00:00.000Z"
+    }
+  ]
+}

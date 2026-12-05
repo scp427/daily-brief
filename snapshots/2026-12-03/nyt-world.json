@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-03T10:36:26.196Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 137,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+      "category": "politics",
+      "excerpt": "Two military innovators say they have a formula to advance through the drone-infested battlefield while minimizing losses.",
+      "publishedAt": "2026-12-03T10:14:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Rare ‘Don Carlos’ in Seoul Reflects Opera’s Growing Heft in South Korea",
+      "url": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+      "category": "politics",
+      "excerpt": "The 4½ hour production, in French, is a version of Giuseppe Verdi’s classic that was first staged in Modena, Italy, nearly a century and a half ago.",
+      "publishedAt": "2026-12-03T05:01:09.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+      "category": "politics",
+      "excerpt": "Firefighters were almost done taming the flames at the drone-struck opera house when another building nearby was gutted. And still the day was not over.",
+      "publishedAt": "2026-12-03T08:18:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+      "category": "politics",
+      "excerpt": "Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
+      "publishedAt": "2026-12-02T21:06:36.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
+      "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
+      "category": "politics",
+      "excerpt": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
+      "publishedAt": "2026-12-02T14:37:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+      "category": "politics",
+      "excerpt": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
+      "publishedAt": "2026-12-02T14:28:58.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Spanish Police Ask to Investigate Pedro Sánchez",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
+      "category": "politics",
+      "excerpt": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
+      "publishedAt": "2026-12-03T07:33:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Lebanon’s Push to Disarm Hezbollah Spills Into Beirut’s Streets",
+      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "category": "politics",
+      "excerpt": "Supporters of Hezbollah, the Iranian-backed militia, blocked roads and clashed with the police after the government escalated efforts to rein it in.",
+      "publishedAt": "2026-12-02T18:23:29.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+      "category": "politics",
+      "excerpt": "With the far right close to ruling a German state for the first time since 1945, officials are making it harder for its leaders to obstruct investigations into extremism.",
+      "publishedAt": "2026-12-02T18:37:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+      "category": "politics",
+      "excerpt": "The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.",
+      "publishedAt": "2026-12-02T19:12:16.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html",
+      "category": "politics",
+      "excerpt": "Days after Spain voted the right into power, the outgoing leftist government released a game meant to show how fragile democracy can be. Our reporter tried it out.",
+      "publishedAt": "2026-12-02T20:34:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Indiana Trucker Documenting Life as a Wife Under the Taliban",
+      "url": "https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html",
+      "category": "politics",
+      "excerpt": "Alexandrah Sundouqah went to Afghanistan for love, and she uses her TikTok feed to show “good things” in a troubled country. Is she whitewashing the Taliban?",
+      "publishedAt": "2026-12-02T10:32:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+      "category": "politics",
+      "excerpt": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
+      "publishedAt": "2026-12-02T18:56:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+      "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote and a transition of power could come within days.",
+      "publishedAt": "2026-12-02T05:11:24.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Leo Reich Says Gen Z Has No Real Problems (and That’s Hilarious)",
+      "url": "https://www.nytimes.com/2026/12/03/arts/television/leo-reich-it-gets-worse.html",
+      "category": "politics",
+      "excerpt": "“It Gets Worse,” the British comedian’s six-episode series on Paramount+, is about three 20-somethings who — despite what they feel — are totally fine.",
+      "publishedAt": "2026-12-03T10:03:44.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie’s Says",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
+      "category": "politics",
+      "excerpt": "The sale price was more than double what the auction house had expected for the serving bowl, which was made in the 1730s and weighs about 44 pounds.",
+      "publishedAt": "2026-12-03T06:09:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Aftermath of a Strike in Central Kyiv",
+      "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+      "category": "politics",
+      "excerpt": "Amid intensifying Russian strikes on Kyiv, Ukraine, in recent months, two strikes hit the very center of the city, an area long considered relatively safe. The attacks on Kyiv and its suburbs killed at least 10 and injured dozens, according to Ukrainian officials. Constant Méheut reports from the sc",
+      "publishedAt": "2026-12-03T10:31:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The U.A.E. Quits Group Aiming to End Sudan’s War",
+      "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+      "category": "politics",
+      "excerpt": "The decision could strengthen a bid by a former top Emirati diplomat to become the next Secretary General of the United Nations.",
+      "publishedAt": "2026-12-02T21:31:22.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Where Chinese A.I. Goes From Here",
+      "url": "https://www.nytimes.com/2026/12/02/world/china-ai-chips-nvidia-huawei.html",
+      "category": "politics",
+      "excerpt": "As Washington closes loopholes on advanced Nvidia chips, China’s push for tech self-reliance faces a major test.",
+      "publishedAt": "2026-12-03T05:48:44.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Ferocious Backlash Over Channel 4’s Huw Edwards Documentary",
+      "url": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
+      "category": "politics",
+      "excerpt": "A film interviewing the former BBC News anchor Huw Edwards, two years after his conviction for viewing child abuse imagery, has provoked intense criticism and debate in Britain.",
+      "publishedAt": "2026-12-02T19:15:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift",
+      "url": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
+      "category": "politics",
+      "excerpt": "In an interview with The Times, a confident Ousmane Sonko, the populist parliamentary leader in Senegal, sounded like an all-but-declared presidential candidate.",
+      "publishedAt": "2026-12-02T20:58:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+      "url": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
+      "category": "politics",
+      "excerpt": "Canada, the province of Ontario and a union are in talks with the car-maker Stellantis on reversing the plant sale and resuming production.",
+      "publishedAt": "2026-12-02T16:28:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?",
+      "url": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
+      "category": "politics",
+      "excerpt": "The state of Victoria had been a leftist stronghold for decades. Voters’ distrust in major parties, fueled by cost-of-living pressures, delivered a tectonic shift.",
+      "publishedAt": "2026-12-02T06:19:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Review: Even With a Blazing Rosamund Pike, ‘Inter Alia’ Misfires",
+      "url": "https://www.nytimes.com/2026/12/01/theater/inter-alia-review-rosamund-pike.html",
+      "category": "politics",
+      "excerpt": "In this loud but inert London transfer, the actress plays a judge who, outside her courtroom, must contend with accusations against her son.",
+      "publishedAt": "2026-12-02T04:30:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
+      "category": "politics",
+      "excerpt": "Several experts criticized President Trump’s decision to promise a long-term end to sanctions without Azerbaijan taking more concrete steps toward peace with Armenia.",
+      "publishedAt": "2026-12-02T00:03:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
+      "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+      "category": "politics",
+      "excerpt": "Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.",
+      "publishedAt": "2026-12-02T14:12:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
+      "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+      "category": "politics",
+      "excerpt": "A boat carrying hundreds of migrants trying to reach Europe capsized off the coast of Mauritania, officials said.",
+      "publishedAt": "2026-12-01T23:54:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
+      "url": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html",
+      "category": "politics",
+      "excerpt": "The Pakistani drama about love and intergenerational trauma is coming out on Dec. 4, but not in India. Pakistan asked Netflix for a retaliatory ban on Indian content.",
+      "publishedAt": "2026-12-02T03:05:35.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Bukeleization of the Americas",
+      "url": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
+      "category": "politics",
+      "excerpt": "Why is the president of El Salvador one of the most popular leaders in the Western Hemisphere?",
+      "publishedAt": "2026-12-02T05:51:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "French ISIS Propagandist Sentenced to 16 Years in Prison",
+      "url": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
+      "category": "politics",
+      "excerpt": "Émilie König, who left France to join the Islamic State more than a decade ago, was found guilty of conspiring to prepare acts of terrorism.",
+      "publishedAt": "2026-12-01T19:24:18.000Z"
+    }
+  ]
+}

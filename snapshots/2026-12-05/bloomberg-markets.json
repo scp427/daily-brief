@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-05T03:47:12.451Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 385,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+      "category": "finance",
+      "excerpt": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.",
+      "publishedAt": "2026-12-05T03:15:20.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China Highway Tunnel Fire Kills 22 in Fujian Province, CCTV Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+      "category": "finance",
+      "excerpt": "At least 22 people were killed after a truck caught fire inside a highway tunnel in southeastern China, trapping vehicles behind it, according to state broadcaster China Central Television.",
+      "publishedAt": "2026-12-05T02:07:25.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+      "category": "finance",
+      "excerpt": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about “material weaknesses” in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang.",
+      "publishedAt": "2026-12-04T21:54:49.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+      "category": "finance",
+      "excerpt": "This week, former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss what the Jensen Huang scandal means for Nvidia, for the next wave of tech companies preparing to go public, and for corporate governance broadly. And a $1 trillion sovereign wealth fund that owns stakes in Anthropic and a fre",
+      "publishedAt": "2026-12-05T00:13:10.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "category": "finance",
+      "excerpt": "Bitcoin plunged below $42,000 for the first time in almost three years, deepening a selloff that has wiped gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
+      "publishedAt": "2026-12-04T18:03:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
+      "category": "finance",
+      "excerpt": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investor, ",
+      "publishedAt": "2026-12-05T00:03:34.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video",
+      "category": "finance",
+      "excerpt": "Barry speaks with Vlad Tenev, chairman and CEO of Robinhood. They discuss the initial launch of Robinhood, and the company's role in the GameStop short squeeze era, and what they learned. They also discuss Robinhood's push into 24/7 stock trading, Vlad's creation of a non-traditional earnings call, ",
+      "publishedAt": "2026-12-04T22:18:13.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Hungary’s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
+      "category": "finance",
+      "excerpt": "Hungary had its sovereign debt outlook raised to stable from negative at Fitch Ratings as Prime Minister Peter Magyar’s plan to cut the budget deficit and eventually adopt the euro brightened prospects for the eastern European Union nation.",
+      "publishedAt": "2026-12-04T22:15:57.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+      "category": "finance",
+      "excerpt": "US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major indexes.",
+      "publishedAt": "2026-12-04T12:26:06.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "US stocks tumbled as weaker-than-expected employment data and heightened jitters over the artificial-intelligence trade dented hopes that equities would rally into year-end after weeks of turbulence.",
+      "publishedAt": "2026-12-03T22:25:57.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Buffett's Legacy, Consumer Myths, Overnight Trading",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-money-12-4-2026-video",
+      "category": "finance",
+      "excerpt": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: PensionBee CEO Romi Savova and Mastercard Economics Institute Chief Economist Michelle Meyer. (Source: Bloomberg)",
+      "publishedAt": "2026-12-04T21:57:34.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
+      "url": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay",
+      "category": "finance",
+      "excerpt": "El auge de los pequeños inversionistas en Asia y EE.UU., junto con los mercados de criptomonedas que operan las 24 horas, impulsa a las bolsas estadounidenses a ampliar sus horarios de negociación a 23 horas diarias. Sin embargo, los críticos advierten que la falta de liquidez podría aumentar la vol",
+      "publishedAt": "2026-12-04T21:56:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+      "category": "finance",
+      "excerpt": "Bitcoin’s plunge this week may have pushed a $200 million loan taken out by President Donald Trump’s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as collateral, according to Bloomberg calculations.",
+      "publishedAt": "2026-12-04T21:53:34.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+      "category": "finance",
+      "excerpt": "A US federal judge has dismissed the Department of Justice’s effort to sell an oil supertanker seized last year during a blockade of Venezuela, drawing into question the Trump administration’s strategy of capturing and selling vessels as part of its sanctions enforcement.",
+      "publishedAt": "2026-12-04T21:42:09.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
+      "category": "finance",
+      "excerpt": "Hedge funds piled into bullish bets on Brent oil at the fastest pace since August as violence escalated in the Middle East, forcing the spotlight away from oversupply concerns.",
+      "publishedAt": "2026-12-04T21:36:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Samsung Nears $15 Billion Acquisition of Modexus Solutions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+      "category": "finance",
+      "excerpt": "Samsung Electronics Co. is in advanced talks to acquire cooling-systems maker Modexus Solutions Inc. for approximately $15 billion, according to people familiar with the matter, in what would be the biggest overseas takeover by a South Korean company.",
+      "publishedAt": "2026-12-04T21:07:06.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "You Want to Be a Buyer in This Market, Tengler Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/you-want-to-be-a-stock-buyer-now-tengler-says-video",
+      "category": "finance",
+      "excerpt": "Nancy Tengler, CEO and CIO of Laffer Tengler Investments, says you want to be a stock buyer for now if you're looking out three to six months. She says the firm is getting ready to put cash to work after they \"clear out the rubble.\" She speaks on \"Bloomberg The Close.\" (Source: Bloomberg)",
+      "publishedAt": "2026-12-04T21:29:59.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Peru Boosts Cash Aid as El Niño and Fuel Shock Squeeze Families",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/peru-boosts-cash-aid-as-el-nino-and-fuel-shock-squeeze-families",
+      "category": "finance",
+      "excerpt": "President Keiko Fujimori is ramping up cash handouts to Peruvian families hit by El Niño and soaring energy costs.",
+      "publishedAt": "2026-12-04T21:28:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
+      "category": "finance",
+      "excerpt": "Gold advanced as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings.",
+      "publishedAt": "2026-12-03T23:49:51.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US to Allow Chinese Critical Minerals Despite Trump Ban",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/us-to-allow-chinese-critical-minerals-despite-trump-ban-video",
+      "category": "finance",
+      "excerpt": "The Pentagon is telling defense contractors it will offer waivers to a ban on the use of Chinese critical minerals even after tighter White House restrictions take effect Jan. 1, highlighting the challenge the US military faces in developing alternative supplies. With less than a month to go before ",
+      "publishedAt": "2026-12-04T21:26:08.000Z"
+    }
+  ]
+}

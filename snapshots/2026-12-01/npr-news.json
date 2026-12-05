@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-01T11:08:45.692Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 22,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+      "category": "society",
+      "excerpt": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+      "publishedAt": "2026-12-01T10:38:36.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen",
+      "category": "society",
+      "excerpt": "Maryland Sen. Chris Van Hollen is challenging current minority leader, Sen. Chuck Schumer of New York, for the top job in the upper chamber.",
+      "publishedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "category": "society",
+      "excerpt": "The newly reinstated Nvidia CEO is set to testify to House and Senate committees this week, setting up a likely lengthy series of investigations into how the company's top AI chips ended up in China.",
+      "publishedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
+      "category": "society",
+      "excerpt": "Twenty-five years after the Sept. 11 attacks, there's growing evidence that the nation's counterterrorism playbook is increasingly being used in a domestic context.",
+      "publishedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Fewer customers, fewer jobs: the economic price of Trump's mass deportations",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "category": "society",
+      "excerpt": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+      "publishedAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
+      "category": "society",
+      "excerpt": "The Ravens announced Ngata's death Monday night. The defensive tackle who made two All-Pro teams and helped the 2012 Ravens to a Super Bowl title was 42. No cause of death was revealed.",
+      "publishedAt": "2026-12-01T06:26:56.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "category": "society",
+      "excerpt": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+      "publishedAt": "2026-12-01T06:21:51.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+      "category": "society",
+      "excerpt": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to Russia.",
+      "publishedAt": "2026-12-01T01:47:24.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+      "category": "society",
+      "excerpt": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+      "publishedAt": "2026-11-30T22:12:15.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+      "category": "society",
+      "excerpt": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+      "publishedAt": "2026-11-30T20:46:16.000Z"
+    }
+  ]
+}

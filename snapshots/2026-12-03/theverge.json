@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "theverge",
+  "fetchedAt": "2026-12-03T10:36:25.368Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 184,
+  "items": [
+    {
+      "sourceId": "theverge",
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "category": "tech",
+      "excerpt": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudfl",
+      "publishedAt": "2026-12-03T10:28:30.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Nvidia’s head lawyer just made Jensen Huang look even worse",
+      "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview",
+      "category": "tech",
+      "excerpt": "Compared to Nvidia CEO Jensen Huang's frustrating 11-hour interview, House committee leaders seemed to get far more answers from general counsel Tim Teter on Wednesday. But the answers they got only seemed to raise more questions about Nvidia's impact on US national security - including about Huang'",
+      "publishedAt": "2026-12-03T02:27:25.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+      "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+      "category": "tech",
+      "excerpt": "GameStop, which shut down Game Informer in 2024 (though the magazine has since returned under new ownership), announced today that it's auctioning off the \"Game Informer Vault,\" a collection that the company says includes \"more than 14,000 cataloged items spanning generations of video games and gami",
+      "publishedAt": "2026-12-02T23:27:44.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "The iPhone Duo might have more hinge issues",
+      "url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
+      "category": "tech",
+      "excerpt": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 and up foldable phone. But users have run ",
+      "publishedAt": "2026-12-02T23:04:30.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Google Meet&#8217;s new &#8216;Capturing&#8217; badge shows a call is being recorded",
+      "url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
+      "category": "tech",
+      "excerpt": "Google is adding a big new \"Capturing\" badge to Meet calls to indicate when features like recording or transcription are in use. As detailed in a blog post: To make it clearer when a meeting is being captured, Google Meet on the web is introducing a consolidated Capturing badge in the top-right corn",
+      "publishedAt": "2026-12-02T22:02:39.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
+      "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale",
+      "category": "tech",
+      "excerpt": "The desk-friendly Cricut Joy 2 is great for making small design projects. | Photo by Sheena Vasani / The Verge Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, sti",
+      "publishedAt": "2026-12-02T21:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "category": "tech",
+      "excerpt": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera ",
+      "publishedAt": "2026-12-02T19:01:43.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Xbox is cracking down on achievement stacking",
+      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review",
+      "category": "tech",
+      "excerpt": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what players have accomplished, and that record shou",
+      "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
+      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+      "category": "tech",
+      "excerpt": "The Bose SoundLink Max in light blue. | Image: The Verge The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker",
+      "publishedAt": "2026-12-02T18:52:33.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Jensen Huang&#8217;s 11-hour crash course on how to lose friends and alienate Congress",
+      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+      "category": "tech",
+      "excerpt": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national securi",
+      "publishedAt": "2026-12-02T18:23:07.000Z"
+    }
+  ]
+}

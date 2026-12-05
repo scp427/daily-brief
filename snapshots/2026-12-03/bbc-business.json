@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-business",
+  "fetchedAt": "2026-12-03T10:36:25.869Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 23,
+  "items": [
+    {
+      "sourceId": "bbc-business",
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+      "publishedAt": "2026-12-03T07:12:58.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "publishedAt": "2026-12-03T09:38:03.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "publishedAt": "2026-12-03T10:18:30.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+      "publishedAt": "2026-12-03T00:01:33.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "publishedAt": "2026-12-03T09:48:56.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "publishedAt": "2026-12-03T00:08:05.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "publishedAt": "2026-12-03T00:31:07.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+      "publishedAt": "2026-12-03T09:50:12.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "publishedAt": "2026-12-03T00:52:38.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Decision on Rosebank oil field likely to be pushed into next year",
+      "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+      "publishedAt": "2026-12-02T22:37:03.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Open second bank account in case of cyber shutdown, Britons told",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+      "publishedAt": "2026-12-02T14:48:03.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+      "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
+      "publishedAt": "2026-12-02T21:35:09.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Where will Warren Buffett's billions go?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+      "publishedAt": "2026-12-02T13:11:25.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "publishedAt": "2026-12-02T09:37:40.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+      "publishedAt": "2026-12-02T00:09:36.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+      "publishedAt": "2026-12-02T15:15:51.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+      "publishedAt": "2026-12-02T16:12:07.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Ford to end car production in Germany after more than 100 years",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+      "publishedAt": "2026-12-01T13:54:09.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "publishedAt": "2026-12-02T04:40:45.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+      "url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+      "publishedAt": "2026-12-01T22:23:25.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "publishedAt": "2026-12-01T10:22:28.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+      "publishedAt": "2026-12-01T10:46:08.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "publishedAt": "2026-12-01T08:40:34.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+      "publishedAt": "2026-12-01T11:49:59.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+      "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The Treasury has warned government departments against offering more than they can afford next year.",
+      "publishedAt": "2026-12-01T16:46:54.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "US issues rare warning over risks of doing business in China",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+      "publishedAt": "2026-12-01T01:55:03.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "publishedAt": "2026-11-30T10:17:10.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Could hackers take control of your car?",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "publishedAt": "2026-12-02T00:49:42.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+      "publishedAt": "2026-11-27T00:02:19.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+      "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+      "publishedAt": "2026-11-30T00:20:52.000Z"
+    }
+  ]
+}

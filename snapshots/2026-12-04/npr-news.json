@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-04T11:13:37.807Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 56,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+      "category": "society",
+      "excerpt": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
+      "publishedAt": "2026-12-04T10:58:32.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "What has an AI company done now?! The quiz has the answer",
+      "url": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
+      "category": "society",
+      "excerpt": "Plus: deaths, airports, baseball and more!",
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "AI agents can save you money — but this is what you have to give up",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+      "category": "society",
+      "excerpt": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+      "category": "society",
+      "excerpt": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6060041/morning-news-brief",
+      "category": "society",
+      "excerpt": "Nvidia CEO Jensen Huang faced extensive questions during a contentious Senate hearing, NSA warns AI labs have discovered a potential threat to encryption, fears grow that U.S.-Iran war is expanding.",
+      "publishedAt": "2026-12-04T09:42:53.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+      "category": "society",
+      "excerpt": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
+      "publishedAt": "2026-12-04T07:12:34.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "category": "society",
+      "excerpt": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+      "publishedAt": "2026-12-04T06:32:22.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+      "category": "society",
+      "excerpt": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
+      "publishedAt": "2026-12-03T21:55:01.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+      "category": "society",
+      "excerpt": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
+      "publishedAt": "2026-12-03T19:17:02.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Under scrutiny, Smithsonian announces new director of African American museum",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+      "category": "society",
+      "excerpt": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture's third director.",
+      "publishedAt": "2026-12-03T17:48:17.000Z"
+    }
+  ]
+}

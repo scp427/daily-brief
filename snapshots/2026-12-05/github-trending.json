@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-05T03:47:11.750Z",
+  "ok": true,
+  "itemCount": 11,
+  "durationMs": 1276,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "tech",
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "meta": "Shell · ★ 339,656 · 🍴 28,721 · 📈 694 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "category": "tech",
+      "excerpt": "Bitcoin Core integration/staging tree",
+      "meta": "C++ · ★ 91,071 · 🍴 39,542 · 📈 49 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "category": "tech",
+      "excerpt": "The Open Standard for Generative UI",
+      "meta": "TypeScript · ★ 17,315 · 🍴 1,208 · 📈 231 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "category": "tech",
+      "excerpt": "",
+      "meta": "Python · ★ 20,473 · 🍴 2,963 · 📈 297 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "category": "tech",
+      "excerpt": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "meta": "★ 21,337 · 🍴 1,746 · 📈 59 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "category": "tech",
+      "excerpt": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "meta": "Kotlin · ★ 3,124 · 🍴 368 · 📈 135 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "category": "tech",
+      "excerpt": "Autonomous Hacking Agent for Red Team",
+      "meta": "Python · ★ 7,247 · 🍴 1,464 · 📈 28 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "category": "tech",
+      "excerpt": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "meta": "TypeScript · ★ 31,431 · 🍴 2,581 · 📈 66 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "category": "tech",
+      "excerpt": "Cursor plugin specification and official plugins",
+      "meta": "TypeScript · ★ 21,690 · 🍴 2,639 · 📈 279 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "category": "tech",
+      "excerpt": "Chrome DevTools for coding agents",
+      "meta": "TypeScript · ★ 60,654 · 🍴 4,919 · 📈 158 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "category": "tech",
+      "excerpt": "TradingAgents: Towards Agentic Finance Research",
+      "meta": "TypeScript · ★ 125,204 · 🍴 23,938 · 📈 215 stars today"
+    }
+  ]
+}

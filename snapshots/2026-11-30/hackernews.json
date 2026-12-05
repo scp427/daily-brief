@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-11-30T03:40:09.735Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 229,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome...",
+      "publishedAt": "2026-11-29T23:39:37.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Post-Quantum Encryption Adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "category": "tech",
+      "excerpt": "134 points · 51 comments",
+      "publishedAt": "2026-11-29T23:31:48.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "category": "tech",
+      "excerpt": "291 points · 228 comments",
+      "publishedAt": "2026-11-29T19:54:02.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "category": "tech",
+      "excerpt": "323 points · 83 comments",
+      "publishedAt": "2026-11-29T17:02:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "category": "tech",
+      "excerpt": "60 points · 16 comments",
+      "publishedAt": "2026-11-29T23:36:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "category": "tech",
+      "excerpt": "31 points · 3 comments",
+      "publishedAt": "2026-11-30T01:08:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "category": "tech",
+      "excerpt": "62 points · 35 comments",
+      "publishedAt": "2026-11-29T23:36:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "category": "tech",
+      "excerpt": "338 points · 154 comments",
+      "publishedAt": "2026-11-29T23:02:27.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How to Brew Solar Powered Coffee",
+      "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+      "category": "tech",
+      "excerpt": "26 points · 17 comments",
+      "publishedAt": "2026-11-27T17:07:31.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "category": "tech",
+      "excerpt": "202 points · 69 comments",
+      "publishedAt": "2026-11-29T17:12:02.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "category": "tech",
+      "excerpt": "205 points · 101 comments",
+      "publishedAt": "2026-11-29T17:26:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "category": "tech",
+      "excerpt": "20 points · 3 comments",
+      "publishedAt": "2026-11-30T01:40:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "category": "tech",
+      "excerpt": "77 points · 9 comments",
+      "publishedAt": "2026-11-27T20:29:30.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Mass Destruction of Weapons",
+      "url": "https://computer.rip/2026-11-22-mass-destruction-of-weapons.html",
+      "category": "tech",
+      "excerpt": "38 points · 13 comments",
+      "publishedAt": "2026-11-23T19:17:04.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "category": "tech",
+      "excerpt": "705 points · 328 comments",
+      "publishedAt": "2026-11-29T18:35:02.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "category": "tech",
+      "excerpt": "155 points · 167 comments",
+      "publishedAt": "2026-11-29T17:48:42.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "category": "tech",
+      "excerpt": "150 points · 49 comments",
+      "publishedAt": "2026-11-29T18:03:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "category": "tech",
+      "excerpt": "73 points · 30 comments",
+      "publishedAt": "2026-11-30T00:53:27.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "category": "tech",
+      "excerpt": "20 points · 3 comments",
+      "publishedAt": "2026-11-29T23:42:42.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+      "url": "https://hyperties.org/machine/games/zork/",
+      "category": "tech",
+      "excerpt": "9 points · 2 comments",
+      "publishedAt": "2026-11-28T00:25:06.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "category": "tech",
+      "excerpt": "239 points · 148 comments",
+      "publishedAt": "2026-11-28T18:57:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Porting Old Llamasoft Games to iOS",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "category": "tech",
+      "excerpt": "20 points · 3 comments",
+      "publishedAt": "2026-11-29T23:37:49.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "category": "tech",
+      "excerpt": "51 points · 27 comments",
+      "publishedAt": "2026-11-29T21:48:10.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+      "url": "https://github.com/oxydizer/rediwm",
+      "category": "tech",
+      "excerpt": "the breakdown: - 300k lines of Zig — core desktop and applications. - 21k lines of C — supporting implementation. - 61k lines of Python — test infrastructure.rediwm.redios.org if you want a visual tour.Thanks!",
+      "publishedAt": "2026-11-29T23:12:16.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "category": "tech",
+      "excerpt": "205 points · 80 comments",
+      "publishedAt": "2026-11-29T12:51:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "category": "tech",
+      "excerpt": "310 points · 50 comments",
+      "publishedAt": "2026-11-27T10:47:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "category": "tech",
+      "excerpt": "251 points · 104 comments",
+      "publishedAt": "2026-11-29T18:28:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "An exhaustive review of design tool hover areas",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "category": "tech",
+      "excerpt": "190 points · 24 comments",
+      "publishedAt": "2026-11-28T14:49:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Rumours about AI lab cracking RSA-2048",
+      "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+      "category": "tech",
+      "excerpt": "9 points · 3 comments",
+      "publishedAt": "2026-11-30T00:04:36.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Increased Capacity Amplifies Direction",
+      "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+      "category": "tech",
+      "excerpt": "20 points · 12 comments",
+      "publishedAt": "2026-11-29T23:32:07.000Z"
+    }
+  ]
+}

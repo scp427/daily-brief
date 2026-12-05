@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-01T11:08:45.689Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 69,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Power of attorney expert tried to seize control of elderly sisters' money, BBC finds",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Solicitor Craig Ward used forms the women say they never signed to try to control their money.",
+      "publishedAt": "2026-12-01T06:00:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: BBC confronts solicitor who tried to take control of elderly sisters' finances",
+      "url": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.",
+      "publishedAt": "2026-12-01T06:00:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nandy will demand explanation from Channel 4 if Huw Edwards unchallenged in documentary",
+      "url": "https://www.bbc.co.uk/news/articles/cmd617633dp5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The former BBC News presenter pleaded guilty in 2024 to making indecent images of children.",
+      "publishedAt": "2026-12-01T10:52:44.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "publishedAt": "2026-12-01T06:12:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Slopaganda' named Oxford word of the year 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It describes low quality propaganda produced using AI and distributed online, said Oxford University Press.",
+      "publishedAt": "2026-11-30T22:02:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK",
+      "url": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Heavy rain is expected to bring flooding and travel disruption across the UK on Tuesday and Wednesday. An amber weather warning has been issued for parts of South Wales.",
+      "publishedAt": "2026-12-01T00:13:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+      "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+      "publishedAt": "2026-12-01T10:42:32.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Russell Brand accuser speaks out to criticise use of rape myths in court",
+      "url": "https://www.bbc.co.uk/news/articles/crx270jgdpjvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News.",
+      "publishedAt": "2026-11-30T22:09:54.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Anthropic says it has found potential flaws in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "publishedAt": "2026-12-01T08:40:34.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
+      "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
+      "publishedAt": "2026-12-01T10:56:33.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "My 12-year-old son was attacked with a machete. Why are young boys carrying blades?",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3yz333ejo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Scotland reduced knife crime two decades ago - but there are concerns that teenagers are carrying blades again.",
+      "publishedAt": "2026-12-01T06:03:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies.",
+      "publishedAt": "2026-12-01T10:22:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Who won and what stars wore to the Fashion Awards 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Paloma Faith, Louis Partridge, Winnie Harlow and others show off their looks at London's Royal Albert Hall.",
+      "publishedAt": "2026-12-01T07:11:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Man City's guilty verdict and the growing concerns of their players",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC Sport speaks to a number of sources connected to the Manchester City squad in an attempt to build a picture of what players are feeling about the club's guilty verdict.",
+      "publishedAt": "2026-12-01T09:20:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "New GCSEs and reduced exam time - key takeaways from England's curriculum changes",
+      "url": "https://www.bbc.co.uk/news/articles/cqz0kxx24zrro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The government is overhauling what is taught in England's schools and how it is assessed.",
+      "publishedAt": "2026-11-30T18:02:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: Rihanna speaks about 'terrifying' drive-by shooting at her home",
+      "url": "https://www.bbc.co.uk/news/videos/cmz6qneqwll9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The singer, who was speaking at an event in her home country of Barbados, discussed gun violence and raising her two black sons in America.",
+      "publishedAt": "2026-11-30T19:47:25.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Emergency alerts to mobiles should be sent in English first, PM says",
+      "url": "https://www.bbc.co.uk/news/articles/c6jeqkq7jxx7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Andy Burnham will \"look again\" at which language should be prioritised in Wales during a UK emergency.",
+      "publishedAt": "2026-12-01T10:52:51.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Thames Water's lenders submit last ditch rescue plan",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+      "publishedAt": "2026-12-01T10:46:08.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Vital pancreatic cancer drug supplies improve after shortage",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
+      "publishedAt": "2026-12-01T00:04:19.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "publishedAt": "2026-12-01T07:59:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "US judge pauses Fort Hood attacker's planned execution",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+      "publishedAt": "2026-12-01T09:58:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "publishedAt": "2026-11-30T22:03:24.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Princess of Wales explores life in the face of serious illness",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ltp?at_mid=tNhNJVq6e8&at_campaign=Heal_with_the_Princess_of_Wales&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ltp&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Heal_with_the_Princess_of_Wales&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "Acquired for the BBC, the princess’s deeply personal film explores life beyond diagnosis.",
+      "publishedAt": "2026-11-29T12:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Man City's guilty verdict and the growing concerns of their players",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702j22zwp3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC Sport speaks to a number of sources connected to the Manchester City squad in an attempt to build a picture of what players are feeling about the club's guilty verdict.",
+      "publishedAt": "2026-12-01T09:20:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "After yet more VAR controversy - is a challenge system the answer?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw782zm8erkpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "After yet more VAR controversy, the EFL Trophy might be about to offer a solution - manager challenges. Could it be the answer?",
+      "publishedAt": "2026-12-01T06:47:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Entire world' needs to see answers from VAR - Maresca",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr5gzn49pjzo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Manchester City manager Enzo Maresca says the \"entire world\" needs to see an explanation following his side's controversial draw at Arsenal on Sunday but the Italian says the club still \"trust\" the video assistant referee (VAR).",
+      "publishedAt": "2026-12-01T10:48:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Tactics or gamesmanship - the debate on snooker's pace of play",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/c60evxdnry3xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The perceived issue of slow play has returned to the fore at the UK Championship - is it a problem and what can be done about it?",
+      "publishedAt": "2026-12-01T07:26:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Rew debut start of something special - Banton",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c98r70zr38xno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Stand-in England captain Tom Banton predicts \"the start of something special\" when Thomas Rew makes his international debut against Australia on Wednesday.",
+      "publishedAt": "2026-12-01T07:54:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mercedes' rivals in 2027, Honda and penalties - F1 Q&A",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c62l5p18vj5ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC F1 correspondent Andrew Benson answers your latest questions after the Qatar Grand Prix.",
+      "publishedAt": "2026-12-01T07:35:39.000Z"
+    }
+  ]
+}

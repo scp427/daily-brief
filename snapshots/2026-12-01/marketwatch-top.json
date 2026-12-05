@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "marketwatch-top",
+  "fetchedAt": "2026-12-01T11:08:45.290Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 111,
+  "items": [
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+      "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "As the market rallies, the central bank is more likely to prioritize its inflation problem",
+      "publishedAt": "2026-12-01T10:50:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "‘We lawyered up’: My sister emptied my parents’ $1.8 million estate. Here’s how she did it.",
+      "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "publishedAt": "2026-12-01T10:15:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
+      "url": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Actor Hugh Jackman has sold the New York City apartment he once shared with his ex-wife, Deborra-Lee Furness—months after they put the property back on the market with a trimmed price tag.",
+      "publishedAt": "2026-12-01T10:03:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "publishedAt": "2026-11-30T22:30:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers — it has never fallen for the month in three straight years.",
+      "publishedAt": "2026-11-30T22:29:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+      "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
+      "publishedAt": "2026-11-30T22:08:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”",
+      "publishedAt": "2026-11-30T22:00:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "The month also had its share of winners among the S&P 500, led by AppLovin’s 79% gain.",
+      "publishedAt": "2026-11-30T21:56:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+      "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday’s cybersecurity rally.",
+      "publishedAt": "2026-11-30T21:50:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "The S&P 500’s 200-day moving average used to predict bear markets. Not anymore — here’s what broke it.",
+      "url": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
+      "publishedAt": "2026-11-30T21:48:00.000Z"
+    }
+  ]
+}

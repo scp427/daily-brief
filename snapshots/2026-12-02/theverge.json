@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "theverge",
+  "fetchedAt": "2026-12-02T06:05:16.136Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 81,
+  "items": [
+    {
+      "sourceId": "theverge",
+      "title": "Congress passed a giant infrastructure bill",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "category": "tech",
+      "excerpt": "Demonstrators block all entrances to the office of House Democratic Leader Hakeem Jeffries, urging him to vote against the Senate-passed Bipartisan American Affordability and Jobs Act, on November 30th, 2026. | Photo: Anadolu via Getty Images A sweeping bill that overhauls how the US builds energy i",
+      "publishedAt": "2026-12-01T22:59:01.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Jensen Huang’s congressional gauntlet is just getting started",
+      "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+      "category": "tech",
+      "excerpt": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export contro",
+      "publishedAt": "2026-12-01T22:53:54.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Itch.io announces indie game festival after Steam cancellation",
+      "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
+      "category": "tech",
+      "excerpt": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indie developers and a w",
+      "publishedAt": "2026-12-01T22:30:58.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "category": "tech",
+      "excerpt": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" o",
+      "publishedAt": "2026-12-01T22:15:33.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Best Buy is selling physical movies in stores again",
+      "url": "https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores",
+      "category": "tech",
+      "excerpt": "After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations once again, as reported by Media Play News. In November, Ars Technica reported that Best Buy had started selling Blu-ray films like The Odyssey on its website and in its stores, and Best Buy CE",
+      "publishedAt": "2026-12-01T21:33:49.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "category": "tech",
+      "excerpt": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platfor",
+      "publishedAt": "2026-12-01T21:07:43.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "category": "tech",
+      "excerpt": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally",
+      "publishedAt": "2026-12-01T20:45:10.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Meta is launching a new app to help you find local events",
+      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app",
+      "category": "tech",
+      "excerpt": "Screenshots of Meta’s IRL app from its App Store listing. | Image: Meta Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android",
+      "publishedAt": "2026-12-01T20:18:03.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+      "category": "tech",
+      "excerpt": "There are a variety of games on sale after Cyber Monday, including Star Wars Galactic Racer. | Image: Secret Mode Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStat",
+      "publishedAt": "2026-12-01T19:39:34.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Wrapped 2026: the annual app recaps are back again",
+      "url": "https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps",
+      "category": "tech",
+      "excerpt": "It’s that time of year again: a flood of apps and services are releasing year-end roundups, highlighting how much data they’ve been tracking about your activity on their platforms throughout 2026. Though Spotify blew up the trend with its annual Wrapped recap, many other apps have joined in with sha",
+      "publishedAt": "2026-12-01T19:17:51.000Z"
+    }
+  ]
+}

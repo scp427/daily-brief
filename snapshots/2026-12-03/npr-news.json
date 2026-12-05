@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-03T10:36:26.426Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 14,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
+      "category": "society",
+      "excerpt": "The CEO will face questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese intelligence.",
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
+      "category": "society",
+      "excerpt": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+      "category": "society",
+      "excerpt": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+      "publishedAt": "2026-12-03T06:55:46.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+      "category": "society",
+      "excerpt": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+      "publishedAt": "2026-12-03T06:42:51.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+      "category": "society",
+      "excerpt": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
+      "publishedAt": "2026-12-03T04:32:36.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+      "category": "society",
+      "excerpt": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
+      "publishedAt": "2026-12-02T23:53:57.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
+      "category": "society",
+      "excerpt": "Nolan Wells' parents, Elmore Wonsley and Christine Wells-Wonsley, say the initial investigation into the death of their 18-year-old son has left them with more questions than answers",
+      "publishedAt": "2026-12-02T22:32:14.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "The El Niño storms battering California's coast are a window into its climate future",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6043186/the-el-nino-storms-battering-californias-coast-are-a-window-into-its-climate-future",
+      "category": "society",
+      "excerpt": "Climate scientists say the unusually strong El Niño-driven storms battering California offer a glimpse into the future reality on a warming planet. But a 50 mile road trip along some of Southern California's hardest hit coastal communities shows many residents are deeply worried about the damage rig",
+      "publishedAt": "2026-12-02T22:04:13.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+      "category": "society",
+      "excerpt": "The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.",
+      "publishedAt": "2026-12-02T19:11:42.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+      "category": "society",
+      "excerpt": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
+      "publishedAt": "2026-12-02T17:16:12.000Z"
+    }
+  ]
+}

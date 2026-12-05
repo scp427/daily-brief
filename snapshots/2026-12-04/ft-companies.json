@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-04T11:13:37.175Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 244,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Wall Street set to open lower after new AI fears spook investors",
+      "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Asian markets go into reverse with OpenAI investor SoftBank among the biggest fallers",
+      "publishedAt": "2026-12-04T10:48:47.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: Crypto crash",
+      "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Anthropic prepares to join Nasdaq 100 and gold’s weirdness",
+      "publishedAt": "2026-12-04T10:18:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "BBC warns that AI companies pose ‘real jeopardy’ for UK media",
+      "url": "https://www.ft.com/content/633894cf-74a2-4aeb-a7ad-6eb3bd804c58?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Director-general Matt Brittin’s comments come after US voiced opposition to licence fee being applied to anyone who watches Netflix or other streamers",
+      "publishedAt": "2026-12-04T10:08:42.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "publishedAt": "2026-12-04T09:47:31.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "ICE detains Russian state TV journalist in Washington",
+      "url": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Russian embassy in the US demands immediate release of Channel One correspondent",
+      "publishedAt": "2026-12-04T08:58:23.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Inside Ineos’ Grenadier-based tax assets",
+      "url": "https://www.ft.com/content/34ee4101-a3ee-4ea7-999a-afea8b807b57",
+      "category": "finance",
+      "excerpt": "The weird world of Ineos’ deferred tax assets and Ratcliffe’s automotive ‘brainchild’",
+      "publishedAt": "2026-12-04T08:53:29.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Anthropic to join Nasdaq 100 on December 21",
+      "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+      "category": "finance",
+      "excerpt": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
+      "publishedAt": "2026-12-04T08:03:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Capita’s financial woes spur Whitehall to develop contingency plans",
+      "url": "https://www.ft.com/content/a55467c2-e5f4-49f5-b6c4-ea10746763cb?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Officials are examining backup options, including bringing services in-house and drafting in other contractors",
+      "publishedAt": "2026-12-04T05:00:23.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Credit insurers pull cover on UK housebuilder Vistry",
+      "url": "https://www.ft.com/content/69d78ca3-af26-4334-bc81-4f43d74b1b73?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Allianz Trade, Coface and Atradius have removed their coverage on crisis-hit housebuilder as it prepares to tap shareholders for £500mn",
+      "publishedAt": "2026-12-04T05:00:23.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Wall Street’s new cops: ‘We’re always playing catch-up’",
+      "url": "https://www.ft.com/content/7c9279a5-b9dc-4d53-ac09-b2d5e135cc7b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "America’s insurance regulators are trying to keep up with the private capital trade",
+      "publishedAt": "2026-12-04T05:00:23.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US doubles down on threats to major shipping nations over carbon tax",
+      "url": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Talks over proposal to cut emissions likely to end inconclusively at International Maritime Organization talks",
+      "publishedAt": "2026-12-04T05:00:13.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Gold Fields goes against the commodity M&A rule book",
+      "url": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "South African miner improves its bid for Northern Star by offering a dollop of cash, but it is unlikely to be the final word in the saga",
+      "publishedAt": "2026-12-04T05:00:13.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "British defence start-ups warn they risk missing out on military boom",
+      "url": "https://www.ft.com/content/6d261dc5-0c59-45ac-b8bf-6b74ad46f275?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Executives say lack of contracts could force companies to quit UK and move to countries where defence funds are flowing",
+      "publishedAt": "2026-12-04T05:00:13.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Plastic producer accused of ‘price-gouging’ in the UK ahead of expected tariffs",
+      "url": "https://www.ft.com/content/b7a911f8-2fef-4fe6-883e-355768ea2d94?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Alpek Polyester UK said to have raised prices for next year by 50 per cent as ministers study proposal for import levies",
+      "publishedAt": "2026-12-04T05:00:13.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "China’s DeepSeek and Moonshot push into ‘physical AI’ for robots",
+      "url": "https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Leading Chinese labs join Google DeepMind in race to build ‘brain’ that will power humanoids",
+      "publishedAt": "2026-12-04T05:00:13.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The German machinery exporter caught in a Kremlin money laundering scheme",
+      "url": "https://www.ft.com/content/4ade6eb1-c986-4fce-8008-e7d716693dda?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "A small business near Frankfurt was among hundreds of western groups whose customers used the now-sanctioned Russian payment provider A7",
+      "publishedAt": "2026-12-04T05:00:05.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Google data centres in Saudi Arabia buy political violence cover",
+      "url": "https://www.ft.com/content/cb897c0d-229f-49bb-a41e-5abec2392a63?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Insurance prices surge in Gulf countries as repair bills expected to exceed $200bn",
+      "publishedAt": "2026-12-04T05:00:04.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Peter Thiel’s Europe defence footprint highlights sovereignty paradox",
+      "url": "https://www.ft.com/content/ded3df21-03d4-413e-a001-82401ae2240b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The second in a series on the region’s push for autonomy in the sector looks at how the entrepreneur has become an important backer through his direct or indirect investment stakes",
+      "publishedAt": "2026-12-04T05:00:04.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
+      "url": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "TeraWulf’s bond offering will cover cost of building Kentucky facility",
+      "publishedAt": "2026-12-04T04:00:32.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Tata Steel forced to redraw acquisition of APL Apollo",
+      "url": "https://www.ft.com/content/82445675-6c87-4cfa-9113-627f209dca0b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Plus, the UK looks to Indian accountants",
+      "publishedAt": "2026-12-04T01:30:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Six crucial moments from Nvidia chief Huang’s Senate testimony",
+      "url": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Lawmakers interrogate the tech executive over his romantic relationships and their national security implications",
+      "publishedAt": "2026-12-04T01:02:35.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The Business of Whisky",
+      "url": "https://www.ft.com/reports/business-whisky?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The global whisky industry is struggling with overproduction as demand has fallen. FT writers explore how distillers are adapting, and the knock-on effects the oversupply is having across the industry",
+      "publishedAt": "2026-12-04T01:02:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Norway’s Feddie distillery takes the road less travelled",
+      "url": "https://www.ft.com/content/33f68380-774e-4ff4-ae91-d49b650ea904?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "On top of many challenges, including location, costs and state restrictions, the spirits maker has an unusual ownership model",
+      "publishedAt": "2026-12-04T01:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "English whisky makers search for identity in a crowded market",
+      "url": "https://www.ft.com/content/96f860e5-f353-4133-aa32-79ee5f58b77c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Industry has expanded quickly, but has also been hit by global pressures",
+      "publishedAt": "2026-12-04T01:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "India’s thirst for whisky offers light in gloom for industry",
+      "url": "https://www.ft.com/content/c2fad4d7-55f8-47d0-a856-d8d8cc83f66c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Rising affluence, a young population and strong demand for premium spirits make the country attractive to local and global producers",
+      "publishedAt": "2026-12-04T01:00:03.000Z"
+    }
+  ]
+}

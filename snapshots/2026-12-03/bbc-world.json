@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-12-03T10:36:26.054Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 15,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "publishedAt": "2026-12-03T09:38:03.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "publishedAt": "2026-12-03T09:49:12.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "publishedAt": "2026-12-03T08:42:30.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "publishedAt": "2026-12-03T10:18:30.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "publishedAt": "2026-12-03T07:16:28.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "publishedAt": "2026-12-03T04:17:36.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
+      "publishedAt": "2026-12-03T07:15:29.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Nepal confirms thousands more deaths from August floods",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+      "publishedAt": "2026-12-03T09:28:18.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "publishedAt": "2026-12-02T23:41:16.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "publishedAt": "2026-12-03T09:25:15.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+      "publishedAt": "2026-12-03T03:46:06.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Afghans face deportation from US despite fears for their safety",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Some Afghan nationals, including those who served under the US-backed government, face deportation and fear reprisals if returned home.",
+      "publishedAt": "2026-12-03T03:32:31.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
+      "publishedAt": "2026-12-03T08:10:06.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "publishedAt": "2026-12-02T10:18:44.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+      "publishedAt": "2026-12-02T16:57:18.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+      "publishedAt": "2026-12-02T14:53:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+      "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
+      "publishedAt": "2026-12-02T23:01:50.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "publishedAt": "2026-12-02T05:04:02.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
+      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial crisis.",
+      "publishedAt": "2026-12-02T17:17:36.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Two children and police officer killed by man in New Jersey",
+      "url": "https://www.bbc.co.uk/news/articles/c8qlqkpr4n0wo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The suspect, Landy Acevedo-Rodriguez, was later killed after he fired at police, the authorities say.",
+      "publishedAt": "2026-12-02T16:11:27.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "publishedAt": "2026-12-02T13:50:57.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+      "publishedAt": "2026-12-02T09:37:40.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+      "publishedAt": "2026-12-02T20:42:41.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Moment drone strike hits near Kyiv Opera House",
+      "url": "https://www.bbc.co.uk/news/videos/cj752xn29g41o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Dashcam footage captured the moment a Russian drone struck central Kyiv.",
+      "publishedAt": "2026-12-03T05:11:47.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: How Warren Buffett became a billionaire through investing",
+      "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "US businessman and philanthropist Warren Buffett has died aged 96, here's how he made his fortune through investing.",
+      "publishedAt": "2026-12-02T04:49:26.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+      "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+      "publishedAt": "2026-12-02T01:54:24.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Trump given ‘magnificent’ rug with his face on it",
+      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+      "publishedAt": "2026-12-01T19:43:01.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "publishedAt": "2026-12-03T09:48:56.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "publishedAt": "2026-12-02T00:23:36.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Where will Warren Buffett's billions go?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+      "publishedAt": "2026-12-02T13:11:25.000Z"
+    }
+  ]
+}

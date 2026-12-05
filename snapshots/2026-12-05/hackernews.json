@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-05T03:47:10.911Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 332,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "category": "tech",
+      "excerpt": "279 points · 121 comments",
+      "publishedAt": "2026-12-05T00:32:42.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "category": "tech",
+      "excerpt": "94 points · 26 comments",
+      "publishedAt": "2026-12-05T01:56:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "category": "tech",
+      "excerpt": "89 points · 18 comments",
+      "publishedAt": "2026-12-05T01:08:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "category": "tech",
+      "excerpt": "806 points · 567 comments",
+      "publishedAt": "2026-12-04T16:00:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "category": "tech",
+      "excerpt": "161 points · 60 comments",
+      "publishedAt": "2026-12-04T22:28:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "url": "https://tinybrowser.ericc.ch/",
+      "category": "tech",
+      "excerpt": "40 points · 30 comments",
+      "publishedAt": "2026-12-05T01:48:41.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4",
+      "publishedAt": "2026-12-04T22:01:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "category": "tech",
+      "excerpt": "324 points · 184 comments",
+      "publishedAt": "2026-12-04T18:03:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "category": "tech",
+      "excerpt": "439 points · 160 comments",
+      "publishedAt": "2026-12-04T15:44:29.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "category": "tech",
+      "excerpt": "400 points · 305 comments",
+      "publishedAt": "2026-12-04T17:48:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+      "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
+      "category": "tech",
+      "excerpt": "15 points · 7 comments",
+      "publishedAt": "2026-12-03T00:58:03.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;07&#x2F;29&#x2F;sold-oakland-bookseller-e...",
+      "publishedAt": "2026-12-04T17:56:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "category": "tech",
+      "excerpt": "191 points · 113 comments",
+      "publishedAt": "2026-12-04T18:12:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "category": "tech",
+      "excerpt": "510 points · 357 comments",
+      "publishedAt": "2026-12-04T07:24:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "category": "tech",
+      "excerpt": "152 points · 72 comments",
+      "publishedAt": "2026-12-04T19:32:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
+      "category": "tech",
+      "excerpt": "130 points · 1 comments",
+      "publishedAt": "2026-12-04T18:01:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "category": "tech",
+      "excerpt": "326 points · 148 comments",
+      "publishedAt": "2026-12-04T21:25:29.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "category": "tech",
+      "excerpt": "159 points · 100 comments",
+      "publishedAt": "2026-12-04T16:33:53.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "category": "tech",
+      "excerpt": "306 points · 141 comments",
+      "publishedAt": "2026-12-04T09:34:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "category": "tech",
+      "excerpt": "316 points · 158 comments",
+      "publishedAt": "2026-12-04T11:50:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Rust (game) is being rewritten in C#",
+      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+      "category": "tech",
+      "excerpt": "92 points · 113 comments",
+      "publishedAt": "2026-12-04T18:57:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "category": "tech",
+      "excerpt": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all",
+      "publishedAt": "2026-12-04T16:03:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://github.com/needlestack/lest-c64",
+      "category": "tech",
+      "excerpt": "109 points · 41 comments",
+      "publishedAt": "2026-12-04T19:33:25.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "category": "tech",
+      "excerpt": "186 points · 44 comments",
+      "publishedAt": "2026-12-04T15:12:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+      "category": "tech",
+      "excerpt": "126 points · 25 comments",
+      "publishedAt": "2026-12-04T18:28:08.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "category": "tech",
+      "excerpt": "138 points · 84 comments",
+      "publishedAt": "2026-12-04T22:12:40.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "category": "tech",
+      "excerpt": "353 points · 75 comments",
+      "publishedAt": "2026-12-04T09:15:31.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "category": "tech",
+      "excerpt": "458 points · 258 comments",
+      "publishedAt": "2026-12-04T07:29:18.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Minimax M4 Benchmarks on Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/minimax-m4",
+      "category": "tech",
+      "excerpt": "47 points · 20 comments",
+      "publishedAt": "2026-12-04T20:35:27.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "category": "tech",
+      "excerpt": "190 points · 46 comments",
+      "publishedAt": "2026-12-04T16:47:29.000Z"
+    }
+  ]
+}
