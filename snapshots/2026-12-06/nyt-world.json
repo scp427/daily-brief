@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-06T03:26:46.509Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 169,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+      "category": "politics",
+      "excerpt": "“We could be in for some difficult times,” the head of MI6, Britain’s foreign intelligence service, warned. She singled out Russia and Iran as the most acute threats to peace.",
+      "publishedAt": "2026-12-05T23:31:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Why Gambia’s Unique Marble Voting System Faces an Uncertain Future",
+      "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+      "category": "politics",
+      "excerpt": "An election tradition of dropping marbles into large metal drums has endured in Gambia for more than half a century. Some want to use A.I. to replace it.",
+      "publishedAt": "2026-12-05T13:23:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "category": "politics",
+      "excerpt": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+      "publishedAt": "2026-12-05T05:01:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
+      "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+      "category": "politics",
+      "excerpt": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
+      "publishedAt": "2026-12-05T09:55:43.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+      "category": "politics",
+      "excerpt": "Militants took around two dozen people hostage at a vast project half owned by a Canadian company. Three foreigners were among those killed.",
+      "publishedAt": "2026-12-05T22:08:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Sudan’s War Looms Over the Race to Lead the United Nations",
+      "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+      "category": "politics",
+      "excerpt": "Britain is blocking an Emirati diplomat’s bid to lead the United Nations over her country’s role in the war in Sudan, testing relations with a powerful Gulf ally.",
+      "publishedAt": "2026-12-05T05:01:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana",
+      "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+      "category": "politics",
+      "excerpt": "A Canadian pilot dropped leaflets over the Cuban capital, hoping to aid the fall of a government already under intense pressure from Washington. He also carried supplies like satellite phones and beef jerky he planned to drop on the island.",
+      "publishedAt": "2026-12-05T00:49:20.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "url": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+      "category": "politics",
+      "excerpt": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
+      "publishedAt": "2026-12-04T20:17:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+      "category": "politics",
+      "excerpt": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
+      "publishedAt": "2026-12-04T11:19:33.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "category": "politics",
+      "excerpt": "A supposed conversation between the leaders of France and Britain is widely considered bogus. Moscow says it is proof of anti-Russia scheming.",
+      "publishedAt": "2026-12-04T16:33:03.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
+      "category": "politics",
+      "excerpt": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
+      "publishedAt": "2026-12-04T05:01:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+      "category": "politics",
+      "excerpt": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
+      "publishedAt": "2026-12-04T12:50:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+      "category": "politics",
+      "excerpt": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.",
+      "publishedAt": "2026-12-04T17:18:53.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+      "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot, the former military chief looking to oust Prime Minister Benjamin Netanyahu, sought to reassure voters as he tries to secure the backing of an ultra-Orthodox party.",
+      "publishedAt": "2026-12-04T17:47:35.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+      "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+      "category": "politics",
+      "excerpt": "Escalating protests in Beirut, the Lebanese capital, over recent days have laid bare a simmering dispute over the government’s efforts to disarm the Iran-backed militia.",
+      "publishedAt": "2026-12-05T15:13:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Annual Review",
+      "url": "https://www.nytimes.com/2026/12/05/briefing/annual-review.html",
+      "category": "politics",
+      "excerpt": "It’s the time of year when we hear about all the great culture we’ve missed. How can we enjoy it without overindulging?",
+      "publishedAt": "2026-12-05T11:46:18.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada’s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
+      "url": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
+      "category": "politics",
+      "excerpt": "Conservatives and Quebec’s new premier are attacking the Alto project, and the route that could settle many of their claims has yet to be revealed.",
+      "publishedAt": "2026-12-05T11:00:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Banished in a Genocide, With Food as One of the Last Links to Home",
+      "url": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
+      "category": "politics",
+      "excerpt": "For Rohingya living in refugee camps, displacement threatens their culinary traditions. But still they cook.",
+      "publishedAt": "2026-12-05T15:10:29.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Forensics Student Obsessed With ‘Dexter’ Gets 25-Year Sentence for Murder",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
+      "category": "politics",
+      "excerpt": "The student, Benjamin Day, who was fixated with the television series about a serial killer, lured a woman to “a Dexter-style ‘kill room’” in England in 2025, a judge said.",
+      "publishedAt": "2026-12-05T04:33:16.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
+      "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+      "category": "politics",
+      "excerpt": "The latest clash underscores lingering tensions with Israeli forces occupying a stretch of southern Syria since the dictator Bashar al-Assad was deposed.",
+      "publishedAt": "2026-12-05T09:51:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+      "category": "politics",
+      "excerpt": "The authorities said that the situation was under control.",
+      "publishedAt": "2026-12-04T18:14:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "category": "politics",
+      "excerpt": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+      "publishedAt": "2026-12-05T01:27:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+      "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+      "category": "politics",
+      "excerpt": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
+      "publishedAt": "2026-12-04T12:38:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+      "category": "politics",
+      "excerpt": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
+      "publishedAt": "2026-12-03T23:31:14.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+      "category": "politics",
+      "excerpt": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
+      "publishedAt": "2026-12-04T12:21:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Prepping Goes Mainstream",
+      "url": "https://www.nytimes.com/2026/12/03/world/prepping-mainstream-jensen-huang.html",
+      "category": "politics",
+      "excerpt": "It was once the domain of fringe survivalists. Now, everyday families are keeping emergency stockpiles in case of widespread disruptions.",
+      "publishedAt": "2026-12-04T05:36:48.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+      "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+      "category": "politics",
+      "excerpt": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
+      "publishedAt": "2026-12-03T20:21:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+      "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
+      "category": "politics",
+      "excerpt": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
+      "publishedAt": "2026-12-05T03:03:13.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Just How Hot Could It Get?",
+      "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
+      "category": "politics",
+      "excerpt": "Average global temperatures have broken an ominous record over the last two weeks. Here is what to expect over the next year or so.",
+      "publishedAt": "2026-12-03T18:50:45.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+      "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+      "category": "politics",
+      "excerpt": "The head of the navy and three others died during a training exercise as Syria considers whether to send troops to help Saudi Arabia in its war with the Houthis in Yemen.",
+      "publishedAt": "2026-12-04T06:28:42.000Z"
+    }
+  ]
+}

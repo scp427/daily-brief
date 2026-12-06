@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-01T11:08:44.891Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 54,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "category": "tech",
+      "excerpt": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "publishedAt": "2026-12-01T08:30:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "category": "tech",
+      "excerpt": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "publishedAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+      "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/",
+      "category": "tech",
+      "excerpt": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
+      "publishedAt": "2026-12-01T06:54:40.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+      "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+      "category": "tech",
+      "excerpt": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
+      "publishedAt": "2026-12-01T06:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "url": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "category": "tech",
+      "excerpt": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "publishedAt": "2026-11-30T23:27:25.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "url": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "category": "tech",
+      "excerpt": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "publishedAt": "2026-11-30T22:40:40.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "category": "tech",
+      "excerpt": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "publishedAt": "2026-11-30T21:17:40.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "category": "tech",
+      "excerpt": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "publishedAt": "2026-11-30T20:59:55.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "category": "tech",
+      "excerpt": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "publishedAt": "2026-11-30T20:09:28.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Automattic’s troubles continue with more layoffs, sources say",
+      "url": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
+      "category": "tech",
+      "excerpt": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
+      "publishedAt": "2026-11-30T19:14:57.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "category": "tech",
+      "excerpt": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "publishedAt": "2026-11-30T17:28:24.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "category": "tech",
+      "excerpt": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "publishedAt": "2026-11-30T17:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "category": "tech",
+      "excerpt": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "publishedAt": "2026-11-30T16:44:41.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "category": "tech",
+      "excerpt": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "publishedAt": "2026-11-30T16:15:45.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+      "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/",
+      "category": "tech",
+      "excerpt": "After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.",
+      "publishedAt": "2026-11-30T16:05:58.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "category": "tech",
+      "excerpt": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "publishedAt": "2026-11-30T15:59:45.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Most adults would rather quit social media than comply with digital ID age checks",
+      "url": "https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/",
+      "category": "tech",
+      "excerpt": "A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age-checking rules.",
+      "publishedAt": "2026-11-30T15:57:46.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "category": "tech",
+      "excerpt": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "publishedAt": "2026-11-30T15:45:19.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
+      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+      "category": "tech",
+      "excerpt": "Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.",
+      "publishedAt": "2026-11-30T15:30:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "category": "tech",
+      "excerpt": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "publishedAt": "2026-11-30T15:05:53.000Z"
+    }
+  ]
+}

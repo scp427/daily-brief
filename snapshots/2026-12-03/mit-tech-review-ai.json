@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "mit-tech-review-ai",
+  "fetchedAt": "2026-12-03T10:36:24.956Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 194,
+  "items": [
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "category": "tech",
+      "excerpt": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
+      "publishedAt": "2026-12-01T15:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "category": "tech",
+      "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
+      "publishedAt": "2026-12-01T13:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "category": "tech",
+      "excerpt": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
+      "publishedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "category": "tech",
+      "excerpt": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in e",
+      "publishedAt": "2026-12-01T10:25:16.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "category": "tech",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres",
+      "publishedAt": "2026-11-30T18:19:07.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "category": "tech",
+      "excerpt": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far",
+      "publishedAt": "2026-11-30T16:40:30.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "category": "tech",
+      "excerpt": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing",
+      "publishedAt": "2026-11-30T13:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "category": "tech",
+      "excerpt": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. I",
+      "publishedAt": "2026-11-30T10:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "AI is straining America’s open records systems",
+      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "category": "tech",
+      "excerpt": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1",
+      "publishedAt": "2026-11-25T10:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
+      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+      "category": "tech",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we app",
+      "publishedAt": "2026-11-23T17:36:08.000Z"
+    }
+  ]
+}

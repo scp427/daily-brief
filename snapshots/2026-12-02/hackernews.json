@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-02T06:05:15.533Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 333,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...https:&#x2F;&#x2F;huggingface.co&#x2F;Amazon-FMR&#x2F;Ergo, https:&#x2F;&#x2F;huggingface.co&#x2F;collections&#x2F;Amazon-FMR&#x2F;amazon-ergo",
+      "publishedAt": "2026-12-01T17:52:30.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "category": "tech",
+      "excerpt": "186 points · 127 comments",
+      "publishedAt": "2026-12-02T00:52:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "category": "tech",
+      "excerpt": "94 points · 11 comments",
+      "publishedAt": "2026-12-02T02:30:49.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "TinyGo 0.45.0 Released",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "category": "tech",
+      "excerpt": "54 points · 5 comments",
+      "publishedAt": "2026-12-02T03:49:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "category": "tech",
+      "excerpt": "78 points · 25 comments",
+      "publishedAt": "2026-12-02T02:50:06.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/",
+      "category": "tech",
+      "excerpt": "463 points · 545 comments",
+      "publishedAt": "2026-11-30T11:52:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cognitive Surrender – Addyosmani.com",
+      "url": "https://addyosmani.com/blog/cognitive-surrender/",
+      "category": "tech",
+      "excerpt": "26 points · 8 comments",
+      "publishedAt": "2026-12-02T03:58:22.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "category": "tech",
+      "excerpt": "83 points · 49 comments",
+      "publishedAt": "2026-12-02T01:56:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;2k.com&#x2F;games&#x2F;borderlands&#x2F;news&#x2F;borderlands-science&#x2F;",
+      "publishedAt": "2026-12-01T20:39:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;x.com&#x2F;drmichaellevin&#x2F;status&#x2F;2097681695856058801https:&#x2F;&#x2F;www.mdpi.com&#x2F;2409-9287&#x2F;11&#x2F;5&#x2F;161",
+      "publishedAt": "2026-12-01T18:05:55.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "category": "tech",
+      "excerpt": "529 points · 124 comments",
+      "publishedAt": "2026-12-01T16:55:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "category": "tech",
+      "excerpt": "287 points · 125 comments",
+      "publishedAt": "2026-12-01T19:07:37.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Gully Cricket",
+      "url": "https://varun.ca/gully-cricket/",
+      "category": "tech",
+      "excerpt": "63 points · 14 comments",
+      "publishedAt": "2026-11-29T22:49:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers",
+      "url": "https://www.microcontroland.org/en/projet.html",
+      "category": "tech",
+      "excerpt": "27 points · 2 comments",
+      "publishedAt": "2026-12-01T21:47:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthrop...",
+      "publishedAt": "2026-12-01T15:37:49.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
+      "category": "tech",
+      "excerpt": "110 points · 14 comments",
+      "publishedAt": "2026-12-01T21:20:01.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;berkshirehathaway.com&#x2F;dec0126.pdfhttps:&#x2F;&#x2F;www.nbcnews.com&#x2F;business&#x2F;business-news&#x2F;warren-buffet...",
+      "publishedAt": "2026-12-01T23:04:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Finding your ISP router's credentials",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "category": "tech",
+      "excerpt": "54 points · 25 comments",
+      "publishedAt": "2026-12-02T00:08:29.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "category": "tech",
+      "excerpt": "217 points · 64 comments",
+      "publishedAt": "2026-12-01T17:06:27.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The cost of a story, and how it’s gone since we removed the paywall",
+      "url": "https://www.sltrib.com/annual-report-2026/",
+      "category": "tech",
+      "excerpt": "102 points · 34 comments",
+      "publishedAt": "2026-12-01T21:14:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "url": "https://hugo0.com/micromorts",
+      "category": "tech",
+      "excerpt": "340 points · 173 comments",
+      "publishedAt": "2026-12-01T14:13:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "category": "tech",
+      "excerpt": "368 points · 166 comments",
+      "publishedAt": "2026-12-01T16:27:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "category": "tech",
+      "excerpt": "183 points · 42 comments",
+      "publishedAt": "2026-11-30T04:25:25.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Learn Japanese kanji by understanding their parts",
+      "url": "https://p.migdal.pl/kanly/",
+      "category": "tech",
+      "excerpt": "Hi!Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https:&#x2F;&#x2F;github.com&#x2F;stared&#x2F;vibe-japanese (beware, some mnemonics are idiosyncratic, or refer to my native Polish).I struggled to find online materials for kanj",
+      "publishedAt": "2026-11-29T17:34:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "TCP/IP over the air with LinHT",
+      "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+      "category": "tech",
+      "excerpt": "141 points · 21 comments",
+      "publishedAt": "2026-11-29T12:59:16.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+      "category": "tech",
+      "excerpt": "99 points · 30 comments",
+      "publishedAt": "2026-12-01T20:30:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cyclospora Forever?",
+      "url": "https://ambrook.com/offrange/crops/cyclospora-forever",
+      "category": "tech",
+      "excerpt": "8 points · 0 comments",
+      "publishedAt": "2026-11-30T12:20:08.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "category": "tech",
+      "excerpt": "66 points · 34 comments",
+      "publishedAt": "2026-11-30T00:21:05.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Unnatural Maths",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+      "category": "tech",
+      "excerpt": "94 points · 43 comments",
+      "publishedAt": "2026-12-01T21:00:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "category": "tech",
+      "excerpt": "465 points · 172 comments",
+      "publishedAt": "2026-12-01T11:00:09.000Z"
+    }
+  ]
+}

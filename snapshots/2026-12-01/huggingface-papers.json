@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-01T11:08:44.416Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 98,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "url": "https://huggingface.co/papers/2611.41909",
+      "category": "tech",
+      "excerpt": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit se",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 46"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+      "url": "https://huggingface.co/papers/2611.38800",
+      "category": "tech",
+      "excerpt": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, ov",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "meta": "👍 35"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+      "url": "https://huggingface.co/papers/2611.40972",
+      "category": "tech",
+      "excerpt": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-recorded driving scenes. A complementary capability is still underexplored: whether a model can continuo",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 31"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "When Does Temporal Grounding Help Video Reasoning?",
+      "url": "https://huggingface.co/papers/2611.37452",
+      "category": "tech",
+      "excerpt": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding relianc",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "meta": "👍 26"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+      "url": "https://huggingface.co/papers/2611.41224",
+      "category": "tech",
+      "excerpt": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously lea",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 22"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+      "url": "https://huggingface.co/papers/2611.40933",
+      "category": "tech",
+      "excerpt": "Streaming video assistants must follow ongoing user tasks and decide whether, when, and what to report as events unfold. These requirements differ from the query-driven generation paradigm of conventional vision-language models (VLMs), and recent approaches increasingly develop this capability throu",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 17"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2611.41879",
+      "category": "tech",
+      "excerpt": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications, these capabilities are increasingly being extended to visual domains, where visual agents ground t",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 16"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+      "url": "https://huggingface.co/papers/2611.39858",
+      "category": "tech",
+      "excerpt": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directly, with no gradients and no training loop. Its headline demonstration raised a small language model's math score several-fold, but the gain came mostly from removing reasoning loops",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Native Position Reindexing for Sparse Attention",
+      "url": "https://huggingface.co/papers/2611.37952",
+      "category": "tech",
+      "excerpt": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+      "url": "https://huggingface.co/papers/2611.41446",
+      "category": "tech",
+      "excerpt": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ReSQue (Representative Surrogate Query), which directly learns reusable queries to preserve informat",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+      "url": "https://huggingface.co/papers/2611.41277",
+      "category": "tech",
+      "excerpt": "Code world models, where coding agents or 3D programs construct a scene and explore it along a camera path, require specifying both how a world evolves across views and what each instance looks like. Existing renderers guide layout and camera motion with geometric proxies (such as depth maps, 3D box",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2611.39795",
+      "category": "tech",
+      "excerpt": "LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to assess complex outputs in specialized, high-stakes domains. The Rubrics as Rewards (RaR) framework ex",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving",
+      "url": "https://huggingface.co/papers/2611.39431",
+      "category": "tech",
+      "excerpt": "Foundation models are extending the scope of robotic intelligence beyond task execution to the development and improvement of robot code and capabilities. This emerging paradigm, termed agentic robotics, where coding agents write and refine code for robots, calls for a unified account of what agents",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Granite Docling V2: Technical Report",
+      "url": "https://huggingface.co/papers/2611.37727",
+      "category": "tech",
+      "excerpt": "We present Granite Docling V2, a family of two compact vision-language models, Granite Docling V2 500M and Granite Docling V2 2B, designed around one principle: a document's representation should preserve its structure as well as its text. Each model converts a page image directly into DocLang, a st",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "url": "https://huggingface.co/papers/2611.41846",
+      "category": "tech",
+      "excerpt": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed mode",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+      "url": "https://huggingface.co/papers/2611.39694",
+      "category": "tech",
+      "excerpt": "Looped Transformers scale computational depth at a fixed parameter count, yet their key--value (KV) cache grows linearly with recursion depth under standard attention. Because recursions process the same sequence, their KV representations may encode shared and recursion-specific information. By lear",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "When to Respond, Where to Ground: Streaming 3D Affordance Grounding",
+      "url": "https://huggingface.co/papers/2611.34067",
+      "category": "tech",
+      "excerpt": "Given a continuous RGB-D stream and a language request, streaming 3D affordance grounding requires an agent to decide when to respond and where to locate the requested functional part using only observations available so far. Existing 3D affordance grounding methods typically assume complete scene o",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Adversarial Procedural Modeling: Learning Programs for Building Interiors",
+      "url": "https://huggingface.co/papers/2611.40922",
+      "category": "tech",
+      "excerpt": "We propose Adversarial Procedural Modeling (APM): a framework in which a Generator Agent uses a language-model backend to write and revise a reusable probabilistic program rather than construct each 3D scene through individual placement instructions. The generator runtime executes the probabilistic ",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
+      "url": "https://huggingface.co/papers/2611.40952",
+      "category": "tech",
+      "excerpt": "Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We identify low-progress continuation, where compact agents continue searching or i",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction",
+      "url": "https://huggingface.co/papers/2611.37268",
+      "category": "tech",
+      "excerpt": "Reasoning over long-horizon embodied experience requires models to understand how visual evidence relates to motion, location, and time. However, existing methods reconstruct scenes or build explicit scene graphs offline, providing limited flexibility for organizing task-relevant evidence across ins",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+      "url": "https://huggingface.co/papers/2611.40408",
+      "category": "tech",
+      "excerpt": "LLM-based agents can now handle longer tasks, such as web shopping and browser navigation. They often do well in the early steps but get stuck later. Outcome-based training such as group relative policy optimization (GRPO) offers little feedback about where these bottlenecks lie or how to overcome t",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Metacognitive Unison Self-Evolution",
+      "url": "https://huggingface.co/papers/2611.38731",
+      "category": "tech",
+      "excerpt": "While artificial agents can resolve complex, real-world tasks, they remain largely fixed after deployment, limiting their applicability in dynamic, open-ended environments. Achieving the continuous adaptability required by lifelong systems calls for a paradigm shift toward agent evolution. Although ",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+      "url": "https://huggingface.co/papers/2611.33757",
+      "category": "tech",
+      "excerpt": "Harness evolution offers a path to improving coding agents without updating model weights. However, existing methods can overfit their evolution benchmarks, producing gains that fail to carry over to new tasks. To address this challenge, we introduce Transferable Harness Evolution (TransHarness), wh",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation",
+      "url": "https://huggingface.co/papers/2611.37211",
+      "category": "tech",
+      "excerpt": "Vision-language-action (VLA) policies have greatly expanded the range of robotic manipulation behaviors learned from large-scale imitation data. However, adapting them to new long-horizon tasks remains challenging, as a single policy must identify, sequence, and execute multiple skills within a nove",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Tracing LLM Bias across Training: an Empirical Study on Bias Emergence, Training Configurations, and Mechanisms",
+      "url": "https://huggingface.co/papers/2611.41054",
+      "category": "tech",
+      "excerpt": "Large language models (LLMs) have been widely reported to exhibit social biases. While substantial work has studied how to evaluate or mitigate bias after training, how different biased behaviors arise, evolve, and are mechanistically shaped during LLM training remains underexplored. In this work, w",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
+      "url": "https://huggingface.co/papers/2611.38972",
+      "category": "tech",
+      "excerpt": "An agent auditing an expense claim can inspect several receipts together or repeatedly alternate between reading evidence and performing calculations. Both approaches may reach the correct decision while revealing different ways of organizing external work. Understanding tool agents requires relatin",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
+      "url": "https://huggingface.co/papers/2611.36487",
+      "category": "tech",
+      "excerpt": "Research idea generation aims to produce research ideas that can be developed into publication-worthy research projects. However, as large language model (LLM)-based systems generate research ideas at scale, the central bottleneck shifts from producing candidate ideas to reliably evaluating, selecti",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons",
+      "url": "https://huggingface.co/papers/2611.41711",
+      "category": "tech",
+      "excerpt": "Video large language models (video LLMs) are increasingly used as automated judges for scalable assessment of video-grounded responses. Reliable judgment requires verifying both event content and temporal relations. However, even when video LLMs identify the correct event order in comparative questi",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Acting on Recorded Events: Agentic Viewpoint Authoring via Dynamic Target Grounding and Correction",
+      "url": "https://huggingface.co/papers/2611.40544",
+      "category": "tech",
+      "excerpt": "4D world models can synthesize new views of the same event along a specified camera trajectory. Choosing that trajectory from a filming instruction requires understanding what the viewer should see and when it matters. We study intent-driven viewpoint authoring, in which users take a monocular recor",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
+      "url": "https://huggingface.co/papers/2611.39968",
+      "category": "tech",
+      "excerpt": "Automated harness self-improvement modifies the prompts and code surrounding a frozen language model. However, reported improvements often overlook generalization, inference costs, and evaluation noise. We investigate these limitations across 75 full-loop runs, 966 harnesses, and over 445,000 τ-benc",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "meta": "👍 1"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-06T03:26:45.104Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 117,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "category": "tech",
+      "excerpt": "\"China appears to have done something the United States has not done.\"",
+      "publishedAt": "2026-12-05T20:24:32.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "category": "tech",
+      "excerpt": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "publishedAt": "2026-12-05T12:00:40.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "category": "tech",
+      "excerpt": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "publishedAt": "2026-12-04T22:52:03.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "category": "tech",
+      "excerpt": "LA used 100+ people and 2 helicopters in search for man.",
+      "publishedAt": "2026-12-04T22:14:15.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "category": "tech",
+      "excerpt": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "publishedAt": "2026-12-04T21:12:07.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "category": "tech",
+      "excerpt": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "publishedAt": "2026-12-04T20:37:49.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Chrome will stop trusting popular HTTPS certificates in March",
+      "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+      "category": "tech",
+      "excerpt": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+      "publishedAt": "2026-12-04T20:09:20.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "category": "tech",
+      "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "publishedAt": "2026-12-04T19:48:39.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+      "category": "tech",
+      "excerpt": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+      "publishedAt": "2026-12-04T19:39:23.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The European Space Agency is seeking its own human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+      "category": "tech",
+      "excerpt": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+      "publishedAt": "2026-12-04T18:27:06.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "category": "tech",
+      "excerpt": "How a university team mixed people and tech to decide who needs treatment fast.",
+      "publishedAt": "2026-12-04T17:37:42.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Research roundup: 6 cool science stories we almost missed",
+      "url": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+      "category": "tech",
+      "excerpt": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+      "publishedAt": "2026-12-04T17:10:18.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+      "category": "tech",
+      "excerpt": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+      "publishedAt": "2026-12-04T16:16:49.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "An unprecedented El Niño is making a bad climate situation worse",
+      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+      "category": "tech",
+      "excerpt": "The weather pattern could push nearly 50 million more people into food insecurity.",
+      "publishedAt": "2026-12-04T14:59:01.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+      "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+      "category": "tech",
+      "excerpt": "Help yourself to prizes by helping us raise money for good causes.",
+      "publishedAt": "2026-12-04T12:00:10.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "category": "tech",
+      "excerpt": "Preparing for quantum-safe encryption means securing today's systems.",
+      "publishedAt": "2026-12-03T22:46:16.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "category": "tech",
+      "excerpt": "Researchers still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "publishedAt": "2026-12-03T22:27:30.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "category": "tech",
+      "excerpt": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "publishedAt": "2026-12-03T21:38:30.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "category": "tech",
+      "excerpt": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+      "publishedAt": "2026-12-03T20:35:00.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+      "category": "tech",
+      "excerpt": "Happy Rocky Day!",
+      "publishedAt": "2026-12-03T20:22:32.000Z"
+    }
+  ]
+}

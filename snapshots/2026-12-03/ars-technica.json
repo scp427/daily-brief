@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-03T10:36:24.997Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 52,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "category": "tech",
+      "excerpt": "The test unfolded several hundred miles above Earth in late October.",
+      "publishedAt": "2026-12-03T00:54:35.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Our 24 favorite Michael Caine performances",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "category": "tech",
+      "excerpt": "The beloved actor and two-time Oscar winner died at the age of 93.",
+      "publishedAt": "2026-12-02T21:59:12.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "category": "tech",
+      "excerpt": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "publishedAt": "2026-12-02T21:41:40.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+      "category": "tech",
+      "excerpt": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "publishedAt": "2026-12-02T20:35:19.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "category": "tech",
+      "excerpt": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "publishedAt": "2026-12-02T19:21:36.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "How new materials can beat copper for internal chip wiring",
+      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "category": "tech",
+      "excerpt": "Wiring connections between transistors is a major bottleneck on chip performance.",
+      "publishedAt": "2026-12-02T17:05:18.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+      "category": "tech",
+      "excerpt": "State spent years digging through Amazon's trash to prevent pollution.",
+      "publishedAt": "2026-12-02T16:32:33.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Professor says West Point fired him for challenging climate science censorship",
+      "url": "https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/",
+      "category": "tech",
+      "excerpt": "His lawsuit claims the academy censored climate science and violated his speech rights.",
+      "publishedAt": "2026-12-02T14:01:21.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "url": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "category": "tech",
+      "excerpt": "The robotaxis join those from Zoox and Waymo on the streets of Sin City.",
+      "publishedAt": "2026-12-02T13:00:22.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Do adults need a measles booster vaccine? It's complicated.",
+      "url": "https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/",
+      "category": "tech",
+      "excerpt": "The quick guide for protecting yourself against measles now that it's back",
+      "publishedAt": "2026-12-02T12:00:02.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "FAA's root-cause analysis of nationwide ground stop may neglect bigger problem",
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "category": "tech",
+      "excerpt": "The FAA head flagged a tech issue without committing to a better process.",
+      "publishedAt": "2026-12-01T22:51:08.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "category": "tech",
+      "excerpt": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "publishedAt": "2026-12-01T21:21:33.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "category": "tech",
+      "excerpt": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "publishedAt": "2026-12-01T21:10:04.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Making cement in seconds just needs a really big microwave",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "category": "tech",
+      "excerpt": "Approach can also recycle material from ground-up concrete.",
+      "publishedAt": "2026-12-01T21:01:18.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "category": "tech",
+      "excerpt": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "publishedAt": "2026-12-01T19:17:08.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "category": "tech",
+      "excerpt": "New features are rolling out on Android starting today.",
+      "publishedAt": "2026-12-01T19:00:41.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "category": "tech",
+      "excerpt": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "publishedAt": "2026-12-01T18:40:54.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "category": "tech",
+      "excerpt": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "publishedAt": "2026-12-01T18:30:04.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+      "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+      "category": "tech",
+      "excerpt": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+      "publishedAt": "2026-12-01T18:07:21.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "category": "tech",
+      "excerpt": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "publishedAt": "2026-12-01T17:32:56.000Z"
+    }
+  ]
+}

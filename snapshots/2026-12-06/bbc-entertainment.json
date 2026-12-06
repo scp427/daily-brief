@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-entertainment",
+  "fetchedAt": "2026-12-06T03:26:46.844Z",
+  "ok": true,
+  "itemCount": 18,
+  "durationMs": 121,
+  "items": [
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+      "url": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+      "publishedAt": "2026-12-05T01:00:02.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Celine Dion announces first UK concerts in eight years",
+      "url": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Canadian superstar recently made an acclaimed comeback after health problems.",
+      "publishedAt": "2026-12-04T12:01:14.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "publishedAt": "2026-12-04T21:32:30.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Trump posthumously pardons jazz legend Billie Holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+      "publishedAt": "2026-12-04T21:55:57.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
+      "url": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said.",
+      "publishedAt": "2026-12-04T00:51:56.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "GB News loses legal challenge over £100,000 Ofcom fine",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3xd49n45o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A judge rejects its effort to argue it did not breach the broadcasting code with a show featuring just Rishi Sunak.",
+      "publishedAt": "2026-12-04T16:48:06.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Chris Hemsworth charged at by man at Avengers event",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Australian police have charged a 27-year-old with causing public nuisance.",
+      "publishedAt": "2026-12-04T17:17:58.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
+      "publishedAt": "2026-12-04T11:44:26.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+      "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
+      "publishedAt": "2026-12-03T22:10:56.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Ex-BBC presenter and 'utter gentleman' dies at 87",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71zggz55po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Keith Skues was part of a pioneering generation of pirate radio DJs, his former boss says.",
+      "publishedAt": "2026-12-04T12:52:58.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Designer Sir Paul Smith pledges estate to foundation",
+      "url": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+      "publishedAt": "2026-12-04T12:37:44.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
+      "publishedAt": "2026-12-03T18:44:02.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "I had chemo in a hospital with a picture of me on the wall, says comedian Rhod Gilbert",
+      "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
+      "publishedAt": "2026-12-04T06:07:31.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "How Sir Michael Caine had the last laugh with his film flops",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+      "publishedAt": "2026-12-02T17:59:37.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
+      "publishedAt": "2026-12-02T12:59:18.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+      "publishedAt": "2026-12-03T00:01:33.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Katie Razzall: Channel 4's U-turn on Edwards documentary was late and damaging",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+      "publishedAt": "2026-12-02T03:24:20.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
+      "publishedAt": "2026-12-01T18:32:36.000Z"
+    }
+  ]
+}

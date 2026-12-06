@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-tech",
+  "fetchedAt": "2026-12-03T10:36:25.644Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 285,
+  "items": [
+    {
+      "sourceId": "bbc-tech",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "publishedAt": "2026-12-03T09:48:56.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "publishedAt": "2026-12-03T09:38:03.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "publishedAt": "2026-12-03T00:52:38.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "publishedAt": "2026-12-03T00:31:07.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "publishedAt": "2026-12-03T00:08:05.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
+      "publishedAt": "2026-12-02T17:43:28.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+      "publishedAt": "2026-12-02T16:12:07.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Universal Credit back online six days after cyber attack hit DWP",
+      "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Millions of people lost access to online services following the cyber attack.",
+      "publishedAt": "2026-12-02T13:10:16.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+      "publishedAt": "2026-12-02T07:15:18.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "publishedAt": "2026-12-02T04:40:45.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Could hackers take control of your car?",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "publishedAt": "2026-12-02T00:49:42.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "publishedAt": "2026-12-01T10:22:28.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "publishedAt": "2026-12-01T08:40:34.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "publishedAt": "2026-12-01T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Experts from around the world plot the progress of AI development every five years.",
+      "publishedAt": "2026-11-24T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Video gaming is huge - it's more lucrative than the movies and music combined.",
+      "publishedAt": "2026-11-17T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyv?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "We investigate internet-connected device flaws worldwide, plus US election tech fallout.",
+      "publishedAt": "2026-11-10T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "publishedAt": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
+      "publishedAt": "2026-11-21T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
+      "publishedAt": "2026-11-14T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0032yng?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Shiona McCallum visits Cairngorms National Park to see tech monitor wildfire damage.",
+      "publishedAt": "2026-10-10T01:00:00.000Z"
+    }
+  ]
+}

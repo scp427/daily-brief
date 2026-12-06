@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-03T10:36:26.209Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 81,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+      "category": "politics",
+      "excerpt": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+      "publishedAt": "2026-12-03T06:55:46.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+      "category": "politics",
+      "excerpt": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+      "publishedAt": "2026-12-03T06:42:51.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+      "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+      "category": "politics",
+      "excerpt": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
+      "publishedAt": "2026-12-02T12:59:13.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+      "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+      "category": "politics",
+      "excerpt": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+      "publishedAt": "2026-12-02T12:06:30.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+      "category": "politics",
+      "excerpt": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+      "publishedAt": "2026-12-02T10:22:26.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+      "category": "politics",
+      "excerpt": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated.",
+      "publishedAt": "2026-12-02T00:01:48.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "category": "politics",
+      "excerpt": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
+      "publishedAt": "2026-12-01T12:12:59.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+      "category": "politics",
+      "excerpt": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+      "publishedAt": "2026-12-01T10:38:36.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "David Foster, the man behind the world's biggest love songs, is still a piano man",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6032783/david-foster-kennedy-center-honors-piano-man",
+      "category": "politics",
+      "excerpt": "The hitmaking producer reflects on the gamble that changed his life, the thrill of an audience and the unexpected joys of fatherhood in his 70s.",
+      "publishedAt": "2026-12-01T09:45:14.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Ukrainians adapt to Russian attacks on railway system",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+      "category": "politics",
+      "excerpt": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
+      "publishedAt": "2026-12-01T09:45:02.000Z"
+    }
+  ]
+}

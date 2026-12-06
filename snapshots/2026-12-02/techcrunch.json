@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-02T06:05:16.105Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 57,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "category": "tech",
+      "excerpt": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "publishedAt": "2026-12-01T23:45:58.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "category": "tech",
+      "excerpt": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "publishedAt": "2026-12-01T23:25:16.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
+      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long/",
+      "category": "tech",
+      "excerpt": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
+      "publishedAt": "2026-12-01T23:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Bolt moves in as Bird pulls scooters from dozens of cities",
+      "url": "https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/",
+      "category": "tech",
+      "excerpt": "Bolt, the Estonian transportation company, appears to be stepping in and taking over some of Bird's permits in several U.S. cities.",
+      "publishedAt": "2026-12-01T21:34:28.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "category": "tech",
+      "excerpt": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "publishedAt": "2026-12-01T21:31:12.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "category": "tech",
+      "excerpt": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
+      "publishedAt": "2026-12-01T21:21:29.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "category": "tech",
+      "excerpt": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "publishedAt": "2026-12-01T20:50:04.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "category": "tech",
+      "excerpt": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "publishedAt": "2026-12-01T20:16:23.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "category": "tech",
+      "excerpt": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "publishedAt": "2026-12-01T20:11:18.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "category": "tech",
+      "excerpt": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "publishedAt": "2026-12-01T19:38:52.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "category": "tech",
+      "excerpt": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "publishedAt": "2026-12-01T18:59:25.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "category": "tech",
+      "excerpt": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "publishedAt": "2026-12-01T17:45:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "url": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "category": "tech",
+      "excerpt": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "publishedAt": "2026-12-01T17:15:52.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Meta’s next social app, IRL, is designed to get people offline",
+      "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+      "category": "tech",
+      "excerpt": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+      "publishedAt": "2026-12-01T17:15:28.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "category": "tech",
+      "excerpt": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+      "publishedAt": "2026-12-01T16:15:38.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "category": "tech",
+      "excerpt": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "publishedAt": "2026-12-01T16:01:24.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Disney+ and Hulu officially merge into one streaming app",
+      "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+      "category": "tech",
+      "excerpt": "In concrete terms, the announcement means all Hulu content will automatically be available through Disney+, the company's primary streaming service.",
+      "publishedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "category": "tech",
+      "excerpt": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "publishedAt": "2026-12-01T15:18:24.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "category": "tech",
+      "excerpt": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "publishedAt": "2026-12-01T15:10:22.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Threads now lets users propose and vote on new communities, adds recommendations",
+      "url": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+      "category": "tech",
+      "excerpt": "Threads' latest update around communities gives users another way to shape their algorithm, rather than relying solely on Meta to determine their interests.",
+      "publishedAt": "2026-12-01T15:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-05T03:47:11.997Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 44,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "category": "tech",
+      "excerpt": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "publishedAt": "2026-12-05T01:29:08.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "category": "tech",
+      "excerpt": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "publishedAt": "2026-12-05T00:14:47.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "category": "tech",
+      "excerpt": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "publishedAt": "2026-12-04T22:22:13.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "category": "tech",
+      "excerpt": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "publishedAt": "2026-12-04T22:07:35.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "category": "tech",
+      "excerpt": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "publishedAt": "2026-12-04T21:02:42.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "category": "tech",
+      "excerpt": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "publishedAt": "2026-12-04T20:51:06.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "category": "tech",
+      "excerpt": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "publishedAt": "2026-12-04T18:52:15.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "category": "tech",
+      "excerpt": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "publishedAt": "2026-12-04T14:29:53.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "category": "tech",
+      "excerpt": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "publishedAt": "2026-12-04T14:14:01.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "category": "tech",
+      "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "publishedAt": "2026-12-04T13:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "category": "tech",
+      "excerpt": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
+      "publishedAt": "2026-12-04T08:50:43.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "category": "tech",
+      "excerpt": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "publishedAt": "2026-12-04T00:38:56.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "category": "tech",
+      "excerpt": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "publishedAt": "2026-12-04T00:35:52.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "category": "tech",
+      "excerpt": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "publishedAt": "2026-12-04T00:14:12.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "category": "tech",
+      "excerpt": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
+      "publishedAt": "2026-12-03T23:49:46.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "category": "tech",
+      "excerpt": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "publishedAt": "2026-12-03T22:46:02.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "category": "tech",
+      "excerpt": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "publishedAt": "2026-12-03T22:22:38.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "category": "tech",
+      "excerpt": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "publishedAt": "2026-12-03T22:10:01.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "category": "tech",
+      "excerpt": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "publishedAt": "2026-12-03T21:58:21.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "category": "tech",
+      "excerpt": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "publishedAt": "2026-12-03T21:43:28.000Z"
+    }
+  ]
+}

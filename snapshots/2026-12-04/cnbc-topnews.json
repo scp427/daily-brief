@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-04T11:13:37.021Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 118,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "category": "finance",
+      "excerpt": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+      "publishedAt": "2026-12-03T21:28:10.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "category": "finance",
+      "excerpt": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+      "publishedAt": "2026-12-03T22:08:09.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+      "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+      "category": "finance",
+      "excerpt": "CNBC’s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport’s 11 teams averaging $5.4 billion.",
+      "publishedAt": "2026-12-04T11:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+      "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+      "category": "finance",
+      "excerpt": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
+      "publishedAt": "2026-12-04T11:03:42.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "category": "finance",
+      "excerpt": "Trump said the pair discussed the economy and the labor market.",
+      "publishedAt": "2026-12-03T22:50:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+      "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+      "category": "finance",
+      "excerpt": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
+      "publishedAt": "2026-12-04T06:57:20.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+      "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+      "category": "finance",
+      "excerpt": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
+      "publishedAt": "2026-12-04T02:48:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "category": "finance",
+      "excerpt": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "publishedAt": "2026-12-04T02:13:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+      "category": "finance",
+      "excerpt": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+      "publishedAt": "2026-12-03T21:37:14.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+      "category": "finance",
+      "excerpt": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+      "publishedAt": "2026-12-04T00:38:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+      "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+      "category": "finance",
+      "excerpt": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
+      "publishedAt": "2026-12-03T23:08:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+      "category": "finance",
+      "excerpt": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+      "publishedAt": "2026-12-04T05:17:33.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+      "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+      "category": "finance",
+      "excerpt": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+      "publishedAt": "2026-12-04T06:50:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI, quantum computing and encryption security explained",
+      "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+      "category": "finance",
+      "excerpt": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+      "publishedAt": "2026-12-04T07:19:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+      "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
+      "category": "finance",
+      "excerpt": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
+      "publishedAt": "2026-12-04T06:55:42.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+      "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+      "category": "finance",
+      "excerpt": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
+      "publishedAt": "2026-12-04T06:19:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+      "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
+      "category": "finance",
+      "excerpt": "Delta will return to Singapore in 2027 with a Seattle route that analysts say could challenge Singapore Airlines for premium travelers.",
+      "publishedAt": "2026-12-04T04:14:50.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+      "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+      "category": "finance",
+      "excerpt": "It's a big, thesis-reaffirming day for cybersecurity stocks.",
+      "publishedAt": "2026-12-03T20:31:42.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "category": "finance",
+      "excerpt": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+      "publishedAt": "2026-12-03T18:01:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "category": "finance",
+      "excerpt": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+      "publishedAt": "2026-12-04T01:49:17.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+      "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+      "category": "finance",
+      "excerpt": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+      "publishedAt": "2026-12-03T20:55:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+      "category": "finance",
+      "excerpt": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
+      "publishedAt": "2026-12-03T23:12:17.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+      "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+      "category": "finance",
+      "excerpt": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility.",
+      "publishedAt": "2026-12-04T09:07:43.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "category": "finance",
+      "excerpt": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "publishedAt": "2026-12-04T06:03:37.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+      "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
+      "category": "finance",
+      "excerpt": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
+      "publishedAt": "2026-12-04T04:57:36.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+      "category": "finance",
+      "excerpt": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
+      "publishedAt": "2026-12-04T01:57:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "category": "finance",
+      "excerpt": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+      "publishedAt": "2026-12-03T23:47:56.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic rises 8%, closing above $111.50 debut price",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+      "category": "finance",
+      "excerpt": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+      "publishedAt": "2026-12-03T21:40:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "category": "finance",
+      "excerpt": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+      "publishedAt": "2026-12-03T19:55:57.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+      "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+      "category": "finance",
+      "excerpt": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
+      "publishedAt": "2026-12-04T03:51:41.000Z"
+    }
+  ]
+}

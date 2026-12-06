@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-06T03:26:44.448Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 375,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T13:59:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Minisign 2 is here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T21:49:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "addEventListener discards duplicates",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T20:14:36.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Software purpose built for Nix",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T07:57:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Snapshot tests in Gleam: smarter testing, less work",
+      "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T07:20:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T02:27:35.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "NixOS deployment tool Colmena 0.6.0 released",
+      "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T21:54:51.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Metronomes in JavaScript (2019)",
+      "url": "https://meowni.ca/posts/metronomes/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T17:50:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T15:55:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Capitulation Address: Realise Software for Social Need",
+      "url": "https://marewolf.me/posts/draupnir/26/realise-software-for-social-need.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T17:09:10.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "An OS with no threads - The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-04T12:13:36.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Package Conflict Management and Build System Documentation",
+      "url": "https://ziglang.org/devlog/2026/#2026-12-04",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-04T21:50:51.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Why we fail to build software",
+      "url": "https://www.youtube.com/watch?v=vwCx2FraWYg",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T22:41:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
+      "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-04T21:30:04.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The future of Lume",
+      "url": "https://lume.land/blog/posts/lume-4/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-04T18:05:06.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "luaj, an implementation of Lua for JVM/J2ME",
+      "url": "http://luaj.org/luaj/3.0/README.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-04T21:08:11.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Towards Proof of Authorship",
+      "url": "https://evancz.dev/towards-proof-of-authorship",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-04T20:27:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-03T18:37:43.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-03T22:42:18.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
+      "category": "tech",
+      "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "publishedAt": "2026-12-04T09:15:28.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-03T22:33:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Odin Just Broke Its ABI (On Purpose)",
+      "url": "https://youtu.be/OC0j7A2hn3A",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-04T09:24:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "url": "https://lr0.org/blog/p/winxp/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-03T19:04:00.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The T480 Is Back: My FreeBSD 15.1 Laptop, From Boot to Browser",
+      "url": "https://hofstede.it/the-t480-is-back-my-freebsd-151-laptop-from-boot-to-browser/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-04T17:56:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "1.1.1.1 is a palindrome",
+      "url": "https://cachebag.sh/journal/palindrome/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-03T13:56:27.000Z"
+    }
+  ]
+}

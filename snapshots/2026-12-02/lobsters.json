@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-02T06:05:15.520Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 306,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "The Big List of Slop",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T15:42:22.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "“…and the proof is checked in Lean”",
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T12:26:10.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ty 1.0: an extremely fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T17:11:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Tecolot - Native terminal for macOS",
+      "url": "https://tecolot.com/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T20:14:09.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "age and post-quantum cryptography",
+      "url": "https://age-encryption.org/pq-warning",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T14:56:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Killed any mutants lately?",
+      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T16:41:19.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Introducing Laravel Rust",
+      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T23:33:38.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T20:17:18.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T12:52:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "NESDev Compo '26",
+      "url": "https://itch.io/jam/nesdev-compo-2026",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T02:15:26.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "FizzBuzz at the Frontier: Humans Need Not Apply",
+      "url": "https://kirancodes.me/posts/log-fizzbuzz-frontier.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T23:44:11.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Trace a recursive DNS lookup in your browser",
+      "url": "https://dunin.dundns.eu/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T11:56:10.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Hare 0.26.3 released",
+      "url": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T03:05:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Advent of Sysadmin 2026",
+      "url": "https://sadservers.com/advent2026",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T00:02:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Now It Can Be Told",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T20:51:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A design for a mechanical computer",
+      "url": "https://timhutton.github.io/2026/11/30/mechanical-computer.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T14:34:46.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T10:16:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Advent of microarchitecture",
+      "url": "https://www.youtube.com/watch?v=00KJ8h5QXcE&list=PLN7owJBX-Fcc",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T20:31:42.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The History of Hosting — an archival history of web hosting",
+      "url": "https://history-of-webhosting.exe.xyz/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T00:03:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T16:55:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Shokado GPU Compiler Infrastructure",
+      "url": "https://shokado.org/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T05:03:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
+      "url": "https://www.cs.cmu.edu/learn/index",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T16:40:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Advent of Proof 2026 Edition",
+      "url": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T22:07:15.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Microcontrôland project",
+      "url": "https://www.microcontroland.org/en/projet.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T15:15:00.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "DuckDB Scales: DuckDB for the Long-Tail of Workloads",
+      "url": "https://ducklabs.com/news/2026/12/01/duckdb-scales",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T17:50:44.000Z"
+    }
+  ]
+}

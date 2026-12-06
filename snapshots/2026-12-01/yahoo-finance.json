@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "yahoo-finance",
+  "fetchedAt": "2026-12-01T11:08:45.179Z",
+  "ok": false,
+  "itemCount": 0,
+  "durationMs": 56,
+  "items": [],
+  "error": "Status code 404"
+}

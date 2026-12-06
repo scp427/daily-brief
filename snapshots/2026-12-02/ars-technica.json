@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-02T06:05:15.994Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 184,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "category": "tech",
+      "excerpt": "The FAA head flagged a tech issue without committing to a better process.",
+      "publishedAt": "2026-12-01T22:51:08.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "category": "tech",
+      "excerpt": "European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.",
+      "publishedAt": "2026-12-01T21:21:33.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "category": "tech",
+      "excerpt": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "publishedAt": "2026-12-01T21:10:04.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Making cement in seconds just needs a really big microwave",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "category": "tech",
+      "excerpt": "Approach can also recycle material from ground-up concrete.",
+      "publishedAt": "2026-12-01T21:01:18.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "category": "tech",
+      "excerpt": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "publishedAt": "2026-12-01T19:17:08.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "category": "tech",
+      "excerpt": "New features are rolling out on Android starting today.",
+      "publishedAt": "2026-12-01T19:00:41.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "category": "tech",
+      "excerpt": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "publishedAt": "2026-12-01T18:40:54.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "url": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "category": "tech",
+      "excerpt": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "publishedAt": "2026-12-01T18:30:04.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+      "url": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+      "category": "tech",
+      "excerpt": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+      "publishedAt": "2026-12-01T18:07:21.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "url": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "category": "tech",
+      "excerpt": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "publishedAt": "2026-12-01T17:32:56.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Is accountability coming for Trump administration's war on science?",
+      "url": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+      "category": "tech",
+      "excerpt": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "publishedAt": "2026-12-01T15:14:44.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Earth just spent a full week above 2° C of warming for the first time",
+      "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+      "category": "tech",
+      "excerpt": "A warming planet crosses a troubling new temperature milestone.",
+      "publishedAt": "2026-12-01T14:15:12.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+      "category": "tech",
+      "excerpt": "\"We made our accounting folks extremely ecstatic.\"",
+      "publishedAt": "2026-11-30T23:29:26.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "category": "tech",
+      "excerpt": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "publishedAt": "2026-11-30T22:19:21.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "category": "tech",
+      "excerpt": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "publishedAt": "2026-11-30T22:07:30.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Apple launches its first (RED) products in three years",
+      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "category": "tech",
+      "excerpt": "(RED) Apple products return for World AIDS day.",
+      "publishedAt": "2026-11-30T21:27:12.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "category": "tech",
+      "excerpt": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "publishedAt": "2026-11-30T20:13:36.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+      "category": "tech",
+      "excerpt": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
+      "publishedAt": "2026-11-30T19:45:37.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+      "url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+      "category": "tech",
+      "excerpt": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+      "publishedAt": "2026-11-30T19:38:05.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "category": "tech",
+      "excerpt": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+      "publishedAt": "2026-11-30T18:28:09.000Z"
+    }
+  ]
+}

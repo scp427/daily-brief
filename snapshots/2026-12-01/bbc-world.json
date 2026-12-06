@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-12-01T11:08:45.392Z",
+  "ok": true,
+  "itemCount": 23,
+  "durationMs": 15,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+      "publishedAt": "2026-12-01T10:46:38.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+      "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+      "publishedAt": "2026-12-01T02:05:08.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+      "publishedAt": "2026-12-01T07:59:30.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
+      "publishedAt": "2026-12-01T09:58:55.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Anthropic says it has found potential flaws in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+      "publishedAt": "2026-12-01T08:40:34.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The move comes days after a controversy in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo.",
+      "publishedAt": "2026-12-01T07:33:52.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "url": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "publishedAt": "2026-11-30T20:25:07.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "publishedAt": "2026-11-30T22:03:24.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "publishedAt": "2026-11-30T18:41:40.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+      "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The 75-year-old, who managed the band for 35 years, died in London on Monday.",
+      "publishedAt": "2026-12-01T10:31:00.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Eight people have been arrested across three Australian states for helping fugitive murderer Dezi Freeman.",
+      "publishedAt": "2026-12-01T06:41:45.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d762pew2zo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean.",
+      "publishedAt": "2026-12-01T00:57:54.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "publishedAt": "2026-11-30T19:37:09.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+      "url": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Former Philippines president Rodrigo Duterte pleaded not guilty at The Hague, in what is the most high-profile trial the International Criminal Court has seen.",
+      "publishedAt": "2026-11-30T20:30:14.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Who are Spain's People's Party and what do they stand for?",
+      "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+      "publishedAt": "2026-11-30T17:08:12.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+      "publishedAt": "2026-11-30T09:12:54.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "publishedAt": "2026-11-30T06:03:19.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Flight aborts landing at LAX due to earthquake",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+      "publishedAt": "2026-11-29T00:15:37.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "publishedAt": "2026-12-01T06:12:20.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "What Spain's election means for Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "publishedAt": "2026-11-30T19:23:04.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+      "publishedAt": "2026-12-01T10:22:28.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+      "url": "https://www.bbc.co.uk/news/articles/cv1j6wlneg4yo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+      "publishedAt": "2026-12-01T00:40:19.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Spain's likely new leader looks to his right as coalition looms",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1pjx4nrqo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Ties between the two forces must now intensify in order to form a new government - but their past relationship has been bumpy.",
+      "publishedAt": "2026-11-30T15:36:37.000Z"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-02T06:05:16.613Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 300,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: Warren Buffett dies at 96",
+      "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Nvidia chip admission and Trump-Putin fuel deal",
+      "publishedAt": "2026-12-02T05:31:57.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Jensen Huang admits Nvidia chips were smuggled into China",
+      "url": "https://www.ft.com/content/efe15b29-ac21-474b-aa6a-9f64c636a450?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Foreign affairs committee chair said reinstated boss had demonstrated ‘wilful blindness’ in Congressional hearing",
+      "publishedAt": "2026-12-02T05:14:33.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course",
+      "url": "https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US president’s plan for Russian imports to ameliorate surge in inflation falls flat",
+      "publishedAt": "2026-12-02T05:01:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Donor to Angela Rayner has a stake in freehold investment company",
+      "url": "https://www.ft.com/content/f816ba1b-e538-450c-b1bf-1bc3239eab94?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Soha Alsadek made the £25,000 donation in April before the MP returned to cabinet as housing secretary",
+      "publishedAt": "2026-12-02T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The sound and the fury of Weil’s collapse",
+      "url": "https://www.ft.com/content/833ce6dd-e6d3-418a-9f14-eb5bc382ae10?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The law firm’s internal issues left it utterly unable to cope with the new realities of Big Law",
+      "publishedAt": "2026-12-02T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Business hopes rise from Spain’s political shift but there is a problem",
+      "url": "https://www.ft.com/content/d5533585-8387-4584-a663-ba3d428e0ccd?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Plans to restrict immigration might affect growth of the economy",
+      "publishedAt": "2026-12-02T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Qantas turns to weight-saving hollow cutlery on 22-hour Sydney-London flight",
+      "url": "https://www.ft.com/content/7f63f62b-31d9-4dcb-a8f5-f060589c21f5?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Innovation is the latest attempt by carriers to save fuel as Iran war drives prices higher",
+      "publishedAt": "2026-12-02T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The equity bears have it wrong — a collapse is not on the cards",
+      "url": "https://www.ft.com/content/9bca0c8c-2f1f-4f63-9473-44d0ed1256a5",
+      "category": "finance",
+      "excerpt": "Shares look attractive again after the recent correction, given growth expected next year",
+      "publishedAt": "2026-12-02T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How to stop the scam surge",
+      "url": "https://www.ft.com/content/abe6407a-617b-4e3d-a32b-5d0f31110e30?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Challenging fraud demands closer co-operation between banks and social media companies",
+      "publishedAt": "2026-12-02T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "AI makes Black Friday an even darker moment for retailers",
+      "url": "https://www.ft.com/content/3386b6f1-619d-4fa9-9600-846649e1ee1b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Advent of discount-hunting agents could make seasonal spend-fest more painful for sector",
+      "publishedAt": "2026-12-02T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The fall of Weil",
+      "url": "https://www.ft.com/content/e907ea7c-d744-428c-a99e-29020f55d819?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "How a Wall Street legal empire imploded",
+      "publishedAt": "2026-12-02T05:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Downsizing? No, we’re retired and upsizing",
+      "url": "https://www.ft.com/content/c0f131d9-9749-49d4-bd5a-489e5ef91d5a",
+      "category": "finance",
+      "excerpt": "The full family descending for the festive season is just one argument in the case for more, not less, space",
+      "publishedAt": "2026-12-02T05:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK pushes for deal to recognise Indian qualifications to ease auditor shortage",
+      "url": "https://www.ft.com/content/62da2063-507e-4442-ab92-d26d83969a83?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Recognising accounting qualifications would make it easier for immigrant professionals to lead complex audits",
+      "publishedAt": "2026-12-02T05:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The spectacular rise and fall of Enron",
+      "url": "https://www.ft.com/content/05d3cec9-19c3-4b49-aa0a-00810c2fdd9f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "It’s 25 years since the collapse of Enron — a name synonymous with corporate greed and fraud",
+      "publishedAt": "2026-12-02T05:00:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Asian stocks pick up as AI demand resumes",
+      "url": "https://www.ft.com/content/07011a99-7278-44a2-b62c-3daa4a31d410",
+      "category": "finance",
+      "excerpt": "South Korea’s Kospi rises for a fifth day, driven by gains for Samsung and SK Hynix",
+      "publishedAt": "2026-12-02T04:42:37.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Prada Group changes its name to 1913",
+      "url": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Corporate renaming aims to differentiate brands from their parent company and pay homage to Italian luxury label’s origins",
+      "publishedAt": "2026-12-02T03:53:27.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How Buffett called Japan’s rally and BYD’s rise",
+      "url": "https://www.ft.com/content/b3cf3554-02f6-4ce2-9e3b-2705d1a4ff60?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Early investments in Japanese trading houses and Chinese carmaker paid off handily",
+      "publishedAt": "2026-12-02T03:18:55.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Industry titans from Jamie Dimon to Bill Gates remember Buffett",
+      "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "America’s most influential business leaders reflect on the investor’s legacy",
+      "publishedAt": "2026-12-02T02:17:14.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Buffett in his own words",
+      "url": "https://www.ft.com/content/ccf78fbe-436c-43ba-b890-017b7d3ed3e4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "World’s most famous investor distilled insights into often witty aphorisms on investment, life and politics",
+      "publishedAt": "2026-12-02T01:58:41.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Huang says he did not give sensitive information to suspected Chinese spy",
+      "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Nvidia chief to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
+      "publishedAt": "2026-12-02T00:40:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Warren Buffett, investor and philanthropist, 1930-2026",
+      "url": "https://www.ft.com/content/e38103f2-0d1f-4bf6-adc3-6580da897e12?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Singular force in the US economy and markets became a hero to followers around the world",
+      "publishedAt": "2026-12-02T00:13:22.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Warren Buffett, America’s legendary investor, dies at 96",
+      "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Death of ‘Oracle of Omaha’ marks end of an era for Berkshire Hathaway",
+      "publishedAt": "2026-12-02T00:05:58.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US approves sweeping overhaul of energy infrastructure development",
+      "url": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
+      "publishedAt": "2026-12-01T23:15:17.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US baseball faces shutdown as team owners push for player salary cap",
+      "url": "https://www.ft.com/content/71823af1-a8e8-4fce-a02a-bde8a842e266?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Battle over the economics of Major League Baseball threatens to derail next year’s season despite commercial resurgence",
+      "publishedAt": "2026-12-01T22:48:51.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "BlackRock turns bullish on US stocks following tech sell-off",
+      "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
+      "publishedAt": "2026-12-01T22:06:28.000Z"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-entertainment",
+  "fetchedAt": "2026-12-04T11:13:37.725Z",
+  "ok": true,
+  "itemCount": 23,
+  "durationMs": 100,
+  "items": [
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "There has been a backlash against extending the TV licence to cover streaming services.",
+      "publishedAt": "2026-12-04T11:09:58.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+      "url": "https://www.bbc.co.uk/news/articles/c63egd49k3x5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.",
+      "publishedAt": "2026-12-03T22:10:56.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
+      "publishedAt": "2026-12-03T18:44:02.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
+      "url": "https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "\"My chapter at BBC Weather will soon draw to a close,\" the long-serving presenter posted on Instagram.",
+      "publishedAt": "2026-12-03T16:14:27.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Taylor Swift addresses why she has not released photos of her wedding dress",
+      "url": "https://www.bbc.co.uk/news/articles/c69vwx1rdx18o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "\"I’ve never heard anyone angrily demand of Travis: 'Show us your tux from the wedding!' 'Let’s see! Let’s see it!'\" the pop megastar said.",
+      "publishedAt": "2026-12-04T00:51:56.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "I had chemo in a room with a picture of me on the wall, says comedian Rhod Gilbert",
+      "url": "https://www.bbc.co.uk/news/articles/c6808154en8go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The comedian says there's nothing funny about cancer but the irony and humour inspired his new show.",
+      "publishedAt": "2026-12-04T06:07:31.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+      "url": "https://www.bbc.co.uk/news/articles/cr3wgzeq9pzeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Pushing Daisies creator Bryan Fuller describes him as the \"epitome of professionalism and comedic genius\".",
+      "publishedAt": "2026-12-03T10:08:54.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "King Charles and Idris Elba to appear as double act for charity film",
+      "url": "https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The monarch and the movie star mark the 50th anniversary of the King's Trust by discussing how it has helped young people.",
+      "publishedAt": "2026-12-03T21:36:06.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Can't rein them in: Sam Fender and Olivia Dean track named Radio 1's song of the year",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01yg10xz0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Female artists dominate, with Ella Langley and Zara Larsson also in the station's top three \"biggest songs\" of 2026.",
+      "publishedAt": "2026-12-03T17:46:54.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Co-op Live substance likely to have been CS spray, police say",
+      "url": "https://www.bbc.co.uk/news/articles/cmgred51znx2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Fans described a \"horrible smell\" after the substance was released and people \"screaming\".",
+      "publishedAt": "2026-12-03T17:47:21.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Licence fee decision will be made with cost of living in mind, PM says",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+      "publishedAt": "2026-12-03T21:29:18.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Damon Albarn could face ban for speeding at 95mph",
+      "url": "https://www.bbc.co.uk/news/articles/cmpw4nx9ggw2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The singer was pulled over in his £150,000 Mercedes after undertaking a police car.",
+      "publishedAt": "2026-12-03T12:33:54.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Hit songwriter Kamille to represent UK at Eurovision 2027",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxzjyvlq7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The musician has previously written number one hits for Little Mix, Clean Bandit, and Jess Glynne.",
+      "publishedAt": "2026-12-02T17:23:59.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Pride and Prejudice director says new series is a 'huge responsibility'",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e05d414l9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Euros Lyn directed Neflix's Pride and Prejudice series, which stars Jack Lowden and Emma Corrin.",
+      "publishedAt": "2026-12-03T19:01:39.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after backlash",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Andy Burnham believes Channel 4 made the \"right decision\" to pull its documentary about the ex-BBC newsreader.",
+      "publishedAt": "2026-12-02T13:41:56.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "How Sir Michael Caine had the last laugh with his film flops",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6deryjrpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops.",
+      "publishedAt": "2026-12-02T17:59:37.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrej28x8xro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Taylor Swift and Bad Bunny are among the year's top artists, but the stats throw up some surprises.",
+      "publishedAt": "2026-12-02T12:59:18.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+      "publishedAt": "2026-12-03T00:01:33.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Sir Michael Caine: Extraordinary life of an icon of British cinema",
+      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
+      "publishedAt": "2026-12-01T18:32:36.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Katie Razzall: Channel 4's U-turn on Edwards documentary was late and damaging",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+      "publishedAt": "2026-12-02T03:24:20.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Sir Michael Caine: A life on the big screen",
+      "url": "https://www.bbc.co.uk/news/videos/cmde1697xx0lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Caine's films - from The Italian Job to Alfie and Batman - helped cement him as one of Britain's greatest actors.",
+      "publishedAt": "2026-12-01T17:33:28.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Sir Michael Caine: A life in pictures",
+      "url": "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
+      "publishedAt": "2026-12-01T18:04:14.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+      "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+      "publishedAt": "2026-12-01T21:40:26.000Z"
+    }
+  ]
+}

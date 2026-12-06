@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-02T06:05:16.313Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 208,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Decline After Huang Testimony, Oil Climbs: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "A global stock rally fueled by renewed enthusiasm for the artificial intelligence trade began to falter after US lawmakers’ comments about Nvidia Corp. Chief Executive Officer Jensen Huang cast doubt on the sector’s recovery. Oil climbed and bonds held their losses.",
+      "publishedAt": "2026-12-01T22:05:15.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Modi Wins Key Vote on Parliament Expansion",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/india-s-modi-wins-key-vote-on-parliament-expansion-video",
+      "category": "finance",
+      "excerpt": "India’s lower house approved a measure to expand Parliament and reserve one-third of its seats for women, clearing a major hurdle for Narendra Modi’s government. The bill now goes to the upper house, where Modi’s party is expected to face little resistance. Sudhi Ranjan Sen explains. (Source: Bloomb",
+      "publishedAt": "2026-12-02T06:01:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bangladesh Violence Persists as Exiled Hasina’s Return Nears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/bangladesh-violence-persists-as-exiled-hasina-s-return-nears",
+      "category": "finance",
+      "excerpt": "Violence continues across Bangladesh as exiled former Prime Minister Sheikh Hasina’s planned return draws closer, with two people killed in explosions and a wave of arson and bomb attacks reported across several districts.",
+      "publishedAt": "2026-12-02T05:47:08.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Tata Steel’s APL Deal Overhaul Calms Investors, Steadies Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/tata-steel-s-apl-deal-overhaul-calms-investors-steadies-stocks",
+      "category": "finance",
+      "excerpt": "Tata Steel Ltd.’s overhaul of its deal with APL Apollo Tubes Ltd. appeared to have calmed investors with shares of both companies stabilizing Wednesday after a turbulent week.",
+      "publishedAt": "2026-12-02T05:44:46.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Veolia CEO Sees Massive Asia Water Opportunity in AI",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/veolia-ceo-sees-massive-asia-water-opportunity-in-ai-video",
+      "category": "finance",
+      "excerpt": "Veolia CEO Estelle Brachlianoff sees significant growth opportunities across Asia as AI, semiconductor and other industries increase demand for water treatment and recycling. The company is expanding across markets including China, Australia, India, Singapore and Taiwan. She speaks with Haidi Stroud",
+      "publishedAt": "2026-12-02T05:09:13.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "MYR/USD: Malaysian Ringgit Drops to One-Year Low on Chip Curbs, Outflows",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/myr-usd-malaysian-ringgit-drops-to-one-year-low-on-chip-curbs-outflows",
+      "category": "finance",
+      "excerpt": "The Malaysian ringgit dropped to a one-year low against the dollar amid concerns over potentially higher US tariffs and scrutiny over chip sales, as well as from equity outflows.",
+      "publishedAt": "2026-12-02T02:16:49.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 2",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/latest-oil-market-news-and-analysis-for-dec-2",
+      "category": "finance",
+      "excerpt": "Oil steadied after its biggest advance in more than two months, as mounting tanker attacks in the Persian Gulf raised geopolitical risks following a period dominated by warnings of a glut.",
+      "publishedAt": "2026-12-01T23:03:09.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Mitsui OSK CEO Sees Shift to Shorter Tanker Deals",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/mitsui-osk-ceo-sees-shift-to-shorter-tanker-deals-video",
+      "category": "finance",
+      "excerpt": "Jotaro Tamura, President and CEO at Mitsui OSK, expects more clients to opt for one- to three-year tanker contracts in future, as high freight rates make customers reluctant to lock themselves into longer-term deals. He speaks with Annabelle Droulers on Bloomberg: The Asia Trade. (Source: Bloomberg)",
+      "publishedAt": "2026-12-02T05:01:07.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Warren Buffett's Japan Investment Legacy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffet-s-japan-investment-legacy-video",
+      "category": "finance",
+      "excerpt": "In Japan, Warren Buffett's multibillion-dollar bet on the country's five major trading houses became one of his most closely watched investments abroad. Bloomberg's Alice French reflects on how the famed investor helped ignite interest in Japanese stocks. (Corrects spelling of Warren Buffett’s name.",
+      "publishedAt": "2026-12-02T02:54:49.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Warren Buffett's Words of Advice, From the Archives",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-words-of-advice-from-the-archives-video",
+      "category": "finance",
+      "excerpt": "Warren Buffett, famously christened the Oracle of Omaha, has died at 96. Here's a selection of his quotes — on investing, management and finding a life vocation — from Bloomberg TV archives. (Source: Bloomberg)",
+      "publishedAt": "2026-12-02T04:29:58.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "The Trump Family’s Crypto Empire Just Took $650 Million Hit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/the-trump-family-s-crypto-empire-just-took-a-650-million-hit",
+      "category": "finance",
+      "excerpt": "A brutal selloff has shaken the crypto business at the center of the Trump family’s digital-asset empire. The collapse of its own cryptocurrency has exposed the fragility of a network of interconnected businesses and has left investors nursing heavy losses.",
+      "publishedAt": "2026-12-01T23:34:46.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Buffett’s Life Went Well Beyond Investing",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/opinion-buffett-s-life-went-well-beyond-investing-video",
+      "category": "finance",
+      "excerpt": "No one won as big or for as long as Warren Buffett. The Oracle of Omaha spent his life showing that you don’t need a fancy Wall Street address to be a great investor, Bloomberg Opinion columnist Nir Kaissar explains. (Source: Bloomberg)",
+      "publishedAt": "2026-12-02T03:32:30.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Zip Shares Slump on Payment Firm’s Plan to Spin Off US Business",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/zip-shares-slump-on-payment-firm-s-plan-to-spin-off-us-business",
+      "category": "finance",
+      "excerpt": "Shares of Australian payments firm Zip Co. slumped after the company said it’s considering listing its US business on the Nasdaq after a demerger.",
+      "publishedAt": "2026-12-02T03:17:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Indonesia Bonds Draw Most Foreign Demand in 18 Months on Yields",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-bonds-draw-most-foreign-demand-in-18-months-on-yields",
+      "category": "finance",
+      "excerpt": "Foreign funds increased their holdings of Indonesian sovereign debt at the fastest pace in 18 months in November as higher yields and efforts to stabilize the rupiah boosted demand.",
+      "publishedAt": "2026-12-02T03:01:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China Bond Yields Resume Grind Lower on Weak Data, Rate-Cut Hope",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/china-bond-yields-resume-grind-lower-on-weak-data-rate-cut-hope",
+      "category": "finance",
+      "excerpt": "Chinese government bonds are recovering from a selloff last month, sending yields back to record lows as investors refocus on a struggling economy and signs of a more accommodative monetary policy.",
+      "publishedAt": "2026-12-02T02:56:27.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Yen’s Slide Past 160 Tests Tokyo as Traders Eye Fed Decision",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/yen-s-slide-past-160-tests-tokyo-as-traders-eye-fed-decision",
+      "category": "finance",
+      "excerpt": "The yen’s slide past 160 per dollar is testing Japanese authorities’ tolerance for further weakness, with traders betting Tokyo may hold off on intervention until after next week’s Federal Reserve decision.",
+      "publishedAt": "2026-12-02T02:45:01.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "How Hong Kong's Family Offices Are Changing",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/how-hong-kong-s-family-offices-are-changing-video",
+      "category": "finance",
+      "excerpt": "Some Hong Kong family offices are looking more like hedge funds and private equity firms, hiring Wall Street talent and raising outside capital as the city overtakes Switzerland as the top offshore wealth hub. (Source: Bloomberg)",
+      "publishedAt": "2026-12-02T02:44:24.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Soybean Spread Flips to Premium on China Sales, US Crush Pickup",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/soybean-spread-flips-to-premium-on-china-sales-us-crush-pickup",
+      "category": "finance",
+      "excerpt": "Soybean futures for January delivery flipped to a premium against the March contract as signs mount of strengthening near-term demand.",
+      "publishedAt": "2026-12-02T02:35:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Record Foreign Buying of India Stocks Meets Unprecedented Domestic Selling",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/record-foreign-buying-of-india-stocks-meets-unprecedented-domestic-selling",
+      "category": "finance",
+      "excerpt": "Equity mutual funds accounted for more than half the domestic selling.",
+      "publishedAt": "2026-12-02T02:32:58.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Hedge Fund Coatue Rises 5% In November to Defy Wider Market Drop",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/hedge-fund-coatue-rises-5-in-november-to-defy-wider-market-drop",
+      "category": "finance",
+      "excerpt": "Philippe Laffont’s Coatue Management has defied turbulent markets for a second month in a row, with its hedge fund gaining 5.1% in November even as equity markets plunged.",
+      "publishedAt": "2026-12-02T01:27:51.000Z"
+    }
+  ]
+}

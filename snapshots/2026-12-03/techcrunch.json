@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-03T10:36:25.184Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 88,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
+      "url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
+      "category": "tech",
+      "excerpt": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
+      "publishedAt": "2026-12-03T05:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "category": "tech",
+      "excerpt": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "publishedAt": "2026-12-03T02:10:36.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "category": "tech",
+      "excerpt": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "publishedAt": "2026-12-03T01:44:59.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "category": "tech",
+      "excerpt": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
+      "publishedAt": "2026-12-02T22:44:41.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "category": "tech",
+      "excerpt": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "publishedAt": "2026-12-02T21:42:03.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "category": "tech",
+      "excerpt": "Teens can now hail Waymo robotaxis in eight cities total.",
+      "publishedAt": "2026-12-02T21:41:32.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "category": "tech",
+      "excerpt": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
+      "publishedAt": "2026-12-02T20:53:33.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "category": "tech",
+      "excerpt": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "publishedAt": "2026-12-02T20:46:53.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Flock to lay off 28% of its staff",
+      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+      "category": "tech",
+      "excerpt": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+      "publishedAt": "2026-12-02T19:39:10.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "category": "tech",
+      "excerpt": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "publishedAt": "2026-12-02T19:29:16.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+      "category": "tech",
+      "excerpt": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
+      "publishedAt": "2026-12-02T19:10:51.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "category": "tech",
+      "excerpt": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "publishedAt": "2026-12-02T19:08:06.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "category": "tech",
+      "excerpt": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+      "publishedAt": "2026-12-02T18:35:45.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "category": "tech",
+      "excerpt": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "publishedAt": "2026-12-02T17:02:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "category": "tech",
+      "excerpt": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
+      "publishedAt": "2026-12-02T17:00:02.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "category": "tech",
+      "excerpt": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "publishedAt": "2026-12-02T16:55:23.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "category": "tech",
+      "excerpt": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "publishedAt": "2026-12-02T16:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "category": "tech",
+      "excerpt": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+      "publishedAt": "2026-12-02T14:50:26.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "category": "tech",
+      "excerpt": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "publishedAt": "2026-12-02T14:35:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "category": "tech",
+      "excerpt": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "publishedAt": "2026-12-02T14:00:00.000Z"
+    }
+  ]
+}

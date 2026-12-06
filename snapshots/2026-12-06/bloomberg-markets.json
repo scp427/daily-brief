@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-06T03:26:45.942Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 415,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+      "category": "finance",
+      "excerpt": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges extend trading to nearly 24 hours a day.",
+      "publishedAt": "2026-12-06T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+      "category": "finance",
+      "excerpt": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede to US demands.",
+      "publishedAt": "2026-12-06T00:13:07.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+      "category": "finance",
+      "excerpt": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
+      "publishedAt": "2026-12-06T00:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+      "category": "finance",
+      "excerpt": "Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.",
+      "publishedAt": "2026-12-05T20:22:24.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+      "category": "finance",
+      "excerpt": "After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
+      "publishedAt": "2026-12-05T20:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+      "category": "finance",
+      "excerpt": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com (Source: Bloomberg)",
+      "publishedAt": "2026-12-05T16:26:55.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "By The Way: Headlines You May Have Missed",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
+      "category": "finance",
+      "excerpt": "Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see. (Source: Bloomberg)",
+      "publishedAt": "2026-12-05T16:23:17.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video",
+      "category": "finance",
+      "excerpt": "Bloomberg News Supreme Court reporter Greg Stohr joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss the court’s refusal to halt the scheduled execution of the Fort Hood shooter and its consideration of state bans on semiautomatic rifles. He also examines an upcoming ",
+      "publishedAt": "2026-12-05T15:54:36.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
+      "category": "finance",
+      "excerpt": "Jackie Soffer, chief executive officer of Turnberry Associates, spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about how she infuses art and culture into her real estate development projects and at the Aventura Mall. (Source: Bloomberg)",
+      "publishedAt": "2026-12-05T15:38:35.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Former Ambassadors Weigh Trump’s Global Strategy",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+      "category": "finance",
+      "excerpt": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the conflict with Iran. Speakin",
+      "publishedAt": "2026-12-05T15:11:25.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+      "category": "finance",
+      "excerpt": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's been around for over 2",
+      "publishedAt": "2026-12-05T15:03:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
+      "category": "finance",
+      "excerpt": "Seta Kiremidjian, head of global markets for Southern US at Bank of America. She spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about the wealth migration into South Florida and how that growth is likely to continue in coming years as the region becomes a financial hub. (Source: Bloombe",
+      "publishedAt": "2026-12-05T14:57:41.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Americans Are Stacking Buy Now, Pay Later Loans",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
+      "category": "finance",
+      "excerpt": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover everyday expenses, including groceries, utilities and rent. She examines how overlapping payment schedu",
+      "publishedAt": "2026-12-05T14:43:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
+      "category": "finance",
+      "excerpt": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter.",
+      "publishedAt": "2026-12-05T14:14:24.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Midwest Steel Hub Gets More Pollution Under Trump",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/midwest-steel-hub-gets-more-pollution-under-trump",
+      "category": "finance",
+      "excerpt": "In Gary, Indiana, the city’s industrial base is a source of pride, but also of contamination. Tougher US pollution controls for steel and iron plants were set to help, but Trump officials in 2025 postponed them. Bloomberg’s Leslie Kaufman speaks to Gary residents to explain the repercussion of those",
+      "publishedAt": "2026-12-05T13:43:31.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Trump’s Defense Vision Meets a Divided Congress",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+      "category": "finance",
+      "excerpt": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alon",
+      "publishedAt": "2026-12-05T13:15:27.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nvidia Should 'Take Lumps and Get On With It': Former IBM CEO",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/what-the-nvidia-saga-means-for-corporate-governance-video",
+      "category": "finance",
+      "excerpt": "Former IBM CEO Sam Palmisano and Lise Buyer of Class V Group discuss what went wrong with Nvidia's corporate governance, why the board should have had a succession plan, and what the fallout means for AI companies like Anthropic and OpenAI. (Source: Bloomberg)",
+      "publishedAt": "2026-12-05T13:03:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
+      "category": "finance",
+      "excerpt": "Late last month, after the UK’s power grid operator declared electricity supplies were secure for the winter, the country’s energy minister privately pressed for evidence.",
+      "publishedAt": "2026-12-05T10:59:54.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
+      "category": "finance",
+      "excerpt": "An Indian-flagged tanker carrying crude oil was targeted by an unidentified projectile near the United Arab Emirates’ Fujairah port, raising fresh concerns over the safety of commercial shipping in the region.",
+      "publishedAt": "2026-12-05T10:35:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+      "category": "finance",
+      "excerpt": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the r",
+      "publishedAt": "2026-12-05T09:00:00.000Z"
+    }
+  ]
+}

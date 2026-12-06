@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-03T10:36:24.646Z",
+  "ok": true,
+  "itemCount": 29,
+  "durationMs": 152,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+      "url": "https://huggingface.co/papers/2612.01413",
+      "category": "tech",
+      "excerpt": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and ex",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 52"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+      "url": "https://huggingface.co/papers/2612.04349",
+      "category": "tech",
+      "excerpt": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that pr",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 51"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.02557",
+      "category": "tech",
+      "excerpt": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spa",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 39"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "url": "https://huggingface.co/papers/2612.04169",
+      "category": "tech",
+      "excerpt": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving the static world, an",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 38"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "url": "https://huggingface.co/papers/2612.04359",
+      "category": "tech",
+      "excerpt": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation fra",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 37"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "url": "https://huggingface.co/papers/2611.36706",
+      "category": "tech",
+      "excerpt": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a har",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "meta": "👍 27"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "url": "https://huggingface.co/papers/2612.04177",
+      "category": "tech",
+      "excerpt": "Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems. Rather than treating these two systems separately, we explore whether a single VLM can leverage it",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 19"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+      "url": "https://huggingface.co/papers/2612.02018",
+      "category": "tech",
+      "excerpt": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct exe",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "On Evaluating User Simulators for Interactive Agents",
+      "url": "https://huggingface.co/papers/2611.24892",
+      "category": "tech",
+      "excerpt": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it dif",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Rover: Interaction-Preserving Video Reshooting",
+      "url": "https://huggingface.co/papers/2612.04354",
+      "category": "tech",
+      "excerpt": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for int",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 11"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+      "url": "https://huggingface.co/papers/2611.30134",
+      "category": "tech",
+      "excerpt": "Personalized large language models (LLMs) should continually adapt to users' evolving preferences. Yet extracting preference changes from noisy interaction histories while supporting inexpensive updates remains challenging. We introduce WASP (Weight Adaptation for Streaming Personalization), a recur",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "meta": "👍 11"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+      "url": "https://huggingface.co/papers/2612.04209",
+      "category": "tech",
+      "excerpt": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+      "url": "https://huggingface.co/papers/2611.40798",
+      "category": "tech",
+      "excerpt": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pi",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
+      "url": "https://huggingface.co/papers/2612.03230",
+      "category": "tech",
+      "excerpt": "4D Gaussian Splatting (4DGS) synthesizes novel views of dynamic scenes in real time, but the Level-of-Detail (LoD) of its renderings is fixed to the spatio-temporal resolution of the training videos. In practice, however, users demand more than novel view synthesis, such as zooming into regions of i",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory",
+      "url": "https://huggingface.co/papers/2612.02942",
+      "category": "tech",
+      "excerpt": "Playable generative worlds must preserve the appearance of previously rendered surfaces across long-horizon revisits during real-time exploration -- a capability we call interactive appearance persistence. Evaluating this capability under real-time interaction requires trajectories that combine rapi",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Game408: Deep Reasoning from Clues to Actions in Long-Horizon Narrative Game Worlds",
+      "url": "https://huggingface.co/papers/2611.35460",
+      "category": "tech",
+      "excerpt": "Long-horizon narrative reasoning games require agents to integrate clues, retrieve memories, acquire evidence and advance the story through concrete actions. Reasoning and execution are interdependent during interaction, while a shared outcome signal makes it difficult to distinguish errors in inten",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation",
+      "url": "https://huggingface.co/papers/2612.00098",
+      "category": "tech",
+      "excerpt": "Consistent long video generation requires preserving entity identity while tracking evolving states. Existing planning-based methods typically predefine entity-state trajectories and visual references, which can diverge from the actual content of generated clips and continuing user inputs. We introd",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+      "url": "https://huggingface.co/papers/2611.31891",
+      "category": "tech",
+      "excerpt": "Training capable omni video agents requires more than diverse question-answer pairs: agents must learn to reliably find, connect, and correct task-relevant evidence in omni-setting. However, we argue that existing data pipelines provide limited control over task-relevant evidence and weak supervisio",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+      "url": "https://huggingface.co/papers/2612.03471",
+      "category": "tech",
+      "excerpt": "Video generators can render a convincing bouncing ball, but its motion rarely follows the prompt. Recent agents simulate the motion first and have a generator render it, but none checks the delivered video against its simulation, and the generator can drift from it. We introduce PhysVideo, an agent ",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
+      "url": "https://huggingface.co/papers/2611.35928",
+      "category": "tech",
+      "excerpt": "Video editing is often multi-turn and conversational. Within one session, a user gives instruction after instruction, and each result should reflect all of them so far. Each instruction depends on the conversation history, so it can revise or undo an earlier edit. Instruction-guided video editors, h",
+      "publishedAt": "2026-11-26T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+      "url": "https://huggingface.co/papers/2612.03165",
+      "category": "tech",
+      "excerpt": "Large-scale demonstration datasets and standardized benchmarks have advanced gripper-based manipulation, yet extending this progress to dexterous hands requires resources that capture fine-grained hand-object interactions within functional tasks. Script-based generators require task-specific enginee",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+      "url": "https://huggingface.co/papers/2612.03522",
+      "category": "tech",
+      "excerpt": "Long-horizon memory-dependent manipulation requires Vision-Language-Action (VLA) models to remember past observations and executed actions. While existing methods attach a memory module to maintain visual history, adding more frames to their memory state increases computation and storage overhead wi",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse",
+      "url": "https://huggingface.co/papers/2611.32828",
+      "category": "tech",
+      "excerpt": "Independently pretrained vision and language models may learn shared structures of the same underlying world, providing a foundation for combining them to build multimodal capabilities. However, a key challenge remains in aligning cross-modal feature representations while preserving access to visual",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "url": "https://huggingface.co/papers/2612.02421",
+      "category": "tech",
+      "excerpt": "Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means the bug is fixed. We study one trap: a flagged exception handler in a function whose docstring says",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "url": "https://huggingface.co/papers/2612.03065",
+      "category": "tech",
+      "excerpt": "We introduce a task construction method for evaluating coding agents on full-lifecycle LLM infrastructure engineering. Each task fixes the model workload, required computation, state transitions, and performance objectives while leaving implementation choices open. Using this method, we construct As",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site",
+      "url": "https://huggingface.co/papers/2611.41860",
+      "category": "tech",
+      "excerpt": "When a person asks an AI assistant a question, the assistant may fetch a web page for that person and may then send the person to it. Site owners see both events in their logs, but to our knowledge prior studies count either crawler requests or referral traffic, not both on the same pages. We report",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PROPS: Can Visual Generators Keep the Current Look of a Prop?",
+      "url": "https://huggingface.co/papers/2611.29665",
+      "category": "tech",
+      "excerpt": "Many generation tasks draw the next image from a visual history, such as storyboards, illustrated stories and multi-turn editing. A new request often states what happens next without restating how earlier objects look. Instead of recovering an object's current look from the history, generators often",
+      "publishedAt": "2026-11-22T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+      "url": "https://huggingface.co/papers/2612.02425",
+      "category": "tech",
+      "excerpt": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying ",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation",
+      "url": "https://huggingface.co/papers/2611.39279",
+      "category": "tech",
+      "excerpt": "Earth observation sensors measure different properties of a scene, but their availability varies across locations and dates. Reconstructing missing observations requires combining the available evidence while accounting for information that remains uncertain. We introduce Evidence-Aware Generative L",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "meta": "👍 0"
+    }
+  ]
+}

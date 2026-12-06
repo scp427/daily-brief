@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-02T06:05:17.089Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 64,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Why did Channel 4 pull the Huw Edwards doc at the last minute?",
+      "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+      "publishedAt": "2026-12-01T21:40:26.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Katie Razzall: U-turn by Channel 4 leaves fate of Edwards documentary in doubt",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80zv72n0lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The last-minute decision to pull the programme will be damaging for the channel, writes the BBC's media editor.",
+      "publishedAt": "2026-12-02T03:24:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "England's waste mountains are growing. Why are they so hard to stop?",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+      "publishedAt": "2026-12-02T01:19:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Judges to be legally required to dispel rape myths under government plans",
+      "url": "https://www.bbc.co.uk/news/articles/cj752v3zvdxpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ministers are bringing forward a proposal after a barrister was accused of using rape myths during Russell Brand's trial.",
+      "publishedAt": "2026-12-02T01:22:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Children prioritised for new hearts after NHS transplant policy criticised",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d3nxjz57o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Until now, when a heart became available from a donor aged 16 or older, children were placed behind adults in the queue.",
+      "publishedAt": "2026-12-02T06:02:03.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Teenagers paid for spreading false birth-control claims online",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61xv101yvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Doctors fear a wave of misleading messaging on social media is contributing to rising teenage pregnancies.",
+      "publishedAt": "2026-12-02T06:03:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "publishedAt": "2026-12-02T04:45:43.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Thousands of one-year-olds invited for flu vaccine across England",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Some one-year-olds are being offered the nasal flu vaccine this winter to see if it could be offered to all young toddlers across the UK.",
+      "publishedAt": "2026-12-02T01:24:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Suspicious package investigated at RAF Molesworth",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg78j8qdwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US Air Force says it is investigating after a package was spotted at the base's post office.",
+      "publishedAt": "2026-12-01T22:16:09.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The extraordinary life of an icon of British cinema",
+      "url": "https://www.bbc.co.uk/news/articles/cqqnkze7xzwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Oscar-winning elder statesman of British cinema who made more than 100 films.",
+      "publishedAt": "2026-12-01T18:32:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Sir Michael Caine: A screen legend in pictures",
+      "url": "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
+      "publishedAt": "2026-12-01T18:04:14.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "From Scrooge to Alfred: Sir Michael Caine's diversity of roles",
+      "url": "https://www.bbc.co.uk/news/videos/c5pv9dr984jeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The legendary actor died peacefully at his home \"surrounded by family\", leaving behind a 73-year career.",
+      "publishedAt": "2026-12-01T22:34:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "publishedAt": "2026-12-02T00:23:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+      "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
+      "publishedAt": "2026-12-02T00:09:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Navigating the first Christmas without a loved one - from those who have done it",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Three women tell us how they cope over the festive period having lost parents and children.",
+      "publishedAt": "2026-12-02T00:48:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+      "publishedAt": "2026-12-02T01:15:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'The Cockney who conquered Hollywood' and 'Edwards film axed'",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jx8324jro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Wednesday's papers are dominated by the death of actor Sir Michael Caine, who has died aged 93.",
+      "publishedAt": "2026-12-02T00:45:16.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Inside a West Bank church set on fire by Israeli extremists",
+      "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+      "publishedAt": "2026-12-01T19:05:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "PM says no evidence of Russia's 'shadow fleet' in Channel - but analysis shows more than 100 tankers",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July.",
+      "publishedAt": "2026-12-01T16:25:14.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: How Putin and Trump loom over Kim Jong Un's state visit to China",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjr0d7944po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC China correspondent Laura Bicker examines why Kim Jong Un's first state visit to China is so important for North Korea.",
+      "publishedAt": "2026-12-01T17:15:14.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+      "publishedAt": "2026-12-01T22:32:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Queen Camilla portrait to appear on Royal Mint coins for first time",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0909080o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Royal Mint designed the coin in celebration of Queen Camilla's 80th birthday next year.",
+      "publishedAt": "2026-12-01T22:56:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "California officials vote to strip John Wayne's name from airport",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+      "publishedAt": "2026-12-02T02:40:16.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Homes flooded and trains cancelled as heavy rain hits Wales",
+      "url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "An amber weather alert has been issued by the Met Office until lunchtime on Wednesday.",
+      "publishedAt": "2026-12-01T22:35:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+      "publishedAt": "2026-12-01T17:24:49.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+      "publishedAt": "2026-12-02T02:37:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
+      "publishedAt": "2026-12-01T19:34:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Have England made most of lengthy World Cup qualification?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+      "publishedAt": "2026-12-01T21:38:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+      "publishedAt": "2026-12-01T23:44:40.000Z"
+    }
+  ]
+}

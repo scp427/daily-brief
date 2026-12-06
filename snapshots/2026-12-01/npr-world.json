@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-01T11:08:45.602Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 196,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+      "category": "politics",
+      "excerpt": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+      "publishedAt": "2026-12-01T10:38:36.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Ukrainians adapt to Russian attacks on railway system",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+      "category": "politics",
+      "excerpt": "Since the start of the war, planes can no longer fly in Ukraine so people must rely on trains. Last year, Russia began targeting moving trains in attacks.",
+      "publishedAt": "2026-12-01T09:45:02.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Canadian government detects suspected AI-assisted cyberattack",
+      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+      "category": "politics",
+      "excerpt": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+      "publishedAt": "2026-12-01T06:21:51.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+      "category": "politics",
+      "excerpt": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to Russia.",
+      "publishedAt": "2026-12-01T01:47:24.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+      "category": "politics",
+      "excerpt": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+      "publishedAt": "2026-11-30T20:46:16.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot",
+      "category": "politics",
+      "excerpt": "In a televised speech, Prabowo claims police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office.",
+      "publishedAt": "2026-11-30T15:52:50.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+      "category": "politics",
+      "excerpt": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+      "publishedAt": "2026-11-30T12:20:11.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+      "category": "politics",
+      "excerpt": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+      "publishedAt": "2026-11-30T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+      "category": "politics",
+      "excerpt": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "publishedAt": "2026-11-30T08:40:34.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Spain's conservative party wins, but will need far-right to govern",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+      "category": "politics",
+      "excerpt": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+      "publishedAt": "2026-11-29T22:23:49.000Z"
+    }
+  ]
+}

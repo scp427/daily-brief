@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-06T03:26:46.891Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 47,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+      "category": "society",
+      "excerpt": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+      "publishedAt": "2026-12-06T00:28:49.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Young Nigerians going off campus and getting online as social media industry booms",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+      "category": "society",
+      "excerpt": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+      "publishedAt": "2026-12-05T22:48:43.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+      "category": "society",
+      "excerpt": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+      "publishedAt": "2026-12-05T22:01:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "category": "society",
+      "excerpt": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+      "publishedAt": "2026-12-05T19:27:13.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "category": "society",
+      "excerpt": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+      "publishedAt": "2026-12-05T18:25:34.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+      "category": "society",
+      "excerpt": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
+      "publishedAt": "2026-12-05T14:22:41.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+      "category": "society",
+      "excerpt": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
+      "publishedAt": "2026-12-05T12:39:58.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "category": "society",
+      "excerpt": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+      "publishedAt": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "category": "society",
+      "excerpt": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "publishedAt": "2026-12-05T10:43:08.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+      "category": "society",
+      "excerpt": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
+      "publishedAt": "2026-12-05T10:02:00.000Z"
+    }
+  ]
+}

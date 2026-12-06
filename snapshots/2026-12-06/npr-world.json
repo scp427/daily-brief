@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-06T03:26:46.793Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 425,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Young Nigerians going off campus and getting online as social media industry booms",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+      "category": "politics",
+      "excerpt": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+      "publishedAt": "2026-12-05T22:48:43.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "category": "politics",
+      "excerpt": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+      "publishedAt": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "category": "politics",
+      "excerpt": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "publishedAt": "2026-12-05T10:43:08.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+      "category": "politics",
+      "excerpt": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+      "publishedAt": "2026-12-04T17:45:22.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+      "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+      "category": "politics",
+      "excerpt": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+      "publishedAt": "2026-12-04T16:21:45.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+      "category": "politics",
+      "excerpt": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+      "publishedAt": "2026-12-04T11:42:37.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+      "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "category": "politics",
+      "excerpt": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+      "publishedAt": "2026-12-04T11:40:42.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+      "category": "politics",
+      "excerpt": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+      "category": "politics",
+      "excerpt": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
+      "publishedAt": "2026-12-04T07:12:34.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "category": "politics",
+      "excerpt": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+      "publishedAt": "2026-12-04T06:32:22.000Z"
+    }
+  ]
+}

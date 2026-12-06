@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-03T10:36:26.412Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 66,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+      "publishedAt": "2026-12-03T09:38:03.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+      "publishedAt": "2026-12-03T09:49:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Duke and Duchess of Sussex denied extra police protection",
+      "url": "https://www.bbc.co.uk/news/articles/c63dg0793zyvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A government spokesperson said it could not comment on individual security cases, but arrangements were \"rigorous and proportionate\".",
+      "publishedAt": "2026-12-03T09:38:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Prince Harry's bid for publicly funded security in UK rejected",
+      "url": "https://www.bbc.co.uk/news/videos/cm1j6947p35lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A spokesperson for the Sussexes says Prince Harry \"wants what every husband and father needs - to know that his wife and children are safe.\"",
+      "publishedAt": "2026-12-02T22:12:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+      "publishedAt": "2026-12-03T07:12:58.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+      "publishedAt": "2026-12-03T10:18:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Katie would still be alive if killer had not manipulated courts, family say",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05eerl7nro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Andrew Burfield murdered Katie Kenyon and buried her in a pre-dug grave in 2022.",
+      "publishedAt": "2026-12-03T06:08:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry.",
+      "publishedAt": "2026-12-03T07:16:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Norway ousts Nobel Peace Prize chair in rare move",
+      "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
+      "publishedAt": "2026-12-03T04:17:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Victim says rapist's unpaid work sentence sends 'dangerous message'",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3k8mg25r7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A teenager speaks out over their fury at the sentence given to their rapist.",
+      "publishedAt": "2026-12-03T06:06:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nursery CCTV pilot to begin next year as part of broader safeguarding reforms",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4edw1v77do?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The pilot will test CCTV in up to 90 nurseries in England from September 2027.",
+      "publishedAt": "2026-12-02T22:32:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "publishedAt": "2026-12-03T08:42:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Got the winter itch? Here's why - and how to treat it",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
+      "publishedAt": "2026-12-03T00:57:45.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+      "publishedAt": "2026-12-03T09:48:56.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+      "publishedAt": "2026-12-03T00:31:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Five things that could shape this year's Scottish Budget",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly5z0xnz58o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "With warnings of a \"black hole\" in Scotland's finances, something has got to give if the government is going to make the numbers work.",
+      "publishedAt": "2026-12-03T06:31:47.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
+      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
+      "publishedAt": "2026-12-03T07:15:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "I thought I was going mad after cancer drugs triggered severe menopausal symptoms",
+      "url": "https://www.bbc.co.uk/news/articles/cr5ye79enjwgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Katie Lighten spent months trying to work out what was causing her symptoms.",
+      "publishedAt": "2026-12-03T06:00:53.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+      "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+      "publishedAt": "2026-12-03T00:01:33.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+      "publishedAt": "2026-12-03T00:16:50.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "British endurance runner in critical condition after Colombia crash, team says",
+      "url": "https://www.bbc.co.uk/news/articles/crp3e903v723o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Mike Humphreys was close to completing his run along the length of South America for MND.",
+      "publishedAt": "2026-12-03T09:45:21.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "publishedAt": "2026-12-03T00:52:38.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
+      "publishedAt": "2026-12-03T09:25:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Zero teachers applying for some physics, chemistry and IT jobs in Wales",
+      "url": "https://www.bbc.co.uk/news/articles/ckzd9rge1pl1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Only five new physics teachers and six chemistry teachers qualified this year - well short of target.",
+      "publishedAt": "2026-12-03T06:10:45.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
+      "publishedAt": "2026-12-03T08:10:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "US charges four British men in kidnapping-for-crypto case",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3n3jpxn7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Three men have been arrested and prosecutors believe the fourth suspect has returned to Britain.",
+      "publishedAt": "2026-12-03T03:03:32.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Relive some of U2's most memorable BBC performances",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m003514w?at_mid=7CrK5AcgZX&at_campaign=U2_at_the_BBC&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m003514w&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=U2_at_the_BBC&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "A selection of U2's most memorable BBC appearances.",
+      "publishedAt": "2026-11-28T22:09:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Pro Ref admits VAR error over Gyokeres handball",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
+      "publishedAt": "2026-12-03T10:02:31.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+      "publishedAt": "2026-12-03T00:16:50.000Z"
+    }
+  ]
+}

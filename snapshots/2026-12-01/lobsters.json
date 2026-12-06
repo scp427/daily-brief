@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-01T11:08:44.318Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 377,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T12:52:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Now It Can Be Told",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T20:51:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T10:16:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T23:04:07.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A Better UTF-8 Automaton",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T16:55:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Is RSA in Jeopardy?",
+      "url": "https://lobste.rs/s/jsq2jy/is_rsa_jeopardy",
+      "category": "tech",
+      "excerpt": "I see some reports that at least 2 of the AI labs have figured out factoring large prime numbers. Has anyone else heard this? / Is it true? Given most of the Internet relies on RSA, now what?",
+      "publishedAt": "2026-12-01T09:07:11.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
+      "url": "https://www.cs.cmu.edu/learn/index",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T16:40:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T20:18:12.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T15:52:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "You can use Touch ID for sudo",
+      "url": "https://modulovalue.com/blog/touch-id-for-sudo/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T09:30:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T13:58:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "“This message has been on the screen for almost two hours now.”",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T03:38:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "My website is now its own social media account",
+      "url": "https://stephanhagemann.com/posts/2026-10-15-17-42-00-my-website-is-its-own-social-media-account",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T11:25:14.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Post-quantum cryptography is breaking government censors",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T17:12:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Advent of Proof 2026 Edition",
+      "url": "https://typesig.pl/2026/11/21/advent-of-proof-2026.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T22:07:15.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Advent of CVE - 24 daily security puzzles on a 100% static site",
+      "url": "https://adventofcve.com/",
+      "category": "tech",
+      "excerpt": "I built Advent of CVE for openSUSE Hack Week 26 as a lightweight, Advent-of-Code-style daily security calendar running Dec 1 to Dec 24. Each day unlocks a 3-5 minute, 2-part puzzle (200 pts / 2 stars) based on real, publicly patched CVEs across four tracks: Linux, Cloud-Native (runc, Kubernetes, etc",
+      "publishedAt": "2026-12-01T09:14:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "AI is Now Smarter than Me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T10:39:13.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "usb2shell: Root on Linux from a USB Plug-In",
+      "url": "https://www.usb2shell.com/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T17:34:10.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Would you reconsider your Tufte CSS sidenotes?",
+      "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T16:39:03.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What formal verification is in reality",
+      "url": "https://formalverification.fail/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T14:32:23.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How Immutable is Your Immutable Root of Trust?",
+      "url": "https://danielmangum.com/posts/how-immutable-rot/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T17:21:22.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "An O(N) implicit representation for the Koch Snowflake",
+      "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T12:18:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are you doing this week?",
+      "url": "https://lobste.rs/s/pupf4s/what_are_you_doing_this_week",
+      "category": "tech",
+      "excerpt": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
+      "publishedAt": "2026-11-30T09:50:46.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Gram 3.6.1 released",
+      "url": "https://gram-editor.com/posts/release-3.6.1/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-29T23:39:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "OLAP style reporting on DuckDB files",
+      "url": "https://markwylde.com/quackui/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-11-30T18:29:30.000Z"
+    }
+  ]
+}

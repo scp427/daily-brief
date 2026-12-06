@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-01T11:08:45.377Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 407,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: Jensen Huang in Washington",
+      "url": "https://www.ft.com/content/6294f840-f46d-4653-9f9e-c549f841022d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: OpenAI investor doubts grow and how a cartel took over Mexico’s ‘Hamptons’",
+      "publishedAt": "2026-12-01T11:08:32.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Prada Group changes its name to 1913",
+      "url": "https://www.ft.com/content/af8b2803-bfaf-45e4-90ba-2f45fe721c4f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "New corporate name refers to year the Italian luxury brand was founded",
+      "publishedAt": "2026-12-01T11:07:35.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Ford to end German car production after 100-year history",
+      "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US carmaker will stop making cars in Cologne from mid-2028, leading to loss of 2,300 jobs",
+      "publishedAt": "2026-12-01T10:51:38.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea",
+      "url": "https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "French industry minister says ‘Made in Europe makes no sense if it’s Made in the World’",
+      "publishedAt": "2026-12-01T10:43:49.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+      "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "AI start-up’s announcement sparks security concerns from global cryptographers",
+      "publishedAt": "2026-12-01T08:36:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Struggling housebuilder Crest Nicholson secures extension to debt deadline",
+      "url": "https://www.ft.com/content/43e7ed1e-3d3b-4370-a773-ab90142488a1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Weak housing market has placed housebuilders under pressure as share prices tumble",
+      "publishedAt": "2026-12-01T08:16:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Thames Water creditors offer government ‘golden share’ in rescue plan",
+      "url": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Embattled utility’s creditors include hedge funds Elliott Management and Silver Point Capital",
+      "publishedAt": "2026-12-01T07:55:51.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK house prices fall for third consecutive month, Nationwide says",
+      "url": "https://www.ft.com/content/1b412371-02e1-4f68-a216-9b327cb11b06?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Mortgage lender’s figures are latest sign of housing market slowdown",
+      "publishedAt": "2026-12-01T07:54:05.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How AI became the biggest threat to global finance",
+      "url": "https://www.ft.com/content/2775844a-b8ee-408f-86a4-48e642521202?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The technology could cause bank runs, market meltdowns and major security breaches. Do regulators need to do more?",
+      "publishedAt": "2026-12-01T07:26:53.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FTAV’s further reading",
+      "url": "https://www.ft.com/content/15168183-adbc-4a6f-b661-c6ac4ff90e76",
+      "category": "finance",
+      "excerpt": "AI wingman; bell hero; cyber security; curiosity; Manure",
+      "publishedAt": "2026-12-01T06:30:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Healey vows to use new European defence bank to fund Britain’s armed forces",
+      "url": "https://www.ft.com/content/d4e89302-3df1-4495-8e41-786714fd12dd?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Chancellor says mechanism would help fund big increase in military spending ‘while maintaining sustainable public finances’",
+      "publishedAt": "2026-12-01T05:00:38.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US poised for sweeping overhaul of energy infrastructure development",
+      "url": "https://www.ft.com/content/400d40d1-96b3-442f-ba86-6247f678110e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Landmark reforms could unleash billions in investment but have divided environmental groups over weakened protections",
+      "publishedAt": "2026-12-01T05:00:38.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "France says the US is ready to lower champagne tariffs",
+      "url": "https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Trade minister Nicolas Forissier tells journalists that Washington is ‘starting to move’ on reducing the 10% rate",
+      "publishedAt": "2026-12-01T05:00:38.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Vistry’s £500mn cash call takes it from fixer-upper to money pit",
+      "url": "https://www.ft.com/content/19fd5d98-ec83-4f04-84f6-c37f320ff796?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Investors looking for a cheap entry point into UK property have plenty of alternatives",
+      "publishedAt": "2026-12-01T05:00:38.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "OpenAI’s high-stakes fundraising",
+      "url": "https://www.ft.com/content/18f6e7ee-f81c-4373-849f-4edbcf2eab18?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The AI company’s investors are increasingly concerned about its valuation and ability to raise cash",
+      "publishedAt": "2026-12-01T05:00:38.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "World’s biggest miners suffer $500bn hit as AI boom fades",
+      "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "MSCI metals and mining index has fallen by more than a quarter since peaking in August",
+      "publishedAt": "2026-12-01T05:00:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Why Deutsche Bank’s CEO should not rest easy",
+      "url": "https://www.ft.com/content/d589477c-7108-4827-a6c6-91307e700f79?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Despite progress under Christian Sewing, recent revelations point to a toxic legacy at the lender and the emergence of new risks",
+      "publishedAt": "2026-12-01T05:00:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Asian chip suppliers are more than just one big AI trade",
+      "url": "https://www.ft.com/content/e9f42273-94cd-42a0-a014-38db731aa9cc?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Companies can be exposed to different parts of the supply chain, cushioning them against changing expectations",
+      "publishedAt": "2026-12-01T05:00:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "We must make our money work harder on defence",
+      "url": "https://www.ft.com/content/50215521-2cab-499a-be6f-9c080889ec44",
+      "category": "finance",
+      "excerpt": "Europe has brilliant innovators. What we lack is the scale and certainty of demand necessary to turn that innovation into capability",
+      "publishedAt": "2026-12-01T05:00:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Cinven tried to blacklist Gibson Dunn during $2.2bn debt deal",
+      "url": "https://www.ft.com/content/f0b8467c-47e3-4588-8d39-3fbba65eb477?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Attempt to block lenders from working with law firm is part of an industry-wide effort to impose exacting terms on creditors",
+      "publishedAt": "2026-12-01T05:00:22.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "OpenAI investor doubts grow over valuation and cash needs",
+      "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target",
+      "publishedAt": "2026-12-01T05:00:22.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Nscale’s Chinese AI deals face scrutiny amid new US chip controls",
+      "url": "https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "UK-based neocloud’s lease agreements with Chinese customers are more extensive than previously understood",
+      "publishedAt": "2026-12-01T05:00:22.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Onitsuka Tiger’s leap from sneakers to slingbacks",
+      "url": "https://www.ft.com/content/ffe76c3c-df2a-414f-a364-2eab632adf5f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The Japanese brand is earning its fashion stripes as it moves beyond its sportswear roots",
+      "publishedAt": "2026-12-01T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Thom Sweeney founders Luke Sweeney and Thom Whiddett: ‘Giving clothing is the only thing we are OK at’",
+      "url": "https://www.ft.com/content/b91aacd6-d5c6-4f7c-a40a-6b6e723b356d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The tailoring duo embrace Christmas customs from beyond their British roots but still cherish the traditions they grew up with",
+      "publishedAt": "2026-12-01T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Inside Rio Tinto’s big bet on lithium",
+      "url": "https://www.ft.com/content/ae41d056-add8-45ac-a164-3a07e828d7eb?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Miner says low-cost direct extraction techniques will insulate it from volatile lithium market dominated by China",
+      "publishedAt": "2026-12-01T05:00:12.000Z"
+    }
+  ]
+}

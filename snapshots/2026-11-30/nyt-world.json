@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-11-30T03:40:11.178Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 152,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
+      "category": "politics",
+      "excerpt": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
+      "publishedAt": "2026-11-30T00:35:26.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+      "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+      "category": "politics",
+      "excerpt": "Rodrigo Duterte faces charges of crimes against humanity at an international court for his brutal crackdown on drugs in the Philippines. But he remains popular at home.",
+      "publishedAt": "2026-11-29T20:30:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+      "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+      "category": "politics",
+      "excerpt": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
+      "publishedAt": "2026-11-29T19:23:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+      "category": "politics",
+      "excerpt": "Kyiv will bar journalists from reporting details of Russian strikes against critical infrastructure.",
+      "publishedAt": "2026-11-29T13:00:55.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+      "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
+      "publishedAt": "2026-11-29T18:03:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+      "category": "politics",
+      "excerpt": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.",
+      "publishedAt": "2026-11-30T01:53:33.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+      "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+      "category": "politics",
+      "excerpt": "The kingdom has sought support from several allies in its intensifying renewed fight with the Yemeni militia, which Iran backs.",
+      "publishedAt": "2026-11-29T12:02:03.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump’s Chosen Refugees Say They’re Being Mistaken for White Nationalists",
+      "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+      "category": "politics",
+      "excerpt": "Some white South Africans say they were rejected from President Trump’s special refugee program after being unfairly evaluated as extremists.",
+      "publishedAt": "2026-11-29T17:40:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "url": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
+      "category": "politics",
+      "excerpt": "Shivani Tirkey was among 3,000 people whose future was thrown into uncertainty in one Indian state after protests over irregularities in tests taken by applicants.",
+      "publishedAt": "2026-11-29T06:06:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+      "category": "politics",
+      "excerpt": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
+      "publishedAt": "2026-11-28T22:56:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+      "category": "politics",
+      "excerpt": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+      "publishedAt": "2026-11-28T20:20:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Critic of Beijing Falls Short in Taiwan’s Key Mayoral Election",
+      "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+      "category": "politics",
+      "excerpt": "The result in the capital was part of broader local elections and will probably bring a sigh of relief in China, which claims the island as its territory.",
+      "publishedAt": "2026-11-28T15:39:20.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada’s Arctic Reservists Know the Land. Fewer Young People Do.",
+      "url": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
+      "category": "politics",
+      "excerpt": "Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.",
+      "publishedAt": "2026-11-28T10:00:44.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Argentina Ramps Up Its Claim to the Falklands. Here’s What to Know.",
+      "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
+      "category": "politics",
+      "excerpt": "President Javier Milei of Argentina has taken aim at an oil project planned near the British territory. President Trump has said he is reviewing U.S. neutrality on the dispute.",
+      "publishedAt": "2026-11-28T15:45:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "North Korean Leader Kim Jong Un to Visit China",
+      "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+      "category": "politics",
+      "excerpt": "The North Korean leader, who has rejected offers to meet with President Trump, has accepted the Chinese leader Xi Jinping’s invitation for a state visit “soon.”",
+      "publishedAt": "2026-11-30T03:22:29.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Who is Santiago Abascal, the far-right leader who could join a new conservative government?",
+      "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/who-is-santiago-abascal",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-11-29T22:57:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Turnout reaches levels rarely seen in 50 years.",
+      "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-11-29T22:29:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Saudi Warplanes and Cardamom Tea",
+      "url": "https://www.nytimes.com/2026/11/29/world/saudi-yemen-war-houthis-spain.html",
+      "category": "politics",
+      "excerpt": "We talk to a Times reporter covering the war in Yemen about life on the front, the resilient port city of Aden and the conflict’s global consequences.",
+      "publishedAt": "2026-11-29T20:51:26.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/heres-the-latest",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-11-29T22:10:25.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Demand for Gold Is Fueling Tuberculosis",
+      "url": "https://www.nytimes.com/video/world/africa/100000011274986/how-demand-for-gold-is-fueling-tuberculosis.html",
+      "category": "politics",
+      "excerpt": "Rising demand for gold is fueling a boom in illegal and informal mines in Madagascar. Our reporter Justin Scheck investigates how conditions in those mines are contributing to a surge in tuberculosis among miners.",
+      "publishedAt": "2026-11-29T15:05:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+      "category": "politics",
+      "excerpt": "After eight years in power, Pedro Sánchez, Spain’s left-wing prime minister, faces a strong challenge from a conservative and far-right bloc.",
+      "publishedAt": "2026-11-29T18:18:40.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
+      "publishedAt": "2026-11-29T13:33:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israeli-strike-kills-two-workers-at-gaza-clinic.html",
+      "category": "politics",
+      "excerpt": "The aid group condemned the attack on a medical facility, which Israel said was a targeted strike that killed security guards it called Hamas operatives.",
+      "publishedAt": "2026-11-28T17:58:43.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Retail Therapy",
+      "url": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
+      "category": "politics",
+      "excerpt": "It’s holiday shopping season. Do not panic.",
+      "publishedAt": "2026-11-28T11:19:47.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Behind the Story: Canada’s Border Rules Are Splitting Up Haitian Families",
+      "url": "https://www.nytimes.com/2026/11/28/world/canada/us-border-haitian-families-third-safe-country.html",
+      "category": "politics",
+      "excerpt": "Asylum seekers coming from the U.S. must qualify for an exception to the Safe Third Country Agreement to make a refugee claim at a Canadian border crossing.",
+      "publishedAt": "2026-11-28T11:00:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+      "category": "politics",
+      "excerpt": "Through weeks of antigovernment unrest, hard-right activists have fought with left-wing counterparts in at least 10 towns, according to national and regional leaders.",
+      "publishedAt": "2026-11-28T20:59:35.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Pedro Sánchez, a staunch critic of President Trump, faces an uphill task to overcome a right-wing challenge in the national election on Sunday.",
+      "publishedAt": "2026-11-29T18:41:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "FIFA May Scrap the Peace Prize It Gave to Trump",
+      "url": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
+      "category": "politics",
+      "excerpt": "Gianni Infantino, the global soccer body’s leader, has stirred concern over his ties to President Trump. Now FIFA is rethinking the award he gave Mr. Trump last year.",
+      "publishedAt": "2026-11-28T05:01:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts",
+      "url": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
+      "category": "politics",
+      "excerpt": "The police in Manchester, England, said they believed “organized criminals targeted people in the crowd to commit a series of robberies” during the concert on Sunday night.",
+      "publishedAt": "2026-11-27T23:24:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Princess Catherine’s Cancer Documentary ‘Heal’: 3 Takeaways",
+      "url": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
+      "category": "politics",
+      "excerpt": "‘Heal,’ a 30-minute authorized documentary released this week, offers glimpses into Catherine’s recovery since her 2024 cancer diagnosis and treatment.",
+      "publishedAt": "2026-11-28T11:26:45.000Z"
+    }
+  ]
+}

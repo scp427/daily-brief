@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-11-30T03:40:10.720Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 62,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "category": "finance",
+      "excerpt": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+      "publishedAt": "2026-11-30T02:34:00.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "category": "finance",
+      "excerpt": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+      "publishedAt": "2026-11-30T03:13:41.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "category": "finance",
+      "excerpt": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "publishedAt": "2026-11-29T23:43:42.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+      "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+      "category": "finance",
+      "excerpt": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
+      "publishedAt": "2026-11-30T03:30:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "category": "finance",
+      "excerpt": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+      "publishedAt": "2026-11-30T03:26:34.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "category": "finance",
+      "excerpt": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "publishedAt": "2026-11-29T23:03:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China's factory activity contracts for a second month in November as economy falters",
+      "url": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+      "category": "finance",
+      "excerpt": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
+      "publishedAt": "2026-11-30T02:47:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
+      "url": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
+      "category": "finance",
+      "excerpt": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
+      "publishedAt": "2026-11-28T13:00:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "category": "finance",
+      "excerpt": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "publishedAt": "2026-11-29T06:00:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
+      "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
+      "category": "finance",
+      "excerpt": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
+      "publishedAt": "2026-11-28T14:34:57.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+      "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "category": "finance",
+      "excerpt": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+      "publishedAt": "2026-11-29T22:26:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "url": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "category": "finance",
+      "excerpt": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+      "publishedAt": "2026-11-29T06:00:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+      "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+      "category": "finance",
+      "excerpt": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
+      "publishedAt": "2026-11-29T19:55:37.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "category": "finance",
+      "excerpt": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "publishedAt": "2026-11-29T13:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Sovereign wealth funds are acting more like private equity giants — and inheriting their risks",
+      "url": "https://www.cnbc.com/2026/11/27/swf-private-equity-risks.html",
+      "category": "finance",
+      "excerpt": "Sovereign wealth funds are increasingly originating deals, taking controlling stakes and building their own investment platforms.",
+      "publishedAt": "2026-11-27T00:22:29.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "category": "finance",
+      "excerpt": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+      "publishedAt": "2026-11-29T21:37:56.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI data center boom strains construction labor across the U.S.",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "category": "finance",
+      "excerpt": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+      "publishedAt": "2026-11-28T14:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "category": "finance",
+      "excerpt": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
+      "publishedAt": "2026-11-27T22:00:57.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
+      "url": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+      "category": "finance",
+      "excerpt": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
+      "publishedAt": "2026-11-28T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "category": "finance",
+      "excerpt": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+      "publishedAt": "2026-11-28T21:25:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+      "category": "finance",
+      "excerpt": "Parents may stress over what age to give their kids a smartphone. How much screen time they get should be just as concerning, says an Ivy League psychiatrist.",
+      "publishedAt": "2026-11-29T13:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
+      "url": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
+      "category": "finance",
+      "excerpt": "Psychologist Mark Travers says a good apology is unconditional, comes without justification, centers your partner and is followed by real behavior change.",
+      "publishedAt": "2026-11-29T17:54:57.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+      "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+      "category": "finance",
+      "excerpt": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
+      "publishedAt": "2026-11-28T13:46:46.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+      "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+      "category": "finance",
+      "excerpt": "The November sell-off has so far pushed the S&P 500 into a correction. History shows that a correction doesn't always lead to a bear market, or a recession.",
+      "publishedAt": "2026-11-27T13:21:56.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
+      "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+      "category": "finance",
+      "excerpt": "President Donald Trump on Thursday deemed the latest gross domestic product revision a mistake, claiming that it should be \"immediately investigated.\"",
+      "publishedAt": "2026-11-27T15:52:00.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "New car prices are at a record high. Here's where to look for deals",
+      "url": "https://www.cnbc.com/2026/11/27/new-car-buying-deals-buying-tips.html",
+      "category": "finance",
+      "excerpt": "While the average price of a new car hit $51,109 in October, according to Kelley Blue Book, many buyers are spending far less on their purchase. Here's how.",
+      "publishedAt": "2026-11-27T13:15:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
+      "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+      "category": "finance",
+      "excerpt": "Dangote Refinery’s IPO could value the company at about $47 billion, in what is expected to be Africa’s biggest stock market listing.",
+      "publishedAt": "2026-11-28T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
+      "url": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
+      "category": "finance",
+      "excerpt": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
+      "publishedAt": "2026-11-25T21:56:43.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Budget airline Norse Atlantic files for bankruptcy in Europe after failing to secure funding",
+      "url": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
+      "category": "finance",
+      "excerpt": "Budget carrier Norse Atlantic filed for bankruptcy Friday, saying it failed to secure funding after soaring fuel costs strained the company's operations.",
+      "publishedAt": "2026-11-27T18:20:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
+      "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+      "category": "finance",
+      "excerpt": "Chinese stocks rebounded sharply after a rare intraday state media readout cheered investors as top policymakers pledged market liquidity support.",
+      "publishedAt": "2026-11-27T10:13:44.000Z"
+    }
+  ]
+}

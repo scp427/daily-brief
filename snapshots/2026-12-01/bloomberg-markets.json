@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-01T11:08:45.123Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 235,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Tata Steel to Rejig APL Deal As Debt Concerns Spark Backlash",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/tata-steel-to-rework-apl-deal-to-ease-debt-burden-after-backlash",
+      "category": "finance",
+      "excerpt": "Tata Steel Ltd. may accept staggered payments from APL Apollo Tubes Ltd. for specialty businesses it is selling to the group, part of an effort to placate investors as it attempts to take over its smaller rival.",
+      "publishedAt": "2026-12-01T09:50:40.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Trump’s Immigration Crackdown Poised to Shrink US Population for the First Time",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time",
+      "category": "finance",
+      "excerpt": "The US population will probably shrink this year for the first time in its history, a milestone now estimated to arrive decades earlier than anticipated as a result of President Donald Trump’s immigration policies.",
+      "publishedAt": "2026-12-01T11:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India Loosens Currency Curbs on State Refiners as Rupee Recovers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners",
+      "category": "finance",
+      "excerpt": "India relaxed its currency restrictions on state-owned oil refiners as the rupee rebounded, letting them get half of their dollar needs from the market.",
+      "publishedAt": "2026-12-01T07:53:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Trump Administration Warns US Firms Over China Risks",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/the-pulse-12-1-2026-video",
+      "category": "finance",
+      "excerpt": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Janet Henry, HSBC G",
+      "publishedAt": "2026-12-01T10:43:14.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation",
+      "category": "finance",
+      "excerpt": "India’s stronger-than-expected economic growth is adding momentum to calls for the central bank to deliver an outsized interest-rate increase this week, as policymakers confront broadening inflation pressures.",
+      "publishedAt": "2026-12-01T05:59:14.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Tech Stocks’ Rebound Slows as Oil and Yields Rise: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "A rebound in technology stocks is proceeding at a slower pace after two days of strong gains, with higher oil prices and bond yields tempering appetite for risk.",
+      "publishedAt": "2026-11-30T22:06:09.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Ethiopia Moves to Deepen Capital Markets With New Local Bond Directive",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/ethiopia-moves-to-deepen-capital-markets-with-new-local-bond-directive",
+      "category": "finance",
+      "excerpt": "Ethiopia plans to issue longer-dated government bonds to deepen the capital market in one of the world’s fastest-growing economies.",
+      "publishedAt": "2026-12-01T10:04:08.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Memory Selloff Gives Investors a Shot at Market’s High Flyers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
+      "category": "finance",
+      "excerpt": "Memory and storage companies started the year as the hottest stocks in the market. But after a massive second-half selloff, some Wall Street pros are thinking there’s an attractive opening to get in on these erstwhile high-flyers before they take off again.",
+      "publishedAt": "2026-12-01T10:04:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Options Traders Doubt Dollar’s Rally Will Last Much Longer",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/currency-traders-doubt-dollar-s-rally-will-last-much-longer",
+      "category": "finance",
+      "excerpt": "Options traders are growing skeptical about the dollar’s strength and strategists are questioning how much further the currency can climb as expectations for Federal Reserve interest-rate hikes mount.",
+      "publishedAt": "2026-12-01T09:32:58.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo",
+      "category": "finance",
+      "excerpt": "Africa’s richest man kicked off the block-buster listing of his $48 billion refinery by announcing a special dividend of about $1.5 billion upon the continent’s biggest initial public offering to date.",
+      "publishedAt": "2026-12-01T09:57:48.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China Warned Funds Against Heavy Selling After Stock Market Rout",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout",
+      "category": "finance",
+      "excerpt": "Chinese officials warned quants, insurers and other asset managers to avoid heavy selling of stocks in recent weeks as part of an attempt to prop up the battered market, people familiar with the matter said.",
+      "publishedAt": "2026-12-01T09:30:37.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Eurogroup Optimistic About Europe’s Fiscal Outlook",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/eurogroup-optimistic-about-europe-s-fiscal-outlook-video",
+      "category": "finance",
+      "excerpt": "Eurogroup President Kyriakos Pierrakakis expressed optimism around Europe’s fiscal outlook, discussing France’s contentious 2027 budget and the recent wave of financial professionals returning to Greece. He joins Bloomberg TV’s Anna Edwards, Guy Johnson, and Tom Mackenzie on The Opening Trade. (Corr",
+      "publishedAt": "2026-12-01T08:23:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Coal India And Seci Weigh Joint Bid for Actis’ Green Venture",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/coal-india-and-seci-weigh-joint-bid-for-actis-green-venture",
+      "category": "finance",
+      "excerpt": "Coal India Ltd. and Solar Energy Corp. of India Ltd. are considering a joint bid for renewable energy producer BluPine Energy Pvt., according to people familiar with the matter.",
+      "publishedAt": "2026-12-01T09:06:50.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Dangote Refinery CEO Bird on IPO Allocations, Secondary Listings",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/dangote-refinery-ceo-bird-on-ipo-secondary-listings-video",
+      "category": "finance",
+      "excerpt": "The Dangote Refinery IPO's primary objective was to promote retail share ownership across Africa, Chief Executive Officer David Bird told Bloomberg Television's Jennifer Zabasajja during an exclusive interview in Lagos, Nigeria. Bird added he hopes a liquid secondary market will then allow more inst",
+      "publishedAt": "2026-12-01T09:03:03.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "This Year-End Rally Will Be Volatile: 3-Minutes MLIV",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/his-year-end-rally-will-be-volatile-3-minutes-mliv-video",
+      "category": "finance",
+      "excerpt": "Anna Edwards, Guy Johnson and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "publishedAt": "2026-12-01T08:58:58.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Major Indian Refiner Stands by Mideast Oil Suppliers Despite War",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/major-indian-refiner-stands-by-mideast-oil-suppliers-despite-war",
+      "category": "finance",
+      "excerpt": "Bharat Petroleum Corp. plans to secure more than a third of its crude needs next year through long-term contracts with Persian Gulf producers, keeping purchases steady despite the supply disruptions caused by the Middle East war.",
+      "publishedAt": "2026-12-01T08:45:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Indonesia’s Sovereign Wealth Fund CIO Unexpectedly Resigns",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/pandu-sjahrir-steps-down-as-cio-of-indonesia-s-danantara-fund",
+      "category": "finance",
+      "excerpt": "Pandu Sjahrir unexpectedly resigned as chief investment officer of Indonesia’s $631 billion Danantara wealth fund, injecting fresh uncertainty into an institution that plays an outsized role in Southeast Asia’s largest economy.",
+      "publishedAt": "2026-12-01T06:51:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Gasoline Drops Below $3.50 Gallon as Pump-Price Relief Builds",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-gasoline-drops-below-3-50-gallon-as-pump-price-relief-builds",
+      "category": "finance",
+      "excerpt": "US gasoline prices dipped under $3.50 a gallon for the first time since March as domestic stockpiles expanded, offering consumers further relief at the pump.",
+      "publishedAt": "2026-12-01T08:40:31.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Oil Market Risks ‘Big, Big Surplus’ in 2027, Rystad Warns",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/global-oil-market-risks-big-big-surplus-in-2027-rystad-warns",
+      "category": "finance",
+      "excerpt": "The oil market faces a major surplus next year that stands to drag prices lower, which may spur OPEC+ to cut supply, Rystad Energy said.",
+      "publishedAt": "2026-12-01T06:33:10.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 1",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
+      "category": "finance",
+      "excerpt": "Oil edged up after posting its first monthly drop since June, as continued attacks in the Middle East threatened to hamper a recovery in exports.",
+      "publishedAt": "2026-11-30T23:01:29.000Z"
+    }
+  ]
+}

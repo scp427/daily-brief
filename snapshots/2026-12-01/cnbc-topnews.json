@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-01T11:08:45.265Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 301,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "category": "finance",
+      "excerpt": "The announcement reinforces Nvidia's role as the biggest corporate backer of open-weight models.",
+      "publishedAt": "2026-12-01T10:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "category": "finance",
+      "excerpt": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
+      "publishedAt": "2026-12-01T08:30:14.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-congress-nvidia-china.html",
+      "category": "finance",
+      "excerpt": "Lawmakers worry an affair the Nvidia CEO had may have jeopardized U.S. national security and artificial intelligence dominance.",
+      "publishedAt": "2026-12-01T11:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
+      "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+      "category": "finance",
+      "excerpt": "An \"incompatibility\" between network routers caused the Nov. 13 U.S. air traffic shutdown, L3Harris Technologies said.",
+      "publishedAt": "2026-12-01T05:50:51.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+      "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
+      "category": "finance",
+      "excerpt": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
+      "publishedAt": "2026-12-01T08:33:20.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+      "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
+      "category": "finance",
+      "excerpt": "From U.S. President Donald Trump resigning to humans not being allowed to drive on the road, Saxo Bank laid out its most outrageous 2027 predictions on Monday.",
+      "publishedAt": "2026-12-01T10:15:18.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+      "url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
+      "category": "finance",
+      "excerpt": "The rebound in Anthropic shares changes everything for the AI trade, CNBC's Jim Cramer said Monday.",
+      "publishedAt": "2026-11-30T23:27:29.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "category": "finance",
+      "excerpt": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+      "publishedAt": "2026-12-01T09:32:00.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "category": "finance",
+      "excerpt": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+      "publishedAt": "2026-11-30T22:00:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
+      "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
+      "category": "finance",
+      "excerpt": "A $38.7 billion hemp industry faces extinction as marijuana and alcohol giants battle hemp businesses for influence in Trump's Washington.",
+      "publishedAt": "2026-11-30T11:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "category": "finance",
+      "excerpt": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "publishedAt": "2026-12-01T02:56:04.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "category": "finance",
+      "excerpt": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
+      "publishedAt": "2026-12-01T04:06:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "category": "finance",
+      "excerpt": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies.",
+      "publishedAt": "2026-12-01T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "category": "finance",
+      "excerpt": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+      "publishedAt": "2026-12-01T08:27:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "category": "finance",
+      "excerpt": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "publishedAt": "2026-12-01T10:58:54.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Netflix taps seasoned WBD execs for new film label",
+      "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "category": "finance",
+      "excerpt": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+      "publishedAt": "2026-11-30T20:58:36.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "category": "finance",
+      "excerpt": "Shoppers turned out in force on Friday, a promising sign for retailers heading into the year's most important sales stretch.",
+      "publishedAt": "2026-11-30T20:53:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+      "category": "finance",
+      "excerpt": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
+      "publishedAt": "2026-12-01T05:07:54.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "category": "finance",
+      "excerpt": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+      "publishedAt": "2026-11-30T19:55:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+      "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+      "category": "finance",
+      "excerpt": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+      "publishedAt": "2026-11-30T15:26:52.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+      "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+      "category": "finance",
+      "excerpt": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+      "publishedAt": "2026-11-30T13:39:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+      "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+      "category": "finance",
+      "excerpt": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
+      "publishedAt": "2026-11-30T05:11:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
+      "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
+      "category": "finance",
+      "excerpt": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies. Experts said they might succeed.",
+      "publishedAt": "2026-11-30T18:26:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+      "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+      "category": "finance",
+      "excerpt": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
+      "publishedAt": "2026-11-30T17:37:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "category": "finance",
+      "excerpt": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "publishedAt": "2026-11-30T15:09:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "category": "finance",
+      "excerpt": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+      "publishedAt": "2026-11-30T20:13:09.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
+      "url": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "category": "finance",
+      "excerpt": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+      "publishedAt": "2026-11-30T12:22:25.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "category": "finance",
+      "excerpt": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
+      "publishedAt": "2026-11-30T23:39:36.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Don’t make yourself indispensable at work, says expert: You’ll ‘accidentally trap yourself’",
+      "url": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
+      "category": "finance",
+      "excerpt": "Executive coach Melody Wilding, author of \"Managing Up,\" shares signs you're indispensable — and unpromotable — and how to escape the trap and get ahead.",
+      "publishedAt": "2026-11-30T17:05:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
+      "url": "https://www.cnbc.com/2026/11/30/medicare-open-enrollment-2027-health-plans.html",
+      "category": "finance",
+      "excerpt": "Medicare open enrollment, which lasts through Dec. 7, allows beneficiaries to shop for new coverage for 2027.",
+      "publishedAt": "2026-11-30T13:15:01.000Z"
+    }
+  ]
+}

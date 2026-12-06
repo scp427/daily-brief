@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-04T11:13:36.530Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 138,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+      "category": "tech",
+      "excerpt": "Preparing for quantum-safe encryption means securing today's systems.",
+      "publishedAt": "2026-12-03T22:46:16.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "category": "tech",
+      "excerpt": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "publishedAt": "2026-12-03T22:27:30.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "category": "tech",
+      "excerpt": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "publishedAt": "2026-12-03T21:38:30.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+      "category": "tech",
+      "excerpt": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+      "publishedAt": "2026-12-03T20:35:00.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+      "category": "tech",
+      "excerpt": "Happy Rocky Day!",
+      "publishedAt": "2026-12-03T20:22:32.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "category": "tech",
+      "excerpt": "Google is addressing several notable pain points in its new laptop OS.",
+      "publishedAt": "2026-12-03T20:01:42.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "category": "tech",
+      "excerpt": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "publishedAt": "2026-12-03T19:50:34.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "category": "tech",
+      "excerpt": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "publishedAt": "2026-12-03T19:28:02.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+      "url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+      "category": "tech",
+      "excerpt": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+      "publishedAt": "2026-12-03T19:17:46.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+      "category": "tech",
+      "excerpt": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "publishedAt": "2026-12-03T18:39:06.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ford issues massive recall after exhaust leaks kill two",
+      "url": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+      "category": "tech",
+      "excerpt": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+      "publishedAt": "2026-12-03T15:00:02.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+      "category": "tech",
+      "excerpt": "Flock is realizing that mass surveillance has a PR problem.",
+      "publishedAt": "2026-12-03T14:50:20.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+      "url": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+      "category": "tech",
+      "excerpt": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
+      "publishedAt": "2026-12-03T14:00:19.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+      "category": "tech",
+      "excerpt": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+      "publishedAt": "2026-12-03T12:15:38.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Amazon just broke its own record for the largest launch contract in history",
+      "url": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+      "category": "tech",
+      "excerpt": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+      "publishedAt": "2026-12-03T10:31:08.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "url": "https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/",
+      "category": "tech",
+      "excerpt": "The test unfolded several hundred miles above Earth in late October.",
+      "publishedAt": "2026-12-03T00:54:35.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Our 24 favorite Michael Caine performances",
+      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+      "category": "tech",
+      "excerpt": "The beloved actor and two-time Oscar winner died at the age of 93.",
+      "publishedAt": "2026-12-02T21:59:12.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+      "category": "tech",
+      "excerpt": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "publishedAt": "2026-12-02T21:41:40.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+      "category": "tech",
+      "excerpt": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "publishedAt": "2026-12-02T20:35:19.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "category": "tech",
+      "excerpt": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "publishedAt": "2026-12-02T19:21:36.000Z"
+    }
+  ]
+}

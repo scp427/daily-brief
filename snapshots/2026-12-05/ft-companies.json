@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-05T03:47:12.659Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 363,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+      "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
+      "publishedAt": "2026-12-05T01:57:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+      "publishedAt": "2026-12-04T23:08:10.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+      "publishedAt": "2026-12-04T21:53:10.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Nvidia stock tumbles as new AI concerns spook investors",
+      "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Two-year Treasuries rally following weak US payrolls data",
+      "publishedAt": "2026-12-04T21:51:25.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "publishedAt": "2026-12-04T21:38:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "YouTube to stop paying subscription royalties for AI-made music",
+      "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Platform says ‘low-effort music’ has been drawing money away from ‘human artists’",
+      "publishedAt": "2026-12-04T21:34:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+      "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US president defends Nvidia chief executive after bruising hearing in Congress",
+      "publishedAt": "2026-12-04T21:15:24.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+      "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
+      "publishedAt": "2026-12-04T19:22:10.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Stockpickers: Paragon Banking, Optima Health, On The Beach",
+      "url": "https://www.ft.com/content/8cf51acd-7d7d-4543-bf93-d43b5fdc4104",
+      "category": "finance",
+      "excerpt": "Our experts discuss which companies to buy, sell or hold this week",
+      "publishedAt": "2026-12-04T18:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton",
+      "url": "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The smooth-talking Frenchman has been tasked with reviving momentum at LVMH’s crown jewel",
+      "publishedAt": "2026-12-04T18:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Directors’ Deals: Next boss keeps selling shares despite cyber blip",
+      "url": "https://www.ft.com/content/6cb97662-1cb5-436a-b86f-e2b82380d84a",
+      "category": "finance",
+      "excerpt": "Retailer plays down the impact of incident at supplier",
+      "publishedAt": "2026-12-04T18:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Little dollar threats, everywhere",
+      "url": "https://www.ft.com/content/d2306392-30dc-44fa-bdcf-1968484b0249",
+      "category": "finance",
+      "excerpt": "The biggest challenge to the dollar may be direct connections among domestic payment systems in other countries",
+      "publishedAt": "2026-12-04T18:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Anthropic refuses to provide MPs with ‘serious’ report",
+      "url": "https://www.ft.com/content/53bfff55-c5ef-4a5c-90fc-bc70e3dcd48a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "AI company cites commercial confidentiality as British politicians increase push for accountability",
+      "publishedAt": "2026-12-04T17:31:41.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "BA owner braced for ruling in £500mn Avios tax case",
+      "url": "https://www.ft.com/content/5d3b9d3d-f41b-4c75-afb7-81f29e2fb797?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "International Airlines Group fights HMRC over demand for VAT on frequent-flyer points",
+      "publishedAt": "2026-12-04T15:04:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Buffett’s ‘one of a kind’ example for investors",
+      "url": "https://www.ft.com/content/fe0e5d7c-253d-4ed1-a370-1bc71244a4c9?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Calling the Berkshire Hathaway sage the best is a significant understatement",
+      "publishedAt": "2026-12-04T12:56:52.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK housebuilders are paying the price for fire safety foot-dragging",
+      "url": "https://www.ft.com/content/845fb0f2-6718-4c79-9fa0-0f7b5bac19fd?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Groups have underestimated the extent of problems that emerged after the Grenfell tragedy and have been slow to take action",
+      "publishedAt": "2026-12-04T12:53:43.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FT book award winner Mallaby on AI: We stand ‘in the foothills of the singularity’",
+      "url": "https://www.ft.com/content/9789cfbe-a418-41cb-bdc4-80fffb5ab9e4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Author of ‘The Infinity Machine’ says book on DeepMind co-founder will ‘live on’ as he turns attention to Anthropic’s Amodei",
+      "publishedAt": "2026-12-04T12:32:47.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Global carbon tax on ice as US doubles down on threats to shipping nations",
+      "url": "https://www.ft.com/content/7aec1521-4470-4f48-b0dc-3019ee81b220?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Talks over proposal to cut emissions end without resolution at International Maritime Organization negotiations",
+      "publishedAt": "2026-12-04T12:14:29.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The humbling of Jensen Huang",
+      "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues",
+      "publishedAt": "2026-12-04T11:00:31.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘GTA VI’ sparks outrage in China over Taiwanese flag",
+      "url": "https://www.ft.com/content/5feeaaa9-e3d0-4d3b-b861-6af23a4bb13a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Blockbuster video game is latest in list of foreign properties to offend Chinese censors",
+      "publishedAt": "2026-12-04T10:55:47.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: Crypto crash",
+      "url": "https://www.ft.com/content/534aa99e-3d52-42d8-87fc-4d8a69a40b9e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Anthropic prepares to join Nasdaq 100 and gold’s weirdness",
+      "publishedAt": "2026-12-04T10:18:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "BBC warns that AI companies pose ‘real jeopardy’ for UK media",
+      "url": "https://www.ft.com/content/633894cf-74a2-4aeb-a7ad-6eb3bd804c58?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Director-general Matt Brittin’s comments come after US voiced opposition to licence fee being applied to anyone who watches Netflix or other streamers",
+      "publishedAt": "2026-12-04T10:08:42.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "ICE detains Russian state TV journalist in Washington",
+      "url": "https://www.ft.com/content/ee1c1f98-5787-4521-be87-24f9bee82222?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Russian embassy in the US demands immediate release of Channel One correspondent",
+      "publishedAt": "2026-12-04T08:58:23.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Inside Ineos’ Grenadier-based tax assets",
+      "url": "https://www.ft.com/content/34ee4101-a3ee-4ea7-999a-afea8b807b57",
+      "category": "finance",
+      "excerpt": "The weird world of Ineos’ deferred tax assets and Ratcliffe’s automotive ‘brainchild’",
+      "publishedAt": "2026-12-04T08:53:29.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Anthropic to join Nasdaq 100 on December 21",
+      "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
+      "category": "finance",
+      "excerpt": "AI group to join index of tech stocks after exchange operator loosened entry requirements",
+      "publishedAt": "2026-12-04T08:03:12.000Z"
+    }
+  ]
+}

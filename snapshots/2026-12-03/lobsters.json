@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-03T10:36:24.494Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 438,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T16:29:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T22:25:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T07:16:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-03T03:49:09.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Continuwuity v26.11.0",
+      "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T13:26:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "NixOS specialisations",
+      "url": "https://nobe4.fr/posts/nixos-specialisations/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T22:38:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "HTML esoterica - en-GB vs en_GB",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-03T02:49:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Big List of Slop",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T15:42:22.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A Collision for 38-Step SHA-256",
+      "url": "https://eprint.iacr.org/2026/2913",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-03T01:33:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Implementing 128-bit atomics in Cranelift",
+      "url": "https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T15:30:00.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T18:31:50.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "counting large numbers of events in small floating point registers",
+      "url": "https://dotat.at/@/2026-12-02-approx-count.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T16:21:15.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "NPM crossed 1T monthly downloads in September",
+      "url": "https://jonchurch.com/npm-global-trend/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T18:56:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Cabinet of Keyboard Curiosities",
+      "url": "https://www.datagubbe.se/keycurcab/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T09:04:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Peer (to peer) Programming",
+      "url": "https://meejah.ca/blog/peer-programming",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T20:38:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Proof-Oriented Programming in Verus vs. Lean",
+      "url": "https://willcrichton.net/notes/verus-lean-bitset/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-03T05:08:23.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Tecolot - Native terminal for macOS",
+      "url": "https://tecolot.com/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T20:14:09.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Hare 0.26.3 released",
+      "url": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T03:05:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Manually Creating a ZFS Pool From Mismatched Drives",
+      "url": "https://www.naturalborncoder.com/2024/07/manually-creating-a-zfs-pool-from-mismatched-drives/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T18:19:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Killed any mutants lately?",
+      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T16:41:19.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Introducing Laravel Rust",
+      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T23:33:38.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "“…and the proof is checked in Lean”",
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T12:26:10.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Theseus: an Experiment in Operating System Structure and State Management (2020)",
+      "url": "https://files.usenix.org/s3fs-public/cdn/osdi20-boos.pdf",
+      "category": "tech",
+      "excerpt": "Abstract: This paper describes an operating system (OS) called Theseus. Theseus is the result of multi-year experimentation to redesign and improve OS modularity by reducing the states one component holds for another, and to leverage a safe programming language, namely Rust, to shift as many OS resp",
+      "publishedAt": "2026-12-03T05:56:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ty 1.0: an extremely fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-01T17:11:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Creating Beveled Corners with “corner-shape”",
+      "url": "https://www.joshwcomeau.com/css/bevel-corners/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-02T10:35:55.000Z"
+    }
+  ]
+}

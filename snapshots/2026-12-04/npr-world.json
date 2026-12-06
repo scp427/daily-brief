@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-04T11:13:37.551Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 147,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+      "category": "politics",
+      "excerpt": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+      "category": "politics",
+      "excerpt": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
+      "publishedAt": "2026-12-04T07:12:34.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+      "category": "politics",
+      "excerpt": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
+      "publishedAt": "2026-12-04T06:32:22.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+      "category": "politics",
+      "excerpt": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
+      "publishedAt": "2026-12-03T17:34:54.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+      "category": "politics",
+      "excerpt": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
+      "publishedAt": "2026-12-03T14:26:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
+      "category": "politics",
+      "excerpt": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
+      "publishedAt": "2026-12-03T12:24:02.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
+      "category": "politics",
+      "excerpt": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
+      "publishedAt": "2026-12-03T11:44:42.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+      "category": "politics",
+      "excerpt": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
+      "publishedAt": "2026-12-03T06:55:46.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+      "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+      "category": "politics",
+      "excerpt": "The sinking of the Halima container ship near a Cuban port last week has been a windfall for residents suffering from the country's severe economic crisis.",
+      "publishedAt": "2026-12-03T06:42:51.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+      "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+      "category": "politics",
+      "excerpt": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
+      "publishedAt": "2026-12-02T12:59:13.000Z"
+    }
+  ]
+}
