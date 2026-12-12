@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-06T03:26:46.092Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 458,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+      "publishedAt": "2026-12-05T21:31:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Mercedes workers agree longer hours to avoid closure of German plants",
+      "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Carmaker will invest €7bn in its vehicle assembly and component facilities",
+      "publishedAt": "2026-12-05T20:00:16.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+      "publishedAt": "2026-12-05T19:33:59.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+      "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
+      "publishedAt": "2026-12-05T15:37:42.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "publishedAt": "2026-12-05T13:51:56.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "At least 5 killed in separatist attack on Pakistan copper mine",
+      "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Foreign hostages held following assault on Reko Diq project part-owned by Canada’s Barrick",
+      "publishedAt": "2026-12-05T12:42:45.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+      "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+      "publishedAt": "2026-12-05T12:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+      "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
+      "publishedAt": "2026-12-05T11:40:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How Buffett’s outperformance peaked and faded",
+      "url": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Even history’s greatest investor had lean years",
+      "publishedAt": "2026-12-05T10:30:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The dispute rocking Major League Baseball",
+      "url": "https://www.ft.com/content/f5f4f524-c74d-41a4-bfbe-d43eb7082e86?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Fifa vs player power",
+      "publishedAt": "2026-12-05T09:00:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Britain regularly exceeded electricity trading limits with European neighbours",
+      "url": "https://www.ft.com/content/e71c5c0c-6472-4d09-907d-8f2cf1492a75?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Energy operator has imported electricity above thresholds set in May in 526 half-hour trading periods",
+      "publishedAt": "2026-12-05T05:01:15.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK pharma bill set to fall despite deal with Trump to spend more",
+      "url": "https://www.ft.com/content/e08aca74-6498-4647-8fdc-7971c89f66d6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "NHS spending on newer medicines is forecast to drop around 1% this year",
+      "publishedAt": "2026-12-05T05:01:15.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Airtel Money shows London still has emerging-market pull",
+      "url": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Addition of Africa-focused fintech to FTSE 100 proves the UK doesn’t always lose when companies vote with their feet",
+      "publishedAt": "2026-12-05T05:01:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘Stab in the back’: Renault clashes with Paris over EU car parts rules",
+      "url": "https://www.ft.com/content/8e542f4d-81ec-4c02-9ec0-6dde82889b84?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Carmaker warns some of its EVs will fall foul of ‘Made in Europe’ content rules unless implementation from 2028 is delayed",
+      "publishedAt": "2026-12-05T05:01:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How the UK government’s favourite housebuilder was pushed to the brink",
+      "url": "https://www.ft.com/content/bf2fa932-a292-4104-991a-f292009eeab6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Vistry’s financial woes underscore industry challenges and threaten to further undermine Labour’s housebuilding promises",
+      "publishedAt": "2026-12-05T05:01:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Where have all the ‘cushy’ retirement jobs gone?",
+      "url": "https://www.ft.com/content/d3159b4a-d465-4d28-ab80-c86b94dcf40f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Opportunities are out there, but the best-paid ones are increasingly competitive",
+      "publishedAt": "2026-12-05T05:01:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Does the AI panic mean it’s time to stash cash under the mattress?",
+      "url": "https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Government advice to open a second bank account sees the prepper mentality move to our personal finances",
+      "publishedAt": "2026-12-05T05:01:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "It’s time to abolish stamp duty — a 300-year-old drag on growth",
+      "url": "https://www.ft.com/content/aaf7c1e2-b7e0-453c-9940-e2363c844119?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "A tax designed to last only four years is well into its fourth century and over time has been charged on everything from playing cards to hats",
+      "publishedAt": "2026-12-05T05:01:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Tory lord chairs bank accused of laundering Iranian money through the UAE",
+      "url": "https://www.ft.com/content/8c86fe9f-945e-4628-b0e3-126c4e14f4f6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Zameer Choudrey has been a board member of United Bank Limited, Pakistan’s largest bank by assets, since 2002",
+      "publishedAt": "2026-12-05T05:01:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Global pension plans shift away from US assets",
+      "url": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Trump administration policies and market concentration risks push investors towards Europe and emerging markets",
+      "publishedAt": "2026-12-05T05:01:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Warren Buffett and the triumph of the casino",
+      "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+      "category": "finance",
+      "excerpt": "Value still matters in an era of frothy technology stocks and social media hype",
+      "publishedAt": "2026-12-05T05:00:56.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘We lived off my wife’s salary for years while I built the business’ — Tenzing founder",
+      "url": "https://www.ft.com/content/78df918e-9832-4015-af3f-b93b4f7d4bf3",
+      "category": "finance",
+      "excerpt": "Huib van Bockel talks about giving up a corporate salary, rejecting investors and nearly losing it all",
+      "publishedAt": "2026-12-05T05:00:51.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK pubs hail surge in festive bookings",
+      "url": "https://www.ft.com/content/fe554fff-ff54-4beb-b0ab-2d0650da6bb8?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The biggest operators are outperforming mass-market competitors, raising the prospect of consolidation in the sector",
+      "publishedAt": "2026-12-05T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "After a meteoric rise, crowds in England’s top women’s football league are falling",
+      "url": "https://www.ft.com/content/e64603fc-e859-48e8-bc61-95d37fa89998?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Average attendance per match in the Women’s Super League has fallen this season so far",
+      "publishedAt": "2026-12-05T05:00:17.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The improbable maths of Elon Musk’s mega-merger",
+      "url": "https://www.ft.com/content/10685c0e-7a31-4c75-a3a0-cc34aaad4751?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The directors hammering out a deal between Tesla and SpaceX have to please two sets of shareholders",
+      "publishedAt": "2026-12-05T05:00:05.000Z"
+    }
+  ]
+}

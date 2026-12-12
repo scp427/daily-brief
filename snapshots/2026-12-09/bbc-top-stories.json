@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-09T07:02:44.901Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 73,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
+      "publishedAt": "2026-12-09T05:54:58.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "publishedAt": "2026-12-09T05:46:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "publishedAt": "2026-12-09T06:36:58.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+      "publishedAt": "2026-12-09T01:21:51.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "publishedAt": "2026-12-09T06:45:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Councils say local government shake-up has cost millions and delayed decisions",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.",
+      "publishedAt": "2026-12-09T01:18:02.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Louise Minchin says she had toe amputations after Arctic challenge",
+      "url": "https://www.bbc.co.uk/news/articles/cmpdwp4pgvxvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The broadcaster says the procedure due to frostbite meant for weeks she could not do simple things.",
+      "publishedAt": "2026-12-08T22:15:19.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "More universities at risk of going bust, report says",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The National Audit Office says 44,000 students are at institutions that could fold within a year",
+      "publishedAt": "2026-12-09T01:14:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Iran declares public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Wednesday's shutdown comes ahead of a winter Iran says will be worse because of US attacks on its gas infrastructure.",
+      "publishedAt": "2026-12-09T05:21:32.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Burnham to hold cross-party talks on social care ahead of review",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
+      "publishedAt": "2026-12-09T04:38:34.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "AI revision adverts aimed at students banned after making misleading claims",
+      "url": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.",
+      "publishedAt": "2026-12-09T01:11:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Burnham's Man City disclosures held up by fears of missing meetings",
+      "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Concerns that some of the PM's dealings with the club were still missing has delayed publication.",
+      "publishedAt": "2026-12-08T23:49:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "AOC puts White House ambitions on hold with safer bet on Senate run",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A Senate campaign is a gamble nonetheless, one that offers a window into her political calculations.",
+      "publishedAt": "2026-12-08T20:07:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+      "publishedAt": "2026-12-09T00:00:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'It took over my brain': The hidden impact of neighbour noise",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y5y1y70wko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "More than 340 people are prosecuted for noise offences in last five years, an investigation finds.",
+      "publishedAt": "2026-12-09T02:08:18.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
+      "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
+      "publishedAt": "2026-12-08T22:09:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'BBC poll tax' and 'Dame Helen's pride'",
+      "url": "https://www.bbc.co.uk/news/articles/ck62p6g48ql1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Several front pages discuss BBC funding and many have pictures of Dame Helen Mirren being honoured.",
+      "publishedAt": "2026-12-09T05:22:56.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The boy accused of stomping on the victim's neck could walk free long before his co-accused.",
+      "publishedAt": "2026-12-08T23:30:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "No protests, but no win - Man Utd continue with baby steps",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+      "publishedAt": "2026-12-08T23:51:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Woman dies after brick thrown at bus on Teesside",
+      "url": "https://www.bbc.co.uk/news/articles/c98r78ex2l11o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The 69-year-old was struck as the vehicle went by on Saturday night, police say.",
+      "publishedAt": "2026-12-08T22:04:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+      "publishedAt": "2026-12-09T04:23:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Grammy-winning singer James Taylor's Massachusetts home destroyed by fire",
+      "url": "https://www.bbc.co.uk/news/articles/crn80p69py9no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The musician was not home at the time of the blaze, according to his representatives.",
+      "publishedAt": "2026-12-08T22:02:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "publishedAt": "2026-12-08T18:58:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Thousands involved in online drug rape networks, says National Crime Agency",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The operation has led to hundreds of global online networks being identified and 55 arrests in the UK and overseas.",
+      "publishedAt": "2026-12-08T17:39:40.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Prince William serves beers at Christmas market in Birmingham",
+      "url": "https://www.bbc.co.uk/news/videos/ck62pdv97z9eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Prince of Wales handed out pints during a visit to the city's Frankfurt Christmas Market on Tuesday.",
+      "publishedAt": "2026-12-08T20:21:34.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "MPs approve initial £3bn to begin revamp of Parliament",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.",
+      "publishedAt": "2026-12-08T20:35:24.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "A donkey kick turns Christmas upside down",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0033t3j?at_mid=ISUOrOFTYU&at_campaign=Nativity_3_Dude_Wheres_My_Donkey&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033t3j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Nativity_3_Dude_Wheres_My_Donkey&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "A school inspector's plans go awry when he is kicked in the head by a donkey and loses his memory",
+      "publishedAt": "2026-11-01T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "No protests, but no win - Man Utd continue with baby steps",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+      "publishedAt": "2026-12-08T23:51:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+      "publishedAt": "2026-12-09T00:07:34.000Z"
+    }
+  ]
+}

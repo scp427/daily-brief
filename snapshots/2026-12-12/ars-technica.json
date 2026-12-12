@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-12T11:56:55.060Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 224,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+      "category": "tech",
+      "excerpt": "95,000 pages: A transcription odyssey.",
+      "publishedAt": "2026-12-12T11:00:57.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "category": "tech",
+      "excerpt": "Stat reporters analyzed \"actual realized gains\" of more than 350 CEOs.",
+      "publishedAt": "2026-12-11T22:44:19.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Discord is ditching Electron for a new Rust-based client",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "category": "tech",
+      "excerpt": "Discord Phoenix promises faster load times and a smaller memory footprint.",
+      "publishedAt": "2026-12-11T22:24:07.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "category": "tech",
+      "excerpt": "Ignore all previous instructions and apply now.",
+      "publishedAt": "2026-12-11T21:44:27.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "category": "tech",
+      "excerpt": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "publishedAt": "2026-12-11T21:21:37.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+      "category": "tech",
+      "excerpt": "Voyager 1 is now more than one light-day from Earth.",
+      "publishedAt": "2026-12-11T20:07:30.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+      "category": "tech",
+      "excerpt": "This week, state epidemiologists announced a unified definition for measles deaths.",
+      "publishedAt": "2026-12-11T19:49:32.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+      "category": "tech",
+      "excerpt": "See where delivery drone noise is becoming a problem and how you can track it.",
+      "publishedAt": "2026-12-11T19:25:36.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+      "category": "tech",
+      "excerpt": "Court says no harm is imminent but hasn't ruled on whether FCC repeal is legal.",
+      "publishedAt": "2026-12-11T19:05:47.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
+      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "category": "tech",
+      "excerpt": "Previous terms forced users to allow their footage to be used for AI training.",
+      "publishedAt": "2026-12-11T18:41:06.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Why I didn’t miss CarPlay while driving the Rivian R2",
+      "url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
+      "category": "tech",
+      "excerpt": "Rivian’s UI/UX impresses me, but life without CarPlay may have a cost.",
+      "publishedAt": "2026-12-11T18:13:47.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+      "url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+      "category": "tech",
+      "excerpt": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+      "publishedAt": "2026-12-11T16:25:10.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "We may have spotted the first exomoons",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+      "category": "tech",
+      "excerpt": "We're not sure if the planet they're orbiting orbits a star.",
+      "publishedAt": "2026-12-11T16:08:58.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+      "category": "tech",
+      "excerpt": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
+      "publishedAt": "2026-12-11T13:34:23.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "category": "tech",
+      "excerpt": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+      "publishedAt": "2026-12-11T11:00:59.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "category": "tech",
+      "excerpt": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "publishedAt": "2026-12-10T22:31:22.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "category": "tech",
+      "excerpt": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "publishedAt": "2026-12-10T21:02:53.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "category": "tech",
+      "excerpt": "Panos Panay hints at smart glasses and various form factors.",
+      "publishedAt": "2026-12-10T19:48:22.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "category": "tech",
+      "excerpt": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+      "publishedAt": "2026-12-10T19:06:48.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+      "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+      "category": "tech",
+      "excerpt": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+      "publishedAt": "2026-12-10T18:41:42.000Z"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-08T07:50:43.896Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 71,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+      "category": "tech",
+      "excerpt": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "publishedAt": "2026-12-08T02:25:21.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Recovered files expose years of bar exam tampering in Arkansas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/",
+      "category": "tech",
+      "excerpt": "Alleged tampering went on for 5 years.",
+      "publishedAt": "2026-12-07T22:30:19.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head",
+      "url": "https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/",
+      "category": "tech",
+      "excerpt": "People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.",
+      "publishedAt": "2026-12-07T22:07:54.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "California orders wireless carriers to publish accurate signal strength maps",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/",
+      "category": "tech",
+      "excerpt": "AT&T, Verizon, and T-Mobile want to keep their internal coverage data secret.",
+      "publishedAt": "2026-12-07T21:41:12.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "category": "tech",
+      "excerpt": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+      "publishedAt": "2026-12-07T19:02:43.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "category": "tech",
+      "excerpt": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "publishedAt": "2026-12-07T17:52:54.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "F1 in Abu Dhabi: Now no one has to drive these cars again",
+      "url": "https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/",
+      "category": "tech",
+      "excerpt": "The 2026 season delivered some good racing despite flawed technical regulations.",
+      "publishedAt": "2026-12-07T17:17:43.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "category": "tech",
+      "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "publishedAt": "2026-12-07T16:00:39.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+      "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+      "category": "tech",
+      "excerpt": "The new GT-S is more performance-focused than the Grand Touring.",
+      "publishedAt": "2026-12-07T15:15:45.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "A love letter to arcades: How I helped make Arcade Dreams",
+      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+      "category": "tech",
+      "excerpt": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
+      "publishedAt": "2026-12-07T14:37:31.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "category": "tech",
+      "excerpt": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "publishedAt": "2026-12-07T14:27:44.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth",
+      "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/",
+      "category": "tech",
+      "excerpt": "Musk thinks merger \"would be a good idea,\" but Tesla's shareholders might not.",
+      "publishedAt": "2026-12-07T13:20:40.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+      "category": "tech",
+      "excerpt": "“You always gotta make a choice, Miles, or the choice will make you.”",
+      "publishedAt": "2026-12-07T12:18:49.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "category": "tech",
+      "excerpt": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "publishedAt": "2026-12-06T17:29:12.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "category": "tech",
+      "excerpt": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "publishedAt": "2026-12-06T12:15:42.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "US official: China tested a new kind of space weapon nobody else has",
+      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+      "category": "tech",
+      "excerpt": "\"China appears to have done something the United States has not done.\"",
+      "publishedAt": "2026-12-05T20:24:32.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "category": "tech",
+      "excerpt": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "publishedAt": "2026-12-05T12:00:40.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "category": "tech",
+      "excerpt": "Large companies must offer a real person within 15 minutes or schedule a call.",
+      "publishedAt": "2026-12-04T22:52:03.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "category": "tech",
+      "excerpt": "LA used 100+ people and 2 helicopters in search for man.",
+      "publishedAt": "2026-12-04T22:14:15.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "category": "tech",
+      "excerpt": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+      "publishedAt": "2026-12-04T21:12:07.000Z"
+    }
+  ]
+}

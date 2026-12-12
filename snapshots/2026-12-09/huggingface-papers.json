@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-09T07:02:43.079Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 101,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "url": "https://huggingface.co/papers/2612.05657",
+      "category": "tech",
+      "excerpt": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and exami",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 63"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "url": "https://huggingface.co/papers/2612.12517",
+      "category": "tech",
+      "excerpt": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP) in the earpiece works out the facts, figures and conclusions.",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 37"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "url": "https://huggingface.co/papers/2612.11712",
+      "category": "tech",
+      "excerpt": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 36"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+      "url": "https://huggingface.co/papers/2612.09708",
+      "category": "tech",
+      "excerpt": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failure",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "meta": "👍 31"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "url": "https://huggingface.co/papers/2612.12838",
+      "category": "tech",
+      "excerpt": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 26"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+      "url": "https://huggingface.co/papers/2612.11880",
+      "category": "tech",
+      "excerpt": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 24"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "url": "https://huggingface.co/papers/2612.00568",
+      "category": "tech",
+      "excerpt": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the quantization operator by replacing its derivative with an identity mapping, resulting in a mismatch be",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "https://huggingface.co/papers/2612.13675",
+      "category": "tech",
+      "excerpt": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the ",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "What Memory Do World Models Need?",
+      "url": "https://huggingface.co/papers/2612.13504",
+      "category": "tech",
+      "excerpt": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but c",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "url": "https://huggingface.co/papers/2612.11333",
+      "category": "tech",
+      "excerpt": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this discrepancy to two major gaps. Firs",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "https://huggingface.co/papers/2612.13684",
+      "category": "tech",
+      "excerpt": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+      "url": "https://huggingface.co/papers/2612.11686",
+      "category": "tech",
+      "excerpt": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a pretrained video model renders reference appearance well but often struggles to match each region of",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+      "url": "https://huggingface.co/papers/2612.09934",
+      "category": "tech",
+      "excerpt": "We propose Ascend-H3, a full-stack acceleration framework for MiniMax-H3 on NPU, involving sparse kernel designs, generation pipelines, parallelism strategies, etc. First, Video Sparse Attention (VSA) accelerates attention on GPU through dynamic block selection, but its GPU-oriented tiling yields sc",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "url": "https://huggingface.co/papers/2612.12434",
+      "category": "tech",
+      "excerpt": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear. Here, we introduce RiboLoop, a family of RNA foundation models that repeatedly apply shared",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+      "url": "https://huggingface.co/papers/2612.13205",
+      "category": "tech",
+      "excerpt": "Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selection relies on predefined rules that may omit information needed for subsequent generation, while sepa",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+      "url": "https://huggingface.co/papers/2612.04778",
+      "category": "tech",
+      "excerpt": "Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficult to describe precisely in text. Latent visual CoT can encode these details in continuous visual tok",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+      "url": "https://huggingface.co/papers/2612.11172",
+      "category": "tech",
+      "excerpt": "LLMs are highly capable, yet they may still be imperfect with respect to a variety of success criteria, such as safety, contextual faithfulness, or reasoning. Given such a criterion, we seek to take a capable, trained LLM and tune it to increase its rate of successful responses. Raising this rate re",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
+      "url": "https://huggingface.co/papers/2612.09674",
+      "category": "tech",
+      "excerpt": "Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice, however, understanding and generation place different demands on a shared backbone: understanding e",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "First-to-Repeat Sampling (F2R): Adaptive Majority Voting at a Fraction of the Cost",
+      "url": "https://huggingface.co/papers/2612.08857",
+      "category": "tech",
+      "excerpt": "Majority voting, or self-consistency, samples N rollouts per question and returns the most frequent answer. The budget N is fixed in advance and paid in full on every question, including the many questions where the model returns the same answer again and again. We study first-to-repeat sampling (F2",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+      "url": "https://huggingface.co/papers/2612.06285",
+      "category": "tech",
+      "excerpt": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven through screenshots and a vision-language backbone - untouched. This default is no",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis",
+      "url": "https://huggingface.co/papers/2612.13303",
+      "category": "tech",
+      "excerpt": "Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, is a breakthrough that a computer has checked, yet no person can read it: about 71k lines of code and 30k declarations. We want mathematicians to grasp how it proves the Riemann Hypothesis, its key ideas and how they fit toge",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models",
+      "url": "https://huggingface.co/papers/2612.11792",
+      "category": "tech",
+      "excerpt": "Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate. Existing evidence for this expectation is confounded: most methods fine-tune instruct models, build their trac",
+      "publishedAt": "2026-11-22T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AmodalMate: Amodal 3D Completion for Assembly via Mating-Guided Interface Repair",
+      "url": "https://huggingface.co/papers/2612.10420",
+      "category": "tech",
+      "excerpt": "Amodal 3D completion aims to recover the complete 3D geometry of a partially occluded object from a single image. For parts in an assembly, visual plausibility alone is insufficient: when the hidden region contains the mating interface, even small geometric errors can prevent two parts from fitting ",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+      "url": "https://huggingface.co/papers/2612.13637",
+      "category": "tech",
+      "excerpt": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operationa",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ReDexT: Training Diversity Improves Residual Policy Generalization for Dexterous Retargeting",
+      "url": "https://huggingface.co/papers/2612.02194",
+      "category": "tech",
+      "excerpt": "Dexterous retargeting requires robot hands to reproduce human manipulation despite differences in hand morphology and contact geometry. Kinematic mappings provide robot commands, but preserving the demonstrated object motion often requires further optimization for each trajectory. We present ReDexT,",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+      "url": "https://huggingface.co/papers/2612.10316",
+      "category": "tech",
+      "excerpt": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing ",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought",
+      "url": "https://huggingface.co/papers/2612.07018",
+      "category": "tech",
+      "excerpt": "Accurate Oracle Bone Inscriptions (OBI) interpretation often involves progressive visual focusing and contextual reasoning, characteristics commonly observed in expert workflows. While recent Multimodal Large Language Models (MLLMs) demonstrate promising OBI understanding capabilities, their holisti",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Skill-Routed Agentic Delegation for Tool-Integrated Visual Reasoning",
+      "url": "https://huggingface.co/papers/2612.11154",
+      "category": "tech",
+      "excerpt": "Existing Tool-Integrated Visual Reasoning (TIVR) systems predominantly adopt a single-agent ReAct paradigm, where reasoning history, intermediate visual observations, and tool execution traces accumulate within a shared context window. As user queries become more complicated, this increasingly clutt",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+      "url": "https://huggingface.co/papers/2612.11710",
+      "category": "tech",
+      "excerpt": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strate",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Constant-Storage Procedural Neural Synthesis via Complex Quadratic Boundary Dynamics: Formal Verification in Lean 4 and Bare-Metal Gauntlet Validation",
+      "url": "https://huggingface.co/papers/2609.33066",
+      "category": "tech",
+      "excerpt": "Conventional neural architectures store O(W) floating-point weight tensors, creating memory bottlenecks and preventing native execution inside deterministic virtual machines such as the Ethereum Virtual Machine (EVM). While feedforward ReLU verification is NP-complete via SMT and bound-propagation t",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "meta": "👍 1"
+    }
+  ]
+}

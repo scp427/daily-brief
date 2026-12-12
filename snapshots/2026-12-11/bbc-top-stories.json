@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-11T11:45:06.620Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 99,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "publishedAt": "2026-12-11T09:45:23.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+      "url": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
+      "publishedAt": "2026-12-11T01:04:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Officials say the explosion in central Kyiv is being classed as a \"terrorist act\" and the circumstances are under investigation.",
+      "publishedAt": "2026-12-11T11:32:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "publishedAt": "2026-12-11T11:40:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "publishedAt": "2026-12-11T00:12:22.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Professional footballers face double the risk of motor neurone disease, long-term study finds",
+      "url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
+      "publishedAt": "2026-12-11T00:18:04.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "publishedAt": "2026-12-11T06:02:24.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Fury v Joshua superfight sees all-night trains and extra police as city prepares",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1xy407x5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Where can you watch the fight, will the bars be open, and will there be trains?",
+      "publishedAt": "2026-12-11T09:26:19.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "publishedAt": "2026-12-11T08:45:53.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: Key moments in the career of American Pie singer Don McLean, who has died aged 81",
+      "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+      "publishedAt": "2026-12-10T22:16:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Internet-famous monkey Punch dies aged one",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
+      "publishedAt": "2026-12-11T10:55:51.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "What Fury-AJ superfight tells us about future of boxing",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The politics and money that surround the fight could be just as intriguing as the drama that unfolds inside the ring, says BBC sports editor Dan Roan.",
+      "publishedAt": "2026-12-11T00:00:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Chris Mason: Five big moments for PM before Christmas break",
+      "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.",
+      "publishedAt": "2026-12-11T01:53:50.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "I was in excruciating pain for years but doctors asked if it was all in my head",
+      "url": "https://www.bbc.co.uk/news/articles/cm3egn09pjgxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Beth Smith shares her story of battling to get a diagnosis for her symptoms of pain, fatigue and facial redness.",
+      "publishedAt": "2026-12-11T01:21:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+      "publishedAt": "2026-12-10T21:37:53.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Father Luke Dobson is at odds with his congregation over his participation in ‘Christian nationalism’ events.",
+      "publishedAt": "2026-12-11T06:00:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Should you always go to work socials?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "publishedAt": "2026-12-11T00:01:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?",
+      "url": "https://www.bbc.co.uk/news/articles/c6174ywj1dxyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "How much attention did you pay to what happened in the world over the past seven days?",
+      "publishedAt": "2026-12-10T18:53:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "School spent £10k on mentors trained in Apprentice star's unproven technique",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1qyk6073o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Longridge High School in Preston paid \"facilitators\" linked to the Belief Coding wellness brand.",
+      "publishedAt": "2026-12-11T09:55:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "UK economy stalls in October but overall growth robust",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "publishedAt": "2026-12-11T10:07:51.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "publishedAt": "2026-12-11T08:58:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.",
+      "publishedAt": "2026-12-11T09:37:02.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Is a white Christmas forecast for the UK this year?",
+      "url": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "With a two weeks to go until Christmas Day, Simon King explains what the chances are of it being a white Christmas this year.",
+      "publishedAt": "2026-12-11T01:06:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
+      "url": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.",
+      "publishedAt": "2026-12-11T10:07:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+      "publishedAt": "2026-12-11T01:34:21.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch the 20-year-old festive classic on BBC iPlayer now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m002mdy1?at_mid=im8zSWI2AV&at_campaign=The_Holiday&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mdy1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Holiday&at_bbc_team=BBC&at_creation=Film",
+      "category": "society",
+      "excerpt": "Kate Winslet stars. Sometimes the heart needs a holiday to find where it truly belongs",
+      "publishedAt": "2026-11-23T01:30:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Poppy Jay explores the appeal of being a tradwife",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&at_campaign=Young_British_and_Tradwife&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0034fdk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Young_British_and_Tradwife&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives",
+      "publishedAt": "2026-11-16T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "207? 77? 42? Calculating how many points Man City could be deducted",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?",
+      "publishedAt": "2026-12-11T09:48:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "What Fury-AJ superfight tells us about future of boxing",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the forces at play.",
+      "publishedAt": "2026-12-11T00:00:15.000Z"
+    }
+  ]
+}

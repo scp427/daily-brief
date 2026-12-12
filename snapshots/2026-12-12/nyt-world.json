@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-12T11:56:56.249Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 164,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+      "category": "politics",
+      "excerpt": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+      "publishedAt": "2026-12-12T03:58:55.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Live Updates: Fatal Blasts Rip Through Serbian Explosives Plant",
+      "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion",
+      "category": "politics",
+      "excerpt": "The number of deaths was undetermined, and more than 100 people were hospitalized, according to the interior ministry. The blasts outside the capital, Belgrade, also forced evacuations and damaged houses.",
+      "publishedAt": "2026-12-12T11:51:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+      "category": "politics",
+      "excerpt": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "publishedAt": "2026-12-12T05:55:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
+      "category": "politics",
+      "excerpt": "An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.",
+      "publishedAt": "2026-12-12T05:01:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+      "category": "politics",
+      "excerpt": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
+      "publishedAt": "2026-12-12T05:01:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+      "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+      "category": "politics",
+      "excerpt": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+      "publishedAt": "2026-12-12T10:01:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "category": "politics",
+      "excerpt": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+      "publishedAt": "2026-12-11T21:05:26.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html",
+      "category": "politics",
+      "excerpt": "The unusual sabotage attack raised questions of new tactics on Russia’s part to strike at Ukraine.",
+      "publishedAt": "2026-12-11T18:52:53.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+      "category": "politics",
+      "excerpt": "The plan appears to be running into obstacles, with Cuban leaders doubting that the United States will carry out its threat to invade.",
+      "publishedAt": "2026-12-11T16:44:01.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+      "category": "politics",
+      "excerpt": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
+      "publishedAt": "2026-12-11T18:38:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+      "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+      "category": "politics",
+      "excerpt": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
+      "publishedAt": "2026-12-11T19:06:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+      "category": "politics",
+      "excerpt": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
+      "publishedAt": "2026-12-11T10:14:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+      "publishedAt": "2026-12-11T20:48:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
+      "url": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
+      "category": "politics",
+      "excerpt": "The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.",
+      "publishedAt": "2026-12-11T11:34:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "category": "politics",
+      "excerpt": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+      "publishedAt": "2026-12-12T11:34:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Party Favor",
+      "url": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
+      "category": "politics",
+      "excerpt": "It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.",
+      "publishedAt": "2026-12-12T11:19:25.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada’s National Security Shifts to Meet a Brave New World",
+      "url": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+      "category": "politics",
+      "excerpt": "A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.",
+      "publishedAt": "2026-12-12T11:00:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+      "category": "politics",
+      "excerpt": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
+      "publishedAt": "2026-12-12T10:02:04.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/a-company-says-it-has-turned-pigeons-into-drones-scientists-are-crying-foul.html",
+      "category": "politics",
+      "excerpt": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+      "publishedAt": "2026-12-12T10:01:33.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-12-12T11:50:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Is This Woman UK TikTok’s New Queen of Food?",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
+      "category": "politics",
+      "excerpt": "A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.",
+      "publishedAt": "2026-12-12T10:01:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
+      "url": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
+      "publishedAt": "2026-12-12T02:13:21.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Here’s How the United States Is Ruling Venezuela",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+      "category": "politics",
+      "excerpt": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
+      "publishedAt": "2026-12-11T23:54:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
+      "category": "politics",
+      "excerpt": "Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.",
+      "publishedAt": "2026-12-11T22:04:53.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "category": "politics",
+      "excerpt": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+      "publishedAt": "2026-12-12T09:02:33.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What to Know About the U.S. Blockade of Cuba",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+      "category": "politics",
+      "excerpt": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
+      "publishedAt": "2026-12-11T21:37:04.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+      "category": "politics",
+      "excerpt": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
+      "publishedAt": "2026-12-11T10:34:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+      "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+      "category": "politics",
+      "excerpt": "Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?",
+      "publishedAt": "2026-12-11T23:01:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Anarchy in the U.K. … and Everywhere Else",
+      "url": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
+      "category": "politics",
+      "excerpt": "Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.",
+      "publishedAt": "2026-12-11T12:22:28.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
+      "category": "politics",
+      "excerpt": "Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.",
+      "publishedAt": "2026-12-11T15:51:10.000Z"
+    }
+  ]
+}

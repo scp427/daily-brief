@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-10T10:43:21.890Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 266,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Nestlé hit by cyber attack",
+      "url": "https://www.ft.com/content/81919f0a-c7a1-4fc8-b209-e398bf685cff?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Hackers have accessed some employee and customer data, says Swiss food group",
+      "publishedAt": "2026-12-10T10:14:26.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "A declining BBC puts distinctly British drama and comedy under threat",
+      "url": "https://www.ft.com/content/341f6106-5d9f-4e90-9f4a-7a647c46019a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Domestically focused output cannot survive without a public broadcaster contributing on the scale of the BBC",
+      "publishedAt": "2026-12-10T09:30:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Cactus and chips is TSMC’s Arizona special dish",
+      "url": "https://www.ft.com/content/dba6977e-40e3-47b6-b125-95deaa146b40?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The inside story on the Asia tech trends that matter, from Nikkei Asia and the Financial Times",
+      "publishedAt": "2026-12-10T08:25:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Honda appoints 49-year-old software head as chief executive",
+      "url": "https://www.ft.com/content/dcfb7eab-1f5c-49ae-ad62-6594bf3906a8?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Appointment of Mahito Shikama raises expectations of revival in merger talks with rival Nissan",
+      "publishedAt": "2026-12-10T07:58:38.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US bid for Austrian engine maker exposes Europe’s sovereignty dilemma",
+      "url": "https://www.ft.com/content/a01ca919-c2c0-4209-87e8-e6e6a8c524f2?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in this newsletter: A Nato field trip to visit France’s nuclear deterrent",
+      "publishedAt": "2026-12-10T06:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: Nvidia discloses subpoena over Megaspeed in overdue filing",
+      "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Fed raises rates and Europe’s plastic peril",
+      "publishedAt": "2026-12-10T05:30:53.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+      "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs",
+      "publishedAt": "2026-12-10T05:27:33.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The London raider facing barbarians at its gate",
+      "url": "https://www.ft.com/content/88b6732c-942b-4ba9-8015-70a6141ed398?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Melrose Industries received its own £8.8bn takeover offer from a private equity consortium",
+      "publishedAt": "2026-12-10T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "RSM partners earn more than Big Four accounting rivals with £1mn payout",
+      "url": "https://www.ft.com/content/9acc13a3-7b87-4f60-9ecf-a821ef58a6bc?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Record average earnings at mid-tier UK audit firm",
+      "publishedAt": "2026-12-10T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Drone swarm start-up Auterion triples valuation to $1.75bn",
+      "url": "https://www.ft.com/content/90a18360-0fc9-42c8-a89f-a5a1caf53ae4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US company, which raised $150mn from a Valor Equity-led funding round, plans to expand production and geographic footprint",
+      "publishedAt": "2026-12-10T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK banks must ‘urgently’ boost defences against AI, says City minister",
+      "url": "https://www.ft.com/content/777b63e0-1376-4fa4-b417-eb3f174b5cc5?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Warning from Lucy Rigby comes as fears mount over future of encryption systems",
+      "publishedAt": "2026-12-10T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How Man City executives deceived their auditors for a decade",
+      "url": "https://www.ft.com/content/42a81f0a-0201-4bad-99dc-b193827809f1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "An independent commission found fake invoices and doctored sponsorship agreements helped ‘pull the wool’ over the eyes of BDO",
+      "publishedAt": "2026-12-10T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Europe becomes net plastics importer as domestic production falls",
+      "url": "https://www.ft.com/content/52363f4f-e124-4c4b-ae1a-701f0e7fcc38?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Industry warns EU risks becoming reliant on China in another vital industry",
+      "publishedAt": "2026-12-10T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
+      "url": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Nvidia’s share price fall shows how easy it is to pierce the image of the indispensable CEO",
+      "publishedAt": "2026-12-10T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Critical chemicals are the next hidden vulnerability",
+      "url": "https://www.ft.com/content/781fbd2c-836e-41c0-aad1-be78a4606ff0",
+      "category": "finance",
+      "excerpt": "There needs to be more visibility on industry data to identify risks and build resilience",
+      "publishedAt": "2026-12-10T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "EU to ensure nobody gets fired by an AI agent",
+      "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Employment commissioner Roxana Mînzatu says companies should not delegate HR processes to artificial intelligence without human oversight",
+      "publishedAt": "2026-12-10T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Kathryn Murdoch wants you to join her Futurific mission",
+      "url": "https://www.ft.com/content/8ab8e4f4-40b8-42ec-8c78-c75613fda69b",
+      "category": "finance",
+      "excerpt": "The philanthropist and her husband have split from the family business and joined the ‘fight for civilisation’. Why?",
+      "publishedAt": "2026-12-10T05:00:04.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Exiled Bangladesh ex-minister claims loan signature was forged",
+      "url": "https://www.ft.com/content/09b42b23-c235-4ced-b352-9ab98762c31e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Saifuzzaman Chowdhury fights bankruptcy proceedings amid Dhaka banks’ push to reclaim assets",
+      "publishedAt": "2026-12-10T05:00:04.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Iceland Foods buys $50mn private jet",
+      "url": "https://www.ft.com/content/7e86720c-558c-41ae-bc14-468d0f91d095?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Supermarket upgraded aircraft two months before boss became government’s cost of living champion",
+      "publishedAt": "2026-12-10T05:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How you can help fill a fridge this Christmas",
+      "url": "https://www.ft.com/content/472b6b54-4dfc-496f-b9fa-2fbc42d9f7e1",
+      "category": "finance",
+      "excerpt": "266mn people go hungry every day. These charities want to feed them",
+      "publishedAt": "2026-12-10T05:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "China’s luxury boom is over",
+      "url": "https://www.ft.com/content/d05dbea5-4583-4b3a-bc20-eba953e4e20d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Western brands are rethinking their approach to a market that was once a growth engine",
+      "publishedAt": "2026-12-10T05:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FT Financial Literacy and Inclusion Campaign",
+      "url": "https://www.ft.com/ft-seasonal-appeal?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The FT invites readers to join our campaign to promote financial literacy in the UK and around the world",
+      "publishedAt": "2026-12-10T01:56:39.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Nscale halts construction of $45bn Anthropic data centre",
+      "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Pause comes as UK start-up races to secure financing for flagship project",
+      "publishedAt": "2026-12-10T01:44:48.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Bristol Myers Squibb nears $2bn deal for blood cancer biotech",
+      "url": "https://www.ft.com/content/01f8637e-e2c2-489d-b184-bc0f3f7af974?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US pharmaceutical group closes in on purchase of Halia Therapeutics as it seeks to replenish drug pipeline",
+      "publishedAt": "2026-12-10T01:00:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Brompton slides to biggest-ever loss as bike industry hits the skids",
+      "url": "https://www.ft.com/content/467ef001-2d9e-4a0e-9b33-0b32ea8db3e8",
+      "category": "finance",
+      "excerpt": "Fold-up bike maker also forced to restate past accounts after finding accounting errors",
+      "publishedAt": "2026-12-10T00:01:01.000Z"
+    }
+  ]
+}

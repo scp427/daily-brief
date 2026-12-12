@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-08T07:50:45.453Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 37,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
+      "category": "society",
+      "excerpt": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
+      "publishedAt": "2026-12-07T22:59:54.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
+      "category": "society",
+      "excerpt": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
+      "publishedAt": "2026-12-07T21:57:52.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+      "category": "society",
+      "excerpt": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
+      "publishedAt": "2026-12-07T21:38:10.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How 23/5 stock trading could change the markets",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
+      "category": "society",
+      "excerpt": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
+      "publishedAt": "2026-12-07T21:13:50.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Tesla and SpaceX call off a merger — at least for now",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
+      "category": "society",
+      "excerpt": "A merger between the two companies would have consolidated Elon Musk's power over both.",
+      "publishedAt": "2026-12-07T15:38:23.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "category": "society",
+      "excerpt": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+      "publishedAt": "2026-12-07T15:38:13.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+      "category": "society",
+      "excerpt": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+      "publishedAt": "2026-12-07T13:51:42.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+      "category": "society",
+      "excerpt": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+      "publishedAt": "2026-12-07T12:09:08.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+      "category": "society",
+      "excerpt": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
+      "publishedAt": "2026-12-07T10:01:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Holidays have you feeling bloated? Read this before reaching for supplements",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
+      "category": "society",
+      "excerpt": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
+      "publishedAt": "2026-12-07T10:00:00.000Z"
+    }
+  ]
+}

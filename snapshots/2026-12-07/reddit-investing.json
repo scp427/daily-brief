@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "reddit-investing",
+  "fetchedAt": "2026-12-07T03:45:40.674Z",
+  "ok": false,
+  "itemCount": 0,
+  "durationMs": 104,
+  "items": [],
+  "error": "Unable to parse XML."
+}

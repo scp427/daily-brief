@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-12T11:56:56.543Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 134,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Moment blast rips through Serbia explosives factory",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A number of people are dead and hundreds injured, local officials say.",
+      "publishedAt": "2026-12-12T11:33:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Burnham insists 10-year-plan will show he can face up to decisions",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The prime minister is due to set out his long-term vision for the country next week.",
+      "publishedAt": "2026-12-12T06:00:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.",
+      "publishedAt": "2026-12-12T06:21:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "publishedAt": "2026-12-12T11:25:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Sports presenter Mike Bushell leaving BBC after 37 years",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9k73r9243o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Bushell has spent 25 years as a sports present on BBC Breakfast and 37 years at the BBC and was a fan favourite Strictly Come Dancing competitor",
+      "publishedAt": "2026-12-12T11:48:31.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
+      "url": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.",
+      "publishedAt": "2026-12-12T01:03:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "A psychiatrist who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+      "publishedAt": "2026-12-12T00:32:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
+      "url": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process.",
+      "publishedAt": "2026-12-12T02:03:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "We said goodbye to our brothers and never saw them alive again",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.",
+      "publishedAt": "2026-12-12T00:11:54.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "publishedAt": "2026-12-11T23:09:01.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "publishedAt": "2026-12-12T07:42:08.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.",
+      "publishedAt": "2026-12-12T00:11:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "publishedAt": "2026-12-12T11:14:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "publishedAt": "2026-12-12T06:02:14.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Tributes to world's oldest person after death at 117",
+      "url": "https://www.bbc.co.uk/news/articles/c623j5g7d0xro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ethel Caterham's family say she \"will be missed by all who had the good fortune to be part of her life.\"",
+      "publishedAt": "2026-12-12T09:34:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "MP Sultana quits Your Party she founded with Corbyn",
+      "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\".",
+      "publishedAt": "2026-12-11T23:31:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Rare bats get £260,000 home renovation to protect species",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
+      "publishedAt": "2026-12-12T07:12:44.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Mega fan' buys Mr Blobby suit for £3.5k at auction",
+      "url": "https://www.bbc.co.uk/news/articles/cm36gr2g6x6yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The costume was one of three originals of the \"iconic\" 1990s TV character.",
+      "publishedAt": "2026-12-08T10:25:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Are you already spending too much? Here's how to stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "publishedAt": "2026-12-07T09:11:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+      "publishedAt": "2026-12-09T09:57:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Dog trapped on ledge for 30 hours found by thermal drone",
+      "url": "https://www.bbc.co.uk/news/articles/c6x294p4gr5yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The cocker spaniel called Charlie went missing in the Pentland Hills on Thursday evening.",
+      "publishedAt": "2026-12-07T13:38:03.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Lasers and Lies: Exposing the Beauty Blaggers",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035bt3?at_mid=mmulHBkTmh&at_campaign=Lasers_and_Lies_Exposing_the_Beauty_Blaggers_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035bt3&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Lasers_and_Lies_Exposing_the_Beauty_Blaggers_news_rail&at_bbc_team=BBC&at_creation=News",
+      "category": "society",
+      "excerpt": "Beauty dreams, missing machines and thousands of pounds lost. Nicola Goodwin investigates.",
+      "publishedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Poppy Jay explores the appeal of being a tradwife",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034fdk?at_mid=rYnXJmy2He&at_campaign=Young_British_and_Tradwife&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0034fdk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Young_British_and_Tradwife&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "Happy homemaker or modern-day submission? Poppy Jay steps inside the world of tradwives",
+      "publishedAt": "2026-11-16T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.",
+      "publishedAt": "2026-12-12T06:21:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Joshua beats Fury as Cardiff superfight disappoints fans",
+      "url": "https://www.bbc.co.uk/sport/boxing/videos/crd619jj0dl0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Anthony Joshua outpointed a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff, with British boxing's defining modern rivalry ending to a chorus of jeers.",
+      "publishedAt": "2026-12-12T04:30:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.",
+      "publishedAt": "2026-12-12T04:32:38.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Australia face battle to save first Test against New Zealand",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.",
+      "publishedAt": "2026-12-12T10:37:38.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "FIA rejects McLaren bid to overturn Norris penalty",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
+      "publishedAt": "2026-12-12T11:27:56.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Busy schedule exposes Liverpool squad - will they act in January?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+      "publishedAt": "2026-12-12T07:33:23.000Z"
+    }
+  ]
+}

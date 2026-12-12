@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-08T07:50:44.344Z",
+  "ok": true,
+  "itemCount": 16,
+  "durationMs": 1603,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "category": "tech",
+      "excerpt": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "meta": "Python · ★ 9,321 · 🍴 877 · 📈 1,293 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "category": "tech",
+      "excerpt": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "meta": "C++ · ★ 56,861 · 🍴 6,589 · 📈 2,852 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "category": "tech",
+      "excerpt": "Bitcoin Core integration/staging tree",
+      "meta": "C++ · ★ 92,146 · 🍴 39,887 · 📈 573 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "category": "tech",
+      "excerpt": "The Open Standard for Generative UI",
+      "meta": "TypeScript · ★ 20,986 · 🍴 1,645 · 📈 1,306 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "category": "tech",
+      "excerpt": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "meta": "TypeScript · ★ 33,215 · 🍴 2,946 · 📈 582 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "category": "tech",
+      "excerpt": "Local inference engine optimized for NVIDIA Blackwell",
+      "meta": "C++ · ★ 4,249 · 🍴 822 · 📈 523 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "category": "tech",
+      "excerpt": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "meta": "Rust · ★ 12,188 · 🍴 1,005 · 📈 1,026 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "category": "tech",
+      "excerpt": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "meta": "Python · ★ 82,268 · 🍴 7,903 · 📈 483 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "category": "tech",
+      "excerpt": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "meta": "Python · ★ 25,072 · 🍴 2,579 · 📈 305 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "lukasz-madon/awesome-remote-job",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "category": "tech",
+      "excerpt": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "meta": "★ 54,748 · 🍴 5,312 · 📈 1,780 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "category": "tech",
+      "excerpt": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "meta": "Rust · ★ 3,302 · 🍴 297 · 📈 270 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "jackwener/OpenCLI",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "category": "tech",
+      "excerpt": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "meta": "JavaScript · ★ 32,437 · 🍴 3,239 · 📈 124 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "category": "tech",
+      "excerpt": "Chrome DevTools for coding agents",
+      "meta": "TypeScript · ★ 61,905 · 🍴 5,232 · 📈 432 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "category": "tech",
+      "excerpt": "A curated list of awesome Go frameworks, libraries and software",
+      "meta": "Go · ★ 198,328 · 🍴 13,903 · 📈 219 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "category": "tech",
+      "excerpt": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "meta": "JavaScript · ★ 105,873 · 🍴 7,322 · 📈 712 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "category": "tech",
+      "excerpt": "Autonomous Hacking Agent for Red Team",
+      "meta": "Python · ★ 8,766 · 🍴 1,765 · 📈 684 stars today"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-08T07:50:45.178Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 125,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "category": "politics",
+      "excerpt": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+      "publishedAt": "2026-12-07T15:38:13.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+      "category": "politics",
+      "excerpt": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+      "publishedAt": "2026-12-07T13:51:42.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+      "publishedAt": "2026-12-07T12:09:08.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Israel's Gadi Eisenkot announces formation of government",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "category": "politics",
+      "excerpt": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+      "publishedAt": "2026-12-06T22:49:07.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+      "category": "politics",
+      "excerpt": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+      "publishedAt": "2026-12-06T22:49:03.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "category": "politics",
+      "excerpt": "Israeli opposition leader Gadi Eisenkot says he secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+      "publishedAt": "2026-12-06T20:46:57.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "category": "politics",
+      "excerpt": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "publishedAt": "2026-12-06T17:13:38.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "category": "politics",
+      "excerpt": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+      "publishedAt": "2026-12-06T14:55:35.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+      "category": "politics",
+      "excerpt": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+      "publishedAt": "2026-12-06T09:20:25.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
+      "category": "politics",
+      "excerpt": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+      "publishedAt": "2026-12-06T08:53:14.000Z"
+    }
+  ]
+}

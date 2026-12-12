@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-09T07:02:43.972Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 309,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nasdaq Futures Fall on AI Worries, Treasuries Gain: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "Nasdaq futures declined along with Asian shares as investors turned cautious on the artificial intelligence trade ahead of Nvidia Corp.’s deadline to file its delayed quarterly financials. Treasuries rose on haven demand before the Federal Reserve’s interest-rate decision.",
+      "publishedAt": "2026-12-08T22:08:46.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "FTSE 100 Live: UK Stocks Set to Outperform as Tech Selloff Returns",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-09/ftse-100-live-updates-pound-gilts-ai-stocks-iran-oil-prices-what-s-moving-uk-markets-right-now-markets-today-mxfrupzb",
+      "category": "finance",
+      "excerpt": "",
+      "publishedAt": "2026-12-09T06:53:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Federal Reserve Seen Hiking Rates",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/federal-reserve-seen-hiking-rates-video",
+      "category": "finance",
+      "excerpt": "The Federal Reserve is expected to raise interest rates for the second time this year to tame inflation. Fed officials will release a new set of economic projections, revealing where they anticipate rates are headed over each of the next three years. Bloomberg's Ven Ram breaks down the situation. (S",
+      "publishedAt": "2026-12-09T06:33:27.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Chinese Developer’s Rights Issue Triggers $3.6 Billion Selloff",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chinese-developer-cr-land-seeks-up-to-3-billion-in-rights-issue",
+      "category": "finance",
+      "excerpt": "China Resources Land Ltd. shares plunged the most in two years after the state-backed real estate developer moved to raise as much as HK$23.34 billion ($2.98 billion) through a rights issue to fund property development and investments in shopping malls.",
+      "publishedAt": "2026-12-08T13:11:42.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "ICICI Prudential, SBI Funds Said to Buy Into Adani Power Sale",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/icici-prudential-sbi-funds-said-to-buy-into-adani-power-sale-gqg-partners",
+      "category": "finance",
+      "excerpt": "ICICI Prudential Asset Management Co. and SBI Funds Management Ltd. were among the biggest buyers of Adani Power Ltd. shares sold by funds managed by GQG Partners Inc. in a series of block trades, according to people familiar with the matter.",
+      "publishedAt": "2026-12-09T06:08:57.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Australia Pension ART Flags Recession Risk as Rate Hikes Bite",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/australia-retirement-trust-pension-art-recession-risk-rba-rate-hikes-inflation-andrew-fisher",
+      "category": "finance",
+      "excerpt": "Australian Retirement Trust is grappling with the risk of the country entering into a recession even as it holds out optimism that improving productivity from the AI boom can stave one off.",
+      "publishedAt": "2026-12-09T06:07:44.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
+      "category": "finance",
+      "excerpt": "Gold traded in a narrow range ahead of the Federal Reserve’s final policy meeting of the year, with traders turning their focus to the central bank’s interest-rate path in the coming months.",
+      "publishedAt": "2026-12-08T23:26:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Five Questions with Trend Micro CEO Eva Chen",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/five-questions-with-trend-micro-ceo-eva-chen-video",
+      "category": "finance",
+      "excerpt": "What’s the one thing the CEO of a global cybersecurity giant refuses to do on her phone? We sat down with Trend Micro co-founder and CEO Eva Chen at Bloomberg #InvestTokyo for Five Questions. (Source: Bloomberg)",
+      "publishedAt": "2026-12-09T05:27:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Houthis Strike Saudi Prince Alwaleed’s Iconic Tower, Injuring 13",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/houthis-strike-saudi-prince-alwaleed-s-iconic-tower-injuring-13",
+      "category": "finance",
+      "excerpt": "Iran-backed Houthi militants struck Riyadh’s landmark Kingdom Tower in an attack that injured 13 people and marked the latest in a series of tit-for-tat strikes between the militant group and Saudi Arabia.",
+      "publishedAt": "2026-12-09T05:26:20.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Accuses Chinese Exec of Smuggling Nvidia Chips",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/the-china-show-12-9-2026-video",
+      "category": "finance",
+      "excerpt": "\"Bloomberg: The China Show is your definitive source for news and analysis on the world's second-biggest economy. From politics and policy to tech and trends, Yvonne Man and David Ingles give global investors unique insight, delivering in-depth discussions with the newsmakers who matter.\" (Source: B",
+      "publishedAt": "2026-12-09T05:24:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Afghanistan, Pakistan Trade Strikes After Deadly Mine Attack",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/afghanistan-pakistan-trade-strikes-after-deadly-mine-attack",
+      "category": "finance",
+      "excerpt": "Afghanistan said it launched retaliatory strikes against Pakistan, escalating tensions between the two neighbors after a deadly militant assault on a Canadian-run gold and copper mine near the border of both countries.",
+      "publishedAt": "2026-12-09T05:22:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Air France-KLM, Ryanair Show Split in European Airline Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/air-france-klm-ryanair-show-split-in-european-airline-stocks",
+      "category": "finance",
+      "excerpt": "Elevated fuel costs are driving a widening divide between Europe’s premium and low-cost airlines, leaving stock investors contending with an uneven outlook for the sector.",
+      "publishedAt": "2026-12-09T05:15:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
+      "category": "finance",
+      "excerpt": "Citigroup Inc. set a lower target for South Korean stocks for 2027, joining other Wall Street banks in dialing back bullishness on the market due to doubts over the artificial intelligence trade.",
+      "publishedAt": "2026-12-09T01:23:06.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 9",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+      "category": "finance",
+      "excerpt": "Oil steadied after its first gain in four sessions on Tuesday, as escalating attacks on tankers in the Middle East raised concerns about disruptions to energy exports.",
+      "publishedAt": "2026-12-08T23:05:14.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Fields Pulls Northern Star Bid after Second Rejection",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
+      "category": "finance",
+      "excerpt": "Gold Fields Ltd. withdrew its improved cash-and-shares takeover offer for Northern Star Resources Ltd. after a second rejection earlier this week, sending shares in Australia’s biggest gold miner down almost 12%.",
+      "publishedAt": "2026-12-07T21:30:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Aussie-Kiwi Dollar Has Peaked on Rate Split, Strategists Say",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/aussie-kiwi-dollar-has-peaked-on-rate-split-strategists-say",
+      "category": "finance",
+      "excerpt": "Australia’s dollar has likely peaked against its New Zealand peer as a hawkish monetary policy by the latter’s central bank contrasts with a softer stance in Sydney.",
+      "publishedAt": "2026-12-09T04:39:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks",
+      "category": "finance",
+      "excerpt": "US Treasuries advanced as concerns about the artificial intelligence stock trade boosted demand for havens and traders geared up for a Federal Reserve interest-rate decision.",
+      "publishedAt": "2026-12-09T03:43:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Corn Falls to Two-Week Low on Weak Demand for Exports, Ethanol",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/corn-falls-to-two-week-low-on-weak-demand-for-exports-ethanol",
+      "category": "finance",
+      "excerpt": "Corn futures fell for the fourth day — the longest losing streak since October — on growing expectations a US Department of Agriculture report due on Thursday will show a decline in exports.",
+      "publishedAt": "2026-12-09T04:24:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Philippine Builder Vista Land Risks First Bond Payment Miss",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
+      "category": "finance",
+      "excerpt": "One of Philippine billionaire Manuel Villar’s major property firms faces the risk of missing a bond payment that fell due earlier this week, underlining the growing financial strains brought on by the nation’s weak real estate market.",
+      "publishedAt": "2026-12-09T00:48:57.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut",
+      "category": "finance",
+      "excerpt": "Shares of PT Bumi Atsiri Prima surged in their trading debut after the company completed the first initial public offering in Indonesia since MSCI Inc. warned of a downgrade to standalone status.",
+      "publishedAt": "2026-12-09T03:27:37.000Z"
+    }
+  ]
+}

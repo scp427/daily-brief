@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "mit-tech-review-ai",
+  "fetchedAt": "2026-12-12T11:56:54.857Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 208,
+  "items": [
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "category": "tech",
+      "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
+      "publishedAt": "2026-12-11T18:23:07.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "category": "tech",
+      "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
+      "publishedAt": "2026-12-09T14:54:05.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "category": "tech",
+      "excerpt": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
+      "publishedAt": "2026-12-09T14:22:13.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "category": "tech",
+      "excerpt": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
+      "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "category": "tech",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
+      "publishedAt": "2026-12-07T18:28:21.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "category": "tech",
+      "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
+      "publishedAt": "2026-12-07T11:21:08.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "category": "tech",
+      "excerpt": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "publishedAt": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "category": "tech",
+      "excerpt": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+      "publishedAt": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "category": "tech",
+      "excerpt": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti",
+      "publishedAt": "2026-12-01T15:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "category": "tech",
+      "excerpt": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
+      "publishedAt": "2026-12-01T13:00:00.000Z"
+    }
+  ]
+}

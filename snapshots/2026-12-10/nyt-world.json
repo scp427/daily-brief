@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-10T10:43:22.227Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 63,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+      "category": "politics",
+      "excerpt": "President Vladimir V. Putin’s annual news conference is a centerpiece of the Kremlin’s domestic public relations effort.",
+      "publishedAt": "2026-12-10T09:57:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Seismologist",
+      "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+      "category": "politics",
+      "excerpt": "Supporters of Youlin Chen, a Boston-based seismologist, have urged President Trump to press Xi Jinping for his release when the leaders meet next week.",
+      "publishedAt": "2026-12-10T10:16:56.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
+      "category": "politics",
+      "excerpt": "At least 40 civilians have been killed as the war in Ukraine increasingly spills into European waters, endangering merchant seafarers and testing the Western military alliance.",
+      "publishedAt": "2026-12-10T10:02:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The U.S.’s Economic War Is Driving a Medical Care Crisis in Iran",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html",
+      "category": "politics",
+      "excerpt": "Iran’s medical system was once considered one of the best in the Middle East. But now war with the United States and Israel, sanctions and blockades have left it reeling.",
+      "publishedAt": "2026-12-10T05:01:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Behind World War II’s Big Code-Breaking Secret, Hidden Polish Hands",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+      "category": "politics",
+      "excerpt": "Who beat Enigma, Germany’s wartime encryption system? Britain takes pride in the accomplishment, but some experts say other mathematicians should share more of the credit.",
+      "publishedAt": "2026-12-10T05:01:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russian Court Extends Japanese Journalist’s Detention by 3 Months",
+      "url": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
+      "category": "politics",
+      "excerpt": "Yuki Imai, a foreign correspondent for the Hokkaido Shimbun, was arrested in October and accused of espionage, which he denies.",
+      "publishedAt": "2026-12-10T05:45:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+      "category": "politics",
+      "excerpt": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
+      "publishedAt": "2026-12-09T19:28:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Far Right AfD’s Win in Germany Rattles Europe",
+      "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "category": "politics",
+      "excerpt": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled.",
+      "publishedAt": "2026-12-09T21:44:43.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+      "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+      "category": "politics",
+      "excerpt": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
+      "publishedAt": "2026-12-09T12:17:18.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday.",
+      "publishedAt": "2026-12-09T19:38:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
+      "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+      "category": "politics",
+      "excerpt": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March.",
+      "publishedAt": "2026-12-09T17:46:33.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+      "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+      "category": "politics",
+      "excerpt": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region.",
+      "publishedAt": "2026-12-09T21:14:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+      "category": "politics",
+      "excerpt": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
+      "publishedAt": "2026-12-09T19:20:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline",
+      "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
+      "category": "politics",
+      "excerpt": "Woolworths has been forced to shut down online operations for two days after a major cyberattack, prompting the government to call emergency meetings.",
+      "publishedAt": "2026-12-09T19:52:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Is Javier Milei Making Argentina Great Again?",
+      "url": "https://www.nytimes.com/2026/12/10/world/americas/javier-milei-argentina-economy.html",
+      "category": "politics",
+      "excerpt": "The Argentine president has achieved landmark goals of wiping out the budget deficit and lowering inflation, but his citizens are far from enjoying an economic boom.",
+      "publishedAt": "2026-12-10T10:01:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/london-palm-trees-parks-climate-change.html",
+      "category": "politics",
+      "excerpt": "The city’s summers are now too hot for many traditional flower beds to survive. To cope, gardeners are introducing hardier exotics.",
+      "publishedAt": "2026-12-10T10:00:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
+      "category": "politics",
+      "excerpt": "Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business.",
+      "publishedAt": "2026-12-10T00:35:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.",
+      "url": "https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html",
+      "category": "politics",
+      "excerpt": "It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.",
+      "publishedAt": "2026-12-09T22:00:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Colombia’s President Says He Was Targeted in a Drone Attack",
+      "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html",
+      "category": "politics",
+      "excerpt": "President Abelardo De La Espriella said a drone armed with explosives had targeted his helicopter. Instead, it killed a woman blocks from the landing pad.",
+      "publishedAt": "2026-12-10T08:24:59.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Is World War III Closer Than We Think?",
+      "url": "https://www.nytimes.com/2026/12/09/world/world-war-ukraine-iran-saudi.html",
+      "category": "politics",
+      "excerpt": "Separate regional conflicts like the ones in Ukraine and Iran are threatening to merge. Some experts say the risks are too big to ignore.",
+      "publishedAt": "2026-12-10T06:40:58.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Andrew Tate Faces New Charges of Sex With Minor in Britain",
+      "url": "https://www.nytimes.com/2026/12/09/world/europe/andrew-tate-criminal-charges-uk.html",
+      "category": "politics",
+      "excerpt": "The new charges relate to sexual activity with a 15-year-old girl in 2012, the authorities said. Mr. Tate is being held in federal detention in Florida and faces extradition.",
+      "publishedAt": "2026-12-09T19:35:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding",
+      "url": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
+      "category": "politics",
+      "excerpt": "Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.",
+      "publishedAt": "2026-12-10T09:17:36.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Ancient Hominins Turned a Dead Elephant Into a Butcher Shop",
+      "url": "https://www.nytimes.com/2026/12/09/science/hominins-elephant-awash-ethiopia.html",
+      "category": "politics",
+      "excerpt": "More than two million years ago, human ancestors dug into an elephant carcass with stone tools. Prehistoric hyenas and crocodiles were not far behind.",
+      "publishedAt": "2026-12-09T16:00:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Abducted Striking Miners in Venezuela Reappear After 48-Hour Ordeal",
+      "url": "https://www.nytimes.com/2026/12/09/world/americas/venezuela-abducted-miners-freed.html",
+      "category": "politics",
+      "excerpt": "The workers, on strike at a state-owned iron ore facility, say they were beaten and left bound near a cemetery, challenging Venezuela’s claims of political transformation.",
+      "publishedAt": "2026-12-09T15:56:48.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+      "category": "politics",
+      "excerpt": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+      "publishedAt": "2026-12-09T16:46:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
+      "url": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
+      "category": "politics",
+      "excerpt": "More than a dozen trees at a local Christmas festival in a Canadian town north of Calgary went dark after the bulbs were stolen. Organizers blame the local wildlife.",
+      "publishedAt": "2026-12-09T10:05:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+      "category": "politics",
+      "excerpt": "The attack on Kingdom Tower was the latest in a string of aerial assaults on Riyadh, the Saudi capital. The militia said the strikes were retaliation for Saudi attacks in Yemen.",
+      "publishedAt": "2026-12-09T19:27:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
+      "category": "politics",
+      "excerpt": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
+      "publishedAt": "2026-12-09T10:14:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A.I. Encryption Alarm Bells",
+      "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+      "category": "politics",
+      "excerpt": "It hasn’t broken the internet yet, but artificial intelligence is finding new ways to crack the math that keeps your data safe.",
+      "publishedAt": "2026-12-09T05:38:48.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Kenyan High Court Voids Health Deal With U.S.",
+      "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+      "category": "politics",
+      "excerpt": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
+      "publishedAt": "2026-12-08T22:09:16.000Z"
+    }
+  ]
+}

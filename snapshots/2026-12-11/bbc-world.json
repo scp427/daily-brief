@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-12-11T11:45:06.318Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 23,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "publishedAt": "2026-12-11T11:40:39.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "publishedAt": "2026-12-11T00:12:22.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+      "publishedAt": "2026-12-11T00:42:04.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+      "publishedAt": "2026-12-10T23:43:05.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "publishedAt": "2026-12-11T04:17:38.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "publishedAt": "2026-12-11T11:15:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+      "publishedAt": "2026-12-10T18:01:01.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+      "publishedAt": "2026-12-10T21:05:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "publishedAt": "2026-12-10T15:21:37.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+      "publishedAt": "2026-12-11T03:11:04.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "publishedAt": "2026-12-10T19:28:58.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "publishedAt": "2026-12-10T19:23:11.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+      "publishedAt": "2026-12-10T17:31:39.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+      "publishedAt": "2026-12-10T11:20:41.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+      "publishedAt": "2026-12-10T13:44:50.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "publishedAt": "2026-12-10T11:25:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+      "publishedAt": "2026-12-10T11:18:16.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "publishedAt": "2026-12-10T16:09:02.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "publishedAt": "2026-12-11T09:45:23.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+      "publishedAt": "2026-12-11T08:58:59.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+      "publishedAt": "2026-12-10T22:12:55.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "publishedAt": "2026-12-11T00:57:03.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "President Trump is now an FBI Special Agent. What does that mean?",
+      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+      "publishedAt": "2026-12-10T18:59:39.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Looking back at the career of American Pie singer Don McLean",
+      "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+      "publishedAt": "2026-12-10T22:16:10.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+      "publishedAt": "2026-12-11T06:03:06.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+      "publishedAt": "2026-12-10T21:37:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "publishedAt": "2026-12-11T08:02:42.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Africa's $10bn startup boom in question as firms close shop",
+      "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
+      "publishedAt": "2026-12-11T04:57:17.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "publishedAt": "2026-12-11T04:44:15.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "How much crime is there on the New York City subway?",
+      "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+      "publishedAt": "2026-12-10T16:46:44.000Z"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-tech",
+  "fetchedAt": "2026-12-12T11:56:55.376Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 228,
+  "items": [
+    {
+      "sourceId": "bbc-tech",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "publishedAt": "2026-12-12T11:14:55.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "publishedAt": "2026-12-11T21:49:15.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "publishedAt": "2026-12-11T20:56:01.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+      "publishedAt": "2026-12-11T16:21:44.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+      "publishedAt": "2026-12-11T16:02:35.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "publishedAt": "2026-12-11T13:53:36.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "publishedAt": "2026-12-11T11:15:53.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "publishedAt": "2026-12-11T04:44:15.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "publishedAt": "2026-12-11T00:02:31.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+      "publishedAt": "2026-12-10T19:28:58.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "publishedAt": "2026-12-10T16:09:02.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "publishedAt": "2026-12-10T13:26:22.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "publishedAt": "2026-12-10T11:25:53.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "AI is helping to provide essential government services to the people of Ukraine.",
+      "publishedAt": "2026-12-08T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "publishedAt": "2026-12-01T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Experts from around the world plot the progress of AI development every five years.",
+      "publishedAt": "2026-11-24T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Video gaming is huge - it's more lucrative than the movies and music combined.",
+      "publishedAt": "2026-11-17T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "publishedAt": "2026-12-12T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+      "publishedAt": "2026-12-05T01:00:17.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "publishedAt": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
+      "publishedAt": "2026-11-21T01:00:00.000Z"
+    }
+  ]
+}

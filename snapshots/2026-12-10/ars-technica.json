@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-10T10:43:21.250Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 53,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "category": "tech",
+      "excerpt": "\"There is a time for many words, and there is also a time for sleep.\"",
+      "publishedAt": "2026-12-09T23:04:03.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "category": "tech",
+      "excerpt": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "publishedAt": "2026-12-09T22:18:23.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "category": "tech",
+      "excerpt": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+      "publishedAt": "2026-12-09T21:49:28.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "category": "tech",
+      "excerpt": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
+      "publishedAt": "2026-12-09T21:29:30.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "category": "tech",
+      "excerpt": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "publishedAt": "2026-12-09T21:15:28.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Google will spin up quantum computer at MIT in 2028",
+      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "category": "tech",
+      "excerpt": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+      "publishedAt": "2026-12-09T20:36:12.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+      "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+      "category": "tech",
+      "excerpt": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+      "publishedAt": "2026-12-09T20:25:04.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+      "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+      "category": "tech",
+      "excerpt": "Has the sleeping giant of the US space industry finally awoken?",
+      "publishedAt": "2026-12-09T19:50:20.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "category": "tech",
+      "excerpt": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+      "publishedAt": "2026-12-09T19:24:38.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "category": "tech",
+      "excerpt": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
+      "publishedAt": "2026-12-09T19:11:57.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+      "category": "tech",
+      "excerpt": "Microfilm offers analog backup against risk of cyberattacks, digital data loss.",
+      "publishedAt": "2026-12-09T17:57:19.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
+      "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
+      "category": "tech",
+      "excerpt": "Review calls emissions an “indisputable danger to human health.”",
+      "publishedAt": "2026-12-09T15:13:00.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+      "category": "tech",
+      "excerpt": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
+      "publishedAt": "2026-12-09T14:58:49.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
+      "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
+      "category": "tech",
+      "excerpt": "And what do you need if you want to join in on the fun?",
+      "publishedAt": "2026-12-09T12:00:04.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
+      "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
+      "category": "tech",
+      "excerpt": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
+      "publishedAt": "2026-12-08T23:27:28.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+      "category": "tech",
+      "excerpt": "Microsoft hands migration control to IT administrators.",
+      "publishedAt": "2026-12-08T23:09:00.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "US government loosens block on wind power approvals",
+      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
+      "category": "tech",
+      "excerpt": "The recent infrastructure law may be driving the approvals.",
+      "publishedAt": "2026-12-08T20:14:43.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
+      "category": "tech",
+      "excerpt": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
+      "publishedAt": "2026-12-08T20:04:38.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "category": "tech",
+      "excerpt": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "publishedAt": "2026-12-08T19:53:50.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "category": "tech",
+      "excerpt": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "publishedAt": "2026-12-08T19:44:47.000Z"
+    }
+  ]
+}

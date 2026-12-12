@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-09T07:02:44.705Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 444,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+      "category": "politics",
+      "excerpt": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+      "publishedAt": "2026-12-09T06:49:16.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+      "category": "politics",
+      "excerpt": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+      "publishedAt": "2026-12-09T00:00:54.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+      "category": "politics",
+      "excerpt": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
+      "publishedAt": "2026-12-08T23:15:44.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+      "category": "politics",
+      "excerpt": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+      "publishedAt": "2026-12-08T20:34:56.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+      "category": "politics",
+      "excerpt": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+      "publishedAt": "2026-12-08T13:59:29.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A far-right party will lead a German state for the first time since the Nazi era",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+      "category": "politics",
+      "excerpt": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
+      "publishedAt": "2026-12-08T12:29:28.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "SCOTUS  weighs voter registration case. And, Trump to use TikTok settlement for arch",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+      "category": "politics",
+      "excerpt": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
+      "publishedAt": "2026-12-08T11:57:52.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+      "category": "politics",
+      "excerpt": "A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight with Sudan's RSF militia, putting its bid for the UN's top job back under scrutiny.",
+      "publishedAt": "2026-12-08T09:43:55.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "category": "politics",
+      "excerpt": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
+      "publishedAt": "2026-12-07T15:38:13.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
+      "category": "politics",
+      "excerpt": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
+      "publishedAt": "2026-12-07T13:51:42.000Z"
+    }
+  ]
+}

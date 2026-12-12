@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-07T03:45:39.292Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 536,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "category": "tech",
+      "excerpt": "127 points · 37 comments",
+      "publishedAt": "2026-12-07T01:58:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "category": "tech",
+      "excerpt": "17 points · 3 comments",
+      "publishedAt": "2026-12-07T03:10:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "category": "tech",
+      "excerpt": "820 points · 297 comments",
+      "publishedAt": "2026-12-06T16:04:41.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "category": "tech",
+      "excerpt": "128 points · 35 comments",
+      "publishedAt": "2026-12-06T21:33:36.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "category": "tech",
+      "excerpt": "198 points · 185 comments",
+      "publishedAt": "2026-12-06T20:29:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "category": "tech",
+      "excerpt": "453 points · 76 comments",
+      "publishedAt": "2026-12-06T16:20:37.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Arraylist That Never Moves",
+      "url": "https://shkhuz.github.io/blog/the-arraylist-that-never-moves.html",
+      "category": "tech",
+      "excerpt": "15 points · 1 comments",
+      "publishedAt": "2026-12-04T09:11:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I randomly started caring about coconut water",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;natewooding.com&#x2F;coconut-water-data.html",
+      "publishedAt": "2026-12-01T16:14:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "category": "tech",
+      "excerpt": "810 points · 289 comments",
+      "publishedAt": "2026-12-06T13:36:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "url": "https://raemond.com/enigma/",
+      "category": "tech",
+      "excerpt": "90 points · 8 comments",
+      "publishedAt": "2026-12-06T21:36:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "category": "tech",
+      "excerpt": "47 points · 9 comments",
+      "publishedAt": "2026-12-06T22:59:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Style in body is now valid HTML",
+      "url": "https://olliewilliams.xyz/blog/style-in-body-now-valid/",
+      "category": "tech",
+      "excerpt": "44 points · 20 comments",
+      "publishedAt": "2026-12-04T20:50:07.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "category": "tech",
+      "excerpt": "281 points · 188 comments",
+      "publishedAt": "2026-12-06T14:28:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "category": "tech",
+      "excerpt": "515 points · 306 comments",
+      "publishedAt": "2026-12-06T20:21:36.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "category": "tech",
+      "excerpt": "94 points · 29 comments",
+      "publishedAt": "2026-12-06T21:26:22.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "category": "tech",
+      "excerpt": "209 points · 51 comments",
+      "publishedAt": "2026-12-06T22:53:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "category": "tech",
+      "excerpt": "238 points · 69 comments",
+      "publishedAt": "2026-12-06T17:44:04.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How Hot Are Mitochondria?",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "category": "tech",
+      "excerpt": "313 points · 124 comments",
+      "publishedAt": "2026-12-01T15:58:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Enough with the Implausible 'Alice Huang Might Not Be a Spy' Spin",
+      "url": "https://www.nationalreview.com/corner/enough-with-the-implausible-alice-huang-might-not-be-a-spy-spin",
+      "category": "tech",
+      "excerpt": "19 points · 1 comments",
+      "publishedAt": "2026-12-07T02:59:43.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "url": "https://artie.com/careers",
+      "category": "tech",
+      "excerpt": "1 points · 0 comments",
+      "publishedAt": "2026-12-06T17:04:06.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Proof in the Code",
+      "url": "https://www.quantabooks.org/books/the-proof-in-the-code/",
+      "category": "tech",
+      "excerpt": "4 points · 0 comments",
+      "publishedAt": "2026-12-07T02:03:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "category": "tech",
+      "excerpt": "584 points · 180 comments",
+      "publishedAt": "2026-12-06T00:06:28.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "category": "tech",
+      "excerpt": "83 points · 13 comments",
+      "publishedAt": "2026-12-06T20:02:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+      "category": "tech",
+      "excerpt": "105 points · 73 comments",
+      "publishedAt": "2026-12-06T16:38:31.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "\"ARR\" Stands for \"Fraud\"",
+      "url": "https://maddo.xxx/thoughts/arr-stands-for-fraud.html",
+      "category": "tech",
+      "excerpt": "101 points · 49 comments",
+      "publishedAt": "2026-12-06T23:45:32.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+      "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "category": "tech",
+      "excerpt": "149 points · 52 comments",
+      "publishedAt": "2026-12-06T22:32:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+      "url": "https://arxiv.org/abs/2612.00568",
+      "category": "tech",
+      "excerpt": "68 points · 5 comments",
+      "publishedAt": "2026-12-02T21:29:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "category": "tech",
+      "excerpt": "540 points · 428 comments",
+      "publishedAt": "2026-12-06T12:32:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Robotic dog designed to scare off bears",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "category": "tech",
+      "excerpt": "46 points · 56 comments",
+      "publishedAt": "2026-12-06T18:38:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "What a Framer site looks like as an Astro project",
+      "url": "https://pull.page/blog/framer-to-astro-export-what-you-get",
+      "category": "tech",
+      "excerpt": "11 points · 2 comments",
+      "publishedAt": "2026-12-03T14:21:21.000Z"
+    }
+  ]
+}

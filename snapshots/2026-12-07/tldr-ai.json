@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "tldr-ai",
+  "fetchedAt": "2026-12-07T03:45:39.514Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 194,
+  "items": [
+    {
+      "sourceId": "tldr-ai",
+      "title": "Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯",
+      "url": "https://tldr.tech/ai/2026-12-04",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+      "url": "https://tldr.tech/ai/2026-12-03",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-03T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠",
+      "url": "https://tldr.tech/ai/2026-12-02",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈",
+      "url": "https://tldr.tech/ai/2026-12-01",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷",
+      "url": "https://tldr.tech/ai/2026-11-30",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "OpenAI cost controls 💰, measuring RSI 📈, looped transformers ➰",
+      "url": "https://tldr.tech/ai/2026-11-27",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Opus 5.6 testing 🤖, OpenAI private Inference 🔒, Jev is probably Qwen 📝",
+      "url": "https://tldr.tech/ai/2026-11-26",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-26T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "OpenAI solves matrix math 🔢, SWE-2.1 💻, swarm limitations 🐝",
+      "url": "https://tldr.tech/ai/2026-11-25",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-25T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "GLM-5.4 loops 🔁, Claude Ship 🚢, OpenAI secures Linux 🔒",
+      "url": "https://tldr.tech/ai/2026-11-24",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-24T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "OpenAI publishes progress 🧠, Inkling 2 Mini 💧, Riemann proof 📐",
+      "url": "https://tldr.tech/ai/2026-11-23",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Gemini tool retrieval 🔧, Stripe evals methods 👨‍💻, agent swarms 🐝",
+      "url": "https://tldr.tech/ai/2026-11-20",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-20T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Gemini 4 Neon 🚀, Genie 4 worlds 🌍, AI designs chips 🔬",
+      "url": "https://tldr.tech/ai/2026-11-19",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-19T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "GPT-6.2 Astra 🧠, Microsoft’s seven models 🚀, Replit Missions 🤖",
+      "url": "https://tldr.tech/ai/2026-11-18",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Perplexity Research 🧪, NVIDIA Rubin HPC 🖥️, OpenAI safety assessments 👨‍💻",
+      "url": "https://tldr.tech/ai/2026-11-17",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-17T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "ChatGPT Wallet 💳, Devin Apps 🛠️, always-on agents ⚡",
+      "url": "https://tldr.tech/ai/2026-11-16",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-16T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Gemini 4 Hydrogen 🚀, self-hosted Claude agents 🔒, Replit agent commerce 🛒",
+      "url": "https://tldr.tech/ai/2026-11-13",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-13T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Grok Bot 1.0 🤖, AlphaGenome 2 🧬, Gemini Decisions 🧠",
+      "url": "https://tldr.tech/ai/2026-11-12",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-12T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Gemini 4 Carbon ⚡, Claude Sheets 📊, Antigravity Swarm 🤖",
+      "url": "https://tldr.tech/ai/2026-11-11",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-11T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "Claude Fable 5.2 ✨, Meta Ember 🤖, Google’s new TPUs ⚡",
+      "url": "https://tldr.tech/ai/2026-11-10",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-10T00:00:00.000Z"
+    },
+    {
+      "sourceId": "tldr-ai",
+      "title": "AI R&D accelerates 📈, OpenAI at $1.25T 💰, GitHub’s multiplayer harness 🤖",
+      "url": "https://tldr.tech/ai/2026-11-09",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-09T00:00:00.000Z"
+    }
+  ]
+}

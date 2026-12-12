@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-11T11:45:06.091Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 321,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nvidia’s $952 Billion Rally Fades as Markets Turn",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/nvidia-s-952-billion-rally-fades-as-markets-turn",
+      "category": "finance",
+      "excerpt": "Nvidia’s crisis is keeping tech stocks under water.",
+      "publishedAt": "2026-12-11T11:41:46.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Dollar More Likely to Peak in Q1 2027, SocGen’s Juckes Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/us-dollar-likely-peaks-in-q1-2027-socgen-s-juckes-says-video",
+      "category": "finance",
+      "excerpt": "Kit Juckes, chief FX strategist at Societe Generale, offers his outlook for the US dollar with the currency headed for its longest weekly winning streak since President Donald Trump’s 2024 election victory. He speaks on “Bloomberg Brief.” (Source: Bloomberg)",
+      "publishedAt": "2026-12-11T11:19:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "EM Stocks Slump on AI Fears; Currencies Pare Losses",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates",
+      "category": "finance",
+      "excerpt": "Emerging-market currencies pared losses as the dollar weakened, even as concerns over artificial intelligence financing and the prospect of more US interest-rate hikes triggered selling in developing-nation stocks.",
+      "publishedAt": "2026-12-11T03:31:14.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 11",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+      "category": "finance",
+      "excerpt": "Oil plummeted after a flight from risk swept through global markets, compounding pressure from a robust supply outlook even as attacks on tankers in the Middle East intensified.",
+      "publishedAt": "2026-12-10T23:04:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger",
+      "category": "finance",
+      "excerpt": "Analysts at Anthropic PBC’s IPO underwriting banks will deliver their recommendations Monday, testing the investor enthusiasm that fueled the company’s record-setting debut after the stock was briefly caught up in the AI selloff.",
+      "publishedAt": "2026-12-11T11:15:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "BofA’s Hartnett Staying Risk-Off Until Policymakers Flip to Cuts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/bofa-s-hartnett-staying-risk-off-until-policymakers-flip-to-cuts",
+      "category": "finance",
+      "excerpt": "Bank of America Corp.’s Michael Hartnett said investors should only buy riskier assets once policymakers flip to cutting interest rates and there have been large outflows from equities.",
+      "publishedAt": "2026-12-11T11:15:12.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Brasília em Off",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/brasilia-em-off",
+      "category": "finance",
+      "excerpt": "Martha Beck conta sobre o ajuste fiscal que sobrou para Trabuco. Edição de Rafaela Duarte. (Source: Bloomberg)",
+      "publishedAt": "2026-12-11T11:07:07.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Tech Rout Loses Steam as Oil Prices Fall Sharply: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "A selloff in technology stocks ran out of steam, with chipmakers finding respite at the end of a week dominated by worries about the financing of artificial intelligence. Oil prices tumbled.",
+      "publishedAt": "2026-12-10T22:22:23.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Why America's Biggest Law Firms Keep Collapsing",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/why-america-s-biggest-law-firms-keep-collapsing",
+      "category": "finance",
+      "excerpt": "Yale Law School professor John Morley explains the structural flaws in the partnership model that make every major law firm vulnerable, and why the more money partners make, the harder it gets to hold them together. (Source: Bloomberg)",
+      "publishedAt": "2026-12-11T11:00:09.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/brent-oil-dives-below-85-as-surplus-outlook-compounds-tech-rout",
+      "category": "finance",
+      "excerpt": "Brent oil sank below $85 a barrel for the first time since August as an earlier risk-off mood hit global markets, adding to pressure from a robust supply outlook despite escalating attacks on tankers in the Middle East.",
+      "publishedAt": "2026-12-11T10:56:17.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Tech Rout Rolls On as Selling Sweeps Across Assets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/the-opening-trade-12-11-2026-video",
+      "category": "finance",
+      "excerpt": "The rout gripping technology stocks showed little sign of letting up as a broad selloff across assets left few places to hide outside Treasuries. Nasdaq 100 futures dropped 1.2%, pointing to further losses after concerns over financing the artificial intelligence buildout triggered a slump of more t",
+      "publishedAt": "2026-12-11T10:45:26.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stock Futures Erase Losses Amid Technical Support, Lower Oil",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
+      "category": "finance",
+      "excerpt": "US stock index futures erased earlier losses, finding technical support as dip buyers stepped in following Thursday’s selloff, while lower oil prices also offered some relief.",
+      "publishedAt": "2026-12-11T09:11:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Chinese Lithium Miners Ask Zimbabwe to Delay Upcoming Export Ban",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/chinese-lithium-miners-ask-zimbabwe-to-delay-upcoming-export-ban",
+      "category": "finance",
+      "excerpt": "Chinese lithium miners have asked Zimbabwe to delay an export ban for nine months, as plants the government has asked them to build there to process concentrate locally won’t be ready in time.",
+      "publishedAt": "2026-12-11T10:34:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/xi-is-bracing-for-a-bigger-fight-with-trump-beyond-trade-truce",
+      "category": "finance",
+      "excerpt": "Donald Trump struck an upbeat note ahead of his final encounter of the year with Xi Jinping by pledging to extend a trade truce with China. But the bigger test of that relationship is likely yet to come.",
+      "publishedAt": "2026-12-11T10:30:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Global Bonds Rally as Stock Losses and Lower Oil Fuel Haven Bids",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
+      "category": "finance",
+      "excerpt": "Benchmark Treasuries headed for their best week in three weeks, while UK, Japanese and German bonds also rallied, as losses in stocks fueled demand for the safety of government debt.",
+      "publishedAt": "2026-12-11T06:29:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Continental Seeks Botswana Bourse Waiver After Below-Target IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/continental-seeks-botswana-bourse-waiver-after-below-target-ipo",
+      "category": "finance",
+      "excerpt": "Continental Reinsurance Holdings Ltd. is seeking a waiver of the Botswana bourse’s 30% free-float requirement for a main board listing after its recent initial public offer fell short of the original target.",
+      "publishedAt": "2026-12-11T09:59:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "European Stocks Fall Most Since March on Mounting Fed, AI Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
+      "category": "finance",
+      "excerpt": "European equities fell by the most since March, on concerns that a hawkish Federal Reserve and an AI funding crunch will weigh on the global economy.",
+      "publishedAt": "2026-12-11T08:20:30.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Rebounds as Tech Stocks Rout Sends Dollar, Yields Sliding",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
+      "category": "finance",
+      "excerpt": "Gold rebounded from its biggest one-day drop since September, as a rout in technology stocks spurred demand for havens and pushed Treasury yields lower.",
+      "publishedAt": "2026-12-10T23:35:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Reliance to Pay India $1.77 Billion to Settle Gas Dispute",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/reliance-to-pay-india-govt-1-77b-to-settle-kg-basin-case",
+      "category": "finance",
+      "excerpt": "Reliance Industries Ltd. has agreed to pay the Indian government 163.7 billion rupees ($1.8 billion) to settle a decade-old dispute over revenue from the alleged migration of gas from fields operated by state-run Oil & Natural Gas Corp. into its adjoining area.",
+      "publishedAt": "2026-12-11T06:40:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Expropriation and State Power Over Property Rights",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/expropriation-and-state-power-over-property-rights",
+      "category": "finance",
+      "excerpt": "When is your property not really your property?",
+      "publishedAt": "2026-12-11T09:00:00.000Z"
+    }
+  ]
+}

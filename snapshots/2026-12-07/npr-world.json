@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-07T03:45:40.830Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 63,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Israel's Gadi Eisenkot announces formation of government",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "category": "politics",
+      "excerpt": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+      "publishedAt": "2026-12-06T22:49:07.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+      "category": "politics",
+      "excerpt": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+      "publishedAt": "2026-12-06T22:49:03.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "category": "politics",
+      "excerpt": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+      "publishedAt": "2026-12-06T20:46:57.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "category": "politics",
+      "excerpt": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "publishedAt": "2026-12-06T17:13:38.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "category": "politics",
+      "excerpt": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+      "publishedAt": "2026-12-06T14:55:35.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+      "category": "politics",
+      "excerpt": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
+      "publishedAt": "2026-12-06T09:20:25.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
+      "category": "politics",
+      "excerpt": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+      "publishedAt": "2026-12-06T08:53:14.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Young Nigerians going off campus and getting online as social media industry booms",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+      "category": "politics",
+      "excerpt": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+      "publishedAt": "2026-12-05T22:48:43.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "category": "politics",
+      "excerpt": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+      "publishedAt": "2026-12-05T12:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "category": "politics",
+      "excerpt": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "publishedAt": "2026-12-05T10:43:08.000Z"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-08T07:50:44.957Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 613,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
+      "category": "finance",
+      "excerpt": "Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve’s final policy meeting of the year.",
+      "publishedAt": "2026-12-07T23:30:12.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Horizons Middle East & Africa 12/8/2026 (Video)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/horizons-middle-east-africa-12-8-2026-video",
+      "category": "finance",
+      "excerpt": "",
+      "publishedAt": "2026-12-08T07:42:15.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Japan Government Bonds Rally as Takaichi Seeks to Free Up Funds",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-bonds-jgb-rally-demand-for-long-dated-debt-improves",
+      "category": "finance",
+      "excerpt": "Japanese government bonds rallied on Tuesday, with the biggest gains in long-dated notes as investors took heart from strong demand at a debt auction and Prime Minister Sanae Takaichi’s efforts to free up surplus funds.",
+      "publishedAt": "2026-12-08T06:18:09.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Asia Alts: GCC Investment in China Private Equity Rises",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/asia-alts-gcc-investment-in-china-private-equity-rises-video",
+      "category": "finance",
+      "excerpt": "Asia is drawing increased investor attention as AI and private markets expand and global supply chains continue to shift. At the same time, US-China trade tensions and conflict in the Middle East are creating risks but also new opportunities. Melissa J. Ma, Co-Founder and Managing Partner of Asia Al",
+      "publishedAt": "2026-12-08T07:39:15.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "AFC Invests $306 Million in African Power Developer Gridworks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/afc-invests-306-million-in-african-power-developer-gridworks",
+      "category": "finance",
+      "excerpt": "Africa Finance Corp. is investing $306 million in electricity developer Gridworks Development Partners LLP, to help fund the construction and expansion of transmission and distribution networks across the continent.",
+      "publishedAt": "2026-12-08T07:38:39.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "British American Tobacco Announces £1.5 Billion Share Buyback",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/british-american-tobacco-announces-1-5-billion-share-buyback",
+      "category": "finance",
+      "excerpt": "Plus, oil majors’ outsized influence on the FTSE 100",
+      "publishedAt": "2026-12-08T07:38:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Al Suwaidi: Need More Diversification in Energy Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/al-suwaidi-need-more-diversification-in-energy-markets-video",
+      "category": "finance",
+      "excerpt": "Abu Dhabi’s Altérra is looking to raise $1.6 billion for a climate-focused fund. First Abu Dhabi Bank has announced it will commit $100 million to the fund, joining Spain’s BBVA, which anchored the co-investment vehicle earlier this year. Majid Al Suwaidi, CEO of ALTÉRRA spoke exclusively to Bloombe",
+      "publishedAt": "2026-12-08T07:29:03.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "JPMorgan Cuts Korea’s Kospi Target by 42% as AI Trade Stutters",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/jpmorgan-slashes-kospi-korean-stock-target-ai-trade-stutters",
+      "category": "finance",
+      "excerpt": "Strategists at JPMorgan Chase & Co. cut their Korean stock target by 42% due to deteriorating investor sentiment on AI, reversing course after a series of hikes earlier this year.",
+      "publishedAt": "2026-12-08T06:53:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Small Caps Set to End Years of Underperformance: Taking Stock",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/small-caps-set-to-end-years-of-underperformance-taking-stock",
+      "category": "finance",
+      "excerpt": "Small caps are set to snap half a decade of underperformance against larger peers, attracting investors looking to diversify from the AI trade with valuations that remain enticing.",
+      "publishedAt": "2026-12-08T07:19:46.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Northern Star Rejects Latest Takeover Offer From Gold Fields",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields",
+      "category": "finance",
+      "excerpt": "Australia’s biggest gold miner Northern Star Resources Ltd. has rejected a second takeover offer from Gold Fields Ltd., saying the sweetened cash portion was not sufficiently compelling.",
+      "publishedAt": "2026-12-07T21:30:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China’s Copper Imports Surge as Traders Rush to Ease Squeeze",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open",
+      "category": "finance",
+      "excerpt": "China’s monthly copper imports rose to the highest in nearly two years, with volumes likely to rise further as buyers seek more metal overseas to address a prolonged supply crunch.",
+      "publishedAt": "2026-12-08T03:38:15.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Oil Supertankers Bound for Fujairah U-Turn After Recent Attacks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks",
+      "category": "finance",
+      "excerpt": "A couple of Japanese-controlled oil supertankers heading to Fujairah have paused in the Arabian Sea, a possible sign shipowners are becoming wary of picking up crude in the trans-shipment area following multiple attacks in recent days.",
+      "publishedAt": "2026-12-08T07:04:37.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India Orders Release of Seized Scotch Whisky Amid UK Trade Row",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-orders-release-of-seized-scotch-whisky-amid-uk-trade-row",
+      "category": "finance",
+      "excerpt": "India has ordered conditional release of seized shipments of bulk Scotch whisky, weeks after businesses raised concerns over the held up goods following an import duty dispute.",
+      "publishedAt": "2026-12-08T06:57:13.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nasdaq Futures Rise as AI Trade Steadies, Oil Dips: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+      "category": "finance",
+      "excerpt": "Nasdaq futures rose as concerns over the artificial intelligence trade eased following two days of selling sparked by turmoil at Nvidia Corp. The chipmaker’s shares rallied in overnight trading, while crude oil and Bitcoin declined.",
+      "publishedAt": "2026-12-07T22:06:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Brazil Unveils Debut Panda Bond as Lula Strengthens China Links",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/brazil-unveils-debut-panda-bond-domestic-debt-market-lula-strengthens-china-links",
+      "category": "finance",
+      "excerpt": "Brazil revealed plans for its inaugural panda bond in China’s domestic debt market as it looks to deepen financial ties with its largest trading partner.",
+      "publishedAt": "2026-12-08T06:55:08.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Kenya Court Rules Trump’s America First Health Deal Violated Law",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/kenya-court-rules-trump-america-first-health-deal-violated-law",
+      "category": "finance",
+      "excerpt": "A Kenyan high court has quashed a $2.5 billion US health deal, saying provisions on sharing health data were unconstitutional for violating privacy.",
+      "publishedAt": "2026-12-08T06:54:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "FTSE 100 Live Updates: UK Stocks Set to Lag Market Rebound",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-08/ftse-100-live-updates-pound-gilts-bonds-bat-ai-trade-nvidia-oil-prices-what-s-moving-uk-markets-right-now-markets-today-mxecagha",
+      "category": "finance",
+      "excerpt": "",
+      "publishedAt": "2026-12-08T06:49:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bharat Forge-Led Group to Make India Fighter Jet Prototypes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/bharat-forge-led-group-wins-bid-to-make-india-fighter-jet-models",
+      "category": "finance",
+      "excerpt": "A consortium led by Bharat Forge Ltd. has won a contract to develop prototypes for India’s indigenous fifth-generation stealth fighter project, according to people aware of the development.",
+      "publishedAt": "2026-12-07T16:28:33.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Oil Holds Decline Even as Tankers Attacked Near Hormuz",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/oil-holds-decline-even-as-tankers-attacked-near-hormuz-video",
+      "category": "finance",
+      "excerpt": "Oil held a three-day decline as resilient crude exports from the Persian Gulf outweighed escalating attacks on tankers. Several vessels have been targeted near the key oil-shipping hub Fujairah since Friday, while a liquefied natural gas tanker was reportedly struck by a projectile in the Strait of ",
+      "publishedAt": "2026-12-08T06:44:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "UK’s Grid Operator Warns of Tight Power Supplies for Second Day",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/uk-grid-national-energy-system-operator-neso-warns-tight-power-supplies-second-day",
+      "category": "finance",
+      "excerpt": "The UK faces yet another electricity squeeze on Tuesday, calling on generators to make additional capacity available as the buffer of spare supply fell below required levels.",
+      "publishedAt": "2026-12-08T06:37:11.000Z"
+    }
+  ]
+}

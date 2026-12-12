@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-08T07:50:44.128Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 114,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "category": "tech",
+      "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "publishedAt": "2026-12-07T23:21:34.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "category": "tech",
+      "excerpt": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "publishedAt": "2026-12-07T21:52:18.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "category": "tech",
+      "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "publishedAt": "2026-12-07T21:23:35.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "category": "tech",
+      "excerpt": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "publishedAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "category": "tech",
+      "excerpt": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+      "publishedAt": "2026-12-07T19:56:22.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
+      "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      "category": "tech",
+      "excerpt": "Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027.",
+      "publishedAt": "2026-12-07T18:39:09.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "category": "tech",
+      "excerpt": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "publishedAt": "2026-12-07T18:37:57.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+      "category": "tech",
+      "excerpt": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+      "publishedAt": "2026-12-07T17:00:03.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Reddit tightens teens’ access to chat, mature content, and more",
+      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+      "category": "tech",
+      "excerpt": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+      "publishedAt": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+      "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+      "category": "tech",
+      "excerpt": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+      "publishedAt": "2026-12-07T16:46:51.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "category": "tech",
+      "excerpt": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "publishedAt": "2026-12-07T15:47:33.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The New York Times is acquiring Letterboxd for $330M",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+      "category": "tech",
+      "excerpt": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+      "publishedAt": "2026-12-07T14:35:25.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "category": "tech",
+      "excerpt": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+      "publishedAt": "2026-12-07T14:33:53.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "LG’s battery business resumes partial production after cyberattack",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+      "category": "tech",
+      "excerpt": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+      "publishedAt": "2026-12-07T14:18:44.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "category": "tech",
+      "excerpt": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "publishedAt": "2026-12-07T14:09:15.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "category": "tech",
+      "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "publishedAt": "2026-12-07T14:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "category": "tech",
+      "excerpt": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "publishedAt": "2026-12-07T13:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "category": "tech",
+      "excerpt": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "publishedAt": "2026-12-06T21:42:49.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "category": "tech",
+      "excerpt": "This was probably inevitable.",
+      "publishedAt": "2026-12-06T21:03:40.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "category": "tech",
+      "excerpt": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "publishedAt": "2026-12-06T20:29:22.000Z"
+    }
+  ]
+}

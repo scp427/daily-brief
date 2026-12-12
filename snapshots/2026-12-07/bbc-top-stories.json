@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-07T03:45:40.974Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 30,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Hospital bosses given one month to draw up plans to end corridor care",
+      "url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Trusts in England will be given targets and hospitals placed in league tables, with the aim of eradicating the practice by December 2028.",
+      "publishedAt": "2026-12-07T00:56:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "publishedAt": "2026-12-07T01:32:32.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: What hurdles remain for Eisenkot to become Israel's next PM?",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "publishedAt": "2026-12-06T22:51:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+      "publishedAt": "2026-12-06T18:46:09.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+      "publishedAt": "2026-12-06T15:00:43.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+      "publishedAt": "2026-12-07T01:20:04.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Police probe part of Lucy Letby investigation",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
+      "publishedAt": "2026-12-06T14:06:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+      "url": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+      "publishedAt": "2026-12-06T21:45:56.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Body of missing child found in pond, say police",
+      "url": "https://www.bbc.co.uk/news/articles/c98r74lknvmgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The child's death is being treated as unexplained but not suspicious, says Surrey Police.",
+      "publishedAt": "2026-12-06T20:36:16.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+      "publishedAt": "2026-12-07T03:29:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "publishedAt": "2026-12-07T00:45:21.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Two men arrested after girl dies crossing Channel",
+      "url": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
+      "publishedAt": "2026-12-06T13:48:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "publishedAt": "2026-12-07T00:05:38.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "publishedAt": "2026-12-07T00:05:33.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Why reading to kids can boost their life chances",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vwj3ex9d0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Parents tell BBC News how a reading project is helping their children's chances of a healthy future.",
+      "publishedAt": "2026-12-07T00:08:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "I found out I had incurable bowel cancer at 21 - you're never 'too young'",
+      "url": "https://www.bbc.co.uk/news/articles/cqgklr4zzvklo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Sophie is one of a rising number of younger people being diagnosed with bowel cancer.",
+      "publishedAt": "2026-12-06T21:45:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'Putin hates Britain' and 'Red and blue murder'",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkl0m82n5ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The release of a new Premier League 958-page report on Manchester City's cheating scandal has dominated several headlines.",
+      "publishedAt": "2026-12-07T02:49:47.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
+      "publishedAt": "2026-12-06T21:27:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
+      "publishedAt": "2026-12-06T17:18:09.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Pies minced as lorry hits Britain's most bashed bridge",
+      "url": "https://www.bbc.co.uk/news/articles/cw24edj2p17mo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The railway bridge was recently named Britain's most bashed bridge by Network Rail.",
+      "publishedAt": "2026-12-06T14:21:58.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "publishedAt": "2026-12-06T16:45:33.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+      "publishedAt": "2026-12-06T12:58:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "publishedAt": "2026-12-07T01:35:32.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "publishedAt": "2026-12-06T16:45:42.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Water Pressure: When the Taps Run Dry",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m003529j?at_mid=zoAyG06Y2n&at_campaign=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m003529j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_bbc_team=BBC&at_creation=News",
+      "category": "society",
+      "excerpt": "The BBC investigates a water company which left tens of thousands of homes without supply.",
+      "publishedAt": "2026-12-04T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Russell Crowe stars as betrayed Roman general in the historical epic",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0026dmm/gladiator?at_mid=h97xnymUGq&at_campaign=Gladiator&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0026dmm&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "A hero will rise. Russell Crowe and Joaquin Phoenix in Ridley Scott's Oscar-winning epic",
+      "publishedAt": "2026-11-27T23:27:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "publishedAt": "2026-12-06T18:46:09.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+      "publishedAt": "2026-12-06T23:27:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Trump defeats Wu to claim third UK title",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Perhaps nobody had told Judd Trump the narrative heading into the weekend at the UK Championship had revolved around a changing of the guard and new era of Chinese domination. Or perhaps they did and he simply ignored it.",
+      "publishedAt": "2026-12-06T16:27:23.000Z"
+    }
+  ]
+}

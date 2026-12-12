@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-10T10:43:20.838Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 356,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "category": "tech",
+      "excerpt": "48 points · 2 comments",
+      "publishedAt": "2026-12-10T10:10:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "category": "tech",
+      "excerpt": "289 points · 108 comments",
+      "publishedAt": "2026-12-10T04:39:10.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "category": "tech",
+      "excerpt": "1100 points · 425 comments",
+      "publishedAt": "2026-12-09T18:16:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "category": "tech",
+      "excerpt": "85 points · 48 comments",
+      "publishedAt": "2026-12-09T01:34:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "category": "tech",
+      "excerpt": "237 points · 131 comments",
+      "publishedAt": "2026-12-10T02:39:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "category": "tech",
+      "excerpt": "178 points · 53 comments",
+      "publishedAt": "2026-12-08T13:18:55.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "category": "tech",
+      "excerpt": "181 points · 39 comments",
+      "publishedAt": "2026-12-10T01:10:32.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "category": "tech",
+      "excerpt": "17 points · 2 comments",
+      "publishedAt": "2026-12-10T08:34:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "category": "tech",
+      "excerpt": "6 points · 10 comments",
+      "publishedAt": "2026-12-10T10:00:28.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Toaster – Turns whatever’s playing into live Strudel code",
+      "url": "https://toaster.locust.lol",
+      "category": "tech",
+      "excerpt": "98 points · 16 comments",
+      "publishedAt": "2026-12-08T03:48:29.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "category": "tech",
+      "excerpt": "445 points · 222 comments",
+      "publishedAt": "2026-12-09T21:29:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Stolen ebike recovery, the FLIT way",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "category": "tech",
+      "excerpt": "13 points · 5 comments",
+      "publishedAt": "2026-12-10T09:37:38.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Learning differential equations from noisy time series on CPU in O(1) memory",
+      "url": "https://causisresearch.com/notes/odes-in-constant-memory/",
+      "category": "tech",
+      "excerpt": "26 points · 1 comments",
+      "publishedAt": "2026-12-07T10:05:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "category": "tech",
+      "excerpt": "30 points · 0 comments",
+      "publishedAt": "2026-12-10T06:20:01.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A better description of LSM trees",
+      "url": "https://www.scattered-thoughts.net/writing/a-better-description-of-lsm-trees/",
+      "category": "tech",
+      "excerpt": "28 points · 2 comments",
+      "publishedAt": "2026-12-07T19:28:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "category": "tech",
+      "excerpt": "248 points · 99 comments",
+      "publishedAt": "2026-12-09T21:03:04.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "category": "tech",
+      "excerpt": "181 points · 77 comments",
+      "publishedAt": "2026-12-10T00:10:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "category": "tech",
+      "excerpt": "5 points · 1 comments",
+      "publishedAt": "2026-12-10T10:04:07.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "category": "tech",
+      "excerpt": "555 points · 180 comments",
+      "publishedAt": "2026-12-09T14:59:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "category": "tech",
+      "excerpt": "344 points · 241 comments",
+      "publishedAt": "2026-12-10T04:24:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "category": "tech",
+      "excerpt": "609 points · 293 comments",
+      "publishedAt": "2026-12-09T21:16:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: Where Is the AI Productivity?",
+      "url": "https://news.ycombinator.com/item?id=50835699",
+      "category": "tech",
+      "excerpt": "The main page is filled with negative titles like exploits and cryptography being cracked or people losing their jobs. LLMs are a massive productivity booster in my experience. Where are all the positive cases of productivity improving, things getting cheaper etc?",
+      "publishedAt": "2026-12-10T09:25:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "category": "tech",
+      "excerpt": "82 points · 35 comments",
+      "publishedAt": "2026-12-10T00:34:37.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+      "url": "https://awill.co/uwb-pt1",
+      "category": "tech",
+      "excerpt": "an introduction to magical technology known as ultra-wideband(uwb).",
+      "publishedAt": "2026-12-10T05:26:16.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "category": "tech",
+      "excerpt": "251 points · 74 comments",
+      "publishedAt": "2026-12-09T19:05:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Early Humans May Have Kept Souvenirs to Help Remember Their Lives",
+      "url": "https://www.sci.news/archaeology/paleolithic-souvenirs-15229.html",
+      "category": "tech",
+      "excerpt": "67 points · 29 comments",
+      "publishedAt": "2026-12-08T14:10:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "category": "tech",
+      "excerpt": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers.Search is no longer useful, assuming it hasn&#x27;t been replaced with AI al",
+      "publishedAt": "2026-12-09T10:29:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;torrentfreak.com&#x2F;images&#x2F;concord-anthropic-tac.pdf",
+      "publishedAt": "2026-12-09T18:43:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How the Heck Do Touchscreens Work? (An Interactive Exploration)",
+      "url": "https://perthirtysix.com/how-the-heck-do-touchscreens-work",
+      "category": "tech",
+      "excerpt": "52 points · 4 comments",
+      "publishedAt": "2026-12-08T03:46:14.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Fighting Dinos (website for kids from the American Museum of Natural History)",
+      "url": "https://www.amnh.org/explore/ology/paleontology/fighting-dinos2",
+      "category": "tech",
+      "excerpt": "6 points · 1 comments",
+      "publishedAt": "2026-12-08T02:24:56.000Z"
+    }
+  ]
+}

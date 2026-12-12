@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-business",
+  "fetchedAt": "2026-12-09T07:02:44.087Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 27,
+  "items": [
+    {
+      "sourceId": "bbc-business",
+      "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+      "publishedAt": "2026-12-09T00:00:11.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "publishedAt": "2026-12-08T18:58:15.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "publishedAt": "2026-12-09T06:36:58.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Ferrari boss says controversial EV was launched in wrong colour",
+      "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+      "publishedAt": "2026-12-09T04:23:48.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+      "publishedAt": "2026-12-08T13:37:16.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "A resurgence for the soap that grows on trees",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "publishedAt": "2026-12-09T00:00:08.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+      "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+      "publishedAt": "2026-12-08T15:47:05.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "publishedAt": "2026-12-08T17:47:05.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "publishedAt": "2026-12-08T10:17:17.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Tories pledge to scrap stamp duty on shares for most companies",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+      "publishedAt": "2026-12-08T12:40:14.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "India to release bulk whisky held in trade tariff row",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+      "publishedAt": "2026-12-08T11:13:22.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+      "publishedAt": "2026-12-08T11:35:44.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Social media to be banned for under-16s from May",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+      "publishedAt": "2026-12-07T22:30:03.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "More than 10,000 homes built on flood-risk land this year",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+      "publishedAt": "2026-12-08T01:30:12.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "A combination of the two companies would have marked one of the largest mergers in history.",
+      "publishedAt": "2026-12-07T14:50:45.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+      "publishedAt": "2026-12-08T02:05:35.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Warning ticket prices will rise if more budget airlines collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+      "publishedAt": "2026-12-07T09:09:20.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "publishedAt": "2026-12-07T21:16:30.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "publishedAt": "2026-12-07T00:28:13.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Are you already spending too much? Here's how to stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+      "publishedAt": "2026-12-07T09:11:39.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "publishedAt": "2026-12-07T10:47:52.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "publishedAt": "2026-12-07T11:56:44.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+      "publishedAt": "2026-12-06T01:04:36.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Business secretary warns against laws to slow AI development",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+      "publishedAt": "2026-12-06T14:43:37.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Do you need a back-up bank account? Why millions of people already have one",
+      "url": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "publishedAt": "2026-12-06T00:57:49.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+      "publishedAt": "2026-12-06T18:46:09.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Distilleries say tax rises forcing them to change how they work",
+      "url": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
+      "publishedAt": "2026-12-07T09:30:42.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why people see totally different social media comments",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "publishedAt": "2026-12-04T00:14:54.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "publishedAt": "2026-12-03T00:08:05.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Could hackers take control of your car?",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "publishedAt": "2026-12-02T00:49:42.000Z"
+    }
+  ]
+}

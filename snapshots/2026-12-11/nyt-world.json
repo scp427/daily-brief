@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-11T11:45:06.420Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 62,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+      "category": "politics",
+      "excerpt": "The Alternative for Germany took power in an eastern state on Tuesday. It has since announced an all-male cabinet and appointed people with both extremist and centrist backgrounds.",
+      "publishedAt": "2026-12-11T10:34:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Trump Ally Who Helped Bring MAGA to Latin America",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
+      "category": "politics",
+      "excerpt": "Fernando Cerimedo has been feted at Mar-a-Lago and helped fuel a rightward shift in Latin America. Now, he is accused of ordering a hit on his former girlfriend.",
+      "publishedAt": "2026-12-11T10:00:16.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
+      "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Gadi Eisenkot began assuming his responsibilities after Parliament ousted Benjamin Netanyahu’s far-right government.",
+      "publishedAt": "2026-12-11T10:14:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
+      "url": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
+      "category": "politics",
+      "excerpt": "The ruling ended the ordeal of Esther Wanja Muthoni, a domestic worker who had been sentenced to 100 lashes for giving birth out of wedlock.",
+      "publishedAt": "2026-12-11T11:34:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
+      "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
+      "category": "politics",
+      "excerpt": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
+      "publishedAt": "2026-12-11T05:01:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
+      "category": "politics",
+      "excerpt": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
+      "publishedAt": "2026-12-11T07:48:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Australia Under Siege as Cyberattacks Spread to Banking, Retail and Government",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+      "publishedAt": "2026-12-11T06:29:28.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
+      "category": "politics",
+      "excerpt": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
+      "publishedAt": "2026-12-11T05:01:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Punch, the Lonely Monkey Who Won Global Fame, Has Died",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+      "category": "politics",
+      "excerpt": "The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.",
+      "publishedAt": "2026-12-11T11:02:28.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ursula von der Leyen, Key European Union Leader, Won’t Seek a Third Term",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html",
+      "category": "politics",
+      "excerpt": "A famed workaholic who has centralized power within the European Union’s executive arm, Ms. von der Leyen is planning an exit.",
+      "publishedAt": "2026-12-10T22:42:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+      "category": "politics",
+      "excerpt": "President Vladimir V. Putin of Russia used his annual news conference to issue a broadside against Ukraine’s European allies.",
+      "publishedAt": "2026-12-10T20:40:48.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+      "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot, a center-right former military chief of staff, successfully created a minority government and replaced Benjamin Netanyahu as Israel’s prime minister.",
+      "publishedAt": "2026-12-11T11:36:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+      "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+      "category": "politics",
+      "excerpt": "Cheap explosive drones, once concentrated on rural battlefields, are increasingly threatening civilians in cities and towns.",
+      "publishedAt": "2026-12-10T23:40:01.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+      "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html",
+      "category": "politics",
+      "excerpt": "The move is part of a plan to modernize the country’s ability to collect intelligence at home and abroad as its relationship with the United States sours.",
+      "publishedAt": "2026-12-10T20:36:03.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+      "category": "politics",
+      "excerpt": "In one of his first interviews since being dismissed, Gen. Oleksandr Syrskyi warned that allies were not doing enough to modernize their own defenses.",
+      "publishedAt": "2026-12-11T10:14:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+      "url": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+      "category": "politics",
+      "excerpt": "Some marine gastropods carefully choose what to affix to their shells, it turns out. What does that say about our own collecting instincts?",
+      "publishedAt": "2026-12-11T10:01:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Anarchy in the U.K. … and Everywhere Else",
+      "url": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
+      "category": "politics",
+      "excerpt": "Fifty years after the Sex Pistols shocked Britain, musicians from Brazil to China explain how they bootlegged, adapted and reinvented punk on their own terms.",
+      "publishedAt": "2026-12-11T10:00:33.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+      "category": "politics",
+      "excerpt": "There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.",
+      "publishedAt": "2026-12-11T10:04:24.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
+      "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-12-11T02:04:09.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
+      "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-12-11T01:33:21.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html",
+      "category": "politics",
+      "excerpt": "Residents of Gaza and the West Bank said they hoped Israel’s new leader, Gadi Eisenkot, would improve their dire circumstances.",
+      "publishedAt": "2026-12-11T09:59:25.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
+      "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html",
+      "category": "politics",
+      "excerpt": "He was indicted last month on charges of possessing 35-millimeter film negatives of minors and other materials, prosecutors said.",
+      "publishedAt": "2026-12-10T23:43:04.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
+      "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+      "category": "politics",
+      "excerpt": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
+      "publishedAt": "2026-12-10T23:00:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
+      "category": "politics",
+      "excerpt": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
+      "publishedAt": "2026-12-11T08:06:14.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started.",
+      "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister",
+      "category": "politics",
+      "excerpt": "Benjam",
+      "publishedAt": "2026-12-10T22:03:47.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot’s Fragile Minority Government Will Face Challenges",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Gadi Eisenkot of Israel helms a governing coalition that is already contending with deep divisions, analysts say.",
+      "publishedAt": "2026-12-11T10:05:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Year’s Best Performances",
+      "url": "https://www.nytimes.com/2026/12/10/world/the-best-performances-2026-gadi-eisenkot.html",
+      "category": "politics",
+      "excerpt": "Our culture critic hands out his own quirky awards for the year in acting.",
+      "publishedAt": "2026-12-11T05:50:26.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister.",
+      "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/oscillating-between-vitriol-and-pathos-netanyahu-delivers-what-may-be-his-last-speech-as-prime-minister",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-12-10T19:37:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Danish Network Coerced the Man It Pranked in TV Show, Inquiry Finds",
+      "url": "https://www.nytimes.com/2026/12/10/world/europe/denmark-bullying-rasmus-show.html",
+      "category": "politics",
+      "excerpt": "Investigators reported that a Danish comedian, Rasmus Wallbridge, who had been tricked by his friends into thinking he was making a movie, was coerced into participating.",
+      "publishedAt": "2026-12-10T21:29:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+      "category": "politics",
+      "excerpt": "Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.",
+      "publishedAt": "2026-12-10T21:54:55.000Z"
+    }
+  ]
+}

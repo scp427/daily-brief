@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-09T07:02:44.341Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 88,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
+      "category": "politics",
+      "excerpt": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
+      "publishedAt": "2026-12-09T05:45:45.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Kenyan High Court Voids Health Deal With U.S.",
+      "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+      "category": "politics",
+      "excerpt": "The court also ruled that an agreement for Kenya to share citizens’ health data with the United States was unconstitutional.",
+      "publishedAt": "2026-12-08T22:09:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russia Poses a Threat to All of Europe, Polish Leader Tells Beijing",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Donald Tusk of Poland joined a parade of European leaders meeting with top Chinese officials, hoping to alter Beijing’s approach to the war in Ukraine and to trade.",
+      "publishedAt": "2026-12-09T03:38:55.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over the military drafting of ultra-Orthodox men. A vote to form a new government could come Thursday.",
+      "publishedAt": "2026-12-08T19:04:59.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
+      "category": "politics",
+      "excerpt": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory military service.",
+      "publishedAt": "2026-12-08T20:59:21.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+      "category": "politics",
+      "excerpt": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
+      "publishedAt": "2026-12-08T19:36:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "K-Pop Group NewJeans to Return as a Duo After Feud With Label",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
+      "category": "politics",
+      "excerpt": "The five original members of the band tried to quit their label but were ordered back by a court. Only two are returning under the NewJeans name.",
+      "publishedAt": "2026-12-08T20:23:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "In Indonesia, Criticizing the Government Is Getting Dangerous",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+      "category": "politics",
+      "excerpt": "In the world’s third-largest democracy, the consequences of criticizing the government of President Prabowo Subianto are becoming increasingly severe.",
+      "publishedAt": "2026-12-08T10:02:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+      "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+      "category": "politics",
+      "excerpt": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+      "publishedAt": "2026-12-08T11:24:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Australian Arrested on Suspicion of Collecting Information for China",
+      "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+      "category": "politics",
+      "excerpt": "The police said the 40-year-old man arrested in Sydney had assembled dossiers on Hong Kong democracy activists, religious leaders and Australian officials for China’s top spy agency.",
+      "publishedAt": "2026-12-08T22:20:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
+      "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot’s new government must survive a critical vote in Parliament in the next week while facing potential unrest from within his own coalition.",
+      "publishedAt": "2026-12-07T16:01:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html",
+      "category": "politics",
+      "excerpt": "Lawmakers in a state in eastern Germany elected a premier from the Alternative for Germany party, breaking a firewall against far-right parties that had held since the end of the Nazi era.",
+      "publishedAt": "2026-12-08T16:11:22.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Hottest Destination Wedding of 2027: Stonehenge",
+      "url": "https://www.nytimes.com/2026/12/07/world/europe/stonehenge-weddings-uk.html",
+      "category": "politics",
+      "excerpt": "The famed Neolithic monument in southern England will play host to legal marriage ceremonies for the first time, on four dates next year.",
+      "publishedAt": "2026-12-07T14:40:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
+      "url": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+      "category": "politics",
+      "excerpt": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+      "publishedAt": "2026-12-07T16:31:24.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+      "category": "politics",
+      "excerpt": "The attack on Kingdom Tower was the latest in a string of recent strikes on the nation’s capital, underscoring the ability of the Iran-backed rebels in Yemen to hit deep inside Saudi Arabia.",
+      "publishedAt": "2026-12-09T02:32:45.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Girl, 7, Receives U.K.’s Top Civilian Honor for Bravery in Southport Attack",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/southport-attack-george-cross-awarded.html",
+      "category": "politics",
+      "excerpt": "The girl was awarded the George Cross for shielding two other young children during the attack, which left three others dead in 2024.",
+      "publishedAt": "2026-12-08T22:33:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A.I. Encryption Alarm Bells",
+      "url": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html",
+      "category": "politics",
+      "excerpt": "It hasn’t broken the internet yet, but artificial intelligence is finding new ways to crack the math that keeps your data safe.",
+      "publishedAt": "2026-12-09T05:38:48.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Sustainable Shopping Tips",
+      "url": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
+      "category": "politics",
+      "excerpt": "How to buy greener without breaking your budget.",
+      "publishedAt": "2026-12-08T19:54:36.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "One Family’s Story, Reported 2,000 Miles Apart",
+      "url": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
+      "category": "politics",
+      "excerpt": "A man who died in the Brooklyn building collapse last month was buried in his hometown in Guatemala. Times journalists were there for the journey.",
+      "publishedAt": "2026-12-08T20:40:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
+      "url": "https://www.nytimes.com/2026/12/08/world/solange-alexandre-dead.html",
+      "category": "politics",
+      "excerpt": "On her old green bicycle, she rode hundreds of miles delivering documents, information and correspondence to the anti-German underground.",
+      "publishedAt": "2026-12-09T03:01:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+      "category": "politics",
+      "excerpt": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+      "publishedAt": "2026-12-08T22:41:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "category": "politics",
+      "excerpt": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+      "publishedAt": "2026-12-08T17:18:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Why Israel’s Emerging Government Appears Fragile",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot announced that he was ready to form Israel’s next government, aiming to fulfill his pledge to oust Benjamin Netanyahu. Our reporter Aaron Boxerman, who covers Israel and the broader Middle East, explains the coalition’s fragile math.",
+      "publishedAt": "2026-12-08T16:04:26.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+      "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+      "category": "politics",
+      "excerpt": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
+      "publishedAt": "2026-12-08T15:32:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Who is Ulrich Siegmund?",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt",
+      "category": "politics",
+      "excerpt": "Ulrich Siegmund, 36, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
+      "publishedAt": "2026-12-08T08:29:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/heres-the-latest",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-12-08T13:40:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How A.I. Is Transforming Schools in China",
+      "url": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+      "category": "politics",
+      "excerpt": "Teachers in China are using A.I. to build custom shooter games and 3D models for the class. The push is part of a government mandate, even though it is unclear whether A.I. tools help or harm learning.",
+      "publishedAt": "2026-12-08T11:26:16.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+      "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+      "category": "politics",
+      "excerpt": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
+      "publishedAt": "2026-12-08T14:57:26.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Spasms of Political Violence Test Venezuelan Claims of New Era",
+      "url": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html",
+      "category": "politics",
+      "excerpt": "An attack on striking miners came only days after the country’s opposition leader was ambushed by government supporters at a Mass.",
+      "publishedAt": "2026-12-08T00:52:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
+      "url": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html",
+      "category": "politics",
+      "excerpt": "Jessica Lancini, convicted of murdering her husband, escaped a Belgian prison on Sunday after a private visit with her daughter, who stayed in the facility.",
+      "publishedAt": "2026-12-08T16:55:18.000Z"
+    }
+  ]
+}

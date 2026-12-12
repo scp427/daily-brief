@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-07T03:45:39.274Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 418,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "The Last Human Release of SQLite",
+      "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T21:35:36.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are the filter / map / reduce of error handling?",
+      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T18:51:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T11:46:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Intel Hyper-Threading bug in multiple Core CPU generations",
+      "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html",
+      "category": "tech",
+      "excerpt": "Intel erratum documentation: https://edc.intel.com/output/DownloadPdfDocument?id=11862 Comments",
+      "publishedAt": "2026-12-06T16:56:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Embedded Rust from Scratch",
+      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T06:52:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "For random numbers on the GPU, encrypt a counter",
+      "url": "https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T15:03:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T13:59:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Minisign 2 is here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T21:49:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How we sped up Forester by 10x",
+      "url": "https://www.forester-notes.org/K9UX/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T10:25:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Aseprite Model Maker 3D",
+      "url": "https://puszke.itch.io/asepritemodelmaker",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T06:13:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Create your own TLA+ tools",
+      "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T23:25:42.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Turning BIRD configuration language into NixOS modules through lexer and parser specifications",
+      "url": "https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T14:27:51.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "NixOS is not just a distro — it's a manifesto",
+      "url": "https://r1w1s1.github.io/articles/nixos-manifesto/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-07T01:26:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Trickles: A Stateless Network Stack for Improved Scalability, Resilience, and Flexibility (2005)",
+      "url": "https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T08:32:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Avent of TinyGo: //go:inline",
+      "url": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-07T02:04:23.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "addEventListener discards duplicates",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T20:14:36.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "NixOS deployment tool Colmena 0.6.0 released",
+      "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T21:54:51.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Software purpose built for Nix",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T07:57:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Expert commentaries on AI-generated mathematical proofs",
+      "url": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T20:37:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Snapshot tests in Gleam: smarter testing, less work",
+      "url": "https://youtu.be/0eosFpn0ywo?is=CDIjpVUtGJiHU2DW",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T07:20:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T02:27:35.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Steam, WebKit and the Road to Mac OS 9",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T15:55:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Why we fail to build software",
+      "url": "https://www.youtube.com/watch?v=vwCx2FraWYg",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T22:41:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Programming Domain Warping: Water, Fire and everything in between",
+      "url": "https://www.youtube.com/watch?v=AVTuFuE55Pg",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-06T12:24:28.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Metronomes in JavaScript (2019)",
+      "url": "https://meowni.ca/posts/metronomes/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-05T17:50:49.000Z"
+    }
+  ]
+}

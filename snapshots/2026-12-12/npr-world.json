@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-12T11:56:56.400Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 292,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+      "category": "politics",
+      "excerpt": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors.",
+      "publishedAt": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+      "category": "politics",
+      "excerpt": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+      "publishedAt": "2026-12-12T09:18:01.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+      "category": "politics",
+      "excerpt": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+      "publishedAt": "2026-12-11T22:05:31.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+      "category": "politics",
+      "excerpt": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+      "publishedAt": "2026-12-11T18:26:52.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Indonesia elects new vice president as authorities probe alleged plot",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+      "category": "politics",
+      "excerpt": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+      "publishedAt": "2026-12-11T13:55:39.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+      "category": "politics",
+      "excerpt": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+      "publishedAt": "2026-12-11T12:14:30.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+      "category": "politics",
+      "excerpt": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
+      "publishedAt": "2026-12-10T14:58:59.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+      "category": "politics",
+      "excerpt": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+      "publishedAt": "2026-12-10T13:18:59.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+      "category": "politics",
+      "excerpt": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+      "publishedAt": "2026-12-10T12:19:15.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "What to know about Israel's new government",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+      "category": "politics",
+      "excerpt": "Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government was sworn in Thursday night local time, following the historic elections in October.",
+      "publishedAt": "2026-12-10T09:44:44.000Z"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "simonwillison",
+  "fetchedAt": "2026-12-08T07:50:43.996Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 116,
+  "items": [
+    {
+      "sourceId": "simonwillison",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-07T23:57:32.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-07T21:46:56.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-07T07:03:41.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-07T05:33:18.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-06T21:40:29.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-05T23:57:34.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-05T23:12:52.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-05T18:13:53.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-05T06:14:18.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-04T23:54:46.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-04T23:34:10.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-04T18:48:52.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-03T23:59:21.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-03T19:04:57.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-03T05:06:41.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-02T23:59:03.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-02T20:09:05.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-01T23:59:01.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-01T23:08:10.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-01T21:53:09.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-01T20:48:54.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-01T16:10:18.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-01T00:04:32.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-30T19:57:27.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-29T23:58:09.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-29T22:28:22.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-28T17:45:40.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-28T06:28:23.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-28T02:50:55.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-11-27T23:57:17.000Z"
+    }
+  ]
+}

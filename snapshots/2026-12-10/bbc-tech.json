@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-tech",
+  "fetchedAt": "2026-12-10T10:43:21.616Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 170,
+  "items": [
+    {
+      "sourceId": "bbc-tech",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "publishedAt": "2026-12-10T10:10:25.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "publishedAt": "2026-12-10T08:18:07.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+      "publishedAt": "2026-12-10T03:04:24.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
+      "publishedAt": "2026-12-09T19:19:54.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "publishedAt": "2026-12-09T19:05:08.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "publishedAt": "2026-12-09T17:45:48.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+      "publishedAt": "2026-12-09T13:09:45.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "publishedAt": "2026-12-09T13:08:04.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
+      "url": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
+      "publishedAt": "2026-12-09T10:44:41.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "publishedAt": "2026-12-09T06:25:30.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "A resurgence for the soap that grows on trees",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "publishedAt": "2026-12-09T00:00:08.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "publishedAt": "2026-12-08T17:47:05.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
+      "publishedAt": "2026-12-08T17:14:28.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "AI is helping to provide essential government services to the people of Ukraine.",
+      "publishedAt": "2026-12-08T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "publishedAt": "2026-12-01T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Experts from around the world plot the progress of AI development every five years.",
+      "publishedAt": "2026-11-24T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Video gaming is huge - it's more lucrative than the movies and music combined.",
+      "publishedAt": "2026-11-17T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+      "publishedAt": "2026-12-05T01:00:17.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "publishedAt": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
+      "publishedAt": "2026-11-21T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034hf1?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Yasmin Morgan-Griffiths follows a team testing AI early warning systems for landslides.",
+      "publishedAt": "2026-11-14T01:00:00.000Z"
+    }
+  ]
+}

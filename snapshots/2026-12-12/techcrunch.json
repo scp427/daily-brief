@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-12T11:56:55.164Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 95,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "category": "tech",
+      "excerpt": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "publishedAt": "2026-12-12T00:11:21.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "category": "tech",
+      "excerpt": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "publishedAt": "2026-12-11T20:57:05.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "category": "tech",
+      "excerpt": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "publishedAt": "2026-12-11T18:35:40.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "category": "tech",
+      "excerpt": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+      "publishedAt": "2026-12-11T17:45:13.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "category": "tech",
+      "excerpt": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "publishedAt": "2026-12-11T16:10:27.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "category": "tech",
+      "excerpt": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "publishedAt": "2026-12-11T16:05:06.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "category": "tech",
+      "excerpt": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "publishedAt": "2026-12-11T15:59:27.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "category": "tech",
+      "excerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "publishedAt": "2026-12-11T07:41:20.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+      "category": "tech",
+      "excerpt": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
+      "publishedAt": "2026-12-11T06:13:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "category": "tech",
+      "excerpt": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "publishedAt": "2026-12-11T00:55:42.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "It shouldn’t be this easy to launch an online smear campaign",
+      "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+      "category": "tech",
+      "excerpt": "The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.",
+      "publishedAt": "2026-12-10T23:08:36.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4",
+      "url": "https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/",
+      "category": "tech",
+      "excerpt": "On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.",
+      "publishedAt": "2026-12-10T22:56:36.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+      "category": "tech",
+      "excerpt": "This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.",
+      "publishedAt": "2026-12-10T22:26:15.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "category": "tech",
+      "excerpt": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "publishedAt": "2026-12-10T21:58:08.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "category": "tech",
+      "excerpt": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "publishedAt": "2026-12-10T21:20:03.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "category": "tech",
+      "excerpt": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "publishedAt": "2026-12-10T21:14:59.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      "category": "tech",
+      "excerpt": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "publishedAt": "2026-12-10T21:09:57.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "category": "tech",
+      "excerpt": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+      "publishedAt": "2026-12-10T21:09:39.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "category": "tech",
+      "excerpt": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+      "publishedAt": "2026-12-10T19:18:10.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "category": "tech",
+      "excerpt": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "publishedAt": "2026-12-10T18:49:39.000Z"
+    }
+  ]
+}

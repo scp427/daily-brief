@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-12-10T10:43:22.122Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 17,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+      "publishedAt": "2026-12-10T05:49:20.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+      "publishedAt": "2026-12-10T00:27:23.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "publishedAt": "2026-12-10T10:10:25.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+      "publishedAt": "2026-12-10T07:27:46.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "publishedAt": "2026-12-09T19:25:51.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "publishedAt": "2026-12-10T10:18:59.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "publishedAt": "2026-12-09T23:05:22.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Elephants join search for Indian tiger on the loose for six days",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+      "publishedAt": "2026-12-10T09:53:36.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "publishedAt": "2026-12-09T21:02:37.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "publishedAt": "2026-12-10T06:07:39.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Indian state races to fight spread of deadly Nipah virus",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "At least five people have died from the virus and nearly 700 have been quarantined in Telangana state.",
+      "publishedAt": "2026-12-10T07:08:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+      "publishedAt": "2026-12-10T07:52:24.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+      "publishedAt": "2026-12-09T23:09:13.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "publishedAt": "2026-12-09T13:08:04.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+      "publishedAt": "2026-12-09T10:33:42.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+      "publishedAt": "2026-12-10T03:04:24.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "publishedAt": "2026-12-08T18:58:15.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+      "publishedAt": "2026-12-09T14:14:29.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+      "publishedAt": "2026-12-08T19:15:56.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "publishedAt": "2026-12-09T12:49:43.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+      "publishedAt": "2026-12-09T16:15:16.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+      "publishedAt": "2026-12-09T15:45:58.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+      "publishedAt": "2026-12-09T19:29:10.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "publishedAt": "2026-12-08T17:47:05.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "publishedAt": "2026-12-08T17:18:43.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "publishedAt": "2026-12-08T15:16:32.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "publishedAt": "2026-12-09T02:54:35.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+      "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+      "publishedAt": "2026-12-09T16:55:04.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
+      "publishedAt": "2026-12-09T09:31:05.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
+      "publishedAt": "2026-12-09T13:41:24.000Z"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-08T07:50:43.441Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 149,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "url": "https://huggingface.co/papers/2612.05429",
+      "category": "tech",
+      "excerpt": "We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. Each uses a large mixture-of-experts backbone and outputs 1080p video in real time on consumer GPUs. Vidu S3-Avatar generates character videos from speech, text instructions, and visual reference",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 124"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "url": "https://huggingface.co/papers/2612.11222",
+      "category": "tech",
+      "excerpt": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks b",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 72"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
+      "url": "https://huggingface.co/papers/2612.07585",
+      "category": "tech",
+      "excerpt": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-d",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "meta": "👍 26"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "url": "https://huggingface.co/papers/2612.08340",
+      "category": "tech",
+      "excerpt": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completin",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "meta": "👍 23"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "url": "https://huggingface.co/papers/2612.11007",
+      "category": "tech",
+      "excerpt": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and it",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 17"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Asynchronous Agentic Poisoning",
+      "url": "https://huggingface.co/papers/2612.06851",
+      "category": "tech",
+      "excerpt": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evol",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "meta": "👍 16"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Nanolize Code with Agents",
+      "url": "https://huggingface.co/papers/2612.10354",
+      "category": "tech",
+      "excerpt": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply c",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+      "url": "https://huggingface.co/papers/2612.05662",
+      "category": "tech",
+      "excerpt": "Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations and aggregating multi-view evidence through appropriate geometric relationships. We present CoReSplat,",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+      "url": "https://huggingface.co/papers/2612.06330",
+      "category": "tech",
+      "excerpt": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization. We introduce Level of Detail (LoD) Attention, a training-free approximation to dense softmax attention that represents l",
+      "publishedAt": "2026-11-04T00:00:00.000Z",
+      "meta": "👍 11"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Self-Improving Embodied Agents: Making the Leap from Virtual to Real Worlds",
+      "url": "https://huggingface.co/papers/2611.39809",
+      "category": "tech",
+      "excerpt": "Embodied intelligence has long posed a formidable challenge and has often been regarded as distinct from the intelligence exhibited by language models. Yet frontier models' growing competence as virtual agents and their emerging ability to interact with physical environments suggest a closer connect",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?",
+      "url": "https://huggingface.co/papers/2612.00957",
+      "category": "tech",
+      "excerpt": "Simulation is a proving ground for robot learning and evaluation, yet building high-fidelity simulated worlds still demands costly manual effort. Despite rapid gains in coding agents, it remains unclear whether they can turn real observations into physically valid environments where robots can relia",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "url": "https://huggingface.co/papers/2612.11533",
+      "category": "tech",
+      "excerpt": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+      "url": "https://huggingface.co/papers/2612.10424",
+      "category": "tech",
+      "excerpt": "Long-form video understanding requires localizing and integrating sparse evidence within a constrained context budget, where passive perception offers limited flexibility for acquiring query-relevant observations. Although video agents inspired by \"thinking with images\" introduce interactive visual ",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "url": "https://huggingface.co/papers/2612.06252",
+      "category": "tech",
+      "excerpt": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the ",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Structuring Robotic Harnesses Through Adversarial and Collaborative Play",
+      "url": "https://huggingface.co/papers/2611.37676",
+      "category": "tech",
+      "excerpt": "Robotic harnesses let foundation models solve physical tasks through generated code policies. However, these policies still struggle to remain robust to variations in objects and their locations, camera views, or backgrounds, and to generalize across tasks. In this paper, we argue that refining a co",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "O-JAT: Object-centric Reasoning-Action-Observation Joint Agentic Training for Video Understanding",
+      "url": "https://huggingface.co/papers/2612.06478",
+      "category": "tech",
+      "excerpt": "Existing agentic video understanding solutions lack in-depth visual grounding capability or high-speed orchestration that limit their effectiveness and efficiency. We find that object-centric analysis is critical for strongest capability, and reasoning-action-observation joint agentic training leads",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "url": "https://huggingface.co/papers/2612.06945",
+      "category": "tech",
+      "excerpt": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates ",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents",
+      "url": "https://huggingface.co/papers/2612.04831",
+      "category": "tech",
+      "excerpt": "Long-horizon enterprise AI agents must preserve evolving facts, implicit preferences, and policy revisions across extended multi-session histories. Existing agent memory pipelines often invoke LLMs and dense embeddings at write time to extract facts or rewrite summaries, adding per-turn inference co",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+      "url": "https://huggingface.co/papers/2612.07837",
+      "category": "tech",
+      "excerpt": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of text-to-video generat",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
+      "url": "https://huggingface.co/papers/2612.07718",
+      "category": "tech",
+      "excerpt": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinking LLMs across three",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Probing Pretrained Image Generators for Universal Vision Tasks",
+      "url": "https://huggingface.co/papers/2612.04585",
+      "category": "tech",
+      "excerpt": "Modern image generators are trained to follow text instructions, yet text alone struggles on vision tasks that demand exact pixel layouts and output formats. We hypothesize that such large-scale pretraining already gives these models broad visual knowledge, and that all we need is a better method to",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "url": "https://huggingface.co/papers/2612.06456",
+      "category": "tech",
+      "excerpt": "In claim verification, retrieval-augmented generation (RAG) reduces hallucination by supplying external context, but the retrieved evidence is combined inside the model's generation, so each fact's influence on the verdict is not represented, and a verdict is returned even when the evidence is weak ",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+      "url": "https://huggingface.co/papers/2611.40377",
+      "category": "tech",
+      "excerpt": "Chain-of-thought (CoT) reasons one token at a time, and latent methods that skip the tokens think in a fixed number of slots, so neither can simply think longer when a problem is deeper than anything seen in training. We introduce StepJEPA, which makes one logical step the unit of latent reasoning. ",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PATHOS: Evaluating Emotional Narration in LLM-Generated Long-Form News",
+      "url": "https://huggingface.co/papers/2612.10880",
+      "category": "tech",
+      "excerpt": "As large language models (LLMs) become embedded across news production and distribution, including writing, editing, agentic journalism, and recommendation systems, they increasingly shape the emotional framing through which news influences public perception and interpretation. We introduce PATHOS, ",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SpaDAG: Planning and Learning with Checkable Task Graphs for Spatial Reasoning",
+      "url": "https://huggingface.co/papers/2612.09018",
+      "category": "tech",
+      "excerpt": "As vision-language models (VLMs) become increasingly capable of using tools, VLM-based agents can solve spatial reasoning problems by invoking 3D reconstruction systems, perception models, and other tools. Most existing agents, however, interleave planning and execution within one long chain of tool",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion",
+      "url": "https://huggingface.co/papers/2611.32548",
+      "category": "tech",
+      "excerpt": "Aligning inertial measurement unit (IMU) signals with text enables zero-shot activity recognition across wearable devices. A worn device's signal depends on its setup, the combination of body site and mounting. Leading IMU-language models make their encoders invariant to the mounting, which also dis",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "BLIP-Live-Jev: Learning Jev-Style Response Decision Controller for Proactive Streaming Video Assistance",
+      "url": "https://huggingface.co/papers/2612.07612",
+      "category": "tech",
+      "excerpt": "Proactive streaming video assistants must repeatedly decide when to speak, while avoiding premature, repetitive, or incorrect statements. Continuous monitoring is essential, but useful responses are sparse. We present BLIP-Live-Jev, a framework that separates a dedicated Jev-style response controlle",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+      "url": "https://huggingface.co/papers/2612.04896",
+      "category": "tech",
+      "excerpt": "Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery. A vision-language orchestrator that hands a VLA one subgoal at a time can follow such instructions, but the VLA is trained with",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
+      "url": "https://huggingface.co/papers/2612.05419",
+      "category": "tech",
+      "excerpt": "Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics. Grounding generation in a physics simulator is a promising remedy, but existing simulation-grounded pipelines are rigid: they are tailored to specific scenarios, o",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "url": "https://huggingface.co/papers/2612.02437",
+      "category": "tech",
+      "excerpt": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these fuzzy decision problems: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded r",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 0"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-10T10:43:21.039Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 201,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "url": "https://huggingface.co/papers/2612.13820",
+      "category": "tech",
+      "excerpt": "Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centric benchmarks focus on facial cues, leaving VLMs' abil",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 109"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents",
+      "url": "https://huggingface.co/papers/2612.00978",
+      "category": "tech",
+      "excerpt": "General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requi",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "meta": "👍 73"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Coding2Anything",
+      "url": "https://huggingface.co/papers/2612.11844",
+      "category": "tech",
+      "excerpt": "Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations domain tools perform, in what order, and under what c",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "meta": "👍 61"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "url": "https://huggingface.co/papers/2612.11463",
+      "category": "tech",
+      "excerpt": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame c",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 59"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+      "url": "https://huggingface.co/papers/2612.15097",
+      "category": "tech",
+      "excerpt": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 43"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "url": "https://huggingface.co/papers/2612.13082",
+      "category": "tech",
+      "excerpt": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 40"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+      "url": "https://huggingface.co/papers/2612.13699",
+      "category": "tech",
+      "excerpt": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and pr",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 33"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SAMTok-v2: A Flexible-Prompt Object Tokenizer with Dense Grounded Data at Scale",
+      "url": "https://huggingface.co/papers/2612.14240",
+      "category": "tech",
+      "excerpt": "Pixel-level abilities let a multimodal large language model (MLLM) perceive and refer to image regions. SAMTok shows that two discrete tokens can represent an object, enabling an unchanged MLLM to learn region understanding and mask generation through next-token prediction. However, its tokenizer re",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 29"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+      "url": "https://huggingface.co/papers/2612.13254",
+      "category": "tech",
+      "excerpt": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Ex",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 28"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ClickWise: From Target Presence to Actionability in GUI Grounding",
+      "url": "https://huggingface.co/papers/2612.11116",
+      "category": "tech",
+      "excerpt": "GUI agents complete tasks by grounding each instruction to a click. Each click sets up the screen for the next step, so one wrong click can derail the whole task. An agent must therefore know not only where to click but also when not to click. However, existing grounding benchmarks focus on target l",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 25"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "url": "https://huggingface.co/papers/2612.15486",
+      "category": "tech",
+      "excerpt": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captu",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 23"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MedSWE-Bench: A Benchmark for Biomedical Software Engineering Agents",
+      "url": "https://huggingface.co/papers/2612.01540",
+      "category": "tech",
+      "excerpt": "Biomedical software can pass its tests and still produce a scientifically invalid result. Existing benchmarks offer limited coverage of this failure mode. Coding tasks drawn from public pull requests may expose solutions during pretraining, while biomedical agent benchmarks rarely test repository-le",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 16"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "url": "https://huggingface.co/papers/2612.13678",
+      "category": "tech",
+      "excerpt": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
+      "url": "https://huggingface.co/papers/2612.14355",
+      "category": "tech",
+      "excerpt": "Vision-Language-Action (VLA) policies are fine-tuned to perform new tasks. However, fine-tuning for each newly encountered task incurs cumulative computational costs and task execution delays. Recent approaches thus enable In-Context Learning (ICL) in VLA policies through post-training, since pretra",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "url": "https://huggingface.co/papers/2612.15352",
+      "category": "tech",
+      "excerpt": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement.\n  To address t",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation",
+      "url": "https://huggingface.co/papers/2612.11879",
+      "category": "tech",
+      "excerpt": "Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval, and it can be costly when many checkpoints are considered. We s",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments",
+      "url": "https://huggingface.co/papers/2612.11416",
+      "category": "tech",
+      "excerpt": "Multimodal agents operating in digital and physical environments must repeatedly choose among alternatives grounded in the current observation, from interface elements on a screen to feasible robot trajectories. We introduce VLX-Decide, a System 1 decision model that maps an instruction and multimod",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+      "url": "https://huggingface.co/papers/2612.07627",
+      "category": "tech",
+      "excerpt": "A key question in visual world modeling is how to represent objects to predict their motion and interactions. Many object-centric world models encode geometry implicitly in learned slots or estimate explicit geometric attributes with learned encoders. We introduce MaskWM, an object-centric world mod",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+      "url": "https://huggingface.co/papers/2612.10052",
+      "category": "tech",
+      "excerpt": "Memory in Transformers is passively retained: key-value pairs grow linearly with context, dominating peak memory and latency in training and inference. Human and chip memory, by contrast, survives only when actively refreshed. Existing methods either re-assess the whole memory at every step, which d",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "url": "https://huggingface.co/papers/2612.11425",
+      "category": "tech",
+      "excerpt": "Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs to create dynamic visuals, they produce non-interactive videos rather than decks that speakers and a",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "url": "https://huggingface.co/papers/2612.13801",
+      "category": "tech",
+      "excerpt": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its ",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Interactive Monitoring: Can Questioning Mitigate Misbehavior?",
+      "url": "https://huggingface.co/papers/2611.40052",
+      "category": "tech",
+      "excerpt": "AI monitoring is typically treated as either a control problem, where concerning behavior triggers intervention, or a diagnostic problem of detecting suspicious behavior. Passive monitoring may detect harm only after it occurs, while hard intervention can disrupt legitimate work. We propose interact",
+      "publishedAt": "2026-11-29T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "url": "https://huggingface.co/papers/2612.12957",
+      "category": "tech",
+      "excerpt": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overloo",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "url": "https://huggingface.co/papers/2612.13810",
+      "category": "tech",
+      "excerpt": "Autonomous robots operating continuously in open environments must organize behavior around extrinsic and intrinsic goals, deciding when to act, wait, or re-plan. This requires an uninterrupted perception-action loop balancing cognitive capability, responsiveness, and compute cost, avoiding per-step",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "url": "https://huggingface.co/papers/2612.09588",
+      "category": "tech",
+      "excerpt": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM a",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "url": "https://huggingface.co/papers/2612.03679",
+      "category": "tech",
+      "excerpt": "Effective context compression for Retrieval-Augmented Generation (RAG) requires a careful balance among three competing objectives: preserving evidence for accurate answer generation, achieving substantial context reduction, and minimizing latency introduced by the compression process. However, exis",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "url": "https://huggingface.co/papers/2612.15482",
+      "category": "tech",
+      "excerpt": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos,",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "url": "https://huggingface.co/papers/2612.15489",
+      "category": "tech",
+      "excerpt": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autono",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models",
+      "url": "https://huggingface.co/papers/2612.14271",
+      "category": "tech",
+      "excerpt": "Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces (e.g., \"the space behind the sofa\"), which are crucial for search",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets",
+      "url": "https://huggingface.co/papers/2612.14317",
+      "category": "tech",
+      "excerpt": "Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens. We argue for a second criterion: how close a generator trained under a fixed budget gets to the representation's own reconstruction reference, whi",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 1"
+    }
+  ]
+}

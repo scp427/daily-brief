@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-10T10:43:21.438Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 38,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "category": "tech",
+      "excerpt": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "publishedAt": "2026-12-10T02:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "category": "tech",
+      "excerpt": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "publishedAt": "2026-12-10T00:38:14.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "category": "tech",
+      "excerpt": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "publishedAt": "2026-12-09T22:26:39.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "category": "tech",
+      "excerpt": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "publishedAt": "2026-12-09T22:19:32.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "category": "tech",
+      "excerpt": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "publishedAt": "2026-12-09T21:48:56.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "category": "tech",
+      "excerpt": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+      "publishedAt": "2026-12-09T21:43:58.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "category": "tech",
+      "excerpt": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "publishedAt": "2026-12-09T21:17:22.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "category": "tech",
+      "excerpt": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "publishedAt": "2026-12-09T20:53:13.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "category": "tech",
+      "excerpt": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+      "publishedAt": "2026-12-09T20:21:26.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "category": "tech",
+      "excerpt": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "publishedAt": "2026-12-09T20:04:30.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "category": "tech",
+      "excerpt": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+      "publishedAt": "2026-12-09T19:11:23.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "category": "tech",
+      "excerpt": "Anthropic is also releasing a curated page of public artifacts.",
+      "publishedAt": "2026-12-09T19:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "category": "tech",
+      "excerpt": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "publishedAt": "2026-12-09T17:50:19.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "category": "tech",
+      "excerpt": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "publishedAt": "2026-12-09T17:47:47.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "category": "tech",
+      "excerpt": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+      "category": "tech",
+      "excerpt": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime, and VanEck.",
+      "publishedAt": "2026-12-09T16:44:28.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+      "category": "tech",
+      "excerpt": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the sam",
+      "publishedAt": "2026-12-09T16:33:45.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "category": "tech",
+      "excerpt": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "publishedAt": "2026-12-09T16:30:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "category": "tech",
+      "excerpt": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "publishedAt": "2026-12-09T15:25:26.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "category": "tech",
+      "excerpt": "Google has launched its own breed of cute little AI helpers.",
+      "publishedAt": "2026-12-09T14:30:00.000Z"
+    }
+  ]
+}

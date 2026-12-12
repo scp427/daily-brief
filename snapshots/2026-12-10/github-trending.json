@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-10T10:43:21.547Z",
+  "ok": true,
+  "itemCount": 12,
+  "durationMs": 1132,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "category": "tech",
+      "excerpt": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, S",
+      "meta": "Python · ★ 21,045 · 🍴 1,982 · 📈 265 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "category": "tech",
+      "excerpt": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "meta": "Rust · ★ 15,621 · 🍴 1,289 · 📈 1,598 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "category": "tech",
+      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "meta": "JavaScript · ★ 35,619 · 🍴 2,448 · 📈 114 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "category": "tech",
+      "excerpt": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "meta": "Python · ★ 1,225 · 🍴 422 · 📈 4 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "tech",
+      "excerpt": "The agent that grows with you",
+      "meta": "Python · ★ 269,825 · 🍴 61,616 · 📈 376 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "category": "tech",
+      "excerpt": "Hindsight: Agent Memory That Learns",
+      "meta": "Python · ★ 68,978 · 🍴 8,288 · 📈 1,573 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "category": "tech",
+      "excerpt": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "meta": "CSS · ★ 10,436 · 🍴 953 · 📈 232 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "category": "tech",
+      "excerpt": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "meta": "Rust · ★ 3,928 · 🍴 92 · 📈 918 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "category": "tech",
+      "excerpt": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "meta": "TypeScript · ★ 91,939 · 🍴 14,405 · 📈 104 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "category": "tech",
+      "excerpt": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "meta": "TypeScript · ★ 2,776 · 🍴 348 · 📈 200 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "category": "tech",
+      "excerpt": "Free and Open Source, Distributed, RESTful Search Engine",
+      "meta": "Java · ★ 79,326 · 🍴 26,192 · 📈 202 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "category": "tech",
+      "excerpt": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "meta": "TypeScript · ★ 6,783 · 🍴 979 · 📈 504 stars today"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "latent-space",
+  "fetchedAt": "2026-12-12T11:56:54.712Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 212,
+  "items": [
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "category": "tech",
+      "excerpt": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "publishedAt": "2026-12-12T04:30:34.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "category": "tech",
+      "excerpt": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "publishedAt": "2026-12-12T01:57:00.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable/",
+      "category": "tech",
+      "excerpt": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "publishedAt": "2026-12-10T21:51:50.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "category": "tech",
+      "excerpt": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "publishedAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "category": "tech",
+      "excerpt": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+      "publishedAt": "2026-12-10T04:44:23.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "category": "tech",
+      "excerpt": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "publishedAt": "2026-12-09T12:07:44.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "category": "tech",
+      "excerpt": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "publishedAt": "2026-12-08T16:00:00.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "category": "tech",
+      "excerpt": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "publishedAt": "2026-12-08T15:00:00.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "category": "tech",
+      "excerpt": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+      "publishedAt": "2026-12-08T04:26:52.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply/",
+      "category": "tech",
+      "excerpt": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "publishedAt": "2026-12-07T22:44:03.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "category": "tech",
+      "excerpt": "A systems thinking approach to AI Engineering",
+      "publishedAt": "2026-12-06T21:52:58.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "category": "tech",
+      "excerpt": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "publishedAt": "2026-12-06T05:37:01.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "category": "tech",
+      "excerpt": "December 4, 2026 — Is this loss?",
+      "publishedAt": "2026-12-05T02:53:58.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "category": "tech",
+      "excerpt": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "publishedAt": "2026-12-04T19:48:56.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "category": "tech",
+      "excerpt": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "publishedAt": "2026-12-04T18:24:42.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "category": "tech",
+      "excerpt": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "publishedAt": "2026-12-04T04:47:10.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "category": "tech",
+      "excerpt": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "publishedAt": "2026-12-04T04:16:07.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "category": "tech",
+      "excerpt": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "publishedAt": "2026-12-03T06:03:43.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "category": "tech",
+      "excerpt": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+      "publishedAt": "2026-12-03T02:15:24.000Z"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "category": "tech",
+      "excerpt": "December 1, 2026 — Amazon, the open frontier lab?",
+      "publishedAt": "2026-12-02T00:02:51.000Z"
+    }
+  ]
+}

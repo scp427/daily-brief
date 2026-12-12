@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-engineering",
+  "fetchedAt": "2026-12-09T07:02:43.663Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 115,
+  "items": [
+    {
+      "sourceId": "github-engineering",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "category": "tech",
+      "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-08T20:06:26.000Z"
+    },
+    {
+      "sourceId": "github-engineering",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "category": "tech",
+      "excerpt": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitH",
+      "publishedAt": "2026-12-07T16:54:29.000Z"
+    },
+    {
+      "sourceId": "github-engineering",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "category": "tech",
+      "excerpt": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+      "publishedAt": "2026-12-02T18:30:34.000Z"
+    },
+    {
+      "sourceId": "github-engineering",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "category": "tech",
+      "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-30T17:30:00.000Z"
+    },
+    {
+      "sourceId": "github-engineering",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "category": "tech",
+      "excerpt": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open source security on G",
+      "publishedAt": "2026-11-30T16:00:00.000Z"
+    },
+    {
+      "sourceId": "github-engineering",
+      "title": "Art of play in the age of AI",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "category": "tech",
+      "excerpt": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. The post Art of play in the age of AI appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-25T16:00:00.000Z"
+    },
+    {
+      "sourceId": "github-engineering",
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "category": "tech",
+      "excerpt": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-25T15:00:00.000Z"
+    },
+    {
+      "sourceId": "github-engineering",
+      "title": "These are the gifts developers will actually want",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "category": "tech",
+      "excerpt": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long. The post These are the gifts developers will actually want appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-24T16:00:00.000Z"
+    },
+    {
+      "sourceId": "github-engineering",
+      "title": "The best things in open source are built together",
+      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "category": "tech",
+      "excerpt": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion. The post The best things in open source are built together appeared first on The GitHub Blog.",
+      "publishedAt": "2026-11-19T16:00:00.000Z"
+    },
+    {
+      "sourceId": "github-engineering",
+      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "category": "tech",
+      "excerpt": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half. The post Maintainers don’t need more AI bug reports. They need fixes. a",
+      "publishedAt": "2026-11-17T18:29:29.000Z"
+    }
+  ]
+}

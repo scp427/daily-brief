@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-11T11:45:05.511Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 55,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "category": "tech",
+      "excerpt": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+      "publishedAt": "2026-12-11T11:00:59.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "category": "tech",
+      "excerpt": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
+      "publishedAt": "2026-12-10T22:31:22.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "category": "tech",
+      "excerpt": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "publishedAt": "2026-12-10T21:02:53.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "category": "tech",
+      "excerpt": "Panos Panay hints at smart glasses and various form factors.",
+      "publishedAt": "2026-12-10T19:48:22.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Polymarket sues Utah, says gambling ban violates First Amendment speech rights",
+      "url": "https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/",
+      "category": "tech",
+      "excerpt": "Polymarket claims speech violation after being forced to halt trading in Utah.",
+      "publishedAt": "2026-12-10T19:06:48.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+      "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+      "category": "tech",
+      "excerpt": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+      "publishedAt": "2026-12-10T18:41:42.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "category": "tech",
+      "excerpt": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "publishedAt": "2026-12-10T17:25:57.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The 2027 Rivian R2 more than lives up to the hype",
+      "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+      "category": "tech",
+      "excerpt": "The electric midsize SUV goes right to the head of the pack.",
+      "publishedAt": "2026-12-10T16:19:39.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+      "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "category": "tech",
+      "excerpt": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+      "publishedAt": "2026-12-10T15:15:14.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+      "category": "tech",
+      "excerpt": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+      "publishedAt": "2026-12-10T15:00:00.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "category": "tech",
+      "excerpt": "\"There is a time for many words, and there is also a time for sleep.\"",
+      "publishedAt": "2026-12-09T23:04:03.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "category": "tech",
+      "excerpt": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "publishedAt": "2026-12-09T22:18:23.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "category": "tech",
+      "excerpt": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+      "publishedAt": "2026-12-09T21:49:28.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "category": "tech",
+      "excerpt": "Also: New teaser for Apple TV's Neuromancer, an adaptation of William Gibson's seminal novel.",
+      "publishedAt": "2026-12-09T21:29:30.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "category": "tech",
+      "excerpt": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "publishedAt": "2026-12-09T21:15:28.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Google will spin up quantum computer at MIT in 2028",
+      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "category": "tech",
+      "excerpt": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+      "publishedAt": "2026-12-09T20:36:12.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+      "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+      "category": "tech",
+      "excerpt": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+      "publishedAt": "2026-12-09T20:25:04.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+      "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+      "category": "tech",
+      "excerpt": "Has the sleeping giant of the US space industry finally awoken?",
+      "publishedAt": "2026-12-09T19:50:20.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "category": "tech",
+      "excerpt": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+      "publishedAt": "2026-12-09T19:24:38.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "category": "tech",
+      "excerpt": "Until recently, European dogs were genetically a lot like their Bronze Age ancestors.",
+      "publishedAt": "2026-12-09T19:11:57.000Z"
+    }
+  ]
+}

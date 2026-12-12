@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "deepmind-blog",
+  "fetchedAt": "2026-12-06T03:26:44.531Z",
+  "ok": false,
+  "itemCount": 0,
+  "durationMs": 163,
+  "items": [],
+  "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+}

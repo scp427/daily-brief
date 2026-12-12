@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-09T07:02:44.892Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 44,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
+      "category": "society",
+      "excerpt": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
+      "publishedAt": "2026-12-09T06:49:16.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+      "category": "society",
+      "excerpt": "Despite internal warnings, the company failed to alert the authorities to the shooter's plans, according to new court filings that quote chats between the chatbot and the alleged shooter.",
+      "publishedAt": "2026-12-09T01:05:27.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+      "category": "society",
+      "excerpt": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
+      "publishedAt": "2026-12-09T00:00:54.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+      "category": "society",
+      "excerpt": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
+      "publishedAt": "2026-12-08T22:56:49.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+      "category": "society",
+      "excerpt": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+      "publishedAt": "2026-12-08T20:34:56.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+      "category": "society",
+      "excerpt": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
+      "publishedAt": "2026-12-08T19:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+      "category": "society",
+      "excerpt": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+      "publishedAt": "2026-12-08T18:31:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+      "url": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+      "category": "society",
+      "excerpt": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience.",
+      "publishedAt": "2026-12-08T15:48:09.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+      "category": "society",
+      "excerpt": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+      "publishedAt": "2026-12-08T13:59:29.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+      "category": "society",
+      "excerpt": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
+      "publishedAt": "2026-12-08T13:58:43.000Z"
+    }
+  ]
+}

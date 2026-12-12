@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-12T11:56:54.353Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 407,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T18:09:58.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Hundreds of papers report randomly generated numbers as data",
+      "url": "https://blacklight.science/posts/papers-report-rng-data",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T23:37:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Zellij: Our position on Rex and Superlogical",
+      "url": "https://zellij.dev/news/rex-closed-source",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-12T02:55:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-12T09:20:25.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Sony's Camera BootROM Backdoor",
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T16:46:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "1.111B Class .xyz domains",
+      "url": "https://gowtham.dev/blog/1-111-class.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T08:36:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Servo 0.9.0 (or November in Servo)",
+      "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T11:58:35.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "An Agreement with André, and What's Next",
+      "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-12T00:09:42.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T17:05:35.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Why write engineering blog posts?",
+      "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T13:12:56.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Inko 0.22.0 released",
+      "url": "https://inko-lang.org/news/inko-0-22-0-released/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T14:35:35.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "L4 In Small Pieces",
+      "url": "https://tk.inc/blog/l4-in-small-pieces/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-12T02:02:12.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Portable Markdown – a PDF alternative",
+      "url": "https://portablemarkdown.com",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T21:33:11.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A Subexponential Time Algorithm for Elliptic Curve Discrete Logarithm",
+      "url": "https://eprint.iacr.org/2026/3187",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-12T00:24:54.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T01:32:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A 10x faster Hebrew Date algorithm",
+      "url": "https://www.benjoffe.com/fast-hebrew-date",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T21:14:46.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Finding bugs in DuckDB with property-based testing",
+      "url": "https://wyounas.github.io/2026/10/26/finding-bugs-in-duckdb-with-property-based-testing/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-12T00:27:10.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T19:32:09.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T04:04:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend",
+      "category": "tech",
+      "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "publishedAt": "2026-12-11T09:42:29.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "From MLIR Primitives to LLVM Commit Access",
+      "url": "https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-12T06:14:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "WTF Is NS_ERROR_INVALID_CONTENT_ENCODING?",
+      "url": "https://joshua.hu/chatgpt-fail-loading-firefox",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-12T11:35:03.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Austin, TX Lobsters meetup?",
+      "url": "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup",
+      "category": "tech",
+      "excerpt": "Saw posts for both NYC and London meetups, thought it would be fun to organize something in Austin! Any interest in a meetup around Feb or March 2027? If there's enough interest I'll organize something! Likely on a weekend. I'm pretty new here, would love to meet other members of the community!",
+      "publishedAt": "2026-12-11T07:02:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Virtual Memory in Practice",
+      "url": "https://www.gingerbill.org/article/2026/12/11/memory-allocation-strategies-008/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-12T09:02:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T19:51:39.000Z"
+    }
+  ]
+}

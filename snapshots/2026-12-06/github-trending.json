@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-06T03:26:45.362Z",
+  "ok": true,
+  "itemCount": 14,
+  "durationMs": 1416,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "category": "tech",
+      "excerpt": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "meta": "TypeScript · ★ 32,031 · 🍴 2,727 · 📈 499 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "category": "tech",
+      "excerpt": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "meta": "Python · ★ 24,515 · 🍴 2,358 · 📈 81 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "category": "tech",
+      "excerpt": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "meta": "Python · ★ 81,267 · 🍴 7,680 · 📈 181 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "tech",
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "meta": "Shell · ★ 340,586 · 🍴 28,902 · 📈 1,125 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "category": "tech",
+      "excerpt": "Bitcoin Core integration/staging tree",
+      "meta": "C++ · ★ 91,333 · 🍴 39,664 · 📈 307 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "category": "tech",
+      "excerpt": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "meta": "C++ · ★ 52,114 · 🍴 6,042 · 📈 804 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "category": "tech",
+      "excerpt": "LLM inference in C/C++",
+      "meta": "C++ · ★ 137,678 · 🍴 26,683 · 📈 173 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "category": "tech",
+      "excerpt": "Cursor plugin specification and official plugins",
+      "meta": "TypeScript · ★ 21,933 · 🍴 2,764 · 📈 274 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "category": "tech",
+      "excerpt": "The Open Standard for Generative UI",
+      "meta": "TypeScript · ★ 18,332 · 🍴 1,344 · 📈 964 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "category": "tech",
+      "excerpt": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "meta": "Python · ★ 77,375 · 🍴 12,101 · 📈 397 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "category": "tech",
+      "excerpt": "A guide on how to use the Figma MCP server",
+      "meta": "Python · ★ 2,418 · 🍴 308 · 📈 14 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "category": "tech",
+      "excerpt": "Chrome DevTools for coding agents",
+      "meta": "TypeScript · ★ 61,033 · 🍴 5,045 · 📈 345 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "category": "tech",
+      "excerpt": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "meta": "★ 134,941 · 🍴 14,837 · 📈 1,600 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "category": "tech",
+      "excerpt": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "meta": "TypeScript · ★ 3,294 · 🍴 7,359 · 📈 167 stars today"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "youtube-ai-engineer",
+  "fetchedAt": "2026-12-12T11:56:54.087Z",
+  "ok": true,
+  "itemCount": 15,
+  "durationMs": 233,
+  "items": [
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "There Will Always Be Alpha in Reviewing | Dex Horthy",
+      "url": "https://www.youtube.com/shorts/3jroCDAcLNY",
+      "category": "tech",
+      "excerpt": "Review the plan. Review the design. Review the result. Dex Horthy of Factory argues that human judgment still matters as models improve. What you review should follow the stakes and the outcome you are trying to achieve.\n\nFrom AI Engineer Code Summit 2026.\n\n@aiDotEngineer",
+      "publishedAt": "2026-12-11T17:00:07.000Z",
+      "meta": "▶ 71"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "Put Guardrails Inside the Agent Loop | Frank Coyle",
+      "url": "https://www.youtube.com/shorts/LMFwfC4sAAI",
+      "category": "tech",
+      "excerpt": "An agent loop is a data flow. Frank Coyle shows where to check tool inputs, inspect outputs, and validate results between the loop’s steps. Guardrails become engineering checkpoints you can point to in the code.\n\nFrom AI Engineer Code Summit 2026.\n\n@BerkeleyNews \n@aiDotEngineer",
+      "publishedAt": "2026-12-10T17:00:07.000Z",
+      "meta": "▶ 21"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "Stop Correcting the Same Agent Mistake | Lauren Tan",
+      "url": "https://www.youtube.com/shorts/195UEN4R5oM",
+      "category": "tech",
+      "excerpt": "Another comment telling the agent what not to do? Lauren Tan explains why her team turns recurring corrections into lint rules, clearer APIs, or architecture changes. Fewer repeat mistakes means less to catch in review.\n\nFrom AI Engineer Code Summit 2026.\n\n@grok_build \n@code \n@aiDotEngineer",
+      "publishedAt": "2026-12-09T17:00:08.000Z",
+      "meta": "▶ 2.0K"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "Your Eval Score Doesn’t Include the Bill | Philipp Schmid",
+      "url": "https://www.youtube.com/shorts/nrsP9Cu7Dos",
+      "category": "tech",
+      "excerpt": "Philipp Schmid of Google DeepMind compares four agent harnesses across roughly 350 tasks. Similar scores hid major differences in token use and cost per task.\n\nFrom AI Engineer Code Summit 2026.\n\n@googledeepmind \n@aiDotEngineer",
+      "publishedAt": "2026-12-01T17:00:16.000Z",
+      "meta": "▶ 216"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "One Million Tokens Down to 60K | Luke Alvoeiro",
+      "url": "https://www.youtube.com/shorts/I6y8n_yjRJE",
+      "category": "tech",
+      "excerpt": "Luke Alvoeiro of Factory shows how code mode moved 150 Linear tickets with 60,000 tokens instead of about one million: one program runs the tool calls and returns only the relevant result.\n\nFrom AI Engineer Code Summit 2026.\n\n@linear \n@aiDotEngineer",
+      "publishedAt": "2026-11-30T17:00:17.000Z",
+      "meta": "▶ 62"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "What to Cut From Your CLAUDE.md | Lydia Hallie",
+      "url": "https://www.youtube.com/shorts/ha7fdfoEYx8",
+      "category": "tech",
+      "excerpt": "Lydia Hallie explains why your instruction file should focus on information the model cannot infer from the code. Revisit rules written for older models and remove context that no longer helps.\n\nFrom AI Engineer Code Summit 2026.\n\n@theavocoder \n@anthropic-ai \n@aiDotEngineer",
+      "publishedAt": "2026-11-29T17:00:17.000Z",
+      "meta": "▶ 431"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "AI Got Better. Why Does the Job Feel Harder? | Simon Willison",
+      "url": "https://www.youtube.com/shorts/zk8v9TWW5GY",
+      "category": "tech",
+      "excerpt": "Simon Willison asks why software engineering feels harder as AI gets better. When the easy tasks disappear, the work shifts toward harder problems and more ambitious goals.\n\nFrom AI Engineer Code Summit 2026.\n\n@swillison \n@aiDotEngineer\n@Google",
+      "publishedAt": "2026-11-28T17:00:11.000Z",
+      "meta": "▶ 1.4K"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "Give Your Agent JavaScript, Not Thousands of Tools | Armin Ronacher",
+      "url": "https://www.youtube.com/shorts/a8fF3Dt9UNc",
+      "category": "tech",
+      "excerpt": "Armin Ronacher of Earendil explains how code mode lets an agent compose tool calls into a workflow, keep unnecessary output out of its context, and tackle larger jobs.\n\nFrom AI Engineer Code Summit 2026.\n\n@ArminRonacher \n@aiDotEngineer\n@OpenAI",
+      "publishedAt": "2026-11-27T17:00:04.000Z",
+      "meta": "▶ 355"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "If You Want Good Taste, You Have to Eat | Jason Liu",
+      "url": "https://www.youtube.com/shorts/c2C-WIet9vQ",
+      "category": "tech",
+      "excerpt": "Jason Liu on building taste by studying good work, trying other people’s tools, and learning to explain what makes something feel right. As AI handles more of the building, make time to explore.\n\nFrom AI Engineer Code Summit 2026.\n\n@jxnlco \n@OpenAI \n@aiDotEngineer",
+      "publishedAt": "2026-11-26T17:00:06.000Z",
+      "meta": "▶ 259"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "11,000 Pull Requests in One Month | Lauren Tan",
+      "url": "https://www.youtube.com/shorts/R3QOQRgp5ks",
+      "category": "tech",
+      "excerpt": "Lauren Tan on the Grok Bot team’s shipping pace at SpaceX Super Intelligence: 11,000 production pull requests in a month, daily stable releases, and a revert rate around 0.5%.\n\nFrom AI Engineer Code Summit 2026.\n\n@aiDotEngineer",
+      "publishedAt": "2026-11-25T17:00:08.000Z",
+      "meta": "▶ 1.4K"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "Why Your AI Agents Never Get Smarter",
+      "url": "https://www.youtube.com/watch?v=J3Mn16ghsMs",
+      "category": "tech",
+      "excerpt": "Most AI agents wake up tomorrow no smarter than they were today. Emil Eifrem, founder and CEO of Neo4j, explains why, and the fix he's seeing work at a Fortune 20 bank, a major tech platform, and a fintech.\n\nHis idea: keep each AI agent thin, and put what the company knows in one shared layer that e",
+      "publishedAt": "2026-11-17T17:33:10.000Z",
+      "meta": "▶ 494"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "Users Say Search Is Bad? Build an Eval | Aaron Linsky",
+      "url": "https://www.youtube.com/shorts/SBta4bp214w",
+      "category": "tech",
+      "excerpt": "Aaron Linsky explains how Bridgewater turned complaints about search into a benchmark: about 200 handpicked examples, built in less than a week. That gave the team a way to measure each improvement.\n\nFrom AI Engineer New York 2026.\n\n@Bridgewater \n\n@aiDotEngineer",
+      "publishedAt": "2026-11-13T17:00:38.000Z",
+      "meta": "▶ 233"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "Who Evaluates the Evaluator? | Aparna Dhinakaran",
+      "url": "https://www.youtube.com/shorts/jjL_g1Gjuj8",
+      "category": "tech",
+      "excerpt": "Aparna Dhinakaran of Arize AI explains why AI engineers need to inspect traces, identify errors, and check evaluators against human judgment before shipping them.\n\nFrom AI Engineer New York 2026.\n\n@arizeai \n\n@aiDotEngineer",
+      "publishedAt": "2026-11-12T17:00:18.000Z",
+      "meta": "▶ 54"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "Your Agent's Compute Needs Change Mid-Run | Akshat Bubna",
+      "url": "https://www.youtube.com/shorts/R36t70V_930",
+      "category": "tech",
+      "excerpt": "Akshat Bubna of Modal shows how CPU and memory demand changes across agent sandboxes and during a single run. Provisioning every sandbox for its peak can leave you paying for resources you do not need.\n\nFrom AI Engineer New York 2026.\n\n@ModalLabs \n\n@aiDotEngineer",
+      "publishedAt": "2026-11-11T17:00:12.000Z",
+      "meta": "▶ 450"
+    },
+    {
+      "sourceId": "youtube-ai-engineer",
+      "title": "Why Code Quality Still Matters | Max Kanat-Alexander",
+      "url": "https://www.youtube.com/shorts/n6qfhMimOlU",
+      "category": "tech",
+      "excerpt": "Why did code quality matter in the first place? Max Kanat-Alexander brings it back to understanding what a system actually does and changing that behavior safely.\n\nFrom AI Engineer New York 2026.\n\n@mkanat \n\n@aiDotEngineer",
+      "publishedAt": "2026-11-06T22:00:36.000Z",
+      "meta": "▶ 48"
+    }
+  ]
+}

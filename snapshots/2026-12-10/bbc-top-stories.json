@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-10T10:43:22.501Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 222,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Every pregnant woman in England to have named midwifery team in maternity overhaul",
+      "url": "https://www.bbc.co.uk/news/articles/cmx201vnwxdpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The £70m investment in maternity care follows a series of scandals that led to hundreds of families suffering avoidable deaths and injuries.",
+      "publishedAt": "2026-12-10T10:28:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+      "publishedAt": "2026-12-10T05:49:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
+      "url": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Experts reject Jessica Cunningham's claim that Belief Coding is \"science backed\".",
+      "publishedAt": "2026-12-10T00:54:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+      "url": "https://www.bbc.co.uk/news/articles/cqj3kpkxyp08o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The last week has marked a real existential threat for the BBC, writes Katie Razzall, but some insiders hope it could still pull off a coup.",
+      "publishedAt": "2026-12-09T21:52:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+      "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The number of patients in hospital in England with flu has hit 5,793 – the highest since modern records began in 2021.",
+      "publishedAt": "2026-12-10T10:02:08.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
+      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The warming effect of El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+      "publishedAt": "2026-12-10T00:31:09.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Batman filming means Bond role 'doesn't feel real yet', says Robert Pattinson",
+      "url": "https://www.bbc.co.uk/news/videos/c98r78z3dx3po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The actor told the BBC it was \"beyond my imagination\" to be going from playing Batman to James Bond.",
+      "publishedAt": "2026-12-09T19:21:53.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "GCHQ reveals code-cracking challenge in this year's Christmas card",
+      "url": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.",
+      "publishedAt": "2026-12-10T01:33:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "publishedAt": "2026-12-10T10:10:25.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "publishedAt": "2026-12-10T08:18:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Elephants join search for Indian tiger on the loose for six days",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+      "publishedAt": "2026-12-10T09:53:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Former BBC rugby union correspondent Ian Robertson dies, aged 81",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3ewvprq5k5ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ian Robertson, who spent more than 40 years behind the microphone calling rugby union's biggest moments for BBC Sport, has died.",
+      "publishedAt": "2026-12-10T08:15:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Chinese graduates are paying to secure office jobs - only to find they may have been scammed",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "publishedAt": "2026-12-09T23:05:22.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
+      "publishedAt": "2026-12-10T00:27:23.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+      "publishedAt": "2026-12-10T00:26:50.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'I want to be Self, not Littler' - meet darts' new teenage prodigy",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Teenage sensation Archie Self is preparing for his World Darts Championship debut and - despite comparisons with Luke Littler - is determined to forge his own path.",
+      "publishedAt": "2026-12-10T06:10:49.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: A close up look at the four Turner Prize contenders",
+      "url": "https://www.bbc.co.uk/news/videos/c6dj177rn2y8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC's culture editor Katie Razzall went to have a look at the artworks, which are on display at the Middlesbrough Institute of Modern Art.",
+      "publishedAt": "2026-12-10T04:55:22.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Is it safe for teens to lift weights? What the evidence says",
+      "url": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A look at why gyms impose restrictions on under 16s - and whether the rules are justified.",
+      "publishedAt": "2026-12-10T01:27:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'The foundation felt like burning': How to avoid buying fake cosmetics online",
+      "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
+      "publishedAt": "2026-12-10T01:28:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+      "publishedAt": "2026-12-10T10:18:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
+      "url": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ian McLatchie spent 10 minutes submerged up to his chest in effluent at a dairy plant in Lockerbie.",
+      "publishedAt": "2026-12-10T06:13:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Labour Party investigating potential hack of members' details",
+      "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A party spokesperson said they had \"taken steps\" to contain the incident and reported it to authorities.",
+      "publishedAt": "2026-12-10T01:10:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "publishedAt": "2026-12-10T06:07:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Katie Taylor honoured with Sports Personality Lifetime Achievement award",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Former boxer Katie Taylor will be honoured with the Lifetime Achievement award at BBC Sports Personality of the Year 2026.",
+      "publishedAt": "2026-12-10T07:30:49.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Deadly Drinks: Who Killed Greta & Arno?",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=DJQwCeiYSg&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno_news_rail&at_bbc_team=BBC&at_creation=News",
+      "category": "society",
+      "excerpt": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.",
+      "publishedAt": "2026-12-05T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Comedy road trip chaos brings together an unlikely duo",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m002mqz1/planes-trains-and-automobiles?at_mid=Y5VovQFaZh&at_campaign=Planes_Trains_and_Automobiles&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002mqz1&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Planes_Trains_and_Automobiles&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "Stars Steve Martin and John Candy. Two-mismatched travellers try to get home for the hols",
+      "publishedAt": "2026-12-05T01:00:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Boos turn to cheers for Cummins before NZ dig in",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
+      "publishedAt": "2026-12-10T10:30:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+      "publishedAt": "2026-12-10T09:53:57.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Fury v Joshua - heavyweight title fight predictions",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.",
+      "publishedAt": "2026-12-10T09:46:51.000Z"
+    }
+  ]
+}

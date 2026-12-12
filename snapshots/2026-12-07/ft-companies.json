@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-07T03:45:40.668Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 523,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Six things we learnt from the Man City ruling",
+      "url": "https://www.ft.com/content/2dff77a2-82ba-4aa1-8c14-b13475bd8223?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The dossier says that a wide circle of executives knew about the ‘disguised funding’ scheme even as the club kept auditors in the dark",
+      "publishedAt": "2026-12-06T20:41:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Man City leaders rebuked in full misconduct ruling",
+      "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Independent commission says club’s chair ‘sanctioned and approved’ scheme to disguise owner funding as sponsorship revenue",
+      "publishedAt": "2026-12-06T17:28:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "StanChart suffers digital outage while upgrading security systems",
+      "url": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Bank suspended internet and mobile banking in countries across Asia and Africa",
+      "publishedAt": "2026-12-06T15:39:40.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "David Ellison’s prized Warner Bros is having a bad year at the box office",
+      "url": "https://www.ft.com/content/e2be06a4-71d0-4119-8c47-4cf8c29f7789?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Studio at the centre of $111bn Hollywood takeover has produced a series of expensive flops",
+      "publishedAt": "2026-12-06T11:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
+      "url": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "EQT chief executive says Trump’s decision to block offshore wind farms was a catalyst for landmark US permitting deal",
+      "publishedAt": "2026-12-06T11:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "A Wall Street flame-thrower learns the art of diplomacy",
+      "url": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Tom Lauria made a career out of blowing up deals. Now two telecom tycoons need the star bankruptcy lawyer to make them",
+      "publishedAt": "2026-12-06T11:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "At least eight hostages killed in attack on Pakistan’s Reko Diq mine",
+      "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Australian and two South Africans among fatalities at project part-owned by Canada’s Barrick",
+      "publishedAt": "2026-12-06T08:03:46.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+      "publishedAt": "2026-12-06T05:00:15.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Wall Street prepares to pull an all-nighter on stock trading",
+      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+      "publishedAt": "2026-12-06T05:00:15.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "China’s EV triumph hammers Germany’s once-mighty unions",
+      "url": "https://www.ft.com/content/6ddd820f-3be2-463c-a0eb-6cd8c5ed07c9?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Ford’s retreat from a century of carmaking worsens the cracks in the country’s industrial model",
+      "publishedAt": "2026-12-06T05:00:15.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "BCG ties promotions to Saudi relocation for Dubai staff",
+      "url": "https://www.ft.com/content/390aed63-e604-49b2-99e6-0aae0a1bac4f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Firm urges UAE-based employees to move to Riyadh as pressure mounts on consultancies to shift operations",
+      "publishedAt": "2026-12-06T05:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Luxury turnarounds borrow from the bog-standard kind",
+      "url": "https://www.ft.com/content/7f23751b-fa86-41e1-826e-1092eddcef8d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The likes of LVMH, Kering and Burberry are turning to tactics used by consumer groups such as cost cuts and asset sales",
+      "publishedAt": "2026-12-06T05:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Can France’s biggest private equity firm preserve its independence?",
+      "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Ardian has sat out the consolidation sweeping the industry, but has been left behind by asset-gathering giants",
+      "publishedAt": "2026-12-06T05:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Chipmakers seek to reduce dependence on Nvidia",
+      "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+      "publishedAt": "2026-12-06T05:00:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Singapore on the hunt for energy security deals",
+      "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "City-state that relies on imported fuel seeks to secure supply chains amid Middle East war",
+      "publishedAt": "2026-12-06T03:55:19.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+      "publishedAt": "2026-12-05T21:31:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Mercedes workers agree longer hours to avoid closure of German plants",
+      "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Carmaker will invest €7bn in its vehicle assembly and component facilities",
+      "publishedAt": "2026-12-05T20:00:16.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+      "publishedAt": "2026-12-05T19:33:59.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+      "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
+      "publishedAt": "2026-12-05T15:37:42.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+      "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+      "publishedAt": "2026-12-05T13:51:56.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+      "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+      "publishedAt": "2026-12-05T12:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+      "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
+      "publishedAt": "2026-12-05T11:40:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How Buffett’s outperformance peaked and faded",
+      "url": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Even history’s greatest investor had lean years",
+      "publishedAt": "2026-12-05T10:30:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The dispute rocking Major League Baseball",
+      "url": "https://www.ft.com/content/f5f4f524-c74d-41a4-bfbe-d43eb7082e86?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Fifa vs player power",
+      "publishedAt": "2026-12-05T09:00:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Britain regularly exceeded electricity trading limits with European neighbours",
+      "url": "https://www.ft.com/content/e71c5c0c-6472-4d09-907d-8f2cf1492a75?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Energy operator has imported electricity above thresholds set in May in 526 half-hour trading periods",
+      "publishedAt": "2026-12-05T05:01:15.000Z"
+    }
+  ]
+}

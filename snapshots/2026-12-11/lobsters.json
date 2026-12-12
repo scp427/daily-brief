@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-11T11:45:04.993Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 263,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "A 10x faster Hebrew Date algorithm",
+      "url": "https://www.benjoffe.com/fast-hebrew-date",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T21:14:46.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T13:34:29.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T04:04:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "1.111B Class .xyz domains",
+      "url": "https://gowtham.dev/blog/1-111-class.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T08:36:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The x86-64 levels do not match the hardware",
+      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T17:56:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "libexpat and Sorona.xyz are not on the same team",
+      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T13:45:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T01:32:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "nix quiz",
+      "url": "https://figsoda.github.io/nix-quiz/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T17:21:09.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T15:16:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T19:51:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "VAGUE Desktop Project",
+      "url": "https://vague-desktop.org/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T21:43:13.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Austin, TX Lobsters meetup?",
+      "url": "https://lobste.rs/s/wd9tvg/austin_tx_lobsters_meetup",
+      "category": "tech",
+      "excerpt": "Saw posts for both NYC and London meetups, thought it would be fun to organize something in Austin! Any interest in a meetup around Feb or March 2027? If there's enough interest I'll organize something! Likely on a weekend. I'm pretty new here, would love to meet other members of the community!",
+      "publishedAt": "2026-12-11T07:02:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Breaking HDCP 2.x - Keys in the Firmware",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T06:28:21.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/ckfnrp/what_are_you_doing_this_weekend",
+      "category": "tech",
+      "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "publishedAt": "2026-12-11T09:42:29.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Rebuild What, Exactly?",
+      "url": "https://samhenri.gold/blog/20261209-rebuild-what-exactly/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T11:42:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Rust Tokio Mutex vs Std Mutex: It's not about performance",
+      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T19:08:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Formal verification of Elixir's set-theoretic types",
+      "url": "https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T12:14:16.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T08:28:11.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The More Dependencies, the Better",
+      "url": "https://home.expurple.me/posts/the-more-dependencies-the-better/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T21:06:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "WASM Font Shaper Performance",
+      "url": "https://simoncozens.github.io/wasm-performance/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-11T02:13:12.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Post-quantum MLS",
+      "url": "https://blog.phoenixrd.com/post-quantum-mls/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T16:48:06.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Pure CSS Windows Solitaire (no JavaScript)",
+      "url": "https://codepen.io/editor/alowpoly/pen/01a232a7-0734-77bf-910e-63958135b9fa",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T15:06:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "CertCheck: Firefox extension to quickly identify websites using ECC P-256",
+      "url": "https://addons.mozilla.org/en-US/firefox/addon/certchecker/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T16:16:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "This Month in Redox - November 2026",
+      "url": "https://www.redox-os.org/news/this-month-261130/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-10T04:19:40.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+      "url": "https://neovim.io/news/release-0.13/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-09T18:36:16.000Z"
+    }
+  ]
+}

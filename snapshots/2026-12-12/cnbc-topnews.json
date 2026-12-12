@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-12T11:56:55.612Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 236,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+      "category": "finance",
+      "excerpt": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+      "publishedAt": "2026-12-11T22:29:18.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "category": "finance",
+      "excerpt": "The government funding bill will extend funding at current levels through March 2027.",
+      "publishedAt": "2026-12-12T02:05:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "category": "finance",
+      "excerpt": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+      "publishedAt": "2026-12-12T11:05:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "category": "finance",
+      "excerpt": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "publishedAt": "2026-12-11T21:41:41.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "category": "finance",
+      "excerpt": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
+      "publishedAt": "2026-12-12T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "category": "finance",
+      "excerpt": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+      "publishedAt": "2026-12-11T12:59:15.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "category": "finance",
+      "excerpt": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "publishedAt": "2026-12-11T15:29:07.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
+      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "category": "finance",
+      "excerpt": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+      "publishedAt": "2026-12-11T21:42:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+      "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+      "category": "finance",
+      "excerpt": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+      "publishedAt": "2026-12-11T18:05:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "A pro-business mayor is shaking up France’s presidential race",
+      "url": "https://www.cnbc.com/2026/12/12/david-lisnard-cannes-mayor-france-election-le-pen.html",
+      "category": "finance",
+      "excerpt": "David Lisnard wants to take an \"Elon Musk-like axe to the French state.\"",
+      "publishedAt": "2026-12-12T11:17:34.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "category": "finance",
+      "excerpt": "The agency first cleared Foundayo for weight management in April.",
+      "publishedAt": "2026-12-11T21:43:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "category": "finance",
+      "excerpt": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+      "publishedAt": "2026-12-11T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+      "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+      "category": "finance",
+      "excerpt": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices.",
+      "publishedAt": "2026-12-12T00:45:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "category": "finance",
+      "excerpt": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+      "publishedAt": "2026-12-11T20:23:20.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Meta soars in a tough week for the market. What's going right there",
+      "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-11T19:23:22.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "category": "finance",
+      "excerpt": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+      "publishedAt": "2026-12-11T19:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "category": "finance",
+      "excerpt": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "publishedAt": "2026-12-11T19:52:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+      "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+      "category": "finance",
+      "excerpt": "Netflix wins U.S. broadcast rights to 2030, 2034 World Cup with a bid of about $3.8 billion for both.",
+      "publishedAt": "2026-12-11T23:39:15.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+      "category": "finance",
+      "excerpt": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+      "publishedAt": "2026-12-11T19:25:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+      "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+      "category": "finance",
+      "excerpt": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
+      "publishedAt": "2026-12-11T14:28:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
+      "url": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
+      "category": "finance",
+      "excerpt": "National Economic Council Director Kevin Hassett, a member of President Donald Trump's committee investigating Cook, said the process is transparent and fair.",
+      "publishedAt": "2026-12-11T17:46:22.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The CoreWeave panic is overdone. Here's why",
+      "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
+      "category": "finance",
+      "excerpt": "Mike Khouw thinks fear in the neocloud space is overstated",
+      "publishedAt": "2026-12-11T17:21:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic co-founder Tom Brown to donate shares to nearly 20 million children via Trump Accounts",
+      "url": "https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+      "category": "finance",
+      "excerpt": "Anthropic co-founder Tom Brown will donate shares to nearly 20 million children via Trump Accounts. Here's what families need to know.",
+      "publishedAt": "2026-12-11T17:05:55.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "category": "finance",
+      "excerpt": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "publishedAt": "2026-12-11T20:37:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+      "category": "finance",
+      "excerpt": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
+      "publishedAt": "2026-12-11T15:18:52.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "category": "finance",
+      "excerpt": "The multi-year run for growth stocks has ended in 2026. Is value investing back in a way that should stick with investors?",
+      "publishedAt": "2026-12-11T19:21:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "category": "finance",
+      "excerpt": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+      "publishedAt": "2026-12-11T12:42:27.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "category": "finance",
+      "excerpt": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "publishedAt": "2026-12-11T19:58:33.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
+      "url": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
+      "category": "finance",
+      "excerpt": "The office holiday party might seem like a drag, but skipping it could have consequences, according to experts.",
+      "publishedAt": "2026-12-11T16:45:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "category": "finance",
+      "excerpt": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+      "publishedAt": "2026-12-11T09:00:01.000Z"
+    }
+  ]
+}

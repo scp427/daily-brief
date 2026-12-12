@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-08T07:50:43.205Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 391,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "category": "tech",
+      "excerpt": "223 points · 104 comments",
+      "publishedAt": "2026-12-08T01:43:08.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;",
+      "publishedAt": "2026-12-07T21:06:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "category": "tech",
+      "excerpt": "Six years ago, the HN comment https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathema",
+      "publishedAt": "2026-12-07T18:46:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "category": "tech",
+      "excerpt": "163 points · 24 comments",
+      "publishedAt": "2026-12-08T01:32:55.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "category": "tech",
+      "excerpt": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the th",
+      "publishedAt": "2026-12-07T17:37:36.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "url": "https://zhoujingyu.com/nedo/",
+      "category": "tech",
+      "excerpt": "94 points · 11 comments",
+      "publishedAt": "2026-12-08T02:03:23.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "category": "tech",
+      "excerpt": "245 points · 76 comments",
+      "publishedAt": "2026-12-07T21:20:41.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "category": "tech",
+      "excerpt": "1 points · 0 comments",
+      "publishedAt": "2026-12-08T07:00:38.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "category": "tech",
+      "excerpt": "535 points · 294 comments",
+      "publishedAt": "2026-12-07T17:00:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "category": "tech",
+      "excerpt": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.I think the user&#x27;s domain knowledge and the model&#x27;s ability almost fully ",
+      "publishedAt": "2026-12-07T15:39:06.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "category": "tech",
+      "excerpt": "343 points · 103 comments",
+      "publishedAt": "2026-12-07T19:49:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+      "url": "https://est900.com/writeup",
+      "category": "tech",
+      "excerpt": "23 points · 1 comments",
+      "publishedAt": "2026-12-05T19:27:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "url": "https://defyallchallenges.com/",
+      "category": "tech",
+      "excerpt": "310 points · 69 comments",
+      "publishedAt": "2026-12-07T19:11:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "category": "tech",
+      "excerpt": "348 points · 209 comments",
+      "publishedAt": "2026-12-07T16:44:34.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "category": "tech",
+      "excerpt": "547 points · 148 comments",
+      "publishedAt": "2026-12-07T11:35:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "category": "tech",
+      "excerpt": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https:&#x2F;&#x2F;davidbessis.substack.com&#x2F;p&#x2F;the-fall-of-the-theorem-economy) which was widely shared in mathematical circles.In this time of upheaval in mathematics (speaking as a mathematician myself",
+      "publishedAt": "2026-12-07T23:56:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "First footage of an anglerfish sucking prey into its toothed maw",
+      "url": "https://www.cbc.ca/lite/story/9.7447059",
+      "category": "tech",
+      "excerpt": "86 points · 22 comments",
+      "publishedAt": "2026-12-06T01:50:05.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "What kind of facilities does the Internet Archive have and how is it operated?",
+      "url": "https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/",
+      "category": "tech",
+      "excerpt": "11 points · 2 comments",
+      "publishedAt": "2026-12-05T09:26:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+      "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+      "category": "tech",
+      "excerpt": "26 points · 20 comments",
+      "publishedAt": "2026-12-07T23:50:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+      "url": "https://postbirdapp.com/",
+      "category": "tech",
+      "excerpt": "52 points · 14 comments",
+      "publishedAt": "2026-12-08T01:55:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Let's Make a Theremin",
+      "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+      "category": "tech",
+      "excerpt": "36 points · 9 comments",
+      "publishedAt": "2026-12-07T23:45:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "category": "tech",
+      "excerpt": "All proof files in .ts and a single tsc -b call verifies that the Riemann Hypothesis is true.The entire Riemann hypothesis proof exported fully into typescript types that a TS kernel can check. It is about 1.5 GB of typescript as stored in the repo, and about 16 GB once inflated.",
+      "publishedAt": "2026-12-08T00:30:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "category": "tech",
+      "excerpt": "540 points · 176 comments",
+      "publishedAt": "2026-12-07T10:46:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+      "category": "tech",
+      "excerpt": "133 points · 63 comments",
+      "publishedAt": "2026-12-06T00:55:53.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Dehydrated tardigrades may be able to survive a millennium on Mars",
+      "url": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "category": "tech",
+      "excerpt": "87 points · 28 comments",
+      "publishedAt": "2026-12-04T15:33:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tesla and SpaceX end talks over merger",
+      "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;apnews.com&#x2F;article&#x2F;tesla-spacex-elon-musk-merger-ma-...https:&#x2F;&#x2F;www.wsj.com&#x2F;livecoverage&#x2F;stock-market-today-dow-sp-5...",
+      "publishedAt": "2026-12-07T12:12:10.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "category": "tech",
+      "excerpt": "Hi HN! I&#x27;m Thomas.I&#x27;ve been triyng to build and plan apps since I was 13 (I&#x27;m 22 now). I&#x27;ve tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I&#x27;ve been building Fr",
+      "publishedAt": "2026-12-07T23:38:36.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "category": "tech",
+      "excerpt": "205 points · 114 comments",
+      "publishedAt": "2026-12-07T16:54:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "category": "tech",
+      "excerpt": "197 points · 75 comments",
+      "publishedAt": "2026-12-07T15:19:41.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "So all software is free as in money now?",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "category": "tech",
+      "excerpt": "546 points · 438 comments",
+      "publishedAt": "2026-12-07T08:43:46.000Z"
+    }
+  ]
+}

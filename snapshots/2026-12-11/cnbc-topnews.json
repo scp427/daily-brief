@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-11T11:45:05.959Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 133,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "category": "finance",
+      "excerpt": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+      "publishedAt": "2026-12-11T10:43:59.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "category": "finance",
+      "excerpt": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "publishedAt": "2026-12-11T11:34:51.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+      "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+      "category": "finance",
+      "excerpt": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+      "publishedAt": "2026-12-11T09:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+      "category": "finance",
+      "excerpt": "Lawmakers on the House Intelligence Committee said they didn't like what they hard from Nvidia's Jensen Huang in his closed-door testimony.",
+      "publishedAt": "2026-12-10T22:53:34.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+      "category": "finance",
+      "excerpt": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
+      "publishedAt": "2026-12-11T11:34:34.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+      "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+      "category": "finance",
+      "excerpt": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
+      "publishedAt": "2026-12-11T10:58:42.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+      "category": "finance",
+      "excerpt": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
+      "publishedAt": "2026-12-10T21:12:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+      "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+      "category": "finance",
+      "excerpt": "Costco CEO Ron Vachris said a wave of panic buying in late October and early November drove increased foot traffic.",
+      "publishedAt": "2026-12-11T00:56:16.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+      "category": "finance",
+      "excerpt": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
+      "publishedAt": "2026-12-11T06:02:14.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "category": "finance",
+      "excerpt": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+      "publishedAt": "2026-12-11T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+      "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+      "category": "finance",
+      "excerpt": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
+      "publishedAt": "2026-12-10T19:51:51.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Michigan auto industry under pressure from China, Southern states",
+      "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+      "category": "finance",
+      "excerpt": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+      "publishedAt": "2026-12-10T21:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+      "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+      "category": "finance",
+      "excerpt": "Affirm receives FDIC approval to establish its own bank, giving the BNPL lender a potentially cheaper source of funding as interest rates rise.",
+      "publishedAt": "2026-12-10T18:22:39.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+      "category": "finance",
+      "excerpt": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm on threats at her confirmation hearing.",
+      "publishedAt": "2026-12-10T23:09:59.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "url": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+      "category": "finance",
+      "excerpt": "Newly obtained correspondence shows the White House refusing to provide Fed Governor Lisa Cook with relevant evidence ahead of her Monday hearing.",
+      "publishedAt": "2026-12-11T00:22:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+      "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+      "category": "finance",
+      "excerpt": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
+      "publishedAt": "2026-12-10T21:36:33.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+      "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+      "category": "finance",
+      "excerpt": "It certainly looks like Costco has gotten back to its winning ways.",
+      "publishedAt": "2026-12-11T01:16:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia’s China problem: A map through the indictments",
+      "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+      "category": "finance",
+      "excerpt": "It began as a question about where Nvidia's AI chips were going. The answers led to a Singapore chip buyer, a reported affair with an alleged Chinese spy and political turmoil in Washington and Beijing that sent shockwaves across markets and the tech industry.",
+      "publishedAt": "2026-12-10T17:31:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "category": "finance",
+      "excerpt": "Nasdaq and Cboe are advancing issuer-led tokenization plans for stocks and ETFs, with Nasdaq targeting a Q2 2027 venue launch.",
+      "publishedAt": "2026-12-10T20:59:16.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+      "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+      "category": "finance",
+      "excerpt": "Cyberattacks have disrupted state unemployment sites. Here’s how to file a claim, protect your benefits and keep your data safe during the outage, experts say.",
+      "publishedAt": "2026-12-10T19:35:59.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+      "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+      "category": "finance",
+      "excerpt": "Under the agreement, Cameron will write and produce film and television and will direct what Skydance called two \"event-scale theatrical tentpoles.\"",
+      "publishedAt": "2026-12-10T20:48:22.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+      "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+      "category": "finance",
+      "excerpt": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
+      "publishedAt": "2026-12-11T10:32:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+      "category": "finance",
+      "excerpt": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+      "publishedAt": "2026-12-11T07:02:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+      "category": "finance",
+      "excerpt": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
+      "publishedAt": "2026-12-10T21:03:54.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "category": "finance",
+      "excerpt": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+      "publishedAt": "2026-12-10T18:25:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "category": "finance",
+      "excerpt": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+      "publishedAt": "2026-12-11T01:35:49.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+      "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+      "category": "finance",
+      "excerpt": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
+      "publishedAt": "2026-12-10T19:47:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Here's the inflation breakdown for November 2026 — in one chart",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+      "category": "finance",
+      "excerpt": "The consumer price index declined in November on the back of lower gasoline prices. However, inflation rose for certain staples like food and electricity.",
+      "publishedAt": "2026-12-10T19:05:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Cramer's lightning round: Buy Nextpower",
+      "url": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+      "category": "finance",
+      "excerpt": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+      "publishedAt": "2026-12-10T23:50:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "category": "finance",
+      "excerpt": "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh, even as he hints at new shades of discontent.",
+      "publishedAt": "2026-12-10T17:06:47.000Z"
+    }
+  ]
+}

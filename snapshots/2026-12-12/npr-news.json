@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-12T11:56:56.484Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 23,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+      "category": "society",
+      "excerpt": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
+      "publishedAt": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+      "category": "society",
+      "excerpt": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adaptors.",
+      "publishedAt": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+      "category": "society",
+      "excerpt": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations.",
+      "publishedAt": "2026-12-12T09:18:01.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "What we know about the Milwaukee Islamic center shooting",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+      "category": "society",
+      "excerpt": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
+      "publishedAt": "2026-12-11T22:58:23.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+      "category": "society",
+      "excerpt": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism.",
+      "publishedAt": "2026-12-11T22:58:14.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+      "category": "society",
+      "excerpt": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+      "publishedAt": "2026-12-11T22:05:31.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+      "category": "society",
+      "excerpt": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene.",
+      "publishedAt": "2026-12-11T20:51:10.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
+      "category": "society",
+      "excerpt": "Move over free bobbleheads and t-shirts! Teams across men's sports are tapping into fiction — mostly romance and fantasy — in the hopes of earning new fans and revenue.",
+      "publishedAt": "2026-12-11T19:02:25.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+      "category": "society",
+      "excerpt": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+      "publishedAt": "2026-12-11T18:26:52.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Public Square: How a story about an election became a series about community",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+      "category": "society",
+      "excerpt": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
+      "publishedAt": "2026-12-11T17:55:20.000Z"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "marketwatch-top",
+  "fetchedAt": "2026-12-08T07:50:44.794Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 46,
+  "items": [
+    {
+      "sourceId": "marketwatch-top",
+      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+      "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Apple is winning over investors with its steady upgrade cycle and share buybacks while the rest of Big Tech spends on AI.",
+      "publishedAt": "2026-12-08T00:38:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "It’s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+      "publishedAt": "2026-12-08T00:27:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+      "publishedAt": "2026-12-07T23:15:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+      "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "The crypto industry is no stranger to doomsday predictions. Every regulatory crackdown and spectacular implosion of some of its biggest players has set off another round of bitcoin obituaries. Yet each time, it bounced back.",
+      "publishedAt": "2026-12-07T21:51:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "publishedAt": "2026-12-07T21:45:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+      "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Micron’s stock is falling Monday as the AI trade comes under pressure and investors assess some cautious analyst commentary.",
+      "publishedAt": "2026-12-07T21:30:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Lilly’s newest weight-loss shot helped patients lose more weight than Zepbound",
+      "url": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "The company plans to submit drug, which is called retatrutide, to U.S. regulators early next year.",
+      "publishedAt": "2026-12-07T21:27:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+      "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
+      "publishedAt": "2026-12-07T21:24:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+      "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“Tesla’s shareholders and board likely believe the stock is worth a significant premium to where it currently trades, and they were not willing to accept terms that undervalued it,” one analyst says.",
+      "publishedAt": "2026-12-07T21:20:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
+      "url": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "An analyst says Wall Street may be reacting to signs of early traction for Muse Charm, a $299 device that aims to bring AI into the real world.",
+      "publishedAt": "2026-12-07T21:18:00.000Z"
+    }
+  ]
+}

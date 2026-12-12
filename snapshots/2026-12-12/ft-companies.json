@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-12T11:56:56.110Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 668,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Struggling endowment’s aggressive turnaround bets draw scrutiny",
+      "url": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "University of Illinois orders review of $3.3bn fund after two professors question investment strategy",
+      "publishedAt": "2026-12-12T11:00:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+      "url": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Companies report panic-buying and travel cancellations following weeks of computer outages",
+      "publishedAt": "2026-12-12T11:00:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
+      "url": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Peter Wallace was hired by Philippe Laffont’s group after almost three decades at Blackstone",
+      "publishedAt": "2026-12-12T11:00:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Serbian arms factory rocked by explosions",
+      "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Hundreds of people injured in incident at manufacturing site south of Belgrade",
+      "publishedAt": "2026-12-12T10:10:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Birkenstock’s anti-fashion pitch comes undone",
+      "url": "https://www.ft.com/content/ee194e50-da04-489d-a6ac-4e0e9c90829a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "German sandal company expects to grow by just 5% to 6% next year, roughly half the rate analysts had pencilled in",
+      "publishedAt": "2026-12-12T05:00:37.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How bike maker Brompton can ride out the cycle",
+      "url": "https://www.ft.com/content/020ccea6-8c40-44bf-b524-6737a75778b7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The privately owned group still has a lot going for it",
+      "publishedAt": "2026-12-12T05:00:37.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Stop the Waymo — I want to get off",
+      "url": "https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Robotaxis threaten hundreds of thousands of jobs and will cost taxpayers millions without providing any tangible benefits",
+      "publishedAt": "2026-12-12T05:00:37.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Vistry shareholders balk at housebuilder’s £500mn cash call",
+      "url": "https://www.ft.com/content/edff627c-f6c5-44bb-9bd1-9abda7748310?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Some investors say they will not support Bovis Homes owner’s fundraising",
+      "publishedAt": "2026-12-12T05:00:37.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "MPs’ pension fund pulls BlackRock equity investments",
+      "url": "https://www.ft.com/content/a20c4ac1-e909-4971-a12f-1802f609ae35",
+      "category": "finance",
+      "excerpt": "The mandate accounted for more than 18% of the £895.9mn fund and was transferred to Legal & General in June",
+      "publishedAt": "2026-12-12T05:00:37.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Offices are busy again — so why won’t investors buy them?",
+      "url": "https://www.ft.com/content/92dcb18e-f424-4f96-a080-c6bc40511d61?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The best buildings are busy again, but the institutions willing to invest in them might have shrunk for good",
+      "publishedAt": "2026-12-12T05:00:27.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
+      "url": "https://www.ft.com/content/d7447077-db41-4790-8a3f-ba792c1fad45?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Jaan Tallinn, billionaire co-founder of Skype and early DeepMind investor, accuses AI companies of putting profits over safety",
+      "publishedAt": "2026-12-12T05:00:27.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK borrowers coming off five-year mortgages face ‘massive’ payment shock",
+      "url": "https://www.ft.com/content/a17fa210-ac15-497b-bd2e-f3c8d6aea41a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "This year’s increases in fixed rates have dramatically sharpened the impact of when the previous deal was secured",
+      "publishedAt": "2026-12-12T05:00:27.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Zombie ETFs lurk in shadow of the boom",
+      "url": "https://www.ft.com/content/f24ec7a0-f825-4acd-bb63-b4a200538462",
+      "category": "finance",
+      "excerpt": "Hundreds of exchange traded funds have too few assets to succeed, and analysts believe more funds will end up as the ‘walking dead’",
+      "publishedAt": "2026-12-12T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+      "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "At least 575,000 customers affected by incidents at three European airlines",
+      "publishedAt": "2026-12-12T00:28:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US stocks recover after sell-off",
+      "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Wall Street indices gain as fall in oil price helps to halt tech-led decline",
+      "publishedAt": "2026-12-11T21:09:56.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Cyber security stocks soar as AI fears mount",
+      "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+      "publishedAt": "2026-12-11T21:00:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Netflix strikes deal worth at least $3.5bn to stream World Cup in US",
+      "url": "https://www.ft.com/content/aa84551f-9f1e-4d7e-a935-8587b83798c6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Streaming company outbids Fox for Fifa’s tournaments in 2030 and 2034",
+      "publishedAt": "2026-12-11T20:23:49.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
+      "url": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Apollo and CVC separately expressed early interest in buying FTSE 100 group’s airframes unit",
+      "publishedAt": "2026-12-11T18:46:49.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Space is becoming the next battlefield",
+      "url": "https://www.ft.com/content/8dfe3b7c-74e2-432f-a75c-3bcaea2b20ad?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Cold war treaties need updating for the new orbital arms race",
+      "publishedAt": "2026-12-11T18:08:41.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Directors’ Deals: Babcock insider sells post contract award",
+      "url": "https://www.ft.com/content/d40f62a5-59d2-46fc-9802-21a557603e41",
+      "category": "finance",
+      "excerpt": "Shares surge following announcement of submarine deal",
+      "publishedAt": "2026-12-11T18:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Stockpickers: Chemring, AJ Bell, Topps Tiles",
+      "url": "https://www.ft.com/content/a8a8cb6e-5acc-4a75-9c4e-86c8579fa113",
+      "category": "finance",
+      "excerpt": "Our experts discuss which companies to buy, sell or hold this week",
+      "publishedAt": "2026-12-11T18:00:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "John Healey vows to watch UK fuel retailers ‘like a hawk’",
+      "url": "https://www.ft.com/content/fba8c5b7-1444-4304-bedf-9041e8dc33be?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "CMA report shows drivers being charged up to 12 pence more per litre in areas with less competition",
+      "publishedAt": "2026-12-11T18:00:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Donald Trump Jr’s VC firm receives $94mn loan for first real estate project",
+      "url": "https://www.ft.com/content/d31626ad-c20b-4559-a969-14f50c90600f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Funding provided by Arkansas-based lender to help begin work on a housing development in Florida",
+      "publishedAt": "2026-12-11T17:56:22.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "In the rough: small vendors burned by collapse of LIV golf league",
+      "url": "https://www.ft.com/content/8a3c4e3a-550d-4aa7-88e9-265d34bfdb58?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Saudi-backed venture has set aside just $30mn for unsecured creditors while paying millions to advisers",
+      "publishedAt": "2026-12-11T17:10:32.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Takaichi to lift Japan’s defence spending to $411bn over five years",
+      "url": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Rise in military budget comes amid rising strains with China following prime minister’s remarks on Taiwan",
+      "publishedAt": "2026-12-11T16:58:04.000Z"
+    }
+  ]
+}

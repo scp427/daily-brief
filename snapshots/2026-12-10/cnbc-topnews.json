@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-10T10:43:21.719Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 103,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "category": "finance",
+      "excerpt": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+      "publishedAt": "2026-12-09T21:38:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "category": "finance",
+      "excerpt": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "publishedAt": "2026-12-09T22:10:57.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Assassin’s Creed maker Ubisoft jumps 18% as Tencent pledges to help refinance its debt",
+      "url": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
+      "category": "finance",
+      "excerpt": "Assassin's Creed maker Ubisoft has soared after Chinese tech giant Tencent pledged to help refinance the company's debt.",
+      "publishedAt": "2026-12-10T10:25:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+      "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "category": "finance",
+      "excerpt": "Amazon said NYC customers may be hit with a $5 surcharge, or it may move its operations out of the city if the Zohran Mamdani-backed bill passes.",
+      "publishedAt": "2026-12-10T05:47:09.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "category": "finance",
+      "excerpt": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "publishedAt": "2026-12-09T23:12:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "category": "finance",
+      "excerpt": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "publishedAt": "2026-12-09T23:53:13.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+      "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+      "category": "finance",
+      "excerpt": "U.S. Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy “ungrateful” for questioning the Trump administration’s support for Kyiv.",
+      "publishedAt": "2026-12-10T09:16:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "category": "finance",
+      "excerpt": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "publishedAt": "2026-12-09T22:59:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "category": "finance",
+      "excerpt": "Legislators and auto executives have said the ban is needed for national security and to protect the U.S. market from unfair business practices by China.",
+      "publishedAt": "2026-12-09T23:24:09.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Principal outage: What to know as some customers can't access funds",
+      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "category": "finance",
+      "excerpt": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+      "publishedAt": "2026-12-09T22:06:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+      "category": "finance",
+      "excerpt": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
+      "publishedAt": "2026-12-10T09:51:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "How Lowe's plans to gain more market share in a slow housing market",
+      "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+      "category": "finance",
+      "excerpt": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
+      "publishedAt": "2026-12-09T22:00:43.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+      "category": "finance",
+      "excerpt": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
+      "publishedAt": "2026-12-09T23:24:29.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+      "category": "finance",
+      "excerpt": "Nvidia CEO Jensen Huang forfeited up to $189 million in unvested stock awards when he resigned. He agreed to a $1 annual salary after returning.",
+      "publishedAt": "2026-12-10T03:13:46.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
+      "url": "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+      "category": "finance",
+      "excerpt": "Trump said \"the Democrats are demanding that we bring home the troops, and quit. But we can't do that because Iran can never have a Nuclear Weapon, and they won't!\"",
+      "publishedAt": "2026-12-10T03:25:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "TSMC’s November sales jump as AI chip demand stays strong",
+      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "category": "finance",
+      "excerpt": "TSMC's November sales jump as global demand for AI chips remains strong.",
+      "publishedAt": "2026-12-10T05:56:26.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+      "url": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
+      "category": "finance",
+      "excerpt": "Trump, a major tariff proponent, has imposed multiple import duties on Canada, one of the U.S.'s top trading partners and closest allies.",
+      "publishedAt": "2026-12-09T21:17:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+      "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-09T20:11:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "category": "finance",
+      "excerpt": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
+      "publishedAt": "2026-12-10T07:24:51.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+      "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+      "category": "finance",
+      "excerpt": "Nipah, which partly inspired the fictional \"MEV-1\" virus in the 2011 Hollywood film \"Contagion,\" is among the most dangerous pathogens circulating in the wild.",
+      "publishedAt": "2026-12-10T07:55:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "category": "finance",
+      "excerpt": "Hedge funds fell for a third straight month in November as technology volatility and an unwinding AI trade hit several major strategy types.",
+      "publishedAt": "2026-12-10T06:34:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+      "url": "https://www.cnbc.com/2026/12/10/princess-diana-revenge-dress-auction-record.html",
+      "category": "finance",
+      "excerpt": "Princess Diana’s black “revenge dress,” worn the night Prince Charles admitted to infidelity on TV, sold for a record $7.2 million at Sotheby's.",
+      "publishedAt": "2026-12-10T04:38:54.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "category": "finance",
+      "excerpt": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+      "publishedAt": "2026-12-10T07:18:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+      "url": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+      "category": "finance",
+      "excerpt": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
+      "publishedAt": "2026-12-09T14:24:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "category": "finance",
+      "excerpt": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+      "publishedAt": "2026-12-09T20:11:16.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+      "url": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+      "category": "finance",
+      "excerpt": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
+      "publishedAt": "2026-12-09T20:26:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "category": "finance",
+      "excerpt": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+      "publishedAt": "2026-12-10T05:41:52.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Senate stumbles on funding proposal, as shutdown looms",
+      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "category": "finance",
+      "excerpt": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+      "publishedAt": "2026-12-10T00:08:43.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+      "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html",
+      "category": "finance",
+      "excerpt": "The push to impose new export controls comes on the heels of a ballooning Nvidia scandal, in which CEO Jensen Huang had an affair with an alleged Chinese spy.",
+      "publishedAt": "2026-12-10T00:19:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+      "category": "finance",
+      "excerpt": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
+      "publishedAt": "2026-12-09T19:51:39.000Z"
+    }
+  ]
+}

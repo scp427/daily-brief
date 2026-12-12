@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-business",
+  "fetchedAt": "2026-12-11T11:45:06.191Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 168,
+  "items": [
+    {
+      "sourceId": "bbc-business",
+      "title": "UK economy stalls in October but overall growth robust",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "publishedAt": "2026-12-11T10:07:51.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+      "publishedAt": "2026-12-11T08:45:53.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "publishedAt": "2026-12-11T11:15:53.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+      "publishedAt": "2026-12-11T01:34:21.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Should you always go to work socials?",
+      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
+      "publishedAt": "2026-12-11T00:01:36.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "publishedAt": "2026-12-11T00:02:31.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "What GWR renationalisation means for passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
+      "publishedAt": "2026-12-11T06:20:05.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Construction jobs shielded as visa rules tightened further",
+      "url": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+      "publishedAt": "2026-12-10T19:49:11.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "publishedAt": "2026-12-11T04:44:15.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "url": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+      "publishedAt": "2026-12-10T14:17:21.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+      "url": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
+      "publishedAt": "2026-12-10T12:48:14.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "publishedAt": "2026-12-10T10:10:25.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+      "publishedAt": "2026-12-10T13:26:22.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
+      "url": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
+      "publishedAt": "2026-12-10T12:03:26.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "US inflation steady at 3.7% - here's what is happening with prices",
+      "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "US inflation eased slightly in November due to lower petrol prices.",
+      "publishedAt": "2026-12-10T14:37:50.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+      "publishedAt": "2026-12-10T08:18:07.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Gatwick Airport announces £7bn investment",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+      "publishedAt": "2026-12-10T14:54:14.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "publishedAt": "2026-12-09T21:02:37.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+      "publishedAt": "2026-12-09T19:05:08.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "publishedAt": "2026-12-09T23:05:22.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "publishedAt": "2026-12-09T21:05:59.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+      "publishedAt": "2026-12-09T14:44:10.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
+      "publishedAt": "2026-12-09T19:19:54.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "publishedAt": "2026-12-09T17:45:48.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "publishedAt": "2026-12-10T10:26:20.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "publishedAt": "2026-12-10T00:00:10.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "A resurgence for the soap that grows on trees",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "publishedAt": "2026-12-09T00:00:08.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why people see totally different social media comments",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "publishedAt": "2026-12-04T00:14:54.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "publishedAt": "2026-12-03T00:08:05.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Could hackers take control of your car?",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "publishedAt": "2026-12-02T00:49:42.000Z"
+    }
+  ]
+}

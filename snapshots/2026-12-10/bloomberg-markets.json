@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-10T10:43:21.844Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 297,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China Reaffirms Pledges to Cut Rates, Maintain Fiscal Deficit",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/china-reaffirms-pledges-to-cut-rates-maintain-fiscal-deficit",
+      "category": "finance",
+      "excerpt": "China pledged to use monetary policy tools including interest-rate cuts and maintain what it called “appropriate” fiscal spending, largely reaffirming guidance from a year ago at a key meeting to sketch out economic policies for 2027.",
+      "publishedAt": "2026-12-10T10:19:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Reverses Gain as Hawkish Fed Signals More Rate Hikes Ahead",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes",
+      "category": "finance",
+      "excerpt": "Gold fell, reversing gains as investors weighed the Federal Reserve’s signal of further interest-rate hikes next year against Chair Kevin Warsh’s less-hawkish-than-expected comments.",
+      "publishedAt": "2026-12-09T23:33:11.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "\"Cultural Fluency\" New Edge in Private Banking: HSBC's Liu",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-10/-cultural-fluency-edge-in-private-banking-hsbc-s-liu-video",
+      "category": "finance",
+      "excerpt": "“Cultural fluency is the new alpha in wealth management.” Managing top clients means managing their global needs, according to HSBC Private Bank CEO Ida Liu. (Source: Bloomberg)",
+      "publishedAt": "2026-12-10T10:05:27.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "US stock futures fell, with technology shares leading losses after a pause in a high-stakes data center project brought strains in artificial intelligence financing to the fore.",
+      "publishedAt": "2026-12-09T23:05:36.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Warsh Calms Markets After Hawkish Dots: Markets Analysis",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-10/warsh-calms-markets-after-hawkish-dots-3-minutes-mliv-video",
+      "category": "finance",
+      "excerpt": "Anna Edwards, Guy Johnson and Paul Dobson break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "publishedAt": "2026-12-10T09:31:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Pictet Wealth Backs Japan Bonds for First Time in a Decade",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/pictet-wealth-bullish-on-japan-bonds-for-first-time-in-a-decade",
+      "category": "finance",
+      "excerpt": "Pictet Wealth Management has turned overweight on Japanese government bonds for the first time in at least a decade, betting that interest-rate hikes and authorities’ determination to defend the yen will bolster returns.",
+      "publishedAt": "2026-12-09T23:46:58.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Police Say Rotterdam Hydrogen Fire May Have Been Deliberate",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/police-say-rotterdam-hydrogen-fire-may-have-been-deliberate",
+      "category": "finance",
+      "excerpt": "Dutch police are investigating whether a fire that broke out several days ago in a hydrogen pipeline at the Port of Rotterdam was started deliberately.",
+      "publishedAt": "2026-12-10T09:20:06.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "CVC Loosens Some Bank Transfer Restrictions on Stark Group Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/cvc-loosens-some-bank-transfer-restrictions-on-stark-group-deal",
+      "category": "finance",
+      "excerpt": "CVC Capital Partners is giving banks greater ability to manage risk on their revolving credit line as part of its efforts to extend the debt maturities of its portfolio company Stark Group.",
+      "publishedAt": "2026-12-10T09:14:51.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Italy’s Meloni Resists EU Funding Cuts, Won’t Rush Budget Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/italy-s-meloni-resists-eu-funding-cuts-won-t-rush-budget-deal",
+      "category": "finance",
+      "excerpt": "Italian Premier Giorgia Meloni said she wouldn’t agree to the European Union’s next multi-year budget just to meet a timeline brought forward to prevent a possible French far-right government from derailing the negotiations.",
+      "publishedAt": "2026-12-10T09:11:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nvidia Faces China Curbs, Goldman Sees 30% Upside for China Stocks",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-10/insight-with-haslinda-amin-12-10-2026-video",
+      "category": "finance",
+      "excerpt": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
+      "publishedAt": "2026-12-10T08:15:09.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Flying Out of Riyadh Means Maze of Buildings And No Bag Check-In",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/flying-out-of-riyadh-means-maze-of-buildings-and-no-bag-check-in",
+      "category": "finance",
+      "excerpt": "Several hours before their flight departs from Riyadh in Saudi Arabia, passengers are required to bypass terminal buildings and common check-in procedures, heading instead to a basement car park flanking the main airport.",
+      "publishedAt": "2026-12-10T09:05:51.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test",
+      "category": "finance",
+      "excerpt": "A rally in US Treasuries stalled as investors were split over whether Federal Reserve Chair Kevin Warsh’s hawkish message went far enough, with Thursday’s inflation data set to offer fresh clues on the path of interest rates.",
+      "publishedAt": "2026-12-10T09:04:25.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation",
+      "category": "finance",
+      "excerpt": "Inside the Bloomberg Price Project.",
+      "publishedAt": "2026-12-10T09:00:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Odd Lots: How Bloomberg Economics Tracks Inflation (Podcast)",
+      "url": "https://www.bloomberg.com/news/audio/2026-12-10/odd-lots-how-bloomberg-economics-tracks-inflation-podcast",
+      "category": "finance",
+      "excerpt": "Last month, a team at Bloomberg Economics, led by our Chief US Economist Anna Wong released the Bloomberg Price Project — a newly-created index that tracks inflation. By drawing from “alternative data” — including things like USDA surveys, vehicle transactions, rental listings, software and hardware",
+      "publishedAt": "2026-12-10T09:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "‘Lucky Eight’ Trader Leaves a Calling Card in Rates Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/-lucky-eight-trader-leaves-a-calling-card-in-rates-market",
+      "category": "finance",
+      "excerpt": "In a market where order sizes almost always end in a series of zeros, one trader is turning the number eight into a calling card.",
+      "publishedAt": "2026-12-10T08:53:14.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Pharmacist Who Started On $3 a Month Is Billionaire With IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/pharmacist-who-started-on-3-a-month-is-now-billionaire-in-india",
+      "category": "finance",
+      "excerpt": "Mehul Madhusudan Shah started his career four decades ago on the floor of a contract drugmaker in Mumbai, earning a stipend of 250 rupees ($2.7) a month.",
+      "publishedAt": "2026-12-10T01:36:20.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Commodities Merchant BGN Hires More Senior Traders",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/bgn-snaps-up-senior-oil-and-metals-traders-in-fresh-hiring-spree",
+      "category": "finance",
+      "excerpt": "BGN has hired more senior oil and metals traders as it continues to expand its global operations.",
+      "publishedAt": "2026-12-09T14:07:44.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nasdaq 100 Futures Slide as Nscale’s Cash Crunch Hits Sentiment",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
+      "category": "finance",
+      "excerpt": "US stock futures tumbled on renewed jitters around the outlook for artificial intelligence after Nscale Plc’s decision to pause construction on a crucial data center project that will support Anthropic PBC.",
+      "publishedAt": "2026-12-10T08:06:57.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wealth Effect Propping Up US Consumer, Says Capital Economics' McKeown",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-10/wealth-effect-propping-up-us-consumer-jennifer-mckeown-video",
+      "category": "finance",
+      "excerpt": "Capital Economics Chief Global Economist Jennifer McKeown joins Bloomberg's \"The Opening Trade\" following Federal Reserve Chairman Warsh's decision to raise interest rates. She discusses her outlook for the US economy, telling Bloomberg's Guy Johnson and Anna Edwards that America's 'significant' wea",
+      "publishedAt": "2026-12-10T08:38:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "How Was Asia’s First Week Trading US Stocks Overnight: Live Q&A",
+      "url": "https://www.bloomberg.com/sessions/2026-12-11/live-q-amp-a-how-was-asia-s-first-week-trading-us-stocks-overnight",
+      "category": "finance",
+      "excerpt": "Bloomberg journalists answer your questions on how Wall Street’s extended trading hours for US stocks are reshaping Asian investor behavior, liquidity, and competition with local exchanges on December 11, 2026 at 3 p.m. HKT / 12:30 p.m. IST.",
+      "publishedAt": "2026-12-10T08:33:47.000Z"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-08T07:50:45.552Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 239,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: What we know about UK's under-16s social media ban",
+      "url": "https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.",
+      "publishedAt": "2026-12-07T22:27:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Girl awarded George Cross for heroism during Southport attack",
+      "url": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The girl will become only the second child to be awarded the UK's highest civilian bravery award.",
+      "publishedAt": "2026-12-08T00:56:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Is Burnham on track to meet target of ending rough sleeping by Christmas?",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6q7e2g7y8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "With just over a fortnight to go before Andy Burnham's self-imposed deadline, councils and charities tell the BBC about the challenges they face.",
+      "publishedAt": "2026-12-08T06:30:34.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mother of Henry Nowak's killer set for prison release",
+      "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Vickrum Digwa's mother Kiran Kaur was jailed for three years in July for assisting an offender.",
+      "publishedAt": "2026-12-08T07:43:54.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "A conversion practices ban is long awaited - why is there debate over what it should cover?",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "If a ban on conversion practices becomes law, those guilty could face up to five years in jail.",
+      "publishedAt": "2026-12-08T07:42:47.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "url": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+      "publishedAt": "2026-12-08T07:30:25.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+      "publishedAt": "2026-12-07T21:42:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "publishedAt": "2026-12-08T03:23:34.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "I'm A Celebrity 2026 winner crowned in series final",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
+      "publishedAt": "2026-12-07T22:47:03.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Allow scientists to experiment on more advanced embryos, says major report",
+      "url": "https://www.bbc.co.uk/news/articles/ck987mpr504do?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Extending the legal limit from 14 days after an egg is fertilised up to 30 days would help those studying things like infertility, scientists say.",
+      "publishedAt": "2026-12-08T00:28:25.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Feeling gloomy? Parts of the UK have gone a week without sunshine",
+      "url": "https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The start of December has left many parts of the UK with very little recorded sunshine, if any at all.",
+      "publishedAt": "2026-12-08T01:32:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "publishedAt": "2026-12-08T05:53:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "When will the social media ban come in, what's included, how will age checks work and other questions answered.",
+      "publishedAt": "2026-12-07T22:30:14.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Selena Gomez on her hot British summer of 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.",
+      "publishedAt": "2026-12-08T01:05:23.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+      "publishedAt": "2026-12-08T00:00:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'Severe social media clampdown' and 'Fresh support for Ukraine'",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3e50e252o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Many front pages focus on the incoming social media ban for under-16s.",
+      "publishedAt": "2026-12-08T04:48:22.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The unexpected and surprising details in the 958-page Man City document",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+      "publishedAt": "2026-12-07T18:37:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+      "publishedAt": "2026-12-07T20:04:54.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Moment French billionaire is slapped in the face as he arrives at court",
+      "url": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+      "publishedAt": "2026-12-08T02:05:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "More than 10,000 homes built on flood-risk land this year",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+      "publishedAt": "2026-12-08T01:30:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4j193jz18o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Florence Pugh, Robert Downey Jr and Pedro Pascal were among the stars staying tight-lipped on the \"black carpet\".",
+      "publishedAt": "2026-12-07T23:30:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Germany facing watershed as far-right AfD nears real power for first time",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "publishedAt": "2026-12-08T00:18:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Banksy tribute to Michael Caine appears in London",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The graffiti has appeared on a brick wall just off Whitehall and uses two security cameras for eyes.",
+      "publishedAt": "2026-12-07T18:02:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+      "publishedAt": "2026-12-08T05:00:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month.",
+      "publishedAt": "2026-12-07T23:15:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/10628994?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Water Pressure: When the Taps Run Dry",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m003529j?at_mid=zoAyG06Y2n&at_campaign=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m003529j&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Water_Pressure_When_the_Taps_Run_Dry_news_rail&at_bbc_team=BBC&at_creation=News",
+      "category": "society",
+      "excerpt": "The BBC investigates a water company which left tens of thousands of homes without supply.",
+      "publishedAt": "2026-12-04T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How did poison get into the drinks that killed a couple in Vietnam?",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.",
+      "publishedAt": "2026-12-05T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "I'm a Celebrity winner Rooney's brand could 'skyrocket'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm0l3ej0g6jko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Former Manchester United and England captain Wayne Rooney has enjoyed a renaissance this year - including winning I'm a Celebrity... Get Me Out of Here!",
+      "publishedAt": "2026-12-08T06:21:47.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+      "publishedAt": "2026-12-08T05:00:20.000Z"
+    }
+  ]
+}
