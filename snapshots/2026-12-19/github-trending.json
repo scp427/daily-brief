@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-19T01:34:40.094Z",
+  "ok": true,
+  "itemCount": 13,
+  "durationMs": 1151,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "tech",
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "meta": "Shell · ★ 352,078 · 🍴 29,849 · 📈 1,243 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "category": "tech",
+      "excerpt": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "meta": "TypeScript · ★ 4,061 · 🍴 275 · 📈 677 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "category": "tech",
+      "excerpt": "OpenAI Plugins",
+      "meta": "JavaScript · ★ 12,017 · 🍴 1,403 · 📈 1,136 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "category": "tech",
+      "excerpt": "The PHP Interpreter",
+      "meta": "C · ★ 41,987 · 🍴 8,563 · 📈 24 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "category": "tech",
+      "excerpt": "Skills for the Gemini API, SDK and model/agent interactions",
+      "meta": "Python · ★ 6,590 · 🍴 679 · 📈 718 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "category": "tech",
+      "excerpt": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "meta": "Python · ★ 65,846 · 🍴 11,616 · 📈 719 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "category": "tech",
+      "excerpt": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "meta": "HTML · ★ 73,603 · 🍴 7,146 · 📈 1,184 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "category": "tech",
+      "excerpt": "An agentic skills framework & software development methodology that works.",
+      "meta": "Shell · ★ 340,454 · 🍴 30,302 · 📈 712 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "category": "tech",
+      "excerpt": "Open, Multi-modal Catalog for Data & AI",
+      "meta": "Java · ★ 4,031 · 🍴 757 · 📈 68 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "category": "tech",
+      "excerpt": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "meta": "Rust · ★ 10,582 · 🍴 886 · 📈 24 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "category": "tech",
+      "excerpt": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "meta": "Go · ★ 41,113 · 🍴 1,090 · 📈 323 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "category": "tech",
+      "excerpt": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "meta": "Python · ★ 3,515 · 🍴 3,081 · 📈 22 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "category": "tech",
+      "excerpt": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "meta": "Python · ★ 3,831 · 🍴 892 · 📈 38 stars today"
+    }
+  ]
+}

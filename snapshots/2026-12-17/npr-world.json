@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-17T15:20:13.699Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 130,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "category": "politics",
+      "excerpt": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+      "publishedAt": "2026-12-17T12:13:24.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "category": "politics",
+      "excerpt": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+      "publishedAt": "2026-12-17T10:22:33.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+      "category": "politics",
+      "excerpt": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+      "publishedAt": "2026-12-17T09:21:11.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+      "category": "politics",
+      "excerpt": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+      "publishedAt": "2026-12-16T23:35:16.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "category": "politics",
+      "excerpt": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+      "publishedAt": "2026-12-16T20:51:51.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+      "category": "politics",
+      "excerpt": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
+      "publishedAt": "2026-12-16T13:58:16.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "category": "politics",
+      "excerpt": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+      "publishedAt": "2026-12-16T12:21:39.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "category": "politics",
+      "excerpt": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+      "publishedAt": "2026-12-16T06:48:18.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "category": "politics",
+      "excerpt": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+      "publishedAt": "2026-12-15T19:10:20.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Takeaways from the Trump-hosted G20 summit",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "category": "politics",
+      "excerpt": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "publishedAt": "2026-12-15T17:01:00.000Z"
+    }
+  ]
+}

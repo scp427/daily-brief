@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-15T15:59:01.527Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 307,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "url": "https://huggingface.co/papers/2612.18501",
+      "category": "tech",
+      "excerpt": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open r",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 96"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "url": "https://huggingface.co/papers/2612.19038",
+      "category": "tech",
+      "excerpt": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence sy",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 66"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "url": "https://huggingface.co/papers/2612.20313",
+      "category": "tech",
+      "excerpt": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capac",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "meta": "👍 32"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+      "url": "https://huggingface.co/papers/2612.18082",
+      "category": "tech",
+      "excerpt": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number of agents, environments, and evolution. Guided by this, we pro",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 30"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+      "url": "https://huggingface.co/papers/2612.20551",
+      "category": "tech",
+      "excerpt": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "meta": "👍 26"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "category": "tech",
+      "excerpt": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learn",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 22"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+      "url": "https://huggingface.co/papers/2612.18192",
+      "category": "tech",
+      "excerpt": "To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, th",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 19"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+      "url": "https://huggingface.co/papers/2612.18693",
+      "category": "tech",
+      "excerpt": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation history for each query is impractical, while uniform frame sampling may miss relevant observations. M",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "https://huggingface.co/papers/2612.17324",
+      "category": "tech",
+      "excerpt": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not that water enters only beneath the running spout or that a filled tube spills wh",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
+      "url": "https://huggingface.co/papers/2612.20174",
+      "category": "tech",
+      "excerpt": "In multi-turn video editing, each edited clip becomes the input to the next edit. Even when individual edits succeed, brightness loss, visual artifacts, and audio distortion can accumulate until the clip is unsuitable for delivery. We use separate controls to probe how repeated variational autoencod",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+      "url": "https://huggingface.co/papers/2612.20721",
+      "category": "tech",
+      "excerpt": "Fine-grained video perception requires language understanding to be associated with specific times and regions. Generative video--language models provide semantic context through autoregressive response states, while their native video positions retain temporal and spatial indices. Under a video-fir",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "meta": "👍 11"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+      "url": "https://huggingface.co/papers/2612.20507",
+      "category": "tech",
+      "excerpt": "Looped language models (LoopLMs) iterate a weight-shared Transformer block across multiple loop steps per token, and adaptive-depth decoding varies that depth per request or per token. Existing LLM serving systems schedule only at inter-token boundaries and treat each token as a black box. Preservin",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "meta": "👍 11"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Flux Learns to Write",
+      "url": "https://huggingface.co/papers/2612.06439",
+      "category": "tech",
+      "excerpt": "Multimodal Diffusion Transformers (MM-DiTs) jointly attend to image and text tokens, introducing image-to-text feedback and implicit visually grounded semantics, making them promising for unified understanding and generation. However, existing approaches largely expose this capability only through p",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations",
+      "url": "https://huggingface.co/papers/2612.17597",
+      "category": "tech",
+      "excerpt": "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring is largely biased by the option order. Permutation at runtime",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "category": "tech",
+      "excerpt": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a learning signal, and performance plateaus. We introduce ArtRL (Adaptively Rewriti",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+      "url": "https://huggingface.co/papers/2612.21487",
+      "category": "tech",
+      "excerpt": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifier-guided trajectory generation for reinforcement learning. For rollout generation, TTS methods often",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+      "url": "https://huggingface.co/papers/2612.22658",
+      "category": "tech",
+      "excerpt": "World action models often struggle with synthesizing redundant pixels rather than modeling object physical dynamics. To address this, we introduce ScaleMore, a new framework that shifts the focus from pixel generation to spatiotemporal, object-centric motion generation. Our approach comprises three ",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "url": "https://huggingface.co/papers/2612.21946",
+      "category": "tech",
+      "excerpt": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields pl",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Valen-Decision-1.5 Technical Report",
+      "url": "https://huggingface.co/papers/2612.19976",
+      "category": "tech",
+      "excerpt": "Valen-Decision-1.5 is an open family of five fast, non-deliberative (System One) multimodal decision models (0.8B--27B). Given text, images, or video, the models return probabilities for predicates, choices, and ordinal scores in one forward pass without decoding text. We adapt the block-bidirection",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+      "url": "https://huggingface.co/papers/2612.21234",
+      "category": "tech",
+      "excerpt": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the outcomes of these changes before costly execution. We introduce PREMORTEM, comprising 448 changes p",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.20074",
+      "category": "tech",
+      "excerpt": "General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However, expert demonstrations must be collected for each task and robot, limiting their use when such data are unavailable. We propose self-shot in-con",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+      "url": "https://huggingface.co/papers/2612.16826",
+      "category": "tech",
+      "excerpt": "Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CG-DIS: Confidence-Gated Dynamic Inference for Energy-Efficient Large Language Models on Consumer Laptops",
+      "url": "https://huggingface.co/papers/2612.19911",
+      "category": "tech",
+      "excerpt": "Consumer laptops can now keep a small and a large language model resident on one GPU, but answering every request with the large model costs 4.6 times more energy. Routers that pick the model from the prompt barely help: across five benchmarks they gain less than 0.6 points over random routing, beca",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+      "url": "https://huggingface.co/papers/2612.15909",
+      "category": "tech",
+      "excerpt": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views,",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Config2Weights: Generating LLM Initializations from Architecture Configurations",
+      "url": "https://huggingface.co/papers/2612.18451",
+      "category": "tech",
+      "excerpt": "Training large language models (LLMs) from scratch remains prohibitively expensive, motivating growing interest in weight-space generative modeling as a route to direct parameter synthesis. Existing generative approaches, however, are largely confined to small vision models or model-specific, task-c",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Dual Stream Visual Perception for High-Frame-Rate Video Understanding",
+      "url": "https://huggingface.co/papers/2612.21727",
+      "category": "tech",
+      "excerpt": "Mainstream Video Large Language Models (Video-LLMs) rely on a single static image-semantic visual encoder paired with sparse frame sampling. While effective for general scene comprehension, this single-stream paradigm fundamentally struggles with high-frame-rate video understanding: static semantic ",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+      "url": "https://huggingface.co/papers/2612.21036",
+      "category": "tech",
+      "excerpt": "A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grader checks outputs on hidden inputs and times each submission against a direct CUDA port on an NVIDIA",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
+      "url": "https://huggingface.co/papers/2612.20272",
+      "category": "tech",
+      "excerpt": "World Models enable counterfactual reasoning and planning but struggle in long horizon tasks because prediction errors compound over the horizon. Temporal abstraction can mitigate these errors by simply requiring fewer consecutive predictions for a given horizon. We propose a Temporally-extended Lat",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+      "url": "https://huggingface.co/papers/2612.09104",
+      "category": "tech",
+      "excerpt": "Humans can teach a manipulation task by showing it once. We study this problem as cross-embodiment in-context imitation: given one bare-hand video, a robot with fixed weights performs the demonstrated task in its own scene. Existing in-context imitation policies require prompts recorded in the robot",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "url": "https://huggingface.co/papers/2612.15898",
+      "category": "tech",
+      "excerpt": "As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal th",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 1"
+    }
+  ]
+}

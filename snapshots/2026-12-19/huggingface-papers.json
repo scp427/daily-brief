@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-19T01:34:39.854Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 324,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "category": "tech",
+      "excerpt": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot c",
+      "publishedAt": "2026-12-17T14:40:56.000Z",
+      "meta": "👍 69"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "category": "tech",
+      "excerpt": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens",
+      "publishedAt": "2026-12-17T17:08:15.000Z",
+      "meta": "👍 61"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "category": "tech",
+      "excerpt": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no p",
+      "publishedAt": "2026-12-17T16:26:37.000Z",
+      "meta": "👍 40"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "category": "tech",
+      "excerpt": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce",
+      "publishedAt": "2026-12-17T15:58:28.000Z",
+      "meta": "👍 38"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "category": "tech",
+      "excerpt": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introdu",
+      "publishedAt": "2026-12-17T18:54:49.000Z",
+      "meta": "👍 38"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "FEAL: The First Exam for Agentic Laboratories",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "category": "tech",
+      "excerpt": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent count",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "meta": "👍 20"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+      "url": "https://huggingface.co/papers/2612.26210",
+      "category": "tech",
+      "excerpt": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing th",
+      "publishedAt": "2026-12-16T09:25:33.000Z",
+      "meta": "👍 19"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+      "url": "https://huggingface.co/papers/2612.22854",
+      "category": "tech",
+      "excerpt": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable p",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 19"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+      "url": "https://huggingface.co/papers/2612.21677",
+      "category": "tech",
+      "excerpt": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, generalization remains a key challenge for VLAs, particularly under",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 17"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+      "url": "https://huggingface.co/papers/2612.25928",
+      "category": "tech",
+      "excerpt": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets",
+      "publishedAt": "2026-12-16T05:24:25.000Z",
+      "meta": "👍 17"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+      "url": "https://huggingface.co/papers/2612.29142",
+      "category": "tech",
+      "excerpt": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception tasks. However, agents need to run multiple tasks simultaneously to support safety",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "url": "https://huggingface.co/papers/2612.28983",
+      "category": "tech",
+      "excerpt": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. Generative world models offer a complementary route to scalable interaction, but extending them from",
+      "publishedAt": "2026-12-17T15:52:42.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "url": "https://huggingface.co/papers/2612.29360",
+      "category": "tech",
+      "excerpt": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still lear",
+      "publishedAt": "2026-12-17T18:41:32.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "url": "https://huggingface.co/papers/2612.29445",
+      "category": "tech",
+      "excerpt": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event t",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+      "url": "https://huggingface.co/papers/2612.28028",
+      "category": "tech",
+      "excerpt": "Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solution, and aggregating completed solutions into a final answer. A larger search budget answers correctly more often but takes longer. Under a quality-aware SLO requiring correct answe",
+      "publishedAt": "2026-12-17T06:43:35.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+      "url": "https://huggingface.co/papers/2612.28044",
+      "category": "tech",
+      "excerpt": "As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading criteria while persisting execution state to handle interruptions and enable process reuse. However, existing frameworks often cou",
+      "publishedAt": "2026-12-17T06:55:04.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "category": "tech",
+      "excerpt": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requi",
+      "publishedAt": "2026-12-17T09:52:55.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "url": "https://huggingface.co/papers/2612.29393",
+      "category": "tech",
+      "excerpt": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments.",
+      "publishedAt": "2026-12-17T18:51:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "url": "https://huggingface.co/papers/2612.29446",
+      "category": "tech",
+      "excerpt": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human l",
+      "publishedAt": "2026-12-17T18:59:57.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Joint Discrete Diffusion",
+      "url": "https://huggingface.co/papers/2612.29437",
+      "category": "tech",
+      "excerpt": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a",
+      "publishedAt": "2026-12-17T18:59:35.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
+      "url": "https://huggingface.co/papers/2612.28238",
+      "category": "tech",
+      "excerpt": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, overlooking how predictions take shape across depth. We find that RL specialists diverge most from their shared base model a",
+      "publishedAt": "2026-12-17T09:17:04.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WoodCrafter: Functional Design of Wooden Assemblies through Joinery and Physical Reasoning",
+      "url": "https://huggingface.co/papers/2612.09051",
+      "category": "tech",
+      "excerpt": "Turning a design brief into a geometric shape that can be built and used means supplying what the brief leaves out: the loads, the joints, and whether they will withstand loading. We study this problem for wooden shelving. Frontier agents built upon multimodal large language models (MLLMs) generate ",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "url": "https://huggingface.co/papers/2612.28814",
+      "category": "tech",
+      "excerpt": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the evolution of user in",
+      "publishedAt": "2026-12-17T14:40:18.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
+      "url": "https://huggingface.co/papers/2612.29327",
+      "category": "tech",
+      "excerpt": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this process, how well the",
+      "publishedAt": "2026-12-17T18:27:25.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Geometric Decomposition of Reasoning Logic in Latent Spaces",
+      "url": "https://huggingface.co/papers/2612.28819",
+      "category": "tech",
+      "excerpt": "Latent chain-of-thought (CoT) reasoning methods train LLMs to reason with continuous latent states, reducing language CoT tokens to a small fixed budget. However, many latent reasoning methods rely solely on outcome-rewarding objectives which mainly supervise whether the latent chain reaches an answ",
+      "publishedAt": "2026-12-17T14:41:16.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+      "url": "https://huggingface.co/papers/2612.27258",
+      "category": "tech",
+      "excerpt": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the user's request and IP-unrelated outputs. We identify saturated prompts, which produce the IP for nearly every seed, wheth",
+      "publishedAt": "2026-12-16T12:46:14.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+      "url": "https://huggingface.co/papers/2612.11030",
+      "category": "tech",
+      "excerpt": "Language agents are now given work that runs far longer than one context window. Such work depends on state, what has been received, decided and promised so far, and agent systems hold it by compacting the context and by letting the agent write files. Whether held state stays correct is hard to stud",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+      "url": "https://huggingface.co/papers/2612.21511",
+      "category": "tech",
+      "excerpt": "Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user would not expect and that could lead them to the wrong decisions if they are not told. We introduce F",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "url": "https://huggingface.co/papers/2612.28106",
+      "category": "tech",
+      "excerpt": "Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting widely adopted in customer-facing settings like banking, finance and healthcare. A majority of voice AI systems work on a cascaded",
+      "publishedAt": "2026-12-17T07:40:36.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
+      "url": "https://huggingface.co/papers/2612.24627",
+      "category": "tech",
+      "excerpt": "Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints appear each year, the bottleneck is no longer writing prose for a known topic. Instead, two upstream problems must be solved. It must first be decided when and where a new survey i",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "meta": "👍 2"
+    }
+  ]
+}

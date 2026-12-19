@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-14T10:10:14.075Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 201,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "category": "politics",
+      "excerpt": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+      "publishedAt": "2026-12-14T06:46:24.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+      "category": "politics",
+      "excerpt": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+      "publishedAt": "2026-12-13T22:28:54.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A return to Haiti's Hotel Oloffson",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
+      "category": "politics",
+      "excerpt": "After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope.",
+      "publishedAt": "2026-12-13T22:01:53.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+      "category": "politics",
+      "excerpt": "The Trump administration has set an assertive America First tone for the G20 summit this week, being held at the president's own golf course.",
+      "publishedAt": "2026-12-13T22:01:49.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+      "category": "politics",
+      "excerpt": "A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the violence.",
+      "publishedAt": "2026-12-13T22:01:47.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+      "category": "politics",
+      "excerpt": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
+      "publishedAt": "2026-12-13T12:45:12.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "UNRWA's interim chief fights to keep the agency alive",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
+      "category": "politics",
+      "excerpt": "UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.",
+      "publishedAt": "2026-12-13T12:15:46.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Protest against Israel's new government leads to arrests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+      "category": "politics",
+      "excerpt": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
+      "publishedAt": "2026-12-13T11:52:27.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+      "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "category": "politics",
+      "excerpt": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
+      "publishedAt": "2026-12-13T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "New law bans Japanese princess from becoming empress, prompting protests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "category": "politics",
+      "excerpt": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+      "publishedAt": "2026-12-13T09:07:25.000Z"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "marketwatch-top",
+  "fetchedAt": "2026-12-18T15:15:59.347Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 60,
+  "items": [
+    {
+      "sourceId": "marketwatch-top",
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“I cannot get my head around spending.”",
+      "publishedAt": "2026-12-18T15:00:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
+      "url": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“I’ve enjoyed not having to take required minimum distributions while still working.”",
+      "publishedAt": "2026-12-18T15:00:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Micron’s days of blowout earnings forecasts may be in the past",
+      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "publishedAt": "2026-12-18T14:32:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“He’s promised to pay me back in full by the end of March.”",
+      "publishedAt": "2026-12-18T14:15:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+      "publishedAt": "2026-12-18T14:04:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Revenue drops again, with particular weakness in Greater China.",
+      "publishedAt": "2026-12-18T14:03:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+      "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "The average person who misses a retirement withdrawal pays more than $1,000 in IRS penalties that could have been avoided.",
+      "publishedAt": "2026-12-18T13:57:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
+      "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Census data flash a warning sign for an aging America",
+      "publishedAt": "2026-12-18T13:33:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+      "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+      "publishedAt": "2026-12-18T13:14:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+      "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Options dealers are primed to help push stocks higher.",
+      "publishedAt": "2026-12-18T12:13:00.000Z"
+    }
+  ]
+}

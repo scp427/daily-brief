@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-19T01:34:41.407Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 254,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+      "category": "society",
+      "excerpt": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+      "publishedAt": "2026-12-18T23:47:40.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "category": "society",
+      "excerpt": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+      "publishedAt": "2026-12-18T15:53:15.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "category": "society",
+      "excerpt": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+      "publishedAt": "2026-12-18T15:52:14.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+      "category": "society",
+      "excerpt": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
+      "publishedAt": "2026-12-18T15:26:52.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
+      "category": "society",
+      "excerpt": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
+      "publishedAt": "2026-12-18T14:15:36.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+      "category": "society",
+      "excerpt": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+      "publishedAt": "2026-12-18T14:01:47.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Remembering artist, writer and filmmaker Frank Miller",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
+      "category": "society",
+      "excerpt": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil. Originally broadcast in 2005.",
+      "publishedAt": "2026-12-18T13:12:39.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+      "category": "society",
+      "excerpt": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
+      "publishedAt": "2026-12-18T13:03:38.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+      "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+      "category": "society",
+      "excerpt": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
+      "publishedAt": "2026-12-18T12:24:39.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How does parental leave affect consumption habits?",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+      "category": "society",
+      "excerpt": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+      "publishedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-16T09:56:41.125Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 92,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "category": "tech",
+      "excerpt": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "publishedAt": "2026-12-16T06:45:18.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "category": "tech",
+      "excerpt": "Muse app will be available only on iOS in India at launch",
+      "publishedAt": "2026-12-16T03:42:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      "category": "tech",
+      "excerpt": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "publishedAt": "2026-12-16T00:30:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "category": "tech",
+      "excerpt": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+      "publishedAt": "2026-12-16T00:28:40.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "category": "tech",
+      "excerpt": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "publishedAt": "2026-12-15T23:48:41.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "category": "tech",
+      "excerpt": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "publishedAt": "2026-12-15T23:35:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "category": "tech",
+      "excerpt": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "publishedAt": "2026-12-15T21:34:10.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "category": "tech",
+      "excerpt": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "publishedAt": "2026-12-15T20:49:47.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "category": "tech",
+      "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "publishedAt": "2026-12-15T20:28:45.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "category": "tech",
+      "excerpt": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "publishedAt": "2026-12-15T19:48:51.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog",
+      "url": "https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/",
+      "category": "tech",
+      "excerpt": "The streaming service is also introducing new audiobook subscriptions for families and students as it ramps up its competition with Audible.",
+      "publishedAt": "2026-12-15T18:55:14.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "category": "tech",
+      "excerpt": "The fund will value Stripe at $159 billion.",
+      "publishedAt": "2026-12-15T18:44:04.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "category": "tech",
+      "excerpt": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+      "publishedAt": "2026-12-15T17:25:56.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "category": "tech",
+      "excerpt": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.",
+      "publishedAt": "2026-12-15T16:50:53.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "category": "tech",
+      "excerpt": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "publishedAt": "2026-12-15T16:07:47.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "category": "tech",
+      "excerpt": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "publishedAt": "2026-12-15T15:11:14.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+      "category": "tech",
+      "excerpt": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
+      "publishedAt": "2026-12-15T15:02:42.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "category": "tech",
+      "excerpt": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "publishedAt": "2026-12-15T14:28:43.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "category": "tech",
+      "excerpt": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "publishedAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "category": "tech",
+      "excerpt": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "publishedAt": "2026-12-15T12:41:58.000Z"
+    }
+  ]
+}

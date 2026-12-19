@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "reddit-wallstreetbets",
+  "fetchedAt": "2026-12-17T15:20:13.408Z",
+  "ok": false,
+  "itemCount": 0,
+  "durationMs": 133,
+  "items": [],
+  "error": "Unable to parse XML."
+}

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-17T15:20:11.878Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 290,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T19:57:12.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Feed readers have design issues",
+      "url": "https://dynomight.net/feed-readers/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T21:10:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T02:37:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Own Your Phone initiative",
+      "url": "https://www.ownyourphone.org/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T19:08:26.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Introducing HTC, The Haskell Typechecker",
+      "url": "https://artingh.com/posts/introducing-htc/index.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T12:36:56.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T22:54:22.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Some final thoughts for the students in my grad PL class",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T16:05:15.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "RIP, Kovacs",
+      "url": "https://aphyr.com/posts/432-rip-kovacs",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T06:02:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "X.Org Server 26.1 Released (First Major In Five Years)",
+      "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T21:47:54.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+      "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T09:04:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Correct Software II: What Went Wrong",
+      "url": "https://brooker.co.za/blog/2026/12/08/incorrectness.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T14:30:04.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Faster Program Loading on Linux",
+      "url": "https://arxiv.org/abs/2612.23814",
+      "category": "tech",
+      "excerpt": "Abstract: Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page cache. The main reason for this slowness is that the loader does too much work at startup. It build",
+      "publishedAt": "2026-12-16T21:17:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T15:13:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Termina: a lightweight Warp-style terminal",
+      "url": "https://lyra-website.avrame.workers.dev/blog/termina/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T20:35:15.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Exploring CPU Caches",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T05:25:04.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Rewriting Paperback in Rust, mostly by hand",
+      "url": "https://quin.fyi/posts/paperback-rust.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T11:11:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php#2026-12-16-1",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T23:51:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How and when to guix pull like a pro",
+      "url": "https://mit.teil.space/how-and-when-to-guix-pull-like-a-pro.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T10:05:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Post-quantum JWT and HTTP headers",
+      "url": "https://00f.net/2026/12/09/post-quantum-jwt/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T15:54:06.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "When OCaml can be \"faster\" than C in another virtual memory space",
+      "url": "https://blog.robur.coop/articles/2026-12-14-mnet-offload.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T11:27:40.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Detailed View of iOS Storage, including System Data",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T06:57:16.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Simple Sudoku Solver in z3",
+      "url": "https://blog.veitheller.de/Simple_Sudoku_Solvers_SIII%2C_EIV%3A_z3.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T14:55:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "MNT Research: AI Policy",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T13:21:48.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A native API for Linux configuration: varlink + systemd",
+      "url": "https://lwn.net/SubscriberLink/1107815/7c8f3ad429e15f54/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-16T18:58:22.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I built a property trading MMO to play with friends over the holidays",
+      "url": "https://realpoly.app/",
+      "category": "tech",
+      "excerpt": "Built this for a bit of holiday fun with friends. Think classic property trading board game, except the board is Earth and everyone plays on the same persistent map. Browser-based, and no signup required. Let me know what breaks! Comments",
+      "publishedAt": "2026-12-17T14:53:01.000Z"
+    }
+  ]
+}

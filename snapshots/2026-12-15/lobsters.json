@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-15T15:59:01.015Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 350,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T02:56:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Apparent End Of The Road For Oracle VirtualBox",
+      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T04:13:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "MNT Research: AI Policy",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T13:21:48.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T13:24:54.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Haiku Activity & Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T23:59:53.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I Already Had OpenSSH",
+      "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T09:23:00.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Let's Code Like It's 1995",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T13:15:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "RFD 801 Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T20:18:12.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "apfmt: A Pretty Expressive Rust formatter",
+      "url": "https://spirali.github.io/blog/apfmt/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T02:49:59.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+      "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T02:29:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T13:41:36.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Better Software Conference 2026",
+      "url": "https://bettersoftwareconference.com",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T14:28:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T09:34:54.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Cube-root attacks",
+      "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T16:12:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
+      "url": "https://emacsconf.org/2026/talks/canvas/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T19:51:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Open call: €10-€60 million programme for entrepreneurial tech and science leaders",
+      "url": "https://nadi.nl/open-call",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T05:47:22.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "UTF-8 vs. ASCII validation in Rust",
+      "url": "https://gendx.dev/blog/2026/12/14/ascii-validation.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T18:37:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A Language For Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T06:21:04.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "horb of the mivvel",
+      "url": "https://dn42.burble.com/additional/horb/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T09:48:46.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "PSA: Upcoming changes to default text format in Qt",
+      "url": "https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T13:58:30.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
+      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T23:01:42.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are you doing this week?",
+      "url": "https://lobste.rs/s/mksrel/what_are_you_doing_this_week",
+      "category": "tech",
+      "excerpt": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
+      "publishedAt": "2026-12-14T15:53:06.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Website written in both server-side and client-side TorqueScript",
+      "url": "https://serifs.website/posts/making_of.cs",
+      "category": "tech",
+      "excerpt": "Two-part blog series. Part one in URL covers server-side. Part two, client-side, here: https://serifs.website/posts/site_updates.cs Comments",
+      "publishedAt": "2026-12-15T04:00:32.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-14T22:52:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Big Dumb Networks",
+      "url": "https://ispcol.potaroo.net/2026-12/bdn.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-15T15:10:21.000Z"
+    }
+  ]
+}

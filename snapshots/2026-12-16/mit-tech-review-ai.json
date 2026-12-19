@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "mit-tech-review-ai",
+  "fetchedAt": "2026-12-16T09:56:40.879Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 124,
+  "items": [
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "category": "tech",
+      "excerpt": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
+      "publishedAt": "2026-12-15T08:24:23.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "We might be easier to clone than we think",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "category": "tech",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
+      "publishedAt": "2026-12-14T18:07:49.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "category": "tech",
+      "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st",
+      "publishedAt": "2026-12-14T10:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "category": "tech",
+      "excerpt": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
+      "publishedAt": "2026-12-11T18:23:07.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "category": "tech",
+      "excerpt": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
+      "publishedAt": "2026-12-09T14:54:05.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "category": "tech",
+      "excerpt": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
+      "publishedAt": "2026-12-09T14:22:13.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "category": "tech",
+      "excerpt": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t",
+      "publishedAt": "2026-12-08T17:00:00.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "category": "tech",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor",
+      "publishedAt": "2026-12-07T18:28:21.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "category": "tech",
+      "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system",
+      "publishedAt": "2026-12-07T11:21:08.000Z"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "category": "tech",
+      "excerpt": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "publishedAt": "2026-12-03T14:00:00.000Z"
+    }
+  ]
+}

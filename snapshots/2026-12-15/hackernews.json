@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-15T15:59:01.220Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 565,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "category": "tech",
+      "excerpt": "294 points · 176 comments",
+      "publishedAt": "2026-12-15T11:35:41.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "category": "tech",
+      "excerpt": "18 points · 6 comments",
+      "publishedAt": "2026-12-15T15:13:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Polish Diacritics: How To?",
+      "url": "https://www.twardoch.com/download/polishhowto/index.html",
+      "category": "tech",
+      "excerpt": "77 points · 42 comments",
+      "publishedAt": "2026-12-14T09:21:01.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "category": "tech",
+      "excerpt": "789 points · 370 comments",
+      "publishedAt": "2026-12-15T00:41:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "category": "tech",
+      "excerpt": "88 points · 27 comments",
+      "publishedAt": "2026-12-12T21:46:23.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "This Weight Does Not Spark Joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "category": "tech",
+      "excerpt": "12 points · 0 comments",
+      "publishedAt": "2026-12-15T14:54:02.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "category": "tech",
+      "excerpt": "1577 points · 1353 comments",
+      "publishedAt": "2026-12-14T19:02:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+      "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+      "category": "tech",
+      "excerpt": "22 points · 0 comments",
+      "publishedAt": "2026-12-12T16:13:28.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "category": "tech",
+      "excerpt": "2280 points · 966 comments",
+      "publishedAt": "2026-12-14T12:40:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "category": "tech",
+      "excerpt": "62 points · 5 comments",
+      "publishedAt": "2026-12-15T11:12:29.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "category": "tech",
+      "excerpt": "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in gene",
+      "publishedAt": "2026-12-15T15:26:14.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How to get P-384 certificates from Let's Encrypt",
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "category": "tech",
+      "excerpt": "224 points · 87 comments",
+      "publishedAt": "2026-12-11T15:14:40.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "category": "tech",
+      "excerpt": "462 points · 153 comments",
+      "publishedAt": "2026-12-14T19:25:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "category": "tech",
+      "excerpt": "421 points · 136 comments",
+      "publishedAt": "2026-12-14T20:43:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "There's a difference between a programmer and vibecoder",
+      "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+      "category": "tech",
+      "excerpt": "58 points · 88 comments",
+      "publishedAt": "2026-12-15T15:02:28.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+      "url": "https://google.github.io/mecari/",
+      "category": "tech",
+      "excerpt": "106 points · 31 comments",
+      "publishedAt": "2026-12-12T14:41:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "category": "tech",
+      "excerpt": "179 points · 87 comments",
+      "publishedAt": "2026-12-15T01:44:10.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "category": "tech",
+      "excerpt": "689 points · 426 comments",
+      "publishedAt": "2026-12-14T12:58:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "category": "tech",
+      "excerpt": "507 points · 200 comments",
+      "publishedAt": "2026-12-14T18:15:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "category": "tech",
+      "excerpt": "597 points · 294 comments",
+      "publishedAt": "2026-12-14T17:12:31.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "category": "tech",
+      "excerpt": "284 points · 70 comments",
+      "publishedAt": "2026-12-14T21:12:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "category": "tech",
+      "excerpt": "385 points · 172 comments",
+      "publishedAt": "2026-12-14T19:14:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "category": "tech",
+      "excerpt": "4 points · 1 comments",
+      "publishedAt": "2026-12-13T01:53:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "category": "tech",
+      "excerpt": "274 points · 430 comments",
+      "publishedAt": "2026-12-14T18:25:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Polyhedron nets, rearrange and fold in SVG+JS",
+      "url": "https://erdos.dev/polyhedra/#cuboctahedron",
+      "category": "tech",
+      "excerpt": "42 points · 7 comments",
+      "publishedAt": "2026-12-14T11:12:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "category": "tech",
+      "excerpt": "904 points · 106 comments",
+      "publishedAt": "2026-12-14T18:28:49.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "category": "tech",
+      "excerpt": "387 points · 172 comments",
+      "publishedAt": "2026-12-14T18:00:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "category": "tech",
+      "excerpt": "139 points · 125 comments",
+      "publishedAt": "2026-12-15T00:05:28.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.politico.com&#x2F;news&#x2F;2026&#x2F;12&#x2F;09&#x2F;nih-bhattacharya-ha...https:&#x2F;&#x2F;www.thecipherbrief.com&#x2F;inside-the-cia-havana-syndrom...https:&#x2F;&#x2F;www.axios.com&#x2F;2026&#x2F;12&#x2F;08&#x2F;havana-syndrome-cia-cover-u...",
+      "publishedAt": "2026-12-14T16:41:25.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Relativistic Ringworlds (2019)",
+      "url": "https://oikofuge.com/relativistic-ringworlds/",
+      "category": "tech",
+      "excerpt": "42 points · 15 comments",
+      "publishedAt": "2026-12-12T16:49:21.000Z"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-14T10:10:12.902Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 101,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "category": "tech",
+      "excerpt": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "publishedAt": "2026-12-13T21:51:05.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The best apps to make new friends right now",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "category": "tech",
+      "excerpt": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
+      "publishedAt": "2026-12-13T20:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "category": "tech",
+      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "publishedAt": "2026-12-13T19:33:17.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "category": "tech",
+      "excerpt": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
+      "publishedAt": "2026-12-13T18:46:34.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "category": "tech",
+      "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "publishedAt": "2026-12-13T17:05:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "category": "tech",
+      "excerpt": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "publishedAt": "2026-12-13T16:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "category": "tech",
+      "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "publishedAt": "2026-12-13T15:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "category": "tech",
+      "excerpt": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
+      "publishedAt": "2026-12-12T22:10:44.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "category": "tech",
+      "excerpt": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "publishedAt": "2026-12-12T20:50:56.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "category": "tech",
+      "excerpt": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "publishedAt": "2026-12-12T20:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "category": "tech",
+      "excerpt": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "publishedAt": "2026-12-12T18:06:17.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "category": "tech",
+      "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "publishedAt": "2026-12-12T18:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "category": "tech",
+      "excerpt": "OpenAI reportedly missed most of its revenue targets in November.",
+      "publishedAt": "2026-12-12T17:27:55.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The best apps for tracking your reading and discovering new books",
+      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "category": "tech",
+      "excerpt": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
+      "publishedAt": "2026-12-12T16:35:55.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "category": "tech",
+      "excerpt": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
+      "publishedAt": "2026-12-12T16:12:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "category": "tech",
+      "excerpt": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "publishedAt": "2026-12-12T00:11:21.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "category": "tech",
+      "excerpt": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "publishedAt": "2026-12-11T20:57:05.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "category": "tech",
+      "excerpt": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "publishedAt": "2026-12-11T18:35:40.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
+      "url": "https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/",
+      "category": "tech",
+      "excerpt": "Threads' new feature lets users share more personal or unfiltered posts with a select group of up to 50 people.",
+      "publishedAt": "2026-12-11T17:45:13.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "category": "tech",
+      "excerpt": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "publishedAt": "2026-12-11T16:10:27.000Z"
+    }
+  ]
+}

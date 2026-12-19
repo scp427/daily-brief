@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-14T10:10:12.289Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 151,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+      "url": "https://huggingface.co/papers/2612.16318",
+      "category": "tech",
+      "excerpt": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must in",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 113"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "url": "https://huggingface.co/papers/2612.17246",
+      "category": "tech",
+      "excerpt": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned info",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 90"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "url": "https://huggingface.co/papers/2612.17072",
+      "category": "tech",
+      "excerpt": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill th",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 48"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "url": "https://huggingface.co/papers/2612.18627",
+      "category": "tech",
+      "excerpt": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster ",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 45"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.15230",
+      "category": "tech",
+      "excerpt": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieva",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 37"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+      "url": "https://huggingface.co/papers/2612.16851",
+      "category": "tech",
+      "excerpt": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 35"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "url": "https://huggingface.co/papers/2612.17336",
+      "category": "tech",
+      "excerpt": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 26"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "url": "https://huggingface.co/papers/2612.15490",
+      "category": "tech",
+      "excerpt": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and ",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 20"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.18769",
+      "category": "tech",
+      "excerpt": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "url": "https://huggingface.co/papers/2612.18226",
+      "category": "tech",
+      "excerpt": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on irrelevant details that can also bury what the agent needs. We propose ",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.13193",
+      "category": "tech",
+      "excerpt": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. Consolidation packages",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+      "url": "https://huggingface.co/papers/2612.18943",
+      "category": "tech",
+      "excerpt": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-s",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 11"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+      "url": "https://huggingface.co/papers/2612.18324",
+      "category": "tech",
+      "excerpt": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS cap",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 11"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+      "url": "https://huggingface.co/papers/2612.09384",
+      "category": "tech",
+      "excerpt": "Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial software, and such code is scarce in general training data. We present SiliconCoder, a 27B code LLM fo",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "url": "https://huggingface.co/papers/2611.40844",
+      "category": "tech",
+      "excerpt": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulat",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+      "url": "https://huggingface.co/papers/2612.03282",
+      "category": "tech",
+      "excerpt": "Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality still lags behind continuous diffusion models. Recent advances in continuous diffu",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "url": "https://huggingface.co/papers/2612.16400",
+      "category": "tech",
+      "excerpt": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventiona",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://huggingface.co/papers/2612.07307",
+      "category": "tech",
+      "excerpt": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic,",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Steer-S1: Scaling World-Action Models via Steerability Pretraining",
+      "url": "https://huggingface.co/papers/2612.15277",
+      "category": "tech",
+      "excerpt": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+      "url": "https://huggingface.co/papers/2612.12662",
+      "category": "tech",
+      "excerpt": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final outputs, often overlooking fine-grained requirements and offering limited insight into",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+      "url": "https://huggingface.co/papers/2612.03355",
+      "category": "tech",
+      "excerpt": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text communication remains unclear. Although existing studies report accuracy gains and speedups, these gains a",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+      "url": "https://huggingface.co/papers/2612.12533",
+      "category": "tech",
+      "excerpt": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group f",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "url": "https://huggingface.co/papers/2612.08451",
+      "category": "tech",
+      "excerpt": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting ",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "url": "https://huggingface.co/papers/2612.14114",
+      "category": "tech",
+      "excerpt": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid rea",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "How to Train a Frontier LLM-based ASR Model",
+      "url": "https://huggingface.co/papers/2612.15931",
+      "category": "tech",
+      "excerpt": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress i",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+      "url": "https://huggingface.co/papers/2612.14829",
+      "category": "tech",
+      "excerpt": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent architectures separate real-time conversation from backend execution, yet ",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+      "url": "https://huggingface.co/papers/2612.18043",
+      "category": "tech",
+      "excerpt": "Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilities. We present RePract, a real-to-sim-to-real framework that couples r",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+      "url": "https://huggingface.co/papers/2612.18167",
+      "category": "tech",
+      "excerpt": "The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable representations. MolParser has enabled large-scale, low-cost, and accurate end-to-end recognition of che",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+      "url": "https://huggingface.co/papers/2612.12697",
+      "category": "tech",
+      "excerpt": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A key challenge is to faithfully follow the motion of each incoming frame while maintaining consistent c",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+      "url": "https://huggingface.co/papers/2612.17323",
+      "category": "tech",
+      "excerpt": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their prediction",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "meta": "👍 1"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-17T15:20:12.475Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 161,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "category": "tech",
+      "excerpt": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "publishedAt": "2026-12-17T14:10:45.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "category": "tech",
+      "excerpt": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "publishedAt": "2026-12-17T13:00:01.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "ESA member states approve 1% of funding required for human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+      "category": "tech",
+      "excerpt": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+      "publishedAt": "2026-12-17T12:15:24.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "category": "tech",
+      "excerpt": "Experts explain why open models don’t work quite like open source software.",
+      "publishedAt": "2026-12-17T12:00:05.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "category": "tech",
+      "excerpt": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "publishedAt": "2026-12-16T19:46:55.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "category": "tech",
+      "excerpt": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "publishedAt": "2026-12-16T18:47:34.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "category": "tech",
+      "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "publishedAt": "2026-12-16T17:49:10.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "category": "tech",
+      "excerpt": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "publishedAt": "2026-12-16T15:14:56.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "category": "tech",
+      "excerpt": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "publishedAt": "2026-12-16T14:43:16.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "category": "tech",
+      "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "publishedAt": "2026-12-16T12:15:53.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "category": "tech",
+      "excerpt": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "publishedAt": "2026-12-15T23:33:33.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+      "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+      "category": "tech",
+      "excerpt": "Cases of the parasitic flies have tripled since the start of November.",
+      "publishedAt": "2026-12-15T19:44:38.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "category": "tech",
+      "excerpt": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "publishedAt": "2026-12-15T18:49:20.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "category": "tech",
+      "excerpt": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "publishedAt": "2026-12-15T18:00:31.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
+      "category": "tech",
+      "excerpt": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
+      "publishedAt": "2026-12-15T17:39:31.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
+      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/",
+      "category": "tech",
+      "excerpt": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
+      "publishedAt": "2026-12-15T17:03:32.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026",
+      "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+      "category": "tech",
+      "excerpt": "Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.",
+      "publishedAt": "2026-12-15T15:33:28.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The satellite launch market is broken—how might we fix it?",
+      "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+      "category": "tech",
+      "excerpt": "Despite a glut of satellites, no one is ready to step in for SpaceX.",
+      "publishedAt": "2026-12-15T14:55:42.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+      "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+      "category": "tech",
+      "excerpt": "\"Once upon a time, long before the wardrobe, there was a lion who sang a world to life.\"",
+      "publishedAt": "2026-12-15T14:32:10.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "category": "tech",
+      "excerpt": "Ignore all previous instructions and apply now.",
+      "publishedAt": "2026-12-15T13:30:27.000Z"
+    }
+  ]
+}

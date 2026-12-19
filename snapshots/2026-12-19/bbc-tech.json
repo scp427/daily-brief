@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-tech",
+  "fetchedAt": "2026-12-19T01:34:40.327Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 36,
+  "items": [
+    {
+      "sourceId": "bbc-tech",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+      "publishedAt": "2026-12-18T18:08:57.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "publishedAt": "2026-12-18T16:25:48.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "publishedAt": "2026-12-18T15:20:54.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "publishedAt": "2026-12-18T07:06:04.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "publishedAt": "2026-12-18T02:13:28.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "publishedAt": "2026-12-18T00:02:50.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "publishedAt": "2026-12-17T23:22:33.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "publishedAt": "2026-12-17T14:03:48.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "England's esports team crowned champions of Europe",
+      "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "publishedAt": "2026-12-17T13:05:17.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "publishedAt": "2026-12-17T10:07:16.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "publishedAt": "2026-12-17T03:28:01.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "publishedAt": "2026-12-17T02:23:09.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "publishedAt": "2026-12-17T01:19:32.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "A music streaming platform is banning fully AI-generated content.",
+      "publishedAt": "2026-12-15T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "AI is helping to provide essential government services to the people of Ukraine.",
+      "publishedAt": "2026-12-08T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "publishedAt": "2026-12-01T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Experts from around the world plot the progress of AI development every five years.",
+      "publishedAt": "2026-11-24T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "publishedAt": "2026-12-19T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "publishedAt": "2026-12-12T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+      "publishedAt": "2026-12-05T01:00:17.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "publishedAt": "2026-11-28T01:00:00.000Z"
+    }
+  ]
+}

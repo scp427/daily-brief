@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-business",
+  "fetchedAt": "2026-12-17T15:20:13.291Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 91,
+  "items": [
+    {
+      "sourceId": "bbc-business",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "publishedAt": "2026-12-17T14:19:13.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "publishedAt": "2026-12-17T14:04:59.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+      "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "publishedAt": "2026-12-17T12:02:26.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "publishedAt": "2026-12-17T14:03:48.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+      "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+      "publishedAt": "2026-12-17T13:43:08.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "publishedAt": "2026-12-17T00:18:13.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+      "publishedAt": "2026-12-17T10:07:16.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Irish whiskey has been a global success story over the past decade but the industry is now dealing with tougher times.",
+      "publishedAt": "2026-12-17T00:01:02.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "publishedAt": "2026-12-17T06:22:05.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+      "publishedAt": "2026-12-17T03:28:01.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "publishedAt": "2026-12-16T21:15:58.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "publishedAt": "2026-12-16T09:11:30.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+      "publishedAt": "2026-12-16T21:27:42.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "publishedAt": "2026-12-17T01:19:32.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Travelodge criticised for ending bookings for rough sleepers",
+      "url": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "publishedAt": "2026-12-16T14:12:01.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "What is happening to UK prices?",
+      "url": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+      "publishedAt": "2026-12-16T12:28:25.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Two arrested in fraud investigation at Evri",
+      "url": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+      "publishedAt": "2026-12-16T16:53:13.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+      "publishedAt": "2026-12-17T02:23:09.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "publishedAt": "2026-12-16T12:01:59.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why cyber hacking is helping revive technology many thought obsolete",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "A family business is helping Kodak's return to the international microfilm market.",
+      "publishedAt": "2026-12-16T12:39:36.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Tesco plans grocery deliveries by drone",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+      "publishedAt": "2026-12-16T07:44:32.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "publishedAt": "2026-12-16T03:00:46.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+      "publishedAt": "2026-12-15T13:07:23.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "publishedAt": "2026-12-15T16:46:39.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+      "publishedAt": "2026-12-15T08:44:20.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "publishedAt": "2026-12-15T00:03:13.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "publishedAt": "2026-12-13T00:03:30.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why packaging is becoming collectable",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "publishedAt": "2026-12-11T00:02:31.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+      "publishedAt": "2026-12-10T00:00:10.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "A resurgence for the soap that grows on trees",
+      "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+      "publishedAt": "2026-12-09T00:00:08.000Z"
+    }
+  ]
+}

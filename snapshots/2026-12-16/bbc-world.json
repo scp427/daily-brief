@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-12-16T09:56:41.747Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 26,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "publishedAt": "2026-12-16T09:49:23.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "publishedAt": "2026-12-16T01:44:27.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "publishedAt": "2026-12-15T21:32:38.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "publishedAt": "2026-12-15T18:02:43.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "publishedAt": "2026-12-15T17:02:38.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "publishedAt": "2026-12-15T19:32:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "publishedAt": "2026-12-15T18:22:58.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "publishedAt": "2026-12-15T14:46:47.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "publishedAt": "2026-12-15T11:00:17.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "publishedAt": "2026-12-15T16:49:01.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
+      "publishedAt": "2026-12-15T16:49:17.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "publishedAt": "2026-12-15T11:32:52.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "publishedAt": "2026-12-15T12:51:18.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "UN decries Haiti raids that killed nearly 300 people",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+      "publishedAt": "2026-12-15T17:32:27.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Top court asks for Air India crash report to be submitted confidentially",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Global standards on aircraft accident investigations require countries to make reports public.",
+      "publishedAt": "2026-12-15T11:29:12.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+      "publishedAt": "2026-12-15T11:21:45.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "publishedAt": "2026-12-15T11:08:09.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
+      "publishedAt": "2026-12-15T07:53:08.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+      "publishedAt": "2026-12-15T11:19:06.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+      "publishedAt": "2026-12-16T02:42:29.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "publishedAt": "2026-12-15T17:42:03.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+      "publishedAt": "2026-12-15T04:14:31.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'Some of them I do not like': Trump on G20 leaders",
+      "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+      "publishedAt": "2026-12-15T07:42:28.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "publishedAt": "2026-12-16T00:23:55.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "publishedAt": "2026-12-16T04:54:22.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+      "publishedAt": "2026-12-16T00:25:42.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "How India became the world's 'protest capital'",
+      "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "India recorded more protests than any country in 2026, driven by economic woes, political grievances and a new generation of activists.",
+      "publishedAt": "2026-12-15T00:31:52.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "A schoolboy killed a girl, then was acquitted on grounds of insanity. Now her mum is suing",
+      "url": "https://www.bbc.co.uk/news/articles/cme3dn9gezvwo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Aapple Wong is suing the boy, his parents, school officials and the Malaysian government.",
+      "publishedAt": "2026-12-14T23:08:01.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "publishedAt": "2026-12-15T00:03:13.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
+      "publishedAt": "2026-12-14T14:56:59.000Z"
+    }
+  ]
+}

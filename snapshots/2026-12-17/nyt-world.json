@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-17T15:20:13.592Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 125,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
+      "publishedAt": "2026-12-17T14:01:48.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+      "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+      "category": "politics",
+      "excerpt": "Health officials are racing to stop the virus from traveling down the Congo River to Kinshasa, a city of 17 million people. But their efforts are faltering.",
+      "publishedAt": "2026-12-17T15:04:01.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+      "category": "politics",
+      "excerpt": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
+      "publishedAt": "2026-12-17T12:09:36.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+      "category": "politics",
+      "excerpt": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
+      "publishedAt": "2026-12-17T15:03:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
+      "category": "politics",
+      "excerpt": "The meeting, which is expected to take place on Tuesday, would be Gadi Eisenkot’s first face-to-face with the president.",
+      "publishedAt": "2026-12-17T13:47:01.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
+      "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
+      "category": "politics",
+      "excerpt": "The family of Ginette Kolinka, who died last week, asked the far-right National Rally not to attend. But the party refused, igniting a painful debate over antisemitism.",
+      "publishedAt": "2026-12-17T11:37:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+      "category": "politics",
+      "excerpt": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
+      "publishedAt": "2026-12-17T13:18:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
+      "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
+      "category": "politics",
+      "excerpt": "Post-9/11 security tools were designed to detect transactions to terrorists and blacklisted governments. But the program is not built to track gold.",
+      "publishedAt": "2026-12-17T10:08:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
+      "url": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
+      "category": "politics",
+      "excerpt": "After men posing as a coach, umpire, trainer and player failed to answer a U.S. official’s questions about the rules of the game, the Pakistani authorities arrested six in a visa fraud scheme.",
+      "publishedAt": "2026-12-17T05:01:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Troy Hunt, Creator of ‘Have I Been Pwned,’ Has Been Pwned 35 Times",
+      "url": "https://www.nytimes.com/2026/12/17/world/australia/ai-troy-hunt-cyberattack-pwned.html",
+      "category": "politics",
+      "excerpt": "As rolling cyberattacks disrupt life in Australia, Troy Hunt says that in the age of artificial intelligence and mass digitization breaches are almost inevitable.",
+      "publishedAt": "2026-12-17T12:16:40.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "category": "politics",
+      "excerpt": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
+      "publishedAt": "2026-12-16T14:54:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
+      "publishedAt": "2026-12-17T03:24:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
+      "category": "politics",
+      "excerpt": "A massive anti-gang offensive in Carrefour failed to protect its half million civilians, many of whom are risking their lives in an attempt to escape.",
+      "publishedAt": "2026-12-16T20:51:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "On Trump’s G20 Stage, Europe Remained in the Wings",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html",
+      "category": "politics",
+      "excerpt": "The summit in Florida showcased President Trump’s ties with strongmen and the fading role of multilateralism.",
+      "publishedAt": "2026-12-16T10:11:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
+      "url": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
+      "category": "politics",
+      "excerpt": "Officials in Canada announced measures to counter a yearslong scheme in which luggage handlers marked drug-filled suitcases with the names of unsuspecting travelers.",
+      "publishedAt": "2026-12-17T10:04:18.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
+      "url": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
+      "category": "politics",
+      "excerpt": "Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.",
+      "publishedAt": "2026-12-17T10:02:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How the Ebola Response Collapsed in This Congolese Town",
+      "url": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
+      "category": "politics",
+      "excerpt": "Declan Walsh, our chief Africa correspondent, visited the Congolese town of Bafwasende where the ebola response effectively collapsed after a nurse was killed and the new treatment center firebombed. With aid workers and medical staff gone and suspected patients being turned away, officials warn the",
+      "publishedAt": "2026-12-17T10:10:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iran War Pushed Global Coal Use to a Record High",
+      "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
+      "category": "politics",
+      "excerpt": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
+      "publishedAt": "2026-12-17T06:00:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
+      "url": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+      "category": "politics",
+      "excerpt": "In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.",
+      "publishedAt": "2026-12-17T00:08:28.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Witnessing a Russia-Ukraine Prisoner Swap",
+      "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+      "category": "politics",
+      "excerpt": "Anton Troianovski, our global affairs correspondent, flew to Gomel, Belarus, to witness the biggest prisoner-of-war exchange in the Russia-Ukraine war. The exchange began on Tuesday and is expected to continue later this month. Each side is set to release 1,702 soldiers.",
+      "publishedAt": "2026-12-17T03:04:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+      "category": "politics",
+      "excerpt": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
+      "publishedAt": "2026-12-16T22:41:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada’s Spy Chief Sees Signs of Iran in Toronto Shootings",
+      "url": "https://www.nytimes.com/2026/12/16/world/canada/iran-toronto-shootings-synagogues-consulate.html",
+      "category": "politics",
+      "excerpt": "Dan Rogers, director of the Canadian Security Intelligence Service, pointed to Tehran for attacks on synagogues, Jewish businesses and the U.S. Consulate, saying investigations were continuing.",
+      "publishedAt": "2026-12-16T22:23:28.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Resurgence of Hamas",
+      "url": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+      "category": "politics",
+      "excerpt": "Despite suffering immense losses over more than three years of war, Hamas is intent on proving it remains the most powerful Palestinian group in Gaza.",
+      "publishedAt": "2026-12-17T05:41:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "German Far Right, in First Move Since Taking Power, Targets Public TV",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
+      "category": "politics",
+      "excerpt": "The far-right AfD party has long accused mainstream media of bias. In its first major move since winning office in a German state, it voted on Wednesday to cancel a contract with public broadcasters.",
+      "publishedAt": "2026-12-16T19:45:25.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Why Are El Salvador’s Troops Fighting Gangs in Haiti?",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
+      "category": "politics",
+      "excerpt": "An offensive against gangs has made El Salvador’s president a hero for some, but has also driven at least 16,000 people from their homes.",
+      "publishedAt": "2026-12-16T19:04:18.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+      "category": "politics",
+      "excerpt": "The Israeli military said it had inadvertently fired an artillery shell at a U.N. facility. Israel’s new prime minister, Gadi Eisenkot, expressed regret and ordered an investigation.",
+      "publishedAt": "2026-12-16T21:15:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Andy Burnham said all British households would pay about $192 a year to help protect the broadcaster, which has relied on fees from those with televisions.",
+      "publishedAt": "2026-12-16T14:44:03.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+      "category": "politics",
+      "excerpt": "Tommy Robinson, an anti-immigrant agitator whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.",
+      "publishedAt": "2026-12-16T18:34:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Brazil’s Top Court, Shaken by Scandal, Ends Its War on ‘Fake News’",
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/brazil-supreme-court-online-disinformation.html",
+      "category": "politics",
+      "excerpt": "Brazil’s Supreme Court vastly expanded its powers to fight online attacks by the far right and protect the nation’s democracy. Facing a crisis, it has reversed course.",
+      "publishedAt": "2026-12-16T12:14:46.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Philippine Senate to Vote on Vice President Sara Duterte’s Impeachment Trial",
+      "url": "https://www.nytimes.com/2026/12/16/world/asia/philippines-sara-duterte-impeachment-vote.html",
+      "category": "politics",
+      "excerpt": "Sara Duterte, a front-runner to be the country’s next president, is facing a lifelong ban from office as a feud between two political dynasties intensifies.",
+      "publishedAt": "2026-12-17T05:01:57.000Z"
+    }
+  ]
+}

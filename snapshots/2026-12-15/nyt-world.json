@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-15T15:59:03.157Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 93,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+      "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "category": "politics",
+      "excerpt": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.",
+      "publishedAt": "2026-12-15T15:44:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "category": "politics",
+      "excerpt": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+      "publishedAt": "2026-12-15T15:09:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+      "category": "politics",
+      "excerpt": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+      "publishedAt": "2026-12-15T10:02:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+      "category": "politics",
+      "excerpt": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+      "publishedAt": "2026-12-15T07:28:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "category": "politics",
+      "excerpt": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
+      "publishedAt": "2026-12-15T15:29:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+      "category": "politics",
+      "excerpt": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
+      "publishedAt": "2026-12-15T09:09:21.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+      "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+      "category": "politics",
+      "excerpt": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
+      "publishedAt": "2026-12-14T19:59:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Earthquake in Northwest China Kills at Least 62",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+      "category": "politics",
+      "excerpt": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+      "publishedAt": "2026-12-14T13:28:09.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Dozens of Miners Missing After Deadly Blast in India",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+      "category": "politics",
+      "excerpt": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.",
+      "publishedAt": "2026-12-14T18:31:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "category": "politics",
+      "excerpt": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+      "publishedAt": "2026-12-15T00:22:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
+      "publishedAt": "2026-12-14T19:07:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Xi Warns Europe Not to Try to Cut China Out",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+      "category": "politics",
+      "excerpt": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
+      "publishedAt": "2026-12-14T12:40:46.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+      "category": "politics",
+      "excerpt": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+      "publishedAt": "2026-12-14T10:24:59.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+      "category": "politics",
+      "excerpt": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
+      "publishedAt": "2026-12-14T12:05:59.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
+      "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+      "category": "politics",
+      "excerpt": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?",
+      "publishedAt": "2026-12-15T10:00:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
+      "url": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
+      "category": "politics",
+      "excerpt": "Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.",
+      "publishedAt": "2026-12-15T10:09:56.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+      "category": "politics",
+      "excerpt": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
+      "publishedAt": "2026-12-15T03:00:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Egypt’s Journalists on Trial",
+      "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+      "category": "politics",
+      "excerpt": "More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.",
+      "publishedAt": "2026-12-15T05:56:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+      "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+      "category": "politics",
+      "excerpt": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
+      "publishedAt": "2026-12-14T23:23:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Japan’s Leader Seeks to Talk Defense With Trump",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.",
+      "publishedAt": "2026-12-14T15:58:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+      "category": "politics",
+      "excerpt": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
+      "publishedAt": "2026-12-14T15:54:59.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "category": "politics",
+      "excerpt": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "publishedAt": "2026-12-15T13:59:20.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
+      "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+      "category": "politics",
+      "excerpt": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
+      "publishedAt": "2026-12-14T15:53:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Born Into Yemen’s War",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+      "category": "politics",
+      "excerpt": "Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone months without pay.",
+      "publishedAt": "2026-12-14T11:29:13.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+      "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
+      "category": "politics",
+      "excerpt": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
+      "publishedAt": "2026-12-14T11:54:02.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
+      "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+      "category": "politics",
+      "excerpt": "The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.",
+      "publishedAt": "2026-12-14T00:39:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+      "category": "politics",
+      "excerpt": "The announcement came amid warnings that the Kremlin is likely to increase so-called hybrid attacks next year.",
+      "publishedAt": "2026-12-14T18:46:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "category": "politics",
+      "excerpt": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+      "publishedAt": "2026-12-14T15:25:22.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Chance for a U.S.-Israel Reset",
+      "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+      "category": "politics",
+      "excerpt": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
+      "publishedAt": "2026-12-14T05:37:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+      "category": "politics",
+      "excerpt": "Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.",
+      "publishedAt": "2026-12-14T08:35:40.000Z"
+    }
+  ]
+}

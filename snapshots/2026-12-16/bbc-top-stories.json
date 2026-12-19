@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-16T09:56:42.646Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 552,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Some clarity over licence fee but questions remain for BBC and Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
+      "publishedAt": "2026-12-16T08:18:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+      "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "publishedAt": "2026-12-15T22:00:03.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "UK inflation rate remains at 3.6%",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "publishedAt": "2026-12-16T09:11:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "publishedAt": "2026-12-16T09:49:23.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "No 10 launches inquiry after leak of UK ambassador's Trump memo",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy943w1dryo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Times has reported details of a memo sent to Prime Minister Andy Burnham by the Washington ambassador.",
+      "publishedAt": "2026-12-15T22:17:57.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.",
+      "publishedAt": "2026-12-15T22:01:19.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+      "publishedAt": "2026-12-16T06:09:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Avengers: Doomsday receives scathing reviews from critics",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "publishedAt": "2026-12-16T04:54:22.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Burnham warns AI-led cyber attacks could target bank accounts",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
+      "publishedAt": "2026-12-16T09:51:25.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "AI is advancing faster than humans can keep up, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "publishedAt": "2026-12-15T18:02:43.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Tesco plans grocery deliveries by drone",
+      "url": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+      "publishedAt": "2026-12-16T07:44:32.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "First Christmas on weight-loss jabs? Here's how to survive the food-filled season",
+      "url": "https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
+      "publishedAt": "2026-12-16T05:56:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+      "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC.",
+      "publishedAt": "2026-12-16T06:05:32.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "publishedAt": "2026-12-16T00:23:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "publishedAt": "2026-12-16T01:44:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'Feathers fly at G20' and 'Plan to save the BBC'",
+      "url": "https://www.bbc.co.uk/news/articles/cmpdwg96043xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "G20 tensions and BBC funding plans are the top stories in Wednesday's papers.",
+      "publishedAt": "2026-12-16T05:36:03.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+      "url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "King Charles says too many people will feel isolated and lonely at Christmas.",
+      "publishedAt": "2026-12-15T19:11:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of Pretti, a US citizen, whose death sparked nationwide protests.",
+      "publishedAt": "2026-12-16T00:07:01.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "publishedAt": "2026-12-16T03:00:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mother of Henry Nowak's killer to be deported on 9 January",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9zgzqlreo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+      "publishedAt": "2026-12-15T17:34:50.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+      "publishedAt": "2026-12-16T06:21:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+      "publishedAt": "2026-12-15T17:42:03.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Single-digit temperatures to return as wind and rain sweep across UK",
+      "url": "https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.",
+      "publishedAt": "2026-12-16T07:18:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How did poison get into the drinks that killed a couple in Vietnam?",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC&at_creation=News",
+      "category": "society",
+      "excerpt": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.",
+      "publishedAt": "2026-12-05T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+      "publishedAt": "2026-12-16T07:28:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Stokes signed & Pathirana breaks IPL auction record",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.",
+      "publishedAt": "2026-12-16T09:14:47.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
+      "publishedAt": "2026-12-15T23:20:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The visually impaired 'climbing nerd' with new summit to scale",
+      "url": "https://www.bbc.co.uk/sport/sport-climbing/articles/cm1ewy04gw17o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Abbie Robinson thought she had reached the summit of her sport, so quit. Then climbing was added to the Paralympics.",
+      "publishedAt": "2026-12-16T06:44:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "No win in nine - can O'Neil save big-spending Ipswich?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ipswich are 18th in the Premier League and winless in their past nine games - can boss Gary O'Neil turn things around?",
+      "publishedAt": "2026-12-16T08:23:02.000Z"
+    }
+  ]
+}

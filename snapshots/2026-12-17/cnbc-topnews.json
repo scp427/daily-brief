@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-17T15:20:12.948Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 109,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "category": "finance",
+      "excerpt": "The policymaker noted there are growing signs that while price increases from energy and tariffs are beginning to wane",
+      "publishedAt": "2026-12-17T14:32:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+      "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "category": "finance",
+      "excerpt": "Trump vetoed a bill that would let Epstein survivors sue over withheld records. The House is expected to vote on an override Thursday morning.",
+      "publishedAt": "2026-12-17T13:27:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "category": "finance",
+      "excerpt": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+      "publishedAt": "2026-12-17T13:53:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "category": "finance",
+      "excerpt": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+      "publishedAt": "2026-12-17T15:18:56.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "New York City Council votes on delivery bill Amazon has fought for months",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "category": "finance",
+      "excerpt": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "publishedAt": "2026-12-17T14:39:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
+      "category": "finance",
+      "excerpt": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+      "publishedAt": "2026-12-17T14:30:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "category": "finance",
+      "excerpt": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+      "publishedAt": "2026-12-17T12:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+      "url": "https://www.cnbc.com/2026/12/17/trump-accounts-spacex-shares.html",
+      "category": "finance",
+      "excerpt": "Trump Account holders are expected to receive SpaceX shares next week, CEO Elon Musk said in a post on X late Wednesday.",
+      "publishedAt": "2026-12-17T14:25:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Proptech funding falls in 2026, but construction is a clear winner",
+      "url": "https://www.cnbc.com/2026/12/17/proptech-funding-falls-in-2026-but-construction-is-a-clear-winner.html",
+      "category": "finance",
+      "excerpt": "Venture capital investment in property technology fell sharply in 2026, but construction tech attracted funding support.",
+      "publishedAt": "2026-12-17T14:04:29.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "category": "finance",
+      "excerpt": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "publishedAt": "2026-12-17T15:09:51.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+      "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+      "category": "finance",
+      "excerpt": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
+      "publishedAt": "2026-12-17T12:55:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "category": "finance",
+      "excerpt": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+      "publishedAt": "2026-12-17T13:51:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
+      "url": "https://www.cnbc.com/2026/12/17/the-vip-events-topping-the-calendar-for-the-ultra-wealthy-in-2027.html",
+      "category": "finance",
+      "excerpt": "CNBC is launching the Inside Wealth Calendar — your guide to the most intriguing events on the global wealth circuit in 2027.",
+      "publishedAt": "2026-12-17T14:11:33.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "category": "finance",
+      "excerpt": "Nvidia is up big premarket, and Micron reports earnings tonight.",
+      "publishedAt": "2026-12-17T14:04:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+      "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+      "category": "finance",
+      "excerpt": "The trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout of the treatment regimen's efficacy.",
+      "publishedAt": "2026-12-17T15:04:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "category": "finance",
+      "excerpt": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+      "publishedAt": "2026-12-17T12:17:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+      "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "category": "finance",
+      "excerpt": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+      "publishedAt": "2026-12-17T11:08:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+      "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+      "category": "finance",
+      "excerpt": "Trump and Scott Bessent’s involvement in Nvidia, Jensen Huang’s reinstatement and the Intel deal could face fresh scrutiny from Democrats in the new Congress.",
+      "publishedAt": "2026-12-17T10:30:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "category": "finance",
+      "excerpt": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+      "publishedAt": "2026-12-17T08:56:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+      "category": "finance",
+      "excerpt": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+      "publishedAt": "2026-12-17T11:40:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "url": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "category": "finance",
+      "excerpt": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+      "publishedAt": "2026-12-16T23:48:39.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "category": "finance",
+      "excerpt": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+      "publishedAt": "2026-12-16T22:11:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+      "category": "finance",
+      "excerpt": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+      "publishedAt": "2026-12-16T23:18:14.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "category": "finance",
+      "excerpt": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "publishedAt": "2026-12-17T13:22:18.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "category": "finance",
+      "excerpt": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+      "publishedAt": "2026-12-17T15:11:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+      "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+      "category": "finance",
+      "excerpt": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
+      "publishedAt": "2026-12-16T23:14:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "category": "finance",
+      "excerpt": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+      "publishedAt": "2026-12-17T08:01:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+      "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+      "category": "finance",
+      "excerpt": "United Airlines is appointing Vasu Raja, who was ousted from American in 2024, to run its loyalty program.",
+      "publishedAt": "2026-12-16T17:57:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "category": "finance",
+      "excerpt": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "publishedAt": "2026-12-17T00:01:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "category": "finance",
+      "excerpt": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+      "publishedAt": "2026-12-17T01:22:57.000Z"
+    }
+  ]
+}

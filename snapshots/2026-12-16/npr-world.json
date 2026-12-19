@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-16T09:56:41.916Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 123,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
+      "category": "politics",
+      "excerpt": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
+      "publishedAt": "2026-12-16T09:14:32.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Ukraine and Russia swap prisoners ahead of ceasefire",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
+      "category": "politics",
+      "excerpt": "Ukraine and Russia agreed to swap more than a thousand prisoners ahead of a Christmas ceasefire. 500 Ukrainians have already been returned.",
+      "publishedAt": "2026-12-16T09:14:12.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Takeaways from Trump-Xi meeting at G20",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20",
+      "category": "politics",
+      "excerpt": "NPR's Steve Inskeep speaks with Nicholas Burns, former U.S. ambassador to China, about President Trump's meeting with Chinese leader Xi Jinping on the sidelines of the G20 summit in Florida.",
+      "publishedAt": "2026-12-16T09:03:53.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump-hosted G20 summit wraps up",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up",
+      "category": "politics",
+      "excerpt": "President Trump wrapped his time hosting the G20 summit at his Miami golf club with a press conference and dinner with China's president Xi.",
+      "publishedAt": "2026-12-16T09:03:29.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "category": "politics",
+      "excerpt": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+      "publishedAt": "2026-12-16T06:48:18.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "category": "politics",
+      "excerpt": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+      "publishedAt": "2026-12-15T19:10:20.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Takeaways from the Trump-hosted G20 summit",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "category": "politics",
+      "excerpt": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "publishedAt": "2026-12-15T17:01:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+      "category": "politics",
+      "excerpt": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+      "publishedAt": "2026-12-15T13:58:16.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+      "category": "politics",
+      "excerpt": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+      "publishedAt": "2026-12-15T12:31:01.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+      "category": "politics",
+      "excerpt": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+      "publishedAt": "2026-12-15T11:11:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-17T15:20:12.017Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 115,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "category": "tech",
+      "excerpt": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that ph",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 190"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "category": "tech",
+      "excerpt": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Predi",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 96"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+      "url": "https://huggingface.co/papers/2612.26075",
+      "category": "tech",
+      "excerpt": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "meta": "👍 40"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "category": "tech",
+      "excerpt": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic ",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "meta": "👍 32"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "category": "tech",
+      "excerpt": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the m",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "meta": "👍 29"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+      "url": "https://huggingface.co/papers/2611.09218",
+      "category": "tech",
+      "excerpt": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. However, many real-world tasks are open-ended, while long runs expose new difficulties that offline-optimi",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 27"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "url": "https://huggingface.co/papers/2612.26190",
+      "category": "tech",
+      "excerpt": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation usi",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "meta": "👍 18"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "url": "https://huggingface.co/papers/2612.23105",
+      "category": "tech",
+      "excerpt": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, ",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 17"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "url": "https://huggingface.co/papers/2612.26079",
+      "category": "tech",
+      "excerpt": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically. Existing benchmarks either test passive perception without manipulation or entangle basic actions ",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "url": "https://huggingface.co/papers/2612.22634",
+      "category": "tech",
+      "excerpt": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+      "url": "https://huggingface.co/papers/2612.14252",
+      "category": "tech",
+      "excerpt": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of ever",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Grounding Dexterous World Action Models in Physical Representations",
+      "url": "https://huggingface.co/papers/2612.24998",
+      "category": "tech",
+      "excerpt": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visib",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.10899",
+      "category": "tech",
+      "excerpt": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Speciali",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "url": "https://huggingface.co/papers/2612.27215",
+      "category": "tech",
+      "excerpt": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While exis",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+      "url": "https://huggingface.co/papers/2612.24280",
+      "category": "tech",
+      "excerpt": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decisi",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "url": "https://huggingface.co/papers/2612.19034",
+      "category": "tech",
+      "excerpt": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Theta: A Foundation Model of Neural Networks",
+      "url": "https://huggingface.co/papers/2612.25075",
+      "category": "tech",
+      "excerpt": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+      "url": "https://huggingface.co/papers/2612.26213",
+      "category": "tech",
+      "excerpt": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance cha",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "JevAgent: Bringing Decision Models into Agent Systems",
+      "url": "https://huggingface.co/papers/2612.26255",
+      "category": "tech",
+      "excerpt": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequential token generation restricts their applicability to tasks that demand rapid responses. To investig",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+      "url": "https://huggingface.co/papers/2612.22300",
+      "category": "tech",
+      "excerpt": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance and inaccurate camera poses hinder learning a compact, reusable representation. We present PoseSpec",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "url": "https://huggingface.co/papers/2612.18018",
+      "category": "tech",
+      "excerpt": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace with rapidly evolving model architectures, leaving many models without efficient inference support eve",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+      "url": "https://huggingface.co/papers/2612.20089",
+      "category": "tech",
+      "excerpt": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a s",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "url": "https://huggingface.co/papers/2612.25599",
+      "category": "tech",
+      "excerpt": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states",
+      "publishedAt": "2026-12-15T23:06:26.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "url": "https://huggingface.co/papers/2612.25016",
+      "category": "tech",
+      "excerpt": "Instruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models oft",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "url": "https://huggingface.co/papers/2612.25078",
+      "category": "tech",
+      "excerpt": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the training data, and h",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Fish Audio Automatic Turn Detection Technical Report",
+      "url": "https://huggingface.co/papers/2612.21921",
+      "category": "tech",
+      "excerpt": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio Automatic Turn Detection (ATD), an open-weight multilingual streaming turn detector built to drop c",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Implicit Neural Tokenizers",
+      "url": "https://huggingface.co/papers/2612.26601",
+      "category": "tech",
+      "excerpt": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture o",
+      "publishedAt": "2026-12-16T13:53:58.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.25663",
+      "category": "tech",
+      "excerpt": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multi",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "url": "https://huggingface.co/papers/2612.22969",
+      "category": "tech",
+      "excerpt": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployme",
+      "publishedAt": "2026-09-30T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+      "url": "https://huggingface.co/papers/2612.09835",
+      "category": "tech",
+      "excerpt": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counter",
+      "publishedAt": "2026-12-06T00:00:00.000Z",
+      "meta": "👍 1"
+    }
+  ]
+}

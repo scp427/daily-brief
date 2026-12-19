@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-16T09:56:40.332Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 368,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "category": "tech",
+      "excerpt": "668 points · 166 comments",
+      "publishedAt": "2026-12-16T00:26:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "category": "tech",
+      "excerpt": "2180 points · 1085 comments",
+      "publishedAt": "2026-12-15T16:03:32.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "category": "tech",
+      "excerpt": "217 points · 138 comments",
+      "publishedAt": "2026-12-16T03:26:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "category": "tech",
+      "excerpt": "864 points · 310 comments",
+      "publishedAt": "2026-12-15T19:14:36.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "category": "tech",
+      "excerpt": "372 points · 106 comments",
+      "publishedAt": "2026-12-15T20:48:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...",
+      "publishedAt": "2026-12-15T22:07:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "category": "tech",
+      "excerpt": "333 points · 239 comments",
+      "publishedAt": "2026-12-16T04:54:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
+      "category": "tech",
+      "excerpt": "14 points · 3 comments",
+      "publishedAt": "2026-12-13T07:04:43.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "category": "tech",
+      "excerpt": "99 points · 31 comments",
+      "publishedAt": "2026-12-16T03:48:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "category": "tech",
+      "excerpt": "28 points · 8 comments",
+      "publishedAt": "2026-12-16T09:09:48.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "category": "tech",
+      "excerpt": "134 points · 65 comments",
+      "publishedAt": "2026-12-16T01:42:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "New Number Theory Results",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results/",
+      "category": "tech",
+      "excerpt": "41 points · 10 comments",
+      "publishedAt": "2026-12-13T19:37:06.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+      "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007/",
+      "category": "tech",
+      "excerpt": "65 points · 12 comments",
+      "publishedAt": "2026-12-12T21:38:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "category": "tech",
+      "excerpt": "125 points · 78 comments",
+      "publishedAt": "2026-12-16T00:03:43.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...",
+      "publishedAt": "2026-12-16T00:36:57.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The 'magical' Shell history: Atuin",
+      "url": "https://swissmakers.ch/en/shell-history-atuin/",
+      "category": "tech",
+      "excerpt": "55 points · 27 comments",
+      "publishedAt": "2026-12-15T02:48:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+      "url": "https://sparkyniner.github.io/undertone/",
+      "category": "tech",
+      "excerpt": "hey everyone, I built this tryin to explore different ways of devices communicating with each other. The webapp uses near ultrasonic waves to carry information between devices, it runs entirely in your browser wiht no extra hardware or installation. Once loaded you can turn off ble, wifi, data etc t",
+      "publishedAt": "2026-12-16T04:43:43.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A one-instruction set computer (OISC)",
+      "url": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
+      "category": "tech",
+      "excerpt": "17 points · 1 comments",
+      "publishedAt": "2026-12-12T18:54:38.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+      "url": "https://github.com/yazinsai/localgpt",
+      "category": "tech",
+      "excerpt": "12 points · 1 comments",
+      "publishedAt": "2026-12-16T04:35:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "category": "tech",
+      "excerpt": "436 points · 153 comments",
+      "publishedAt": "2026-12-15T14:53:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "category": "tech",
+      "excerpt": "245 points · 281 comments",
+      "publishedAt": "2026-12-15T21:57:34.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "category": "tech",
+      "excerpt": "217 points · 116 comments",
+      "publishedAt": "2026-12-15T16:19:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "category": "tech",
+      "excerpt": "257 points · 43 comments",
+      "publishedAt": "2026-12-15T15:31:05.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "category": "tech",
+      "excerpt": "I&#x27;m probably not alone in sitting through lots of demos of vibecoded internal toolsThings to automate certain repetitive workflows, etc... and every demo ends like &quot;here&#x27;s where you can download it&quot;But something I&#x27;ve noticed is that it seems like everyone is making tools but",
+      "publishedAt": "2026-12-15T18:02:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "category": "tech",
+      "excerpt": "When I was young and naïve, I was in love with AWS Lambda. Only billed when it&#x27;s used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things.No root access? Fine, I&#x27;ll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!?",
+      "publishedAt": "2026-12-15T15:10:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "category": "tech",
+      "excerpt": "68 points · 69 comments",
+      "publishedAt": "2026-12-16T01:02:34.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "category": "tech",
+      "excerpt": "173 points · 51 comments",
+      "publishedAt": "2026-12-15T17:26:23.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "category": "tech",
+      "excerpt": "114 points · 105 comments",
+      "publishedAt": "2026-12-15T18:36:08.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "category": "tech",
+      "excerpt": "8 points · 4 comments",
+      "publishedAt": "2026-12-16T09:15:56.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Statement on Blacklight Findings",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "category": "tech",
+      "excerpt": "107 points · 31 comments",
+      "publishedAt": "2026-12-15T21:21:36.000Z"
+    }
+  ]
+}

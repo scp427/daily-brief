@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-15T15:59:03.446Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 70,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
+      "publishedAt": "2026-12-15T15:29:40.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+      "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+      "publishedAt": "2026-12-15T13:58:14.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Pretty brutal' social care system needs radical reform, says Baroness Casey",
+      "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The government has been urged to implement 'radical reform' within England's social care system in the peer's interim independent report.",
+      "publishedAt": "2026-12-15T10:02:22.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "publishedAt": "2026-12-15T15:28:02.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Three people injured after planes clip tails at JFK airport in New York",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Authorities say three people received minor injuries and that the airport is running as normal.",
+      "publishedAt": "2026-12-15T12:51:18.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Clare Balding named as new Desert Island Discs presenter",
+      "url": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.",
+      "publishedAt": "2026-12-15T13:04:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+      "publishedAt": "2026-12-15T11:00:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nurses and midwives warned against snooping on patient records",
+      "url": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.",
+      "publishedAt": "2026-12-15T11:00:43.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+      "publishedAt": "2026-12-15T13:07:23.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "publishedAt": "2026-12-15T13:21:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Man found guilty of murdering friend whose body was found in freezer",
+      "url": "https://www.bbc.co.uk/news/articles/c5742ykn02vro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "George Gordon, 65, killed Delia McInerney in April 2023, days before she was due to move to abroad.",
+      "publishedAt": "2026-12-15T13:13:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The teen sprinter whose unusual running style went viral",
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Teenager Bronson Hearn-Smith's unusual running style has gone viral but it's also winning him medals and catching the eye of some of sport's biggest names.",
+      "publishedAt": "2026-12-15T06:32:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Car finance compensation scheme axed - how does it affect you?",
+      "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
+      "publishedAt": "2026-12-15T14:30:22.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter",
+      "url": "https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC Newsnight organised for the two survivors of abuse to meet and talk in Paris.",
+      "publishedAt": "2026-12-14T18:00:56.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Glastonbury headliners already announced but 'some huge surprises' still to come",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.",
+      "publishedAt": "2026-12-15T00:44:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Beijing to Balmoral: Is UK entering a new era with China?",
+      "url": "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.",
+      "publishedAt": "2026-12-15T06:10:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "publishedAt": "2026-12-15T15:14:24.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The women helping each other to beat addiction",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj5p9kq9wwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Women recovering from addiction tell the BBC female-only housing and support can help prevent relapse.",
+      "publishedAt": "2026-12-15T06:04:33.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Patient had three brain surgeries after terminal cancer misdiagnosis",
+      "url": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A second consultant later told Sine Stirling she had a benign lump in her head and was not dying.",
+      "publishedAt": "2026-12-15T15:10:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "publishedAt": "2026-12-15T14:46:47.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Line of Duty's upcoming seventh series will be its last",
+      "url": "https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The final series will see the squad assigned to their most sensitive case so far, the BBC says.",
+      "publishedAt": "2026-12-15T15:47:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+      "publishedAt": "2026-12-15T13:46:54.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "UK 2030 electric vehicle sales target to be cut by government",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "publishedAt": "2026-12-15T13:31:51.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Man shot by police after he aimed a crossbow at officers is jailed",
+      "url": "https://www.bbc.co.uk/news/articles/c67920y7vx10o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ben Bray, 21, was shot by an officer on 11 July when he was armed with a crossbow in Newport.",
+      "publishedAt": "2026-12-15T12:31:23.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "publishedAt": "2026-12-15T15:06:25.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How did poison get into the drinks that killed a couple in Vietnam?",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0032v2h?at_mid=NcbPGKKaLa&at_campaign=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0032v2h&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Deadly_Drinks_Who_Killed_Greta_and_Arno&at_bbc_team=BBC&at_creation=News",
+      "category": "society",
+      "excerpt": "How did poison get into the drinks of a couple killed in Vietnam? Sian Eleri investigates.",
+      "publishedAt": "2026-12-05T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+      "publishedAt": "2026-12-15T14:48:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+      "publishedAt": "2026-12-15T12:55:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Big-money Pakistan Super League offers have rocked foundations - Fleming",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
+      "publishedAt": "2026-12-15T12:06:46.000Z"
+    }
+  ]
+}

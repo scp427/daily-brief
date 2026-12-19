@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-18T15:15:59.371Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 614,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Consumer Sentiment Climbs to 10-Month High, Exceeds Forecasts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-consumer-sentiment-climbs-to-10-month-high-exceeds-forecasts",
+      "category": "finance",
+      "excerpt": "US consumer sentiment rose to a 10-month high in December, bolstered by growing optimism about the outlook for household finances and the economy.",
+      "publishedAt": "2026-12-18T15:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-discovers-haven-status-of-once-riskiest-stocks",
+      "category": "finance",
+      "excerpt": "Normally, the larger a company, the less volatile its stock is. But a year dominated by the ever-changing AI narrative has turned the relationship on its head.",
+      "publishedAt": "2026-12-18T13:29:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Rise as Options Expiry Adds Volatility: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "US stocks rose, after kicking off the session struggling for direction as the largest ever options expiry on Friday adds volatility to the equities market following a rip-roaring rally.",
+      "publishedAt": "2026-12-17T22:19:55.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Pacific Northwest Storm to Dump Three Feet of Snow on Cascades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/pacific-northwest-storm-to-dump-three-feet-of-snow-on-cascades",
+      "category": "finance",
+      "excerpt": "Oregon, along with parts of Washington and Northern California are bracing for a winter storm that has the potential to dump as much as three feet (91 centimeters) of snow on the Cascades.",
+      "publishedAt": "2026-12-18T14:55:08.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Hormuz War Insurance Costs Rise After Latest Wave of Attacks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks",
+      "category": "finance",
+      "excerpt": "The cost of insuring tankers to haul oil cargoes from the Persian Gulf is rising from already-elevated levels as Iran widens attacks on vessels in the region.",
+      "publishedAt": "2026-12-18T14:53:05.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stock Rally Stalls as Micron’s Outlook Cools AI Fervor",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "category": "finance",
+      "excerpt": "US equities wavered on Friday following two days of sharp gains after Micron Technology Inc.’s weaker-than-expected sales outlook weighed on the latest stock-market rebound.",
+      "publishedAt": "2026-12-18T13:04:10.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-natural-gas-dips-on-warm-outlooks-nationwide-storage-surplus",
+      "category": "finance",
+      "excerpt": "US natural gas futures declined slightly after forecasts shifted to show significantly warmer weather across the US through the end of the month and the first weeks of January.",
+      "publishedAt": "2026-12-18T14:42:58.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Carmignac Eyes Adding to Argentina Bond Bet That Paid Off Big",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big",
+      "category": "finance",
+      "excerpt": "French asset manager Carmignac is wading back into Argentine bonds, looking to capitalize on a brutal selloff after taking profits earlier this year on one of its most lucrative trades.",
+      "publishedAt": "2026-12-18T14:36:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Yen Slips as BOJ’s Ueda Struggles to ‘Out-Hawk’ Fed",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
+      "category": "finance",
+      "excerpt": "Not even a pledge from Bank of Japan Governor Kazuo Ueda to consider policy changes at every board meeting was enough to give the yen a sustained boost against the US dollar.",
+      "publishedAt": "2026-12-18T02:57:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Fed’s Williams Says Rates Likely Have to Move Higher",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher",
+      "category": "finance",
+      "excerpt": "Federal Reserve Bank of New York President John Williams said Friday interest rates will likely have to climb further to keep the US economy in balance, pointing to booming demand that continues to fuel inflation.",
+      "publishedAt": "2026-12-18T13:51:03.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wall Street’s Value Trade Faces Shakeup in Best Year Since 2000",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-s-value-trade-faces-shakeup-in-best-year-since-2000",
+      "category": "finance",
+      "excerpt": "After years in the shadow of fast-growing technology companies, value investing is enjoying one of its best stretches in decades. Now, the architects of some of the world’s biggest stock benchmarks are rewriting the rules for what makes a cheap stock, with potentially far-reaching consequences for h",
+      "publishedAt": "2026-12-18T14:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nuclear Buildout to Slow as Projects Face Delays, BNEF Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/nuclear-buildout-to-slow-as-projects-face-delays-bnef-says",
+      "category": "finance",
+      "excerpt": "Global demand for nuclear power is rising, but construction is slowing slightly as projects face delays, according to BloombergNEF.",
+      "publishedAt": "2026-12-18T14:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Canada Retail Sales Cool as Autos Fall, Gas Prices Ease",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease",
+      "category": "finance",
+      "excerpt": "Canada retail sales are set for back-to-back monthly declines to start the fourth quarter amid a combination of fewer car sales and falling gas prices.",
+      "publishedAt": "2026-12-18T13:30:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 18",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+      "category": "finance",
+      "excerpt": "Oil held its biggest two-day gain in more than three months, as traders weighed resilient Gulf flows against attacks in the Middle East amid thin liquidity.",
+      "publishedAt": "2026-12-17T23:01:58.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Blackstone’s Head of European Infrastructure Lending Leaves Firm",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/blackstone-s-head-of-european-infrastructure-lending-leaves-firm",
+      "category": "finance",
+      "excerpt": "Christopher Yonan, head of European infrastructure at Blackstone Inc.’s credit and insurance arm, is leaving the firm, people with knowledge of the matter said.",
+      "publishedAt": "2026-12-18T13:47:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video",
+      "category": "finance",
+      "excerpt": "Krishna Guha, vice chair and head of central bank strategy at Evercore ISI, says it will be “very challenging” for the Bank of Japan to spark a yen rally as the central bank raised interest rates to the highest level in nearly three decades. He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+      "publishedAt": "2026-12-18T13:40:29.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Treasuries Trail Cash in Worst Stretch in More Than Four Decades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/treasuries-trail-cash-in-worst-stretch-in-more-than-four-decades",
+      "category": "finance",
+      "excerpt": "US Treasuries are delivering worse returns to investors than cash once again this year, marking their worst multiyear underperformance in over four decades.",
+      "publishedAt": "2026-12-18T13:30:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/klarna-faces-jump-in-regulatory-burden-on-swedish-deposit-growth",
+      "category": "finance",
+      "excerpt": "Klarna Bank AB, the Swedish banking subsidiary of Klarna Group Plc, faces more extensive regulatory reporting requirements and potentially higher funding costs after the country’s National Debt Office classified the fintech as “systemically important.”",
+      "publishedAt": "2026-12-18T13:26:16.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
+      "category": "finance",
+      "excerpt": "Jane Foley, head of FX strategy at Rabobank, discusses the Bank of Japan raising interest rates to the highest level in nearly three decades. She also comments on the outlook for Federal Reserve policy and says the US dollar may need a pullback in the new year. She speaks on “Bloomberg Surveillance.",
+      "publishedAt": "2026-12-18T13:03:08.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
+      "category": "finance",
+      "excerpt": "The European Central Bank will probably have to raise interest rates further to deliver inflation of 2% by 2029, Governing Council member Pierre Wunsch said.",
+      "publishedAt": "2026-12-18T12:00:00.000Z"
+    }
+  ]
+}

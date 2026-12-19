@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-13T09:45:33.460Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 100,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+      "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+      "category": "politics",
+      "excerpt": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
+      "publishedAt": "2026-12-13T07:06:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+      "category": "politics",
+      "excerpt": "Former Prime Minister Benjamin Netanyahu’s supporters clashed with the police in Tel Aviv and shouted anti-Arab slogans.",
+      "publishedAt": "2026-12-13T04:28:18.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada and India Reach Sweeping Trade Deal",
+      "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+      "publishedAt": "2026-12-12T23:22:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+      "category": "politics",
+      "excerpt": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+      "publishedAt": "2026-12-12T19:41:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+      "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+      "category": "politics",
+      "excerpt": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
+      "publishedAt": "2026-12-13T07:05:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+      "category": "politics",
+      "excerpt": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+      "publishedAt": "2026-12-12T22:40:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+      "category": "politics",
+      "excerpt": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "publishedAt": "2026-12-12T15:46:35.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Harry Potter and the Prisoners of the Christmas Market Queue",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
+      "category": "politics",
+      "excerpt": "An HBO pop-up in Munich was built to promote a new television series and stir holiday magic. Few attendees were enchanted.",
+      "publishedAt": "2026-12-12T05:01:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+      "category": "politics",
+      "excerpt": "The Kremlin has announced a military buildup in Kaliningrad, a Russian exclave on the Baltic Sea, after accusing Europe of plotting to annex or cut it off. Western officials insist there are no such plans.",
+      "publishedAt": "2026-12-12T13:38:58.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html",
+      "category": "politics",
+      "excerpt": "David Lisnard, a conservative, has shot up in the polls for next year’s presidential election. Supporters say he is the candidate likeliest to defeat the far right.",
+      "publishedAt": "2026-12-12T05:01:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+      "category": "politics",
+      "excerpt": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
+      "publishedAt": "2026-12-12T17:38:54.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "category": "politics",
+      "excerpt": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+      "publishedAt": "2026-12-12T16:03:04.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
+      "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+      "category": "politics",
+      "excerpt": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
+      "publishedAt": "2026-12-12T10:01:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+      "category": "politics",
+      "excerpt": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+      "publishedAt": "2026-12-11T21:05:26.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+      "category": "politics",
+      "excerpt": "Serbia has long been allied with Russia, but it’s arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+      "publishedAt": "2026-12-12T18:38:47.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Residents described scenes ‘straight out of an American movie.’",
+      "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-12-12T16:16:24.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+      "category": "politics",
+      "excerpt": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
+      "publishedAt": "2026-12-12T15:32:22.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Deadly Explosion Comes as Serbia Awaits a New Government",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-student-movement-deciding-government.html",
+      "category": "politics",
+      "excerpt": "The student movement that toppled Serbia’s last government has yet to nominate a prime minister, delayed by its laborious system of group decision-making.",
+      "publishedAt": "2026-12-12T14:18:43.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Party Favor",
+      "url": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
+      "category": "politics",
+      "excerpt": "It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.",
+      "publishedAt": "2026-12-12T11:19:25.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada’s National Security Shifts to Meet a Brave New World",
+      "url": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+      "category": "politics",
+      "excerpt": "A spy service, a turn toward Europe, and U.S. military pressure show how quickly Canada’s place in the world is changing.",
+      "publishedAt": "2026-12-12T11:00:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+      "category": "politics",
+      "excerpt": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
+      "publishedAt": "2026-12-12T22:37:02.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Company Says It Has Turned Pigeons Into Drones. Scientists Are Crying Foul.",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/pigeon-drones-neiry-moscow.html",
+      "category": "politics",
+      "excerpt": "Neiry, a Moscow neuroscience firm, claims its neural implants turn the birds into remote-controlled photography drones. Scientists are skeptical that the technology is real.",
+      "publishedAt": "2026-12-12T10:01:33.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-12-12T18:34:48.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Is This Woman UK TikTok’s New Queen of Food?",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
+      "category": "politics",
+      "excerpt": "A veteran employee of Marks & Spencer, the upmarket grocery chain, has turned indulgent treats into viral sensations. Her rise on social media has coincided with new restrictions on junk food advertising.",
+      "publishedAt": "2026-12-12T13:13:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
+      "url": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
+      "publishedAt": "2026-12-12T02:13:21.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Here’s How the United States Is Ruling Venezuela",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
+      "category": "politics",
+      "excerpt": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
+      "publishedAt": "2026-12-11T23:54:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
+      "category": "politics",
+      "excerpt": "Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.",
+      "publishedAt": "2026-12-11T22:04:53.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada Pays Carmaker to Mothball Plant and Keep Workers Until Trump Leaves",
+      "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+      "category": "politics",
+      "excerpt": "The Canadian and Ontario governments will give Stellantis hundreds of millions of dollars to keep a plant and its workers idle for the next three years.",
+      "publishedAt": "2026-12-11T18:38:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+      "publishedAt": "2026-12-11T20:48:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+      "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+      "category": "politics",
+      "excerpt": "A researcher said he breached the border control systems of six nations, accessing travel documents of Emmanuel Macron, Narendra Modi, Prince Harry, Bill Gates and others.",
+      "publishedAt": "2026-12-12T09:02:33.000Z"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-15T15:59:02.681Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 449,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks Fall on Rate Hike Concerns; Oracle Soars on Earnings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
+      "category": "finance",
+      "excerpt": "US equities gave up earlier gains and were trading in the red on Tuesday, after data pointing to persistent inflation bolstered the case for the Federal Reserve to continue raising interest rates.",
+      "publishedAt": "2026-12-15T12:43:59.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Peru Growth Slows More Than Expected as El Niño Takes Toll",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/peru-growth-slows-more-than-expected-as-el-nino-takes-toll",
+      "category": "finance",
+      "excerpt": "Peru’s economy grew less than expected in October, as unusual weather hit agriculture and fishing, and mining output fell for a third straight month.",
+      "publishedAt": "2026-12-15T15:52:40.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks Drop as Concerns About Fed, AI Linger: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "US stocks declined as traders remain worried about the artificial intelligence build-out and the prospect of further interest-rate increases by the Federal Reserve.",
+      "publishedAt": "2026-12-14T22:19:53.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India, US to Deepen Economic Security Ties Under Trade Pact",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-us-to-deepen-economic-security-ties-under-trade-pact",
+      "category": "finance",
+      "excerpt": "India and the US have agreed to cooperate on screening investments for national security purposes, as part of the interim trade deal the two countries announced Monday, a senior trade official said in New Delhi.",
+      "publishedAt": "2026-12-15T15:41:13.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "BP Lifts Lid on Trading Unit’s $5 Billion-a-Year Profit Haul",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years",
+      "category": "finance",
+      "excerpt": "BP Plc lifted the veil on one of the most closely guarded aspects of its business, revealing that its trading arm generated an average of $5 billion in yearly after-tax earnings over the past five years.",
+      "publishedAt": "2026-12-15T13:26:31.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Direct Lending Stress Seen Growing as Fed Hikes Rates, ZCG Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/direct-lending-stress-seen-growing-as-fed-hikes-rates-zcg-says",
+      "category": "finance",
+      "excerpt": "Stresses in US direct lending are set to build as Federal Reserve interest-rate hikes squeeze borrowers who in recent years were extended credit under loose terms, with the expectation that rates would fall instead, according to asset manager ZCG.",
+      "publishedAt": "2026-12-15T15:34:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wockhardt Plans April US Debut of New Antibiotic for Superbugs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/wockhardt-plans-april-us-debut-of-new-antibiotic-for-superbugs",
+      "category": "finance",
+      "excerpt": "Wockhardt Ltd. plans to launch its novel antibiotic Zaynich in the US in April, betting that growing incidence of drug-resistant infections will drive growth for the Indian drugmaker over the coming years.",
+      "publishedAt": "2026-12-15T15:10:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "AstraZeneca Finds Obesity Niche With $11 Billion Rhythm Deal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
+      "category": "finance",
+      "excerpt": "AstraZeneca Plc agreed to buy US biotech Rhythm Pharmaceuticals Inc. in an $11.2 billion deal that carves out a niche in treating some of the most uncommon forms of obesity.",
+      "publishedAt": "2026-12-15T07:08:05.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Shale Turns to Deep Oil Drilling to Defend Energy Dominance",
+      "url": "https://www.bloomberg.com/news/features/2026-12-15/us-shale-turns-to-deep-oil-drilling-to-defend-energy-dominance",
+      "category": "finance",
+      "excerpt": "As top-tier drilling spots dwindle in Permian Basin, producers are venturing farther below the surface",
+      "publishedAt": "2026-12-15T11:00:10.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "BlackRock Sees EM Bonds Rebounding as Dollar Drag Fades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/blackrock-sees-em-bonds-rebounding-in-2027-as-dollar-drag-fades",
+      "category": "finance",
+      "excerpt": "BlackRock Inc., the world’s biggest asset manager, is positive on emerging-market bonds after a weak 2026, betting that flows will resume as the impact from a stronger dollar and higher US interest rates fades.",
+      "publishedAt": "2026-12-15T13:17:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Mercuria Loses Case Over Baltic Exchange Iran War Tanker Rates",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
+      "category": "finance",
+      "excerpt": "Oil trader Mercuria Energy Group lost a crucial UK court battle over the Baltic Exchange‘s decision to continue publishing a key oil tanker rate even as the war in Iran effectively halted shipping through the Strait of Hormuz in March.",
+      "publishedAt": "2026-12-15T14:14:25.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "USTR Greer on China Trade Truce, Canada and Mexico Talks",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/ustr-greer-on-china-trade-truce-canada-mexico-talks-video",
+      "category": "finance",
+      "excerpt": "US Trade Representative Jamieson Greer discusses trade goals with China and the prospect of extending a trade truce between the two nations. He also addresses trade relations with Canada and Mexico as he speaks with Annmarie Hordern on the sidelines of the G20 Summit in Miami. (Source: Bloomberg)",
+      "publishedAt": "2026-12-15T14:36:24.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Radiant World Founder Blames Glencore for ‘Unusual’ Document Trail",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/radiant-world-founder-blames-glencore-for-unusual-document-trail",
+      "category": "finance",
+      "excerpt": "Radiant World’s founder Pinkesh Nahar acknowledged the existence of contradictory sets of documents relating to its trades but denied any fraud and said the “unusual” documentation was created at Glencore Plc’s behest.",
+      "publishedAt": "2026-12-15T11:40:51.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Europe Heads for Record Monthly LNG Imports as Demand Surges",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/europe-headed-for-record-monthly-lng-imports-as-demand-surges",
+      "category": "finance",
+      "excerpt": "Europe’s imports of liquefied natural gas are set to hit a record this month, with an armada of tankers heading to the region following a surge in demand.",
+      "publishedAt": "2026-12-15T13:40:36.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Denmark’s Biggest Pension Fund Buys Local Stocks, Cuts US Assets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/denmark-s-biggest-pension-fund-buys-local-stocks-cuts-us-assets",
+      "category": "finance",
+      "excerpt": "Denmark’s largest pension fund has ramped up investments in local stocks, financing the purchases mainly by selling US equities as it seeks to capitalize on cheap valuations at home and reduce concentration risk.",
+      "publishedAt": "2026-12-15T14:23:26.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Profit-Starved CLO Managers Experiment With New Deal Structures",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/profit-starved-clo-managers-experiment-with-new-deal-structures",
+      "category": "finance",
+      "excerpt": "Wall Street’s CLO machine is running short of raw material. With buyout loans increasingly scarce, managers are turning to private credit and experimental structures to keep the deals coming.",
+      "publishedAt": "2026-12-15T14:20:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Oracle Cloud Revenue Lifts AI Sentiment for High-Quality Issuers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/oracle-cloud-revenue-lifts-ai-sentiment-for-high-quality-issuers",
+      "category": "finance",
+      "excerpt": "Credit-fear gauges for tech giants driving record AI borrowing eased Tuesday after Oracle Corp.’s quarterly report helped quell fears that the massive spending spree won’t pay off.",
+      "publishedAt": "2026-12-15T14:12:39.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Two Planes Collide at JFK Airport",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-15/two-planes-collide-at-jfk-airport-video",
+      "category": "finance",
+      "excerpt": "Two aircraft collided at New York’s John F. Kennedy Airport in the early hours of Tuesday. The planes belong to Delta Air Lines subsidiary Endeavor Air and El Al Israel Airlines. Three non-life-threatening injuries were reported. (Source: Levi Dachs and Moshiel Biton via Storyful)",
+      "publishedAt": "2026-12-15T14:09:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Congo Customs Temporarily Bars Copper Exports by 45 Producers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/congo-customs-temporarily-bars-copper-exports-by-45-producers",
+      "category": "finance",
+      "excerpt": "The Democratic Republic of Congo’s customs authority temporarily restricted exports by 45 copper producers, according to a notice seen by Bloomberg.",
+      "publishedAt": "2026-12-15T14:03:55.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Georgian Builder Seeking London IPO Eyes Bigger Market Share",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/georgian-homebuilder-aims-to-double-market-share-with-london-ipo",
+      "category": "finance",
+      "excerpt": "Georgian BK Holding Group Plc is preparing to list in London this month as it aims to double its share of the country’s residential property market within four years amid rising incomes that are fueling demand.",
+      "publishedAt": "2026-12-15T12:08:34.000Z"
+    }
+  ]
+}

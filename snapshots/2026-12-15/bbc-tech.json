@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-tech",
+  "fetchedAt": "2026-12-15T15:59:02.405Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 217,
+  "items": [
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "publishedAt": "2026-12-15T14:06:38.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+      "publishedAt": "2026-12-15T13:21:46.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+      "publishedAt": "2026-12-15T10:00:20.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "publishedAt": "2026-12-15T00:03:13.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "publishedAt": "2026-12-14T15:57:56.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "publishedAt": "2026-12-14T12:53:07.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "publishedAt": "2026-12-14T04:45:19.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Should India's bank customers be worried about their money?",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+      "publishedAt": "2026-12-13T23:34:11.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+      "publishedAt": "2026-12-12T11:14:55.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+      "publishedAt": "2026-12-11T21:49:15.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "publishedAt": "2026-12-11T20:56:01.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+      "publishedAt": "2026-12-11T16:21:44.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+      "publishedAt": "2026-12-11T16:02:35.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "AI is helping to provide essential government services to the people of Ukraine.",
+      "publishedAt": "2026-12-08T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "publishedAt": "2026-12-01T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Experts from around the world plot the progress of AI development every five years.",
+      "publishedAt": "2026-11-24T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Video gaming is huge - it's more lucrative than the movies and music combined.",
+      "publishedAt": "2026-11-17T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "publishedAt": "2026-12-12T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+      "publishedAt": "2026-12-05T01:00:17.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "publishedAt": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0034tjc?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race.",
+      "publishedAt": "2026-11-21T01:00:00.000Z"
+    }
+  ]
+}

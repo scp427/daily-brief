@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-16T09:56:41.596Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 339,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Nvidia stock halves from October’s record high",
+      "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+      "publishedAt": "2026-12-16T09:16:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Turmoil at Japan’s Nidec deepens after PwC refuses to sign off accounts again",
+      "url": "https://www.ft.com/content/29b1a4a5-e0ce-4978-ac46-d9e2cce3b45c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Audit firm declines to give opinion for fourth time since accounting scandal erupted",
+      "publishedAt": "2026-12-16T08:59:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Every UK household to pay £150 levy to fund the BBC",
+      "url": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Andy Burnham’s plan for broadcaster leaves him open to the charge that he is raising costs for some struggling with cost of living",
+      "publishedAt": "2026-12-16T08:29:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Crest Nicholson appoints new chair as housebuilder battles to stay afloat",
+      "url": "https://www.ft.com/content/d2d27758-3688-4c4c-9d67-0a57a54b78b0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Paul Lester from UK retirement home company McCarthy & Stone will take on the role in March",
+      "publishedAt": "2026-12-16T08:00:37.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Heathrow gets go-ahead to raise passenger charges for £6.6bn upgrades",
+      "url": "https://www.ft.com/content/bf4fa491-4847-4cec-ae28-11639b5f7e8a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Civil Aviation Authority agrees to an average of £29.32 per passenger after the airport originally sought £33.26",
+      "publishedAt": "2026-12-16T07:53:23.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: US rebuffs Ukraine in fractious G20",
+      "url": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: betting on Norwegian bonds, and AI bootleggers",
+      "publishedAt": "2026-12-16T05:30:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Banks are booming, fears are mounting",
+      "url": "https://www.ft.com/content/d9ca4b76-1cea-4f1c-abda-89548599f792?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Higher interest rates and mounting economic and cyber risks threaten to end a ‘Goldilocks’ era for lenders",
+      "publishedAt": "2026-12-16T05:00:25.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK fintech survivors show the value of hard-won self-knowledge",
+      "url": "https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Funding Circle, for example, has nearly doubled in value this year",
+      "publishedAt": "2026-12-16T05:00:24.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK regulator apologises after scrapping car finance redress scheme",
+      "url": "https://www.ft.com/content/00cd2b9f-fe96-44cc-b71d-94fd2b794ed1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "FCA chief Nikhil Rathi says he is ‘sorry’ for data errors that culminated in watchdog ditching its compensation plan",
+      "publishedAt": "2026-12-16T05:00:24.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Official account of UK’s fake C4 purchases omitted multiple deals",
+      "url": "https://www.ft.com/content/51d71a69-5e61-41bc-ad43-6080f8c03eb6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Contracts seen by the FT indicate Britain required explosives bought for Ukraine to match supplier’s marketing and technical literature",
+      "publishedAt": "2026-12-16T05:00:15.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How can I ensure a family heirloom stays in the family?",
+      "url": "https://www.ft.com/content/c9dccd80-b55e-4d12-a5c8-1eefe527d7e7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "For Christmas, I would like to give my wife a diamond necklace that once belonged to my grandmother",
+      "publishedAt": "2026-12-16T05:00:14.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Ex-Lloyd’s CEO sues for £10mn over cycling brain injury",
+      "url": "https://www.ft.com/content/a06b5fea-f700-4f5f-9552-18eff6735bd5?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "John Neal claims he missed out on lucrative roles after suffering memory problems from 2022 accident",
+      "publishedAt": "2026-12-16T05:00:14.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Labour MPs turn on Nandy over BBC funding fight",
+      "url": "https://www.ft.com/content/01949960-df26-426c-897c-5b8ba011785b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Culture secretary accused of severely mishandling proposals over broadcaster’s future",
+      "publishedAt": "2026-12-16T05:00:14.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The battle to end Eurostar’s monopoly",
+      "url": "https://www.ft.com/content/513c8b39-6c0e-442c-a5d4-6e01cd4d4078?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "New entrants promise more routes and better services. But the incumbent is digging in",
+      "publishedAt": "2026-12-16T05:00:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Europe’s luxury emporiums confront the end of China’s shopping spree",
+      "url": "https://www.ft.com/content/162e7531-0a03-47e5-8197-792b49591e81?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "A dramatic decline in Chinese big-spending visitors is forcing upmarket department stores to rethink their businesses",
+      "publishedAt": "2026-12-16T05:00:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Bootleggers sell access to Anthropic’s Claude in China",
+      "url": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "AI group bans the use of its models in the country to prevent exploitation of its capabilities, but a new workaround has been identified",
+      "publishedAt": "2026-12-16T05:00:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How Warren Buffett built his trillion dollar empire",
+      "url": "https://www.ft.com/content/72b64d11-fa7d-4c15-92b6-9d999c001395?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "How did the boy from Omaha build such extraordinary wealth? And can he really be called the Greatest Investor of All Time?",
+      "publishedAt": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Oracle to refund $13.3bn to customers after US tightens AI chip export rules",
+      "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Group says ‘certain pre-payments’ will be returned following abandonment of deals",
+      "publishedAt": "2026-12-16T01:34:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Asia’s capex supercycle lives on",
+      "url": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending",
+      "publishedAt": "2026-12-16T00:01:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+      "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+      "publishedAt": "2026-12-15T22:21:59.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "We wish you a miserable Christmas",
+      "url": "https://www.ft.com/content/d4057925-6f9e-44a5-9596-9017963f7dd1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Why markets must feel more pain for the good times to return",
+      "publishedAt": "2026-12-15T21:00:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Scottish government rejects Burnham’s draft plan to fund BBC",
+      "url": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "SNP administration says it would oppose the proposal to finance the broadcaster through a levy on council tax bills",
+      "publishedAt": "2026-12-15T20:18:51.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
+      "url": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Barrister for former official says Abuja ultimately wants to charge him over an alleged coup attempt in 2025",
+      "publishedAt": "2026-12-15T19:47:49.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK proposal to reduce EV target risks clash with Scotland, Wales and N Ireland",
+      "url": "https://www.ft.com/content/e55a7887-0280-4ea6-bdd3-0df68a28480b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "British government is expected to cut the mandate for electric car sales from 80% to 53% by 2030",
+      "publishedAt": "2026-12-15T19:17:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
+      "url": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Charter Communications, under pressure from mobile video and streaming services, threatens to pull plug on broadcast deal",
+      "publishedAt": "2026-12-15T18:39:10.000Z"
+    }
+  ]
+}

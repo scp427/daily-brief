@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-14T10:10:13.055Z",
+  "ok": true,
+  "itemCount": 12,
+  "durationMs": 1542,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "category": "tech",
+      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "meta": "JavaScript · ★ 39,773 · 🍴 2,820 · 📈 1,059 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "category": "tech",
+      "excerpt": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "meta": "JavaScript · ★ 212,741 · 🍴 12,853 · 📈 1,316 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "category": "tech",
+      "excerpt": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "meta": "JavaScript · ★ 87,392 · 🍴 6,436 · 📈 820 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "category": "tech",
+      "excerpt": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "meta": "TypeScript · ★ 13,686 · 🍴 1,758 · 📈 1,646 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "category": "tech",
+      "excerpt": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "meta": "TypeScript · ★ 94,585 · 🍴 15,006 · 📈 604 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "category": "tech",
+      "excerpt": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "meta": "TypeScript · ★ 53,733 · 🍴 6,506 · 📈 83 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "category": "tech",
+      "excerpt": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "meta": "Rust · ★ 40,478 · 🍴 2,814 · 📈 202 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "tech",
+      "excerpt": "The agent that grows with you",
+      "meta": "Python · ★ 271,944 · 🍴 62,505 · 📈 576 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "category": "tech",
+      "excerpt": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "meta": "Python · ★ 49,223 · 🍴 8,245 · 📈 67 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "category": "tech",
+      "excerpt": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "meta": "Python · ★ 10,453 · 🍴 1,951 · 📈 31 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "category": "tech",
+      "excerpt": "An OSINT tool to search for accounts by username and email in social networks.",
+      "meta": "Python · ★ 11,134 · 🍴 1,718 · 📈 67 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "category": "tech",
+      "excerpt": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "meta": "Go · ★ 4,532 · 🍴 589 · 📈 134 stars today"
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-12-18T15:15:59.542Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 27,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "publishedAt": "2026-12-18T14:44:23.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler",
+      "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+      "publishedAt": "2026-12-18T12:49:23.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "publishedAt": "2026-12-18T14:01:45.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+      "publishedAt": "2026-12-18T08:22:27.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+      "publishedAt": "2026-12-18T07:48:21.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.",
+      "publishedAt": "2026-12-18T11:57:00.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+      "publishedAt": "2026-12-18T07:06:04.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "publishedAt": "2026-12-18T12:34:50.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Kanye West settles lawsuit over house music sample on Donda 2",
+      "url": "https://www.bbc.co.uk/news/articles/ck62ppp9w4evo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The rapper, now known as Ye, had been accused of using a 1980s house track without permission.",
+      "publishedAt": "2026-12-18T11:17:04.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "publishedAt": "2026-12-18T07:05:36.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "publishedAt": "2026-12-18T01:30:09.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+      "publishedAt": "2026-12-17T07:52:54.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "publishedAt": "2026-12-18T14:21:37.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
+      "publishedAt": "2026-12-17T22:41:04.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
+      "publishedAt": "2026-12-17T01:51:07.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "publishedAt": "2026-12-16T21:30:21.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
+      "publishedAt": "2026-12-18T02:38:57.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "publishedAt": "2026-12-18T11:56:13.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "publishedAt": "2026-12-18T00:34:48.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "publishedAt": "2026-12-18T00:02:50.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "publishedAt": "2026-12-18T00:17:57.000Z"
+    }
+  ]
+}

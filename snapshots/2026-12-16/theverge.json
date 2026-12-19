@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "theverge",
+  "fetchedAt": "2026-12-16T09:56:41.166Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 105,
+  "items": [
+    {
+      "sourceId": "theverge",
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "category": "tech",
+      "excerpt": "This image LG shared is labeled “AI-generated,” but it’s unclear if that referred only to the picture on the TV or to the entire photo. | Image: LG LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) wi",
+      "publishedAt": "2026-12-16T01:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "category": "tech",
+      "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms a",
+      "publishedAt": "2026-12-15T21:45:14.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "category": "tech",
+      "excerpt": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks ",
+      "publishedAt": "2026-12-15T21:09:49.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "category": "tech",
+      "excerpt": "You can mount the 15-inch Skylight Calendar on a wall or prop it up on a kitchen counter, like so. | Image: Skylight Whether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the ",
+      "publishedAt": "2026-12-15T20:30:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+      "category": "tech",
+      "excerpt": "The redemption code will come in the form of a tracking number. | Image: Rockstar Games Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The re",
+      "publishedAt": "2026-12-15T19:33:05.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Bluesky gets an edit button",
+      "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+      "category": "tech",
+      "excerpt": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images or video, you can e",
+      "publishedAt": "2026-12-15T19:15:36.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Soundcore’s excellent Liberty 5 Pro are matching their Black Friday low",
+      "url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
+      "category": "tech",
+      "excerpt": "Unlike most pairs of wireless earbuds, the charging case for Anker’s Soundcore Liberty 5 Pro features a nifty little screen. | Image: The Verge If you’re on the hunt for a great set of earbuds that excel at voice calls, the Soundcore Liberty 5 Pro are on sale for $129.99 at Amazon, Best Buy, Walmart",
+      "publishedAt": "2026-12-15T19:04:36.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Of course the Avengers sat down with Kai Cenat",
+      "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+      "category": "tech",
+      "excerpt": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has l",
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "category": "tech",
+      "excerpt": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety mo",
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "category": "tech",
+      "excerpt": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That ",
+      "publishedAt": "2026-12-15T18:46:25.000Z"
+    }
+  ]
+}

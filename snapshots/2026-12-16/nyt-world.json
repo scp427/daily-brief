@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-16T09:56:41.878Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 131,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi",
+      "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "category": "politics",
+      "excerpt": "President Trump blamed the Ukrainian president for the ongoing war against Russia and said he would discuss “A.I. guidelines” with the Chinese leader.",
+      "publishedAt": "2026-12-16T09:07:54.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "category": "politics",
+      "excerpt": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+      "publishedAt": "2026-12-15T16:29:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+      "category": "politics",
+      "excerpt": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+      "publishedAt": "2026-12-15T10:02:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russia and Ukraine Swap Record Number of POWs",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+      "category": "politics",
+      "excerpt": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
+      "publishedAt": "2026-12-15T21:50:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html",
+      "category": "politics",
+      "excerpt": "The memo from Christian Turner, the ambassador to the U.S., described President Trump’s “friendship” with President Vladimir V. Putin as a “blocker” to peace.",
+      "publishedAt": "2026-12-15T18:50:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+      "category": "politics",
+      "excerpt": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
+      "publishedAt": "2026-12-15T21:15:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
+      "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+      "category": "politics",
+      "excerpt": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.",
+      "publishedAt": "2026-12-15T18:26:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+      "category": "politics",
+      "excerpt": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+      "publishedAt": "2026-12-15T07:28:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "category": "politics",
+      "excerpt": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
+      "publishedAt": "2026-12-15T16:20:26.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+      "category": "politics",
+      "excerpt": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
+      "publishedAt": "2026-12-15T21:01:20.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+      "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+      "category": "politics",
+      "excerpt": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
+      "publishedAt": "2026-12-14T19:59:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Earthquake in Northwest China Kills at Least 62",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+      "category": "politics",
+      "excerpt": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+      "publishedAt": "2026-12-14T13:28:09.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Dozens of Miners Missing After Deadly Blast in India",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+      "category": "politics",
+      "excerpt": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.",
+      "publishedAt": "2026-12-14T18:31:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "category": "politics",
+      "excerpt": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+      "publishedAt": "2026-12-15T00:22:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Rich in Gas but Short on Power, a Battered Iran Faces a Winter Crisis",
+      "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+      "category": "politics",
+      "excerpt": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
+      "publishedAt": "2026-12-16T05:01:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "One Couple’s Fight for Same-Sex Marriage Recognition in Japan",
+      "url": "https://www.nytimes.com/2026/12/16/world/asia/japan-france-same-sex-marriage.html",
+      "category": "politics",
+      "excerpt": "A court in Japan, where same-sex marriages are not legal, ordered a city to register one from France. The case is part of a wider debate over marriage equality.",
+      "publishedAt": "2026-12-16T05:01:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Manslaughter Charges Filed in New Zealand Coal Mine Tragedy, 16 Years Later",
+      "url": "https://www.nytimes.com/2026/12/15/world/australia/new-zealand-mine-explosion-manslaughter-charges.html",
+      "category": "politics",
+      "excerpt": "A person arrested overseas is expected to be extradited to face charges over the deaths of 29 miners in the disaster, one of the worst in the country’s history.",
+      "publishedAt": "2026-12-16T04:44:01.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "5 Takeaways From the G20 Summit",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
+      "category": "politics",
+      "excerpt": "President Trump held the Group of 20 gathering at his private golf club in Florida, where he insisted that America was the “undisputed leader of the world.”",
+      "publishedAt": "2026-12-16T02:13:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "ICE Deportation Flight Carrying Iranians Heads to Oman",
+      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
+      "category": "politics",
+      "excerpt": "A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.",
+      "publishedAt": "2026-12-16T00:01:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "When the Nazis Stole Our Photo Trove",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+      "category": "politics",
+      "excerpt": "Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.",
+      "publishedAt": "2026-12-15T22:16:13.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Why Modern Wars Last So Long",
+      "url": "https://www.nytimes.com/2026/12/15/world/war-sudan-ukraine-drones-ice.html",
+      "category": "politics",
+      "excerpt": "Armed conflicts around the world aren’t just multiplying. They’re also lasting longer.",
+      "publishedAt": "2026-12-16T05:40:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "When Disaster Aid Suddenly Stops",
+      "url": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+      "category": "politics",
+      "excerpt": "The Trump administration has halted assistance to Minnesota, and more news.",
+      "publishedAt": "2026-12-15T21:45:47.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+      "category": "politics",
+      "excerpt": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
+      "publishedAt": "2026-12-15T19:56:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here’s How It Went.",
+      "url": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
+      "category": "politics",
+      "excerpt": "Travel companies are pouring hundreds of millions of dollars into A.I. booking platforms. But can the agents overcome CAPTCHA requests and liability waivers?",
+      "publishedAt": "2026-12-15T10:00:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hunger (and Opportunity) in Cuba as U.S. Squeezes Economy",
+      "url": "https://www.nytimes.com/video/world/americas/100000011294935/cuba-food-trump-oil-blockade.html",
+      "category": "politics",
+      "excerpt": "Hunger is rising across Cuba as Washington’s nearly year-long fuel blockade makes it harder to find and afford food. As Cuba opens its private sector and imports more food from the U.S., a divide is emerging between ordinary Cubans and a new class of wealthy entrepreneurs.",
+      "publishedAt": "2026-12-15T16:29:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+      "category": "politics",
+      "excerpt": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
+      "publishedAt": "2026-12-15T17:32:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Egypt’s Journalists on Trial",
+      "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+      "category": "politics",
+      "excerpt": "More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink.",
+      "publishedAt": "2026-12-15T05:56:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+      "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+      "category": "politics",
+      "excerpt": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94.",
+      "publishedAt": "2026-12-14T23:23:24.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Japan’s Leader Seeks to Talk Defense With Trump",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years.",
+      "publishedAt": "2026-12-14T15:58:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+      "category": "politics",
+      "excerpt": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia.",
+      "publishedAt": "2026-12-14T15:54:59.000Z"
+    }
+  ]
+}

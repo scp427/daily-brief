@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-15T15:59:01.884Z",
+  "ok": true,
+  "itemCount": 11,
+  "durationMs": 1338,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "category": "tech",
+      "excerpt": "Autonomous Hacking Agent for Red Team",
+      "meta": "Python · ★ 15,203 · 🍴 2,743 · 📈 1,689 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "category": "tech",
+      "excerpt": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "meta": "TypeScript · ★ 106,135 · 🍴 10,045 · 📈 3,188 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "tech",
+      "excerpt": "The agent that grows with you",
+      "meta": "Python · ★ 272,765 · 🍴 62,520 · 📈 671 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "category": "tech",
+      "excerpt": "Minecraft 26.3 rewritten in Rust.",
+      "meta": "Rust · ★ 13,654 · 🍴 2,539 · 📈 1,215 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "category": "tech",
+      "excerpt": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "meta": "TypeScript · ★ 17,051 · 🍴 2,001 · 📈 2,655 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "category": "tech",
+      "excerpt": "An agentic skills framework & software development methodology that works.",
+      "meta": "Shell · ★ 338,277 · 🍴 30,199 · 📈 589 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "category": "tech",
+      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "meta": "JavaScript · ★ 40,935 · 🍴 2,706 · 📈 970 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "category": "tech",
+      "excerpt": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "meta": "Python · ★ 49,350 · 🍴 8,268 · 📈 321 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "tech",
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "meta": "Shell · ★ 347,934 · 🍴 29,554 · 📈 904 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "category": "tech",
+      "excerpt": "A fast, native Microsoft Teams chat client.",
+      "meta": "Rust · ★ 1,600 · 🍴 191 · 📈 616 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "category": "tech",
+      "excerpt": "OpenAI Plugins",
+      "meta": "JavaScript · ★ 8,972 · 🍴 1,178 · 📈 62 stars today"
+    }
+  ]
+}

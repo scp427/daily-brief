@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-19T01:34:39.530Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 489,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "The irony behind Anna's Archive shutdown",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T13:50:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T23:19:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The ADHD simulator",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T11:40:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T23:15:58.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Git prepares for its 3.0 release",
+      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T17:15:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T20:21:14.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+      "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T08:06:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "8 years with Gleam",
+      "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T09:03:12.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
+      "category": "tech",
+      "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "publishedAt": "2026-12-18T13:14:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T21:14:25.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The resurrection of StaLIN",
+      "url": "http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T10:45:21.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Offpunk, an offline-first command-line browser",
+      "url": "https://offpunk.net/index.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T20:06:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Former VirtualBox Developers Looking At Creating A Fork",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T17:19:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+      "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T13:07:48.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "With Zen 6, AMD remains the memory-level parallelism champion",
+      "url": "https://lemire.me/blog/2026/12/18/with-zen-6-amd-remains-the-memory-level-parallelism-champion/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T08:12:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T22:02:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A Cascaded Approach to Duplex Problems",
+      "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T23:29:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Ultra-Portable Data Center: Part Three",
+      "url": "https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T22:11:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Advancing CATALINK: A verifiable, secure crisis communications system",
+      "url": "https://tweedegolf.nl/en/blog/244/advancing-catalink-a-verifiable-secure-crisis-communications-system/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T13:25:10.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Virtualization Research on Microkernels",
+      "url": "https://pooladkhay.com/posts/virtualization-research-on-microkernels/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T10:19:46.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Yugo Programming Language",
+      "url": "https://serjective.org/yugo/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-18T20:39:40.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "5 years and 100Gb of offline web browsing",
+      "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T22:07:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Introducing HTC, The Haskell Typechecker",
+      "url": "https://artingh.com/posts/introducing-htc/index.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T12:36:56.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "byhand.website",
+      "url": "https://byhand.website/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-19T00:18:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+      "url": "https://www.youtube.com/watch?v=LctBimd4ewk",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-17T16:31:14.000Z"
+    }
+  ]
+}

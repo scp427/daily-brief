@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-entertainment",
+  "fetchedAt": "2026-12-16T09:56:42.181Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 171,
+  "items": [
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+      "publishedAt": "2026-12-16T04:54:22.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Some clarity over licence fee but questions remain for BBC and Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
+      "publishedAt": "2026-12-16T08:18:35.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Clare Balding named as new Desert Island Discs presenter",
+      "url": "https://www.bbc.co.uk/news/articles/cmkg5kngejlwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The presenter will take over from Lauren Laverne, who recently stepped down, in the new year.",
+      "publishedAt": "2026-12-15T13:04:13.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+      "publishedAt": "2026-12-16T03:00:46.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+      "url": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Amy Price dies after suffering with terminal lung disease.",
+      "publishedAt": "2026-12-15T15:23:55.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Line of Duty's upcoming seventh series will be its last",
+      "url": "https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The final series will see the squad assigned to their most sensitive case so far, the BBC says.",
+      "publishedAt": "2026-12-15T15:47:07.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Watch: Burnham on importance of BBC in 'an era of misinformation'",
+      "url": "https://www.bbc.co.uk/news/videos/ck879z5r53jeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The UK Prime Minister sat down with political editor Chris Mason to discuss the government's plans to introduce a \"universal fee\" for households to fund the BBC.",
+      "publishedAt": "2026-12-16T06:05:32.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "publishedAt": "2026-12-15T18:22:58.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
+      "publishedAt": "2026-12-15T18:51:50.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+      "url": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "King Charles says too many people will feel isolated and lonely at Christmas.",
+      "publishedAt": "2026-12-15T19:11:15.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "publishedAt": "2026-12-15T11:08:09.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "South Africa's poet laureate Wally Serote dies aged 82",
+      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
+      "publishedAt": "2026-12-15T11:19:06.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Eamonn Holmes remembered as 'titan of broadcasting' at his funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The 67-year-old Belfast-born broadcaster died last week, months after having suffered a stroke.",
+      "publishedAt": "2026-12-14T15:08:00.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
+      "url": "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Set in Port Talbot, the new BBC drama tells a \"gripping\" tale of family, community and their secrets.",
+      "publishedAt": "2026-12-15T18:00:45.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Lost Henry VIII portrait goes on display",
+      "url": "https://www.bbc.co.uk/news/articles/cwd018y104r8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The painting, owned by Warwickshire County Council, was first thought to be a copy of the original.",
+      "publishedAt": "2026-12-14T13:03:02.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "TV star Lee Majors hailed as 'true professional' after death at 87",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "publishedAt": "2026-12-14T10:50:02.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year.",
+      "publishedAt": "2026-12-15T00:44:10.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q8rv8g051o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Following their third album in 2022, serious vocal problems left SOAK feeling \"cursed\" and delayed their next release by two years.",
+      "publishedAt": "2026-12-15T01:04:21.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "publishedAt": "2026-12-13T00:03:30.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Does the demise of TRNSMT mean the end of big music festivals in Scotland?",
+      "url": "https://www.bbc.co.uk/news/articles/crx20vxdp5j5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "DF Concerts confirmed this week that TRNSMT was no more - and no replacement was forthcoming either.",
+      "publishedAt": "2026-12-13T08:59:07.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+      "url": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
+      "publishedAt": "2026-12-11T14:55:06.000Z"
+    }
+  ]
+}

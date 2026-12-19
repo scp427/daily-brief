@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-14T10:10:13.990Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 142,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Earthquake in Northwest China Kills at Least 62",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+      "category": "politics",
+      "excerpt": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+      "publishedAt": "2026-12-14T10:01:36.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+      "category": "politics",
+      "excerpt": "Xi Jinping played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
+      "publishedAt": "2026-12-14T09:06:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+      "category": "politics",
+      "excerpt": "Russia has stolen billions from Ukraine. To recoup a small part of that, and make a big point, the Ukrainians set a trap at the top of the world.",
+      "publishedAt": "2026-12-13T12:24:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+      "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
+      "category": "politics",
+      "excerpt": "The new prime minister has vowed to repair the country’s internal divisions, but thousands turned out overnight to denounce his government.",
+      "publishedAt": "2026-12-13T19:47:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html",
+      "category": "politics",
+      "excerpt": "But investigators have no answers yet as to what caused the explosions at an explosives site or the fire at a military vehicle plant.",
+      "publishedAt": "2026-12-13T20:46:43.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+      "category": "politics",
+      "excerpt": "Serbians who witnessed the deadly blast could not find enough superlatives to describe it. “Ten thunderstorms,” one offered.",
+      "publishedAt": "2026-12-14T08:35:40.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+      "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+      "category": "politics",
+      "excerpt": "Chaya Dadon, 15, ran to save young children during the terrorist attack in Australia as bullets rained down. She is still processing the events.",
+      "publishedAt": "2026-12-13T07:06:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
+      "url": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+      "category": "politics",
+      "excerpt": "Archbishop Ronald A. Hicks will be among the first seven cardinals appointed by Leo, the pontiff announced on Sunday.",
+      "publishedAt": "2026-12-13T20:17:29.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Year After Bondi Massacre, Australia Struggles for Unity",
+      "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html",
+      "category": "politics",
+      "excerpt": "Many had called for the country to emerge more unified after the deadly mass shooting. Those efforts remain very much a work in progress.",
+      "publishedAt": "2026-12-13T07:05:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canada and India Reach Sweeping Trade Deal",
+      "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Mark Carney of Canada said the “historic” trade agreement would decrease or remove tariffs on 95 percent of mutual trade.",
+      "publishedAt": "2026-12-12T23:22:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html",
+      "category": "politics",
+      "excerpt": "Supporters of Benjamin Netanyahu, the former prime minister, clashed with the police in Tel Aviv and shouted anti-Arab slogans. Thousands also rallied in support of the new government.",
+      "publishedAt": "2026-12-13T10:01:04.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+      "category": "politics",
+      "excerpt": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
+      "publishedAt": "2026-12-13T20:16:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
+      "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
+      "category": "politics",
+      "excerpt": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
+      "publishedAt": "2026-12-12T15:46:35.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
+      "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+      "category": "politics",
+      "excerpt": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
+      "publishedAt": "2026-12-14T10:03:33.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Born Into Yemen’s War",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+      "category": "politics",
+      "excerpt": "Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone months without pay.",
+      "publishedAt": "2026-12-14T10:01:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+      "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+      "category": "politics",
+      "excerpt": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
+      "publishedAt": "2026-12-14T10:01:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+      "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
+      "category": "politics",
+      "excerpt": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets.",
+      "publishedAt": "2026-12-14T10:00:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Paul Martin, Canadian Prime Minister in the 2000s, Dies at 88",
+      "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html",
+      "category": "politics",
+      "excerpt": "The son of a prominent politician, he legalized gay marriage and worked to raise the living standards of Indigenous people, but his tenure was brief.",
+      "publishedAt": "2026-12-14T00:39:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+      "category": "politics",
+      "excerpt": "A declassified British intelligence assessment says that the Kremlin will continue to try to undermine NATO support for Ukraine in the coming year.",
+      "publishedAt": "2026-12-14T00:01:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
+      "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
+      "category": "politics",
+      "excerpt": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+      "publishedAt": "2026-12-14T03:06:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Chance for a U.S.-Israel Reset",
+      "url": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+      "category": "politics",
+      "excerpt": "Benjamin Netanyahu’s exit ends a turbulent era and gives his successor, Gadi Eisenkot, a fragile opening to repair ties with Washington.",
+      "publishedAt": "2026-12-14T05:37:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "An Escaped Tiger Is Captured in India, Ending a Frantic Weeklong Search",
+      "url": "https://www.nytimes.com/2026/12/13/world/asia/india-escaped-tiger-captured-tamil-nadu.html",
+      "category": "politics",
+      "excerpt": "The animal, which also escaped from its zoo enclosure earlier this year, evaded a sprawling search operation that involved drones, elephants and dogs.",
+      "publishedAt": "2026-12-13T14:56:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+      "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "category": "politics",
+      "excerpt": "The men will meet on Monday at the Group of 20 summit in Miami. Despite each country’s efforts to court the other’s scientists, they are both arresting scholars on sometimes seemingly fabricated charges.",
+      "publishedAt": "2026-12-13T10:01:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Me, Svalbard and the World’s Last Seeds",
+      "url": "https://www.nytimes.com/2026/12/13/insider/svalbard-worlds-last-seeds.html",
+      "category": "politics",
+      "excerpt": "As one reporter sees it, we send ourselves to difficult but important places as a proxy for those who can’t get there themselves.",
+      "publishedAt": "2026-12-13T12:25:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Death Toll Rises to 13 in Serbia Explosions",
+      "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
+      "category": "politics",
+      "excerpt": "Here’s what to know about the series of blasts at an explosives factory that shook a suburb of Belgrade, Serbia’s capital.",
+      "publishedAt": "2026-12-14T08:35:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+      "category": "politics",
+      "excerpt": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+      "publishedAt": "2026-12-12T19:41:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
+      "category": "politics",
+      "excerpt": "Serbia has long been allied with Russia, but its arms makers still sold to the Ukrainian military through intermediaries, the audit showed.",
+      "publishedAt": "2026-12-13T20:07:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+      "category": "politics",
+      "excerpt": "The Belgian king accepted Bart De Wever’s resignation on Saturday afternoon, plunging the country into political turmoil.",
+      "publishedAt": "2026-12-12T17:38:54.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Residents described scenes ‘straight out of an American movie.’",
+      "url": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-12-12T16:16:24.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+      "category": "politics",
+      "excerpt": "Serbian officials have not yet narrowed down the possible causes of the fatal explosion. “The responsibility of every individual must be established, without exception,” the defense minister said.",
+      "publishedAt": "2026-12-12T15:32:22.000Z"
+    }
+  ]
+}

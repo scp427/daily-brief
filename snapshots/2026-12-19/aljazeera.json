@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "aljazeera",
+  "fetchedAt": "2026-12-19T01:34:41.020Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 85,
+  "items": [
+    {
+      "sourceId": "aljazeera",
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+      "publishedAt": "2026-12-19T01:08:07.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "publishedAt": "2026-12-19T00:52:41.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+      "publishedAt": "2026-12-19T00:43:17.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+      "publishedAt": "2026-12-19T00:22:17.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+      "publishedAt": "2026-12-18T23:55:31.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+      "publishedAt": "2026-12-18T23:54:45.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+      "publishedAt": "2026-12-18T23:24:58.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+      "publishedAt": "2026-12-18T22:59:22.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+      "publishedAt": "2026-12-18T22:43:57.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+      "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+      "publishedAt": "2026-12-18T22:21:51.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US government to extend Trump tariff refunds to small importers",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
+      "publishedAt": "2026-12-18T22:14:40.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "China launches new remote sensing satellite",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/china-launches-new-remote-sensing-satellite?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "China launched a new remote sensing satellite which will be used primarily for land surveying and crop yield estimation.",
+      "publishedAt": "2026-12-18T22:02:14.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Luigi Mangione sentenced to more than 35 years after health exec killing",
+      "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+      "publishedAt": "2026-12-18T21:38:49.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
+      "publishedAt": "2026-12-18T21:34:12.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+      "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+      "publishedAt": "2026-12-18T21:29:35.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Megaspeed Indonesia flagged for aiding 'users of concern', triggering restrictions on access to advanced US technology.",
+      "publishedAt": "2026-12-18T20:53:31.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "On Friday, Japan approved revisions to its security strategy documents, including a sharp increase in defence spending.",
+      "publishedAt": "2026-12-18T20:47:45.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
+      "publishedAt": "2026-12-18T20:47:38.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "How tricky will it be to scrap the House of Lords?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "UK PM Andy Burnham's surprise announcement raises rare royal reaction to political question.",
+      "publishedAt": "2026-12-18T20:08:53.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+      "publishedAt": "2026-12-18T20:06:49.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+      "publishedAt": "2026-12-18T20:06:01.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Serbia raises death toll from arms factory explosions to 16 people",
+      "url": "https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Searches continue as European experts assess whether evacuated residents can safely return home.",
+      "publishedAt": "2026-12-18T19:47:42.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM",
+      "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+      "publishedAt": "2026-12-18T18:50:52.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+      "publishedAt": "2026-12-18T18:46:43.000Z"
+    }
+  ]
+}

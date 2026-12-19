@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-15T15:59:03.249Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 163,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+      "category": "politics",
+      "excerpt": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+      "publishedAt": "2026-12-15T13:58:16.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+      "category": "politics",
+      "excerpt": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+      "publishedAt": "2026-12-15T12:31:01.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+      "category": "politics",
+      "excerpt": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+      "publishedAt": "2026-12-15T11:11:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+      "category": "politics",
+      "excerpt": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+      "publishedAt": "2026-12-15T10:16:20.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+      "category": "politics",
+      "excerpt": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens of",
+      "publishedAt": "2026-12-15T09:30:15.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A fake job offer led a couple into the world of Southeast Asia's scam compounds",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079597/a-fake-job-offer-asia-scam-compounds",
+      "category": "politics",
+      "excerpt": "Thousands of people are lured into Southeast Asia's scam compounds through fake job offers. A Thai couple tells NPR how they were trafficked to Cambodia and forced to help launder money from online fraud.",
+      "publishedAt": "2026-12-15T08:21:29.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+      "category": "politics",
+      "excerpt": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
+      "publishedAt": "2026-12-14T19:04:49.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+      "category": "politics",
+      "excerpt": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+      "publishedAt": "2026-12-14T12:42:40.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+      "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+      "category": "politics",
+      "excerpt": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
+      "publishedAt": "2026-12-14T12:02:02.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+      "category": "politics",
+      "excerpt": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa.",
+      "publishedAt": "2026-12-14T09:03:21.000Z"
+    }
+  ]
+}

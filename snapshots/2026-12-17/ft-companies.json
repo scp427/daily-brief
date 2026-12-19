@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-17T15:20:13.200Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 252,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Moderna shares jump on promising bladder cancer results",
+      "url": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Preliminary findings from mid-stage study boost prospects for personalised oncology vaccine beyond melanoma",
+      "publishedAt": "2026-12-17T13:36:38.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Auditor BDO admits error in its own accounts",
+      "url": "https://www.ft.com/content/1eb7b2bc-5f50-482b-8d5a-889392d08420?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Mistake revealed as firm contends with scrutiny over poor quality work and investigation into Manchester City audit",
+      "publishedAt": "2026-12-17T13:25:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
+      "url": "https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Canadian bank is launching a US prime brokerage and has poached senior bankers from rivals",
+      "publishedAt": "2026-12-17T13:00:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Wall Street builds an assembly line for injury lawsuits",
+      "url": "https://www.ft.com/content/e6a04833-d4a2-4c36-946a-9e1c6dc51b18?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Legal firms have no public-market listings to provide new capital, but AI start-up Atticor has found an intriguing workaround",
+      "publishedAt": "2026-12-17T12:37:30.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Ikea to open up to 300 smaller stores across Europe",
+      "url": "https://www.ft.com/content/ecc1e7e5-8c94-4aa6-9e02-9f90ba34d6b9?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Furniture retailer’s expansion plans are its latest move to diversify away from large out-of-town warehouses",
+      "publishedAt": "2026-12-17T12:07:53.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Is the market too bearish on oil?",
+      "url": "https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Brent crude prices have fallen to a four-month low, but traders may be underestimating the potential for another supply shock",
+      "publishedAt": "2026-12-17T12:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘It was an apocalypse’: how a Serbian arms factory exploded",
+      "url": "https://www.ft.com/content/34e6a049-fb49-4da2-8106-f8fcebd855e6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Deadly blast followed decades of warnings over dangerous conditions at one of Europe’s largest explosives plants",
+      "publishedAt": "2026-12-17T11:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "EU fines TikTok almost €2bn for being too addictive",
+      "url": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Brussels levies highest digital penalty yet and orders changes to app’s infinite scroll and autoplay functions",
+      "publishedAt": "2026-12-17T11:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: Trump vetoes bill to release more Epstein files",
+      "url": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: China confirms trade truce and Burnham’s 10-year plan for Britain",
+      "publishedAt": "2026-12-17T10:51:44.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Poundland bought out of administration in rescue deal",
+      "url": "https://www.ft.com/content/288408b6-8bec-4e3c-8063-f727bb3b0fdf?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Move by Blackburn property investor Salim Patel will save up to 10,500 jobs at UK discount retailer",
+      "publishedAt": "2026-12-17T09:20:40.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Tech’s AI rollercoaster set to ride into 2027",
+      "url": "https://www.ft.com/content/fabfd11a-fb87-42d1-b28f-1fe9158394fa?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The inside story on the Asia tech trends that matter, from Nikkei Asia and the Financial Times",
+      "publishedAt": "2026-12-17T08:24:57.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Imperial Brands rejects £28.8bn bid from rivals",
+      "url": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "London-listed cigarette maker says approach from Altria and Japan Tobacco ‘significantly undervalues’ the company",
+      "publishedAt": "2026-12-17T08:09:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Reliance and Repsol join forces to drill Venezuelan oil",
+      "url": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Indian-Spanish partnership comes as US pushes to revive production in South American country",
+      "publishedAt": "2026-12-17T06:26:43.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Drahi gives up control of Optimum in $25bn debt restructuring",
+      "url": "https://www.ft.com/content/8405a94f-2308-46b1-a83f-68e268962931?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "French billionaire faces heavy losses as former Altice USA files for bankruptcy",
+      "publishedAt": "2026-12-17T05:19:35.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The biggest London takeover in a decade?",
+      "url": "https://www.ft.com/content/b0c4b9a6-fd5a-45d7-9542-1eed9b113e85?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Altria and Japan Tobacco have submitted a third bid for Imperial Brands as part of a takeover dance",
+      "publishedAt": "2026-12-17T05:00:26.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Setback for new data centres and power plants as UK grid connections delayed",
+      "url": "https://www.ft.com/content/265a0e68-8330-4d88-839a-99dd73fff373?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Britain’s electricity system has been overwhelmed by growing demand from new infrastructure projects",
+      "publishedAt": "2026-12-17T05:00:26.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Can Nvidia remain the central bank of AI?",
+      "url": "https://www.ft.com/content/c414dcd8-6714-4ddd-94d1-30a7db3d9157",
+      "category": "finance",
+      "excerpt": "Capital-intensive neoclouds fostered by Jensen Huang are hitting setbacks and testing the chipmaker’s support for the wider industry",
+      "publishedAt": "2026-12-17T05:00:16.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+      "url": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
+      "publishedAt": "2026-12-17T05:00:16.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "BP just made itself a more attractive takeover target",
+      "url": "https://www.ft.com/content/582fcaaa-c875-46a4-bd55-05f9d0c257d3?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "It may not quite have caught up with its rivals, but that’s hardly surprising given its past strategic blunders",
+      "publishedAt": "2026-12-17T05:00:16.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Europe’s electricity problem",
+      "url": "https://www.ft.com/content/708be6a3-58b1-4b3c-b916-686a50d47f50?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The cost of energy is hurting the industrial competitiveness of the region",
+      "publishedAt": "2026-12-17T05:00:16.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "CVC sues rival investors alleging they seized UK outdoor furniture business",
+      "url": "https://www.ft.com/content/e8e3d5df-382c-49fb-ae63-527f7b757499?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Investors led by the private capital giant say they were forced to sell their shares in Keter at a knockdown price",
+      "publishedAt": "2026-12-17T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Sergey Brin’s remaking of Google",
+      "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The co-founder’s emergence as a key figure in the tech giant’s AI strategy has marked a shift away from the pursuit of knowledge and towards commercial goals",
+      "publishedAt": "2026-12-17T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘Not for the faint-hearted’: What happens when Apollo buys your airline",
+      "url": "https://www.ft.com/content/e4417947-dc10-4fb5-9375-2734f1d5021c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Past deals involving the private equity group offer clues for easyJet’s executives on what to expect",
+      "publishedAt": "2026-12-17T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Adyen is fintech’s answer to the luxury ‘dupe’ trend",
+      "url": "https://www.ft.com/content/4d775c22-bf77-4dc3-a53a-e5d28714ce05?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Dutch payments platform benefits from giant rival Stripe’s plans to stay private",
+      "publishedAt": "2026-12-17T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "France’s economic woes deepen ahead of uncertain presidential election",
+      "url": "https://www.ft.com/content/ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Business investment has dropped as the highly indebted state withdraws support to the economy and raises taxes",
+      "publishedAt": "2026-12-17T05:00:09.000Z"
+    }
+  ]
+}

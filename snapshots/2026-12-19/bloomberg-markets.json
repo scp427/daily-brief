@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-19T01:34:40.627Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 309,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
+      "category": "finance",
+      "excerpt": "A US soldier who made bets on Polymarket tied to the capture of then-Venezuelan President Nicolás Maduro was found guilty of wire fraud and acquitted of other charges in the first criminal trial over alleged insider trading on a prediction market.",
+      "publishedAt": "2026-12-18T22:42:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
+      "category": "finance",
+      "excerpt": "The US Securities and Exchange Commission finalized a measure Friday to scrap a decades-old rule that ensured investors get the best possible price for their trades.",
+      "publishedAt": "2026-12-18T23:14:46.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
+      "category": "finance",
+      "excerpt": "In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses against cyberattacks.",
+      "publishedAt": "2026-12-18T19:00:09.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
+      "category": "finance",
+      "excerpt": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after anoth",
+      "publishedAt": "2026-12-19T00:12:55.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
+      "category": "finance",
+      "excerpt": "Diagonal Therapeutics Inc. filed for a US initial public offering, positioning the drug developer to potentially be among the first listings slated for the new year.",
+      "publishedAt": "2026-12-18T23:56:31.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
+      "category": "finance",
+      "excerpt": "Luigi Mangione was sentenced to 35 years in federal prison for killing UnitedHealthcare CEO Brian Thompson, in an act that the judge said was an “ideological assassination” designed to send a message about the healthcare system. Molly Smith has more (Source: Bloomberg)",
+      "publishedAt": "2026-12-18T23:28:20.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
+      "category": "finance",
+      "excerpt": "AM Best downgraded credit ratings of Mark Walter’s life insurers after analysts grew concerned about the pace of the sports mogul’s efforts to unwind billions of dollars of loans the firms funded to his other businesses.",
+      "publishedAt": "2026-12-18T22:19:41.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
+      "category": "finance",
+      "excerpt": "Michaels CEO David Boone said seasonal craft sales are up 20% as consumers embrace an “analog lifestyle” and seek to reduce screen time. He described the shift, which has been developing for roughly 18 months, as an ongoing trend, with Gen Z and younger consumers among the fastest-growing age groups",
+      "publishedAt": "2026-12-18T23:15:50.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Paul Dergarabedian on Box Office Outlook for “Dunesday”",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/paul-dergarabedian-on-box-office-outlook-for-dunesday-video",
+      "category": "finance",
+      "excerpt": "Paul Dergarabedian, Rentrak’s Marketplace Trends Head, says the release of Dune: Part Three and Avengers: Doomsday could produce the biggest domestic movie-theater weekend ever. The films generated a combined $75 million in Thursday previews, according to Dergarabedian, topping the cited previous pr",
+      "publishedAt": "2026-12-18T22:56:20.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
+      "category": "finance",
+      "excerpt": "Gopuff Co-Founder and Co-CEO Yakir Gola discusses the company’s partnership with streamer IShowSpeed and sneaker brand Balun to launch a $60 shoe line in the U.S. through GoPuff’s app and website. GoPuff is the retailer of record, using its fulfillment centers, delivery network, technology and custo",
+      "publishedAt": "2026-12-18T22:50:14.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
+      "category": "finance",
+      "excerpt": "Bloomberg Money takes the pulse of your financial life, powered by the reporting of our global newsroom. Today's guests: Morgan Stanley Wealth Management CIO Lisa Shalett and Datatrek Research Co-Founder Nick Colas. (Source: Bloomberg)",
+      "publishedAt": "2026-12-18T22:37:50.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
+      "category": "finance",
+      "excerpt": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to share their forecast for 2027 and why they see a much lower inflation. (Source: Bloomberg)",
+      "publishedAt": "2026-12-18T22:25:39.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Magnolia Bakery's Recipe for Success",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
+      "category": "finance",
+      "excerpt": "Magnolia Bakery CEO Nathan Louer discusses the company's franchise business model and growth strategy with Romaine Bostick on \"Bloomberg The Close.\" (Source: Bloomberg)",
+      "publishedAt": "2026-12-18T22:17:14.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
+      "category": "finance",
+      "excerpt": "Barry speaks with Shawn Lytle, CEO of Nomura Asset Management International. They discuss his early career in sports management, leading Nomura's purchase of Macquarie, and steering the firm as it nears $1 trillion in assets under management, and how working abroad compares to the US. (Source: Bloom",
+      "publishedAt": "2026-12-18T22:01:08.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video",
+      "category": "finance",
+      "excerpt": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Alexis Christoforous, and Tim Stenovec. (Source: Bloomberg)",
+      "publishedAt": "2026-12-18T21:42:43.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "category": "finance",
+      "excerpt": "US equities rose for a third straight day, extending their dramatic rebound as fears over the sustainability of the artificial intelligence trade eased.",
+      "publishedAt": "2026-12-18T13:04:10.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks Rally for Third Day on AI Ebullience: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "US stocks soared for a third consecutive session as traders cheered the largely positive updates on artificial intelligence projects they’ve been receiving throughout the week and brushed off Micron Technology Inc.’s underwhelming outlook.",
+      "publishedAt": "2026-12-17T22:19:55.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Goldman’s Chief Economist on Navigating Volatility",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-chief-economist-on-navigating-volatility-video",
+      "category": "finance",
+      "excerpt": "On this episode of the Odd Lots podcast, Goldman Sachs Chief Economist Jan Hatzius and Chief US Equity Strategist Ben Snider join Joe Weisenthal and Tracy Alloway to unpack how they make market predictions in an age of uncertainty. (Source: Bloomberg)",
+      "publishedAt": "2026-12-18T21:29:36.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-playbooks-unravel-in-year-of-reversals-rotations",
+      "category": "finance",
+      "excerpt": "Wall Street is ending another nerve-racking week on a high, with a powerful rebound in stocks doing little to dispel the uncertainty over how to make money in markets heading into 2027.",
+      "publishedAt": "2026-12-18T21:23:53.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "What It Takes to Mint Millionaire Entrepreneurs",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/what-it-takes-to-mint-millionaire-entrepreneurs-video",
+      "category": "finance",
+      "excerpt": "Bloomberg’s Ben Steverman joins Scarlet Fu and Tom Keene on “Bloomberg Money.” Fewer than 4% of Americans take a chance on starting a company, according to research from prominent economists. (Source: Bloomberg)",
+      "publishedAt": "2026-12-18T21:19:08.000Z"
+    }
+  ]
+}

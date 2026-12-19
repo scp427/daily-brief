@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-13T09:45:33.680Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 78,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "New law bans Japanese princess from becoming empress, prompting protests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "category": "society",
+      "excerpt": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+      "publishedAt": "2026-12-13T09:07:25.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+      "category": "society",
+      "excerpt": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+      "publishedAt": "2026-12-13T03:02:46.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How poetry can help you when you have a beauty emergency",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+      "category": "society",
+      "excerpt": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+      "publishedAt": "2026-12-12T22:35:43.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+      "category": "society",
+      "excerpt": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
+      "publishedAt": "2026-12-12T22:33:45.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+      "category": "society",
+      "excerpt": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+      "publishedAt": "2026-12-12T20:20:28.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+      "category": "society",
+      "excerpt": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.",
+      "publishedAt": "2026-12-12T18:21:24.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "category": "society",
+      "excerpt": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "publishedAt": "2026-12-12T14:05:15.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Perspective: Let the woman have her lobster salad!",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
+      "category": "society",
+      "excerpt": "Fashion designer and socialite Nicky Hilton Rothschild complained that her daughter's former nanny once requested a pricey lobster salad from a restaurant, and social media pinched back.",
+      "publishedAt": "2026-12-12T13:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+      "category": "society",
+      "excerpt": "A shooting at a mosque in Milwaukee, Wisconsin Friday was a targeted attack according to police. Police say the alleged shooter was killed by someone at the scene.",
+      "publishedAt": "2026-12-12T12:40:44.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Data centers are eyesores. Better design could help more than just their looks",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+      "category": "society",
+      "excerpt": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+      "publishedAt": "2026-12-12T12:00:00.000Z"
+    }
+  ]
+}

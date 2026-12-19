@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-16T09:56:41.534Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 387,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Imperial Gains as Tobacco Firm Holds Out for a Better Offer",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid",
+      "category": "finance",
+      "excerpt": "Imperial Brands Plc shares rose Wednesday on a report that rivals Altria Group Inc. and Japan Tobacco Inc. are working on a sweetened offer for the UK tobacco company after an initial approach was rejected.",
+      "publishedAt": "2026-12-16T00:50:24.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "CLO Machine Gets Creative as Loans and Profits Grow Scarce",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/profit-starved-clo-managers-experiment-with-new-deal-structures",
+      "category": "finance",
+      "excerpt": "Wall Street’s CLO machine is running short of raw material. With buyout loans increasingly scarce, managers are turning to private credit and experimental structures to keep the deals coming.",
+      "publishedAt": "2026-12-15T14:20:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs",
+      "category": "finance",
+      "excerpt": "BYD Co. warned about the potential impact of higher UK tariffs, as the government weighs extra levies on Chinese electric vehicles that have become commonplace on British roads.",
+      "publishedAt": "2026-12-16T09:47:40.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "Technology stocks drove US equity futures higher in the latest attempt to mount a recovery after strong early gains gave way to losses in each of the past two sessions.",
+      "publishedAt": "2026-12-15T22:06:31.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+      "category": "finance",
+      "excerpt": "Global stocks are on the cusp of erasing all their gains for the year as worries about the artificial intelligence trade and economic growth jolt financial markets from the US to Asia and Europe.",
+      "publishedAt": "2026-12-16T04:19:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-talks-to-gulf-oil-states-on-ways-to-unlock-sanctioned-tankers",
+      "category": "finance",
+      "excerpt": "The US government has held talks with companies including major Middle East oil producers about ways to overcome legal hurdles to the sale of sanctioned tankers, nearly two months after it outlined plans to boost crude flows through the Strait of Hormuz by returning blacklisted vessels to legitimate",
+      "publishedAt": "2026-12-16T09:20:23.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
+      "category": "finance",
+      "excerpt": "Guggenheim Partners and insurance companies controlled by Mark Walter are no longer the subject of an investigation by US prosecutors, who had been probing their failure to disclose billions of dollars of inter-company loans.",
+      "publishedAt": "2026-12-16T07:37:29.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "New Blocs, AI and Ukraine: G20 Highlights",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/new-blocs-ai-and-ukraine-g20-highlights-video",
+      "category": "finance",
+      "excerpt": "The G20 summit in Florida was meant to showcase President Donald Trump’s central role in global affairs. Instead, the US was often absent as world leaders met, struck deals and forged policy. Christina Ruffini explains the key takeaways from the two-day event. (Source: Bloomberg)",
+      "publishedAt": "2026-12-16T08:36:39.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Strong Stocks Rebound Is No Green Light: Market Analysis",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/strong-stocks-rebound-is-no-green-light-3-minutes-mliv-video",
+      "category": "finance",
+      "excerpt": "Anna Edwards, Valerie Tytel and Mark Cudmore break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "publishedAt": "2026-12-16T08:25:35.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
+      "category": "finance",
+      "excerpt": "Zara owner Inditex SA was set to overtake French luxury giant LVMH in market capitalization to be Europe’s most valuable fashion stock, as resilient demand for more affordable clothing contrasts with a slowdown in luxury spending.",
+      "publishedAt": "2026-12-16T08:16:48.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video",
+      "category": "finance",
+      "excerpt": "Pimco President Christian Stracke discusses the outlook for bond yields and Federal Reserve policy. \"What's happening with the shape of the curve, what's happening with breakeven inflation rates, all speaks to the market believing that the Fed has credibility, will succeed in pulling inflation down,",
+      "publishedAt": "2026-12-16T08:00:34.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/pound-falls-after-uk-inflation-comes-in-cooler-than-forecast",
+      "category": "finance",
+      "excerpt": "Plus, Imperial Brands is reported to have rejected a takeover bid from rivals",
+      "publishedAt": "2026-12-16T07:56:50.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
+      "category": "finance",
+      "excerpt": "Copper rebounded from a one-year low as investors weighed supply disruptions to China and a rally in technology shares bolstered demand outlook for the metal used in power infrastructure and data centers.",
+      "publishedAt": "2026-12-16T03:22:41.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-bet-on-deeper-slide-in-aussie-from-16-month-low",
+      "category": "finance",
+      "excerpt": "Hedge funds are ramping up bearish bets on the Australian dollar as diverging central bank policy outlooks and a faltering artificial intelligence trade drive the currency to a 18-month low.",
+      "publishedAt": "2026-12-16T04:35:33.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Trump-Xi Talks Yield Little Progress on Trade & AI",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/insight-with-haslinda-amin-12-16-26-video",
+      "category": "finance",
+      "excerpt": "Insight with Haslinda Amin, a daily news program featuring in-depth, high-profile interviews and analysis to give viewers the complete picture on the stories that matter. The show features prominent leaders spanning the worlds of business, finance, politics and culture. (Source: Bloomberg)",
+      "publishedAt": "2026-12-16T07:05:21.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
+      "category": "finance",
+      "excerpt": "Taiwanese stocks staged a sharp rebound from an early selloff, with traders pointing to likely intervention by the island’s government-backed stabilization fund.",
+      "publishedAt": "2026-12-16T05:34:55.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce",
+      "category": "finance",
+      "excerpt": "France’s beaten-down stocks and bonds are staging an end-of-year rally on speculation the country might be able to avert some of the scenarios that investors fear the most.",
+      "publishedAt": "2026-12-16T07:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "FTSE 100 Live: Pound Hits 20-Month Low as Traders Trim BOE Hike Bets",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-16/ftse-100-live-updates-inflation-cpi-data-ai-stocks-pound-bonds-nvidia-g20-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
+      "category": "finance",
+      "excerpt": "",
+      "publishedAt": "2026-12-16T06:48:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "DP World's Potential Stake Sale in London Terminal",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video",
+      "category": "finance",
+      "excerpt": "Dubai’s DP World is evaluating a range of options including potentially selling a minority stake in its London Gateway terminal to fund the spending required to transform it into the UK’s largest container port. Bloomberg News' Omar El Chmouri discusses with Abeer Abu Omar on Horizons Middle East & ",
+      "publishedAt": "2026-12-16T06:21:16.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/putin-sees-donbas-capture-by-june-sources-say-video",
+      "category": "finance",
+      "excerpt": "President Vladimir Putin has told advisers he’s confident that Russian forces will capture the rest of the Donbas region by June, according to people familiar with his thinking. Bloomberg’s Michael Heath has more. (Source: Bloomberg)",
+      "publishedAt": "2026-12-16T05:54:39.000Z"
+    }
+  ]
+}

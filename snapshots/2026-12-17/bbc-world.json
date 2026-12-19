@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-12-17T15:20:13.437Z",
+  "ok": true,
+  "itemCount": 26,
+  "durationMs": 28,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "publishedAt": "2026-12-17T11:20:14.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "publishedAt": "2026-12-17T14:55:05.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "publishedAt": "2026-12-17T13:27:38.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "publishedAt": "2026-12-17T14:03:48.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "publishedAt": "2026-12-17T12:55:51.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+      "publishedAt": "2026-12-17T13:52:29.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "publishedAt": "2026-12-17T10:12:48.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "publishedAt": "2026-12-17T09:33:39.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "publishedAt": "2026-12-17T14:42:20.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+      "publishedAt": "2026-12-17T06:05:08.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "publishedAt": "2026-12-17T07:58:48.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October.",
+      "publishedAt": "2026-12-17T02:00:49.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "publishedAt": "2026-12-17T06:22:05.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+      "publishedAt": "2026-12-17T10:55:00.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "publishedAt": "2026-12-17T00:18:13.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "publishedAt": "2026-12-17T00:59:09.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+      "publishedAt": "2026-12-17T07:52:54.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
+      "publishedAt": "2026-12-17T01:51:07.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
+      "publishedAt": "2026-12-16T21:30:21.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+      "publishedAt": "2026-12-16T21:19:43.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "publishedAt": "2026-12-16T01:44:27.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+      "publishedAt": "2026-12-17T10:59:20.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "publishedAt": "2026-12-17T00:30:57.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "publishedAt": "2026-12-17T01:28:36.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+      "publishedAt": "2026-12-17T01:42:43.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business.",
+      "publishedAt": "2026-12-16T00:23:55.000Z"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-16T09:56:41.349Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 99,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+      "category": "finance",
+      "excerpt": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
+      "publishedAt": "2026-12-16T07:25:17.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "category": "finance",
+      "excerpt": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+      "publishedAt": "2026-12-16T07:58:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
+      "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+      "category": "finance",
+      "excerpt": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+      "publishedAt": "2026-12-16T07:26:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+      "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+      "category": "finance",
+      "excerpt": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
+      "publishedAt": "2026-12-16T07:34:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "category": "finance",
+      "excerpt": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+      "publishedAt": "2026-12-16T01:30:39.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+      "url": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+      "category": "finance",
+      "excerpt": "The fatal shootings of Alex Pretti and Renee Good by federal agents occurred during the Trump administration's immigration enforcement surge in Minnesota.",
+      "publishedAt": "2026-12-16T01:16:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
+      "category": "finance",
+      "excerpt": "It marks the Reserve Bank of Australia’s first gold divestment in almost 30 years.",
+      "publishedAt": "2026-12-15T12:45:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "category": "finance",
+      "excerpt": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+      "publishedAt": "2026-12-15T13:30:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+      "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+      "category": "finance",
+      "excerpt": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
+      "publishedAt": "2026-12-15T21:48:51.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+      "url": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
+      "category": "finance",
+      "excerpt": "H&R Block will pay $5 million in a multi-state settlement for sending eligible customers away from free tax filing services. Here's what to know.",
+      "publishedAt": "2026-12-15T21:46:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+      "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html",
+      "category": "finance",
+      "excerpt": "Kalshi's briefs come after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest.",
+      "publishedAt": "2026-12-15T22:25:03.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "category": "finance",
+      "excerpt": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "publishedAt": "2026-12-15T20:34:26.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "category": "finance",
+      "excerpt": "The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock market ETF without fear of enforcement.",
+      "publishedAt": "2026-12-16T03:40:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+      "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+      "category": "finance",
+      "excerpt": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+      "publishedAt": "2026-12-15T08:33:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+      "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+      "category": "finance",
+      "excerpt": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
+      "publishedAt": "2026-12-15T04:43:03.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+      "url": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+      "category": "finance",
+      "excerpt": "Mandi Woodruff-Santos writes about leading with honesty and the challenges facing Black female founders in the wake of the Uncle Nearest case.",
+      "publishedAt": "2026-12-15T23:05:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "How falling oil prices can take pressure off the Fed and help stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-15T19:55:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+      "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "category": "finance",
+      "excerpt": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+      "publishedAt": "2026-12-15T18:04:42.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+      "url": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+      "category": "finance",
+      "excerpt": "Julia Spina compares Apple’s implied and realized volatility with the S&P 500 and explains the payoff and risks of a January iron condor.",
+      "publishedAt": "2026-12-15T20:10:10.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+      "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+      "category": "finance",
+      "excerpt": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+      "publishedAt": "2026-12-15T23:30:07.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "category": "finance",
+      "excerpt": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
+      "publishedAt": "2026-12-15T20:25:57.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "category": "finance",
+      "excerpt": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+      "publishedAt": "2026-12-15T18:28:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+      "url": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
+      "category": "finance",
+      "excerpt": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office.",
+      "publishedAt": "2026-12-15T20:28:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "category": "finance",
+      "excerpt": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+      "publishedAt": "2026-12-15T19:25:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+      "url": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
+      "category": "finance",
+      "excerpt": "Principal says 401(k) access is back after a roughly 12-day outage. Experts say to check payroll contributions and withdrawals, transfers and pending requests.",
+      "publishedAt": "2026-12-15T19:13:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The economy isn't doing Main Street many favors",
+      "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "category": "finance",
+      "excerpt": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
+      "publishedAt": "2026-12-15T17:00:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+      "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+      "category": "finance",
+      "excerpt": "General Motors on Tuesday named Sterling Anderson to succeed Mark Reuss as president. Reuss will become vice chair. Both moves are effective Jan. 11.",
+      "publishedAt": "2026-12-15T16:54:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "category": "finance",
+      "excerpt": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
+      "publishedAt": "2026-12-15T15:45:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
+      "url": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+      "category": "finance",
+      "excerpt": "The Los Angeles Lakers responded to Charter's threat of shutting down the team's regional sports network with a letter accusing the company of possible \"theft.\"",
+      "publishedAt": "2026-12-15T16:53:22.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+      "url": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+      "category": "finance",
+      "excerpt": "Principal Financial Group on Tuesday said its core systems have been restored after a roughly 12-day outage. Here's what to know.",
+      "publishedAt": "2026-12-15T17:26:04.000Z"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-15T15:59:02.232Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 87,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "category": "tech",
+      "excerpt": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "publishedAt": "2026-12-15T15:11:14.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+      "category": "tech",
+      "excerpt": "The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the year.",
+      "publishedAt": "2026-12-15T15:02:42.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "category": "tech",
+      "excerpt": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "publishedAt": "2026-12-15T14:28:43.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "category": "tech",
+      "excerpt": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "publishedAt": "2026-12-15T14:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "category": "tech",
+      "excerpt": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "publishedAt": "2026-12-15T12:41:58.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "category": "tech",
+      "excerpt": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "publishedAt": "2026-12-15T12:24:20.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "category": "tech",
+      "excerpt": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "publishedAt": "2026-12-15T12:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+      "category": "tech",
+      "excerpt": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+      "publishedAt": "2026-12-15T11:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "category": "tech",
+      "excerpt": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "publishedAt": "2026-12-15T01:06:42.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "category": "tech",
+      "excerpt": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "publishedAt": "2026-12-15T00:46:47.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "category": "tech",
+      "excerpt": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "publishedAt": "2026-12-14T23:13:28.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "category": "tech",
+      "excerpt": "Perplexity's pivot to enterprise AI is working.",
+      "publishedAt": "2026-12-14T20:41:52.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "category": "tech",
+      "excerpt": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "publishedAt": "2026-12-14T19:38:11.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "category": "tech",
+      "excerpt": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "publishedAt": "2026-12-14T19:32:28.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "category": "tech",
+      "excerpt": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "publishedAt": "2026-12-14T19:20:57.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "category": "tech",
+      "excerpt": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "publishedAt": "2026-12-14T19:13:47.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "category": "tech",
+      "excerpt": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "publishedAt": "2026-12-14T18:17:53.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "category": "tech",
+      "excerpt": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "publishedAt": "2026-12-14T17:49:03.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "category": "tech",
+      "excerpt": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "category": "tech",
+      "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
+    }
+  ]
+}

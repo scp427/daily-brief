@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-14T10:10:14.207Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 37,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Meat grown from animal cells is showing up on menus. What is it?",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
+      "category": "society",
+      "excerpt": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
+      "publishedAt": "2026-12-14T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Morning News Brief",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6071913/morning-news-brief",
+      "category": "society",
+      "excerpt": "Trump hosts G20 leaders in Florida, How will Republicans use the last week on the legislative calendar, White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor.",
+      "publishedAt": "2026-12-14T09:02:32.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "category": "society",
+      "excerpt": "A strong earthquake struck northwestern China early Monday, killing at least 61 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
+      "publishedAt": "2026-12-14T06:46:24.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+      "category": "society",
+      "excerpt": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+      "publishedAt": "2026-12-13T22:28:54.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "New York Archbishop named among Pope Leo's first new cardinals",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+      "category": "society",
+      "excerpt": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
+      "publishedAt": "2026-12-13T17:58:29.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+      "category": "society",
+      "excerpt": "In The Six Million Dollar Man, Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.",
+      "publishedAt": "2026-12-13T16:15:09.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+      "category": "society",
+      "excerpt": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
+      "publishedAt": "2026-12-13T12:45:12.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+      "category": "society",
+      "excerpt": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
+      "publishedAt": "2026-12-13T12:04:23.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Protest against Israel's new government leads to arrests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+      "category": "society",
+      "excerpt": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
+      "publishedAt": "2026-12-13T11:52:27.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+      "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "category": "society",
+      "excerpt": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
+      "publishedAt": "2026-12-13T10:00:00.000Z"
+    }
+  ]
+}

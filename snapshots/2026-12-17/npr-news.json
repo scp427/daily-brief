@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-17T15:20:13.974Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 97,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "category": "society",
+      "excerpt": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+      "publishedAt": "2026-12-17T12:13:24.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How to stop trying to fix yourself and unlock contentment",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+      "category": "society",
+      "excerpt": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+      "publishedAt": "2026-12-17T12:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "category": "society",
+      "excerpt": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+      "publishedAt": "2026-12-17T10:22:33.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "'Walking soccer' keeps athletes on the field into old age",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+      "category": "society",
+      "excerpt": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+      "publishedAt": "2026-12-17T10:06:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+      "category": "society",
+      "excerpt": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+      "publishedAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+      "category": "society",
+      "excerpt": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
+      "publishedAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+      "category": "society",
+      "excerpt": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
+      "publishedAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "category": "society",
+      "excerpt": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia.",
+      "publishedAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
+      "category": "society",
+      "excerpt": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll's case.",
+      "publishedAt": "2026-12-17T09:19:04.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+      "category": "society",
+      "excerpt": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
+      "publishedAt": "2026-12-17T05:26:09.000Z"
+    }
+  ]
+}

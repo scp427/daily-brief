@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-13T09:45:32.020Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 530,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "category": "tech",
+      "excerpt": "131 points · 57 comments",
+      "publishedAt": "2026-12-13T05:21:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "category": "tech",
+      "excerpt": "526 points · 240 comments",
+      "publishedAt": "2026-12-12T21:44:48.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "category": "tech",
+      "excerpt": "I’m trying to do a Brockman&#x2F;edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-questions) style annual question series on HN.Link to the question on edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-question&#x2F;what-are-you-optimistic-about)",
+      "publishedAt": "2026-12-13T04:16:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "category": "tech",
+      "excerpt": "370 points · 188 comments",
+      "publishedAt": "2026-12-12T22:48:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Oxford Handbooks",
+      "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
+      "category": "tech",
+      "excerpt": "30 points · 10 comments",
+      "publishedAt": "2026-12-13T06:54:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "category": "tech",
+      "excerpt": "557 points · 522 comments",
+      "publishedAt": "2026-12-12T18:11:14.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "category": "tech",
+      "excerpt": "90 points · 6 comments",
+      "publishedAt": "2026-12-13T04:34:55.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
+      "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
+      "category": "tech",
+      "excerpt": "6 points · 0 comments",
+      "publishedAt": "2026-12-13T08:54:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Installing PWA just became way easier",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "category": "tech",
+      "excerpt": "189 points · 75 comments",
+      "publishedAt": "2026-12-13T00:21:40.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "category": "tech",
+      "excerpt": "296 points · 95 comments",
+      "publishedAt": "2026-12-12T20:19:27.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "category": "tech",
+      "excerpt": "79 points · 13 comments",
+      "publishedAt": "2026-12-13T01:03:29.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "category": "tech",
+      "excerpt": "339 points · 70 comments",
+      "publishedAt": "2026-12-12T17:02:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "OriDomi – fold the DOM like paper",
+      "url": "https://oridomi.dmotz.net/",
+      "category": "tech",
+      "excerpt": "39 points · 3 comments",
+      "publishedAt": "2026-12-13T05:05:25.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "RScode: A VSCode Clone in Rust",
+      "url": "https://github.com/rokartur/rscode",
+      "category": "tech",
+      "excerpt": "25 points · 0 comments",
+      "publishedAt": "2026-12-13T04:45:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "category": "tech",
+      "excerpt": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)A few that I like other than the ones above arePan by Knut Hamsun - fiction&#x2F;philosohy Emilia Galotti - Play&#x2F;fictionMain criteria is overlooked and ",
+      "publishedAt": "2026-12-12T14:19:14.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "SSH-only operating system for the Macintosh SE",
+      "url": "https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/",
+      "category": "tech",
+      "excerpt": "43 points · 8 comments",
+      "publishedAt": "2026-12-13T03:11:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "category": "tech",
+      "excerpt": "338 points · 98 comments",
+      "publishedAt": "2026-12-12T17:42:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+      "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+      "category": "tech",
+      "excerpt": "123 points · 5 comments",
+      "publishedAt": "2026-12-12T21:13:04.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Why JRR Tolkien never goes out of date",
+      "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+      "category": "tech",
+      "excerpt": "52 points · 89 comments",
+      "publishedAt": "2026-12-12T23:24:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "An Agreement with André, and What's Next",
+      "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
+      "category": "tech",
+      "excerpt": "31 points · 7 comments",
+      "publishedAt": "2026-12-13T04:10:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "category": "tech",
+      "excerpt": "219 points · 53 comments",
+      "publishedAt": "2026-12-12T01:44:48.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;https:&#x2F;&#x2F;blog.trailofbits.com&#x2F;2026&#x2F;12&#x2F;10&#x2F;unpatched-critical-v...",
+      "publishedAt": "2026-12-12T17:04:55.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "category": "tech",
+      "excerpt": "747 points · 183 comments",
+      "publishedAt": "2026-12-12T01:09:04.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Playing Whack-a-Mole with Syslinux",
+      "url": "https://sigma-star.at/blog/2026/12/playing-whack-a-mole-with-syslinux/",
+      "category": "tech",
+      "excerpt": "5 points · 4 comments",
+      "publishedAt": "2026-12-09T18:08:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Teaching distributed SQLite to agree on what time it is",
+      "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+      "category": "tech",
+      "excerpt": "47 points · 8 comments",
+      "publishedAt": "2026-12-09T17:32:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Inside Nokia's 60 KB General MIDI Soundbank",
+      "url": "https://www.mattmontag.com/music/nokia-chippy-soundbank",
+      "category": "tech",
+      "excerpt": "22 points · 0 comments",
+      "publishedAt": "2026-12-13T04:45:55.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Building a 3″ 1S Toothpick FPV Drone",
+      "url": "https://www.jakobmaier.at/posts/3-inch-toothpick-drone/",
+      "category": "tech",
+      "excerpt": "96 points · 23 comments",
+      "publishedAt": "2026-12-07T15:44:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "category": "tech",
+      "excerpt": "106 points · 15 comments",
+      "publishedAt": "2026-12-12T20:33:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "BMDS – Bare Metal Do Stuff",
+      "url": "https://github.com/jthwho/bmds",
+      "category": "tech",
+      "excerpt": "91 points · 18 comments",
+      "publishedAt": "2026-12-12T22:17:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Play accordion on your laptop keyboard",
+      "url": "https://tylerwhughes.com/accordion/",
+      "category": "tech",
+      "excerpt": "33 points · 7 comments",
+      "publishedAt": "2026-12-09T19:05:51.000Z"
+    }
+  ]
+}

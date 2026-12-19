@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-18T15:15:58.757Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 85,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "category": "tech",
+      "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "publishedAt": "2026-12-18T01:32:25.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "category": "tech",
+      "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "publishedAt": "2026-12-18T01:02:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "category": "tech",
+      "excerpt": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "publishedAt": "2026-12-17T22:55:45.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "category": "tech",
+      "excerpt": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "publishedAt": "2026-12-17T22:16:36.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "category": "tech",
+      "excerpt": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "publishedAt": "2026-12-17T21:03:48.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "category": "tech",
+      "excerpt": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "publishedAt": "2026-12-17T20:58:38.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "category": "tech",
+      "excerpt": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "publishedAt": "2026-12-17T20:52:29.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "category": "tech",
+      "excerpt": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "publishedAt": "2026-12-17T19:55:41.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "category": "tech",
+      "excerpt": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one?",
+      "publishedAt": "2026-12-17T19:30:32.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "category": "tech",
+      "excerpt": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
+      "publishedAt": "2026-12-17T19:01:29.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "category": "tech",
+      "excerpt": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "publishedAt": "2026-12-17T18:29:37.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "category": "tech",
+      "excerpt": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "publishedAt": "2026-12-17T18:09:35.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "category": "tech",
+      "excerpt": "The same model powering Muse's voice interactions is now available to developers.",
+      "publishedAt": "2026-12-17T18:00:31.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "category": "tech",
+      "excerpt": "Claude can also now live translate a conversation with another person",
+      "publishedAt": "2026-12-17T18:00:08.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "category": "tech",
+      "excerpt": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "publishedAt": "2026-12-17T17:42:57.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "category": "tech",
+      "excerpt": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback.",
+      "publishedAt": "2026-12-17T17:30:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "category": "tech",
+      "excerpt": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+      "publishedAt": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "category": "tech",
+      "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "publishedAt": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "category": "tech",
+      "excerpt": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools.",
+      "publishedAt": "2026-12-17T16:57:03.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "category": "tech",
+      "excerpt": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "publishedAt": "2026-12-17T16:00:00.000Z"
+    }
+  ]
+}

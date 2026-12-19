@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-19T01:34:40.404Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 57,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "category": "finance",
+      "excerpt": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "publishedAt": "2026-12-18T22:13:40.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "category": "finance",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T15:15:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "category": "finance",
+      "excerpt": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "publishedAt": "2026-12-18T23:35:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "category": "finance",
+      "excerpt": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "publishedAt": "2026-12-18T22:43:03.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "category": "finance",
+      "excerpt": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+      "publishedAt": "2026-12-18T21:38:05.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "category": "finance",
+      "excerpt": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "publishedAt": "2026-12-18T17:11:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "category": "finance",
+      "excerpt": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+      "publishedAt": "2026-12-18T19:58:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "category": "finance",
+      "excerpt": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+      "publishedAt": "2026-12-18T19:25:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "category": "finance",
+      "excerpt": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "publishedAt": "2026-12-18T21:26:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "category": "finance",
+      "excerpt": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "publishedAt": "2026-12-18T15:21:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "category": "finance",
+      "excerpt": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "publishedAt": "2026-12-18T21:27:34.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "category": "finance",
+      "excerpt": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "publishedAt": "2026-12-18T17:50:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "category": "finance",
+      "excerpt": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "publishedAt": "2026-12-18T21:47:27.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "category": "finance",
+      "excerpt": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "publishedAt": "2026-12-18T19:54:20.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-18T19:31:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+      "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+      "category": "finance",
+      "excerpt": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+      "publishedAt": "2026-12-18T23:14:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "category": "finance",
+      "excerpt": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "publishedAt": "2026-12-18T19:20:57.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+      "category": "finance",
+      "excerpt": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+      "publishedAt": "2026-12-18T10:34:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "category": "finance",
+      "excerpt": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+      "publishedAt": "2026-12-18T13:49:13.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+      "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "category": "finance",
+      "excerpt": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+      "publishedAt": "2026-12-18T15:08:54.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "category": "finance",
+      "excerpt": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+      "publishedAt": "2026-12-17T22:15:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Family offices butt heads as they try to boost headcount",
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "category": "finance",
+      "excerpt": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "publishedAt": "2026-12-18T15:54:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "category": "finance",
+      "excerpt": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
+      "publishedAt": "2026-12-18T15:00:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "category": "finance",
+      "excerpt": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+      "publishedAt": "2026-12-18T11:51:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "category": "finance",
+      "excerpt": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
+      "publishedAt": "2026-12-18T20:06:55.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+      "category": "finance",
+      "excerpt": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+      "publishedAt": "2026-12-18T16:59:15.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "category": "finance",
+      "excerpt": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+      "publishedAt": "2026-12-18T15:57:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "category": "finance",
+      "excerpt": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+      "publishedAt": "2026-12-18T14:32:46.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "category": "finance",
+      "excerpt": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+      "publishedAt": "2026-12-18T15:41:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+      "url": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
+      "category": "finance",
+      "excerpt": "Alternative asset managers have long wanted to edge into 401(k)-type plans. A new Labor Department rule aims to grant more access.",
+      "publishedAt": "2026-12-18T13:15:02.000Z"
+    }
+  ]
+}

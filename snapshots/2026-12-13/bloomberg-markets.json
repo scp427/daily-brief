@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-13T09:45:33.207Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 342,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+      "category": "finance",
+      "excerpt": "President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit that starts on Monday, while Ukraine’s leader has been sidelined from the gathering.",
+      "publishedAt": "2026-12-13T02:54:44.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+      "category": "finance",
+      "excerpt": "On the trading floor Monday morning, Bo Palmgren stared at numbers that didn’t seem right: Wind and solar generation was diverging sharply from forecasts.",
+      "publishedAt": "2026-12-13T08:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Kingdom Holding in Pact to Buy Riyad Bank Stake from Wealth Fund",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
+      "category": "finance",
+      "excerpt": "Saudi billionaire Prince Alwaleed Bin Talal’s investment company is looking to buy a stake in one of the country’s largest banks from the Public Investment Fund for 14.3 billion riyals ($3.8 billion).",
+      "publishedAt": "2026-12-13T06:38:15.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+      "category": "finance",
+      "excerpt": "A Marshall Islands-flagged oil and chemical tanker with several Indian crew members aboard was struck by an unidentified projectile while sailing through the Strait of Hormuz on Dec. 11, India’s Shipping Minister Sarbananda Sonowal said late Saturday.",
+      "publishedAt": "2026-12-13T05:46:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India Clears Parliament Expansion Law in Political Win for Modi",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-clears-parliament-expansion-law-in-political-win-for-modi",
+      "category": "finance",
+      "excerpt": "India has cleared the way to expand the lower house of Parliament by 50% and reserve a third of seats for women, handing Prime Minister Narendra Modi a major political victory.",
+      "publishedAt": "2026-12-13T03:53:13.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+      "category": "finance",
+      "excerpt": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported.",
+      "publishedAt": "2026-12-13T02:46:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+      "category": "finance",
+      "excerpt": "Indian stocks are close to salvaging a bruising year, keeping alive the prospect of a historic winning streak next year. But an enduring comeback faces several tests.",
+      "publishedAt": "2026-12-13T02:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
+      "category": "finance",
+      "excerpt": "Most Australian homes put up for auction went unsold for a fifth straight week as the country’s housing market heads toward its deepest downturn in at least 40 years.",
+      "publishedAt": "2026-12-13T01:30:07.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+      "category": "finance",
+      "excerpt": "Few investments captured the boom and bust of this year’s artificial intelligence trade like a leveraged product betting on South Korean chipmaker SK Hynix Inc. Its spectacular rise and collapse offer a cautionary tale about the perils of chasing outsize returns, and are now reshaping the rules for ",
+      "publishedAt": "2026-12-13T00:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+      "category": "finance",
+      "excerpt": "Peru’s Senate voted to end a controversial permit that has allowed informal gold and copper miners to operate with loose requirements amid warnings that the lucrative practice had come to conceal organized crime.",
+      "publishedAt": "2026-12-12T20:45:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+      "category": "finance",
+      "excerpt": "Credit investors are growing more willing to buy or hold onto software company loans, recognizing that artificial intelligence will mint winners in the sector even as it clobbers others.",
+      "publishedAt": "2026-12-12T20:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Plunging US Bank Stocks Flash a Dangerous Sign for Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
+      "category": "finance",
+      "excerpt": "US banks sit at a unique place in the financial system, reaching consumers, businesses and the Washington policy apparatus. So when the stocks tank, it’s often a worrying sign for markets and the broader economy.",
+      "publishedAt": "2026-12-12T14:30:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
+      "category": "finance",
+      "excerpt": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Christopher Papakaliatis, Director, Writer, Actor, Adena Friedman, Nasdaq, Chair and CEO, Sadek Wah",
+      "publishedAt": "2026-12-12T16:51:04.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations",
+      "category": "finance",
+      "excerpt": "Serbia declared three days of national mourning as it investigates the cause, including possible sabotage, of a series of blasts at a large explosives manufacturer near Belgrade that killed at least 11 people and injured at least 1,770 people.",
+      "publishedAt": "2026-12-12T07:04:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Anduril CEO Says US Must Scale Up Weapons Production",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/anduril-ceo-says-us-must-scale-up-weapons-production-video",
+      "category": "finance",
+      "excerpt": "Anduril co-founder and CEO Brian Schimpf tells Bloomberg This Weekend hosts David Gura and Christina Ruffini why expanding US weapons production is critical to countering China’s military buildup and strengthening deterrence. Schimpf also discusses President Donald Trump’s proposed $1.5 trillion def",
+      "publishedAt": "2026-12-12T15:50:16.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Rubio and Vance Navigate Political Paths Beyond Trump",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/rubio-and-vance-navigate-political-paths-beyond-trump-video",
+      "category": "finance",
+      "excerpt": "Bloomberg News White House correspondent Jeff Mason joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to discuss Vice President JD Vance’s business roundtable ahead of the G-20 summit and how Vance and Secretary of State Marco Rubio are positioning t",
+      "publishedAt": "2026-12-12T15:42:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Trump-Xi Meeting Set to Dominate Miami G-20 Summit",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/trump-xi-meeting-set-to-dominate-miami-g-20-summit-video",
+      "category": "finance",
+      "excerpt": "Bloomberg News’ Mario Parker joins Bloomberg This Weekend hosts David Gura and Lisa Mateo, alongside Christina Ruffini in Miami, to preview the G-20 summit and discuss how Nvidia, chip export controls and the US-China trade truce could shape talks between Presidents Donald Trump and Xi Jinping. Park",
+      "publishedAt": "2026-12-12T15:38:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Ritholtz Sees Cybersecurity as a Major Market Risk",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/ritholtz-sees-cybersecurity-as-a-major-market-risk-video",
+      "category": "finance",
+      "excerpt": "Barry Ritholtz, co-founder and chief investment officer of Ritholtz Wealth Management, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss market resilience amid Nvidia-related volatility, the Federal Reserve’s latest interest rate increase and declining oil prices. Ritholtz also",
+      "publishedAt": "2026-12-12T15:36:46.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "AI Boom Spurs ‘Revenge of the Physical World’",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/ai-boom-spurs-revenge-of-the-physical-world-video",
+      "category": "finance",
+      "excerpt": "I Squared Capital founder and Chairman Sadek Wahba joins Bloomberg This Weekend from Miami with host Christina Ruffini to discuss the long-term investment opportunities in AI and the growing demand for power, data centers and physical infrastructure. Wahba explains why his firm favors smaller data c",
+      "publishedAt": "2026-12-12T14:48:12.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Netflix’s Greek Hit Highlights Global Streaming Appeal",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/netflix-s-greek-hit-highlights-global-streaming-appeal-video",
+      "category": "finance",
+      "excerpt": "Christopher Papakaliatis, creator, director and star of Netflix’s Maestro in Blue, joins Bloomberg This Weekend host Lisa Mateo to discuss the Greek television series’ international success ahead of its fourth and final season. Papakaliatis explores the business appeal of international programming f",
+      "publishedAt": "2026-12-12T14:33:47.000Z"
+    }
+  ]
+}

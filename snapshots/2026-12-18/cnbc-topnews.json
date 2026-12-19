@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-18T15:15:58.996Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 118,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "category": "finance",
+      "excerpt": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "publishedAt": "2026-12-18T14:43:00.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "category": "finance",
+      "excerpt": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "publishedAt": "2026-12-18T15:02:49.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+      "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "category": "finance",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T15:15:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
+      "category": "finance",
+      "excerpt": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+      "publishedAt": "2026-12-18T10:34:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "category": "finance",
+      "excerpt": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+      "publishedAt": "2026-12-17T21:15:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "category": "finance",
+      "excerpt": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "publishedAt": "2026-12-18T14:48:16.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "category": "finance",
+      "excerpt": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
+      "publishedAt": "2026-12-18T14:32:46.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+      "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "category": "finance",
+      "excerpt": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+      "publishedAt": "2026-12-18T15:08:54.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "category": "finance",
+      "excerpt": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+      "publishedAt": "2026-12-18T12:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "category": "finance",
+      "excerpt": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+      "publishedAt": "2026-12-17T22:15:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+      "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "category": "finance",
+      "excerpt": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
+      "publishedAt": "2026-12-18T14:21:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "category": "finance",
+      "excerpt": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+      "publishedAt": "2026-12-18T11:51:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "category": "finance",
+      "excerpt": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.",
+      "publishedAt": "2026-12-18T14:05:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
+      "url": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "category": "finance",
+      "excerpt": "Media companies pay big money to add star athletes to their broadcast booths. But there's a growing industry to train lesser-known athletes for such roles.",
+      "publishedAt": "2026-12-18T14:38:46.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "category": "finance",
+      "excerpt": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+      "publishedAt": "2026-12-18T14:54:36.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+      "url": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
+      "category": "finance",
+      "excerpt": "Alternative asset managers have long wanted to edge into 401(k)-type plans. A new Labor Department rule aims to grant more access.",
+      "publishedAt": "2026-12-18T13:15:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Our top 10 things to watch in the stock market Friday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "category": "finance",
+      "excerpt": "Micron shares are falling after earnings didn't check all our boxes.",
+      "publishedAt": "2026-12-18T14:02:18.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "category": "finance",
+      "excerpt": "Shares could pop despite expiring lock-ups and hedge fund dumping.",
+      "publishedAt": "2026-12-18T15:00:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+      "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+      "category": "finance",
+      "excerpt": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+      "publishedAt": "2026-12-17T23:33:36.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "category": "finance",
+      "excerpt": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
+      "publishedAt": "2026-12-18T13:24:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+      "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+      "category": "finance",
+      "excerpt": "SpaceX’s federal contracts have surged under Trump as Defense Secretary Pete Hegseth has tapped Elon Musk to help shape the Pentagon’s technology strategy.",
+      "publishedAt": "2026-12-17T21:40:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "category": "finance",
+      "excerpt": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+      "publishedAt": "2026-12-17T21:33:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "category": "finance",
+      "excerpt": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+      "publishedAt": "2026-12-17T23:15:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+      "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+      "category": "finance",
+      "excerpt": "Both brands are owned by Volkswagen Group, which has plans to grow its U.S. presence in the years ahead as part of a turnaround plan for the German automaker.",
+      "publishedAt": "2026-12-17T18:10:00.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+      "category": "finance",
+      "excerpt": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+      "publishedAt": "2026-12-17T18:01:52.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+      "url": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+      "category": "finance",
+      "excerpt": "Daniela Amodei, the co-founder and president of Anthropic, is now the richest self-made woman in America, worth roughly $32 billion.",
+      "publishedAt": "2026-12-17T20:56:22.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "category": "finance",
+      "excerpt": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+      "publishedAt": "2026-12-17T19:58:18.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+      "url": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+      "category": "finance",
+      "excerpt": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
+      "publishedAt": "2026-12-17T22:55:07.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "How managers can coach their teams as AI changes the job",
+      "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "category": "finance",
+      "excerpt": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "publishedAt": "2026-12-18T12:36:59.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+      "category": "finance",
+      "excerpt": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.",
+      "publishedAt": "2026-12-18T06:19:28.000Z"
+    }
+  ]
+}

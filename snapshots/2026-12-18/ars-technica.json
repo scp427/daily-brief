@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-18T15:15:58.602Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 195,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "category": "tech",
+      "excerpt": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "publishedAt": "2026-12-18T12:00:01.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "category": "tech",
+      "excerpt": "OpenAI canceled plans to unveil the gadget this year.",
+      "publishedAt": "2026-12-17T21:45:45.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "category": "tech",
+      "excerpt": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "publishedAt": "2026-12-17T20:51:14.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "category": "tech",
+      "excerpt": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "publishedAt": "2026-12-17T19:51:27.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "category": "tech",
+      "excerpt": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+      "publishedAt": "2026-12-17T19:18:22.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+      "category": "tech",
+      "excerpt": "TikTok plans to appeal the Digital Services Act ruling.",
+      "publishedAt": "2026-12-17T18:46:25.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "category": "tech",
+      "excerpt": "Is it worth putting some extra power into a standard commuter bike package?",
+      "publishedAt": "2026-12-17T17:57:09.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "category": "tech",
+      "excerpt": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+      "publishedAt": "2026-12-17T17:03:13.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "category": "tech",
+      "excerpt": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
+      "publishedAt": "2026-12-17T16:51:38.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "category": "tech",
+      "excerpt": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
+      "publishedAt": "2026-12-17T14:10:45.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "category": "tech",
+      "excerpt": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+      "publishedAt": "2026-12-17T13:00:01.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "ESA member states approve 1% of funding required for human spaceflight program",
+      "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+      "category": "tech",
+      "excerpt": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+      "publishedAt": "2026-12-17T12:15:24.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "category": "tech",
+      "excerpt": "Experts explain why open models don’t work quite like open source software.",
+      "publishedAt": "2026-12-17T12:00:05.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "category": "tech",
+      "excerpt": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "publishedAt": "2026-12-16T19:46:55.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "category": "tech",
+      "excerpt": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "publishedAt": "2026-12-16T18:47:34.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "category": "tech",
+      "excerpt": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+      "publishedAt": "2026-12-16T17:49:10.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "category": "tech",
+      "excerpt": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "publishedAt": "2026-12-16T15:14:56.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Everyone's pivoting to military space—except this deep space startup",
+      "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+      "category": "tech",
+      "excerpt": "Can one build a profitable space company whose primary purpose is space exploration?",
+      "publishedAt": "2026-12-16T14:43:16.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "category": "tech",
+      "excerpt": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "publishedAt": "2026-12-16T12:15:53.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+      "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+      "category": "tech",
+      "excerpt": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+      "publishedAt": "2026-12-15T23:33:33.000Z"
+    }
+  ]
+}

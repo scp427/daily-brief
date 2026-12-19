@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-13T09:45:33.507Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 111,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "New law bans Japanese princess from becoming empress, prompting protests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "category": "politics",
+      "excerpt": "Admirers of Japan's beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday. But a new law prevents that.",
+      "publishedAt": "2026-12-13T09:07:25.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Massive explosion rips through Serbian sky early Saturday morning",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+      "category": "politics",
+      "excerpt": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
+      "publishedAt": "2026-12-12T23:15:10.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+      "category": "politics",
+      "excerpt": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
+      "publishedAt": "2026-12-12T22:35:46.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "category": "politics",
+      "excerpt": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "publishedAt": "2026-12-12T14:05:15.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Will the UN enter the new year without a secretary-general?",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
+      "category": "politics",
+      "excerpt": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days",
+      "publishedAt": "2026-12-12T12:40:41.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+      "category": "politics",
+      "excerpt": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.",
+      "publishedAt": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+      "category": "politics",
+      "excerpt": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
+      "publishedAt": "2026-12-12T09:18:01.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+      "category": "politics",
+      "excerpt": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
+      "publishedAt": "2026-12-11T22:05:31.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+      "category": "politics",
+      "excerpt": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art.",
+      "publishedAt": "2026-12-11T18:26:52.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Indonesia elects new vice president as authorities probe alleged plot",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+      "category": "politics",
+      "excerpt": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+      "publishedAt": "2026-12-11T13:55:39.000Z"
+    }
+  ]
+}

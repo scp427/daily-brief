@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "simonwillison",
+  "fetchedAt": "2026-12-18T15:15:58.677Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 111,
+  "items": [
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T08:03:51.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T07:10:13.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T00:27:27.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T22:32:19.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T21:14:21.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T01:02:01.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T00:42:42.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-16T23:54:15.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-16T22:37:40.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-16T22:17:40.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-16T16:35:00.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-16T05:30:37.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-15T23:54:07.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-15T22:58:14.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-15T22:50:58.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-15T22:27:05.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-15T15:58:40.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-14T23:52:55.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-14T23:01:10.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-14T22:41:58.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-13T23:45:15.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-13T22:16:51.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-12T23:54:53.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-12T23:35:39.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-11T23:52:35.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-11T22:30:41.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-11T21:16:05.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-11T08:30:19.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-10T23:29:13.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-10T23:17:18.000Z"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-18T15:15:59.664Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 118,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "category": "politics",
+      "excerpt": "António Guterres says he's \"deeply troubled by the state of our world,\" but keeps an \"abiding faith in the power of multilateralism,\" as he prepares to leave the job of U.N. chief at the end of the month.",
+      "publishedAt": "2026-12-18T11:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+      "category": "politics",
+      "excerpt": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+      "category": "politics",
+      "excerpt": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+      "publishedAt": "2026-12-18T09:06:24.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+      "category": "politics",
+      "excerpt": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+      "publishedAt": "2026-12-17T22:09:22.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "category": "politics",
+      "excerpt": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+      "publishedAt": "2026-12-17T12:13:24.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "category": "politics",
+      "excerpt": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+      "publishedAt": "2026-12-17T10:22:33.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+      "category": "politics",
+      "excerpt": "Four states are invoking longstanding law to address the risks of advanced AI. New Mexico Attorney General Raúl Torrez explains their legal strategy.",
+      "publishedAt": "2026-12-17T09:26:44.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Is Cuba next? Trump ramps up pressure on Havana",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
+      "category": "politics",
+      "excerpt": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+      "publishedAt": "2026-12-17T09:21:11.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+      "category": "politics",
+      "excerpt": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+      "publishedAt": "2026-12-16T23:35:16.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "category": "politics",
+      "excerpt": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+      "publishedAt": "2026-12-16T20:51:51.000Z"
+    }
+  ]
+}

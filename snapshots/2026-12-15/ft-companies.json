@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-15T15:59:02.867Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 372,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "UK regulator ditches £9.1bn car finance compensation scheme",
+      "url": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+      "publishedAt": "2026-12-15T14:26:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK government scraps low-emissions hydrogen target",
+      "url": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was ‘misaligned’",
+      "publishedAt": "2026-12-15T14:01:14.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Thames Water falls behind on critical infrastructure upgrades",
+      "url": "https://www.ft.com/content/b3f71542-b225-49a4-9b1a-b551458f5f6e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Water regulator Ofwat says embattled utility is tackling a significant backlog of work",
+      "publishedAt": "2026-12-15T13:41:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "BP shrinks oil output in CEO’s strategy overhaul",
+      "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
+      "publishedAt": "2026-12-15T13:38:04.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
+      "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Carmaker will roll out assisted driving software after countries representing two-thirds of EU population vote in favour",
+      "publishedAt": "2026-12-15T12:34:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Armani nears stake sale deal valuing group at up to €5.5bn",
+      "url": "https://www.ft.com/content/18d3cba8-6c01-4108-9828-909259d719fa?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Fashion group close to selling 15% to buyers including L’Oréal in accordance with late founder’s will",
+      "publishedAt": "2026-12-15T12:19:45.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Europe’s power solidarity put to the test",
+      "url": "https://www.ft.com/content/14e73304-ea6a-46d6-b638-52a7d205f52f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Silicon Valley goes big on LNG",
+      "publishedAt": "2026-12-15T12:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "India’s top court asks government for Air India crash report",
+      "url": "https://www.ft.com/content/87b6050f-ad26-45c4-859d-98ab80e9c55d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Lawyers representing pilot’s father ask Supreme Court to review findings to prevent leaks",
+      "publishedAt": "2026-12-15T11:13:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "BlackRock-backed US utility seeks 18% rate rise after price freeze expires",
+      "url": "https://www.ft.com/content/86456843-6a53-4517-b295-d653ebf0b906?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Minnesota Power filed request day after expiry of moratorium imposed as a condition of its $6.2bn takeover",
+      "publishedAt": "2026-12-15T11:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US probes food and agricultural producers over surging prices",
+      "url": "https://www.ft.com/content/9dee9393-969e-438e-bc1d-5d38dcf11190?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Republicans are under pressure to make groceries cheaper, but few believe the actions will have an impact",
+      "publishedAt": "2026-12-15T11:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Winning streak for US banks fades as threats to lenders’ profits mount",
+      "url": "https://www.ft.com/content/9aa76620-9cfd-4af2-bebd-14f9ebaa8c3e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "KBW Bank Index slides 22% since August peak as fears rise over higher interest rates and cyber risks",
+      "publishedAt": "2026-12-15T11:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: State Street explores deals for UBS businesses",
+      "url": "https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Putin’s G20 appearance and Dubai investors’ woes",
+      "publishedAt": "2026-12-15T10:30:53.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "PwC International hits roadblock in bid to escape $8.4bn Evergrande claim",
+      "url": "https://www.ft.com/content/8e13df01-23dc-4d41-8c51-4fbf6e4e135f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Hong Kong judge rejects argument that cited British band The 1975 as precedent",
+      "publishedAt": "2026-12-15T10:24:59.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Burnham promises chip investment as part of AI plan",
+      "url": "https://www.ft.com/content/b07a4ca6-6039-485a-8ceb-5f51c7cbdb9d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "PM pledges to use technology across public services and the economy to increase productivity and improve medical care and education",
+      "publishedAt": "2026-12-15T09:44:45.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Berlin police start evicting historic squat after battle with UK landlord",
+      "url": "https://www.ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Rigaer Straße 94 became a symbol of leftwing resistance to private real estate developers",
+      "publishedAt": "2026-12-15T09:20:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "AstraZeneca to buy biotech Rhythm for $11.2bn",
+      "url": "https://www.ft.com/content/bee788d5-43d1-455b-bb65-fca571c01a8f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Deal bolsters rare diseases drug pipeline at UK-headquartered drugmaker",
+      "publishedAt": "2026-12-15T07:19:04.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "South Korea takes on ChatGPT with its own free AI service",
+      "url": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Ministers want Modu AI to be ‘a friend . . . and a helper’ in everyday life amid battle to compete with US and China",
+      "publishedAt": "2026-12-15T07:06:43.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Hargreaves Lansdown delays plans for new ‘Platinum’ service after hack",
+      "url": "https://www.ft.com/content/87e9d3b1-e293-48aa-bb46-1cba41f74101?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Investment firm is working on plans to offer wealth management services to affluent clients",
+      "publishedAt": "2026-12-15T05:00:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Serbia blast intensifies Europe’s ammunition shortage",
+      "url": "https://www.ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Arms factory in Barič was one of two major facilities in Europe capable of producing chemicals for shells, mines and attack drones",
+      "publishedAt": "2026-12-15T05:00:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Sensodyne maker Haleon needs a minty-fresh new approach",
+      "url": "https://www.ft.com/content/8bc3759a-70f8-4ce7-8bcd-cda83a6b3dc9?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Sometimes, a breath of fresh air can help clear up those managerial headaches",
+      "publishedAt": "2026-12-15T05:00:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Masa Son’s AI stress test",
+      "url": "https://www.ft.com/content/28a8f10a-e0d0-45af-b111-14c6f3314020?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The SoftBank boss has been forced on to the defensive",
+      "publishedAt": "2026-12-15T05:00:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "State Street explores deals for UBS businesses",
+      "url": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules",
+      "publishedAt": "2026-12-15T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK ‘regulating a world which doesn’t exist any more’ after blocking £2bn merger",
+      "url": "https://www.ft.com/content/0425a13e-1361-4278-a3fd-98d20500cc38?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Telefónica boss says Britain is behind EU in addressing its dependence on US tech",
+      "publishedAt": "2026-12-15T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
+      "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
+      "publishedAt": "2026-12-15T05:00:17.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Jet2 is taking a holiday flight through turbulence",
+      "url": "https://www.ft.com/content/83e607d2-6fa4-47f0-98c9-dc6100eddb0f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The Leeds-based leisure airline faces growing competition and rising costs as it expands south",
+      "publishedAt": "2026-12-15T05:00:17.000Z"
+    }
+  ]
+}
