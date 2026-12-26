@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-21T01:30:37.124Z",
+  "ok": true,
+  "itemCount": 14,
+  "durationMs": 363,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "category": "tech",
+      "excerpt": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "meta": "Python · ★ 4,289 · 🍴 389 · 📈 1,240 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "category": "tech",
+      "excerpt": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "meta": "JavaScript · ★ 835 · 🍴 328 · 📈 327 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "category": "tech",
+      "excerpt": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "meta": "TypeScript · ★ 6,923 · 🍴 456 · 📈 1,369 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "category": "tech",
+      "excerpt": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "meta": "TypeScript · ★ 23,359 · 🍴 2,065 · 📈 57 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "category": "tech",
+      "excerpt": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "meta": "Rust · ★ 23,075 · 🍴 2,729 · 📈 180 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "category": "tech",
+      "excerpt": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "meta": "C · ★ 25,053 · 🍴 2,460 · 📈 202 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "category": "tech",
+      "excerpt": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "meta": "Python · ★ 52,800 · 🍴 7,647 · 📈 613 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "category": "tech",
+      "excerpt": "",
+      "meta": "Python · ★ 30,945 · 🍴 3,079 · 📈 352 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "category": "tech",
+      "excerpt": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "meta": "Python · ★ 12,979 · 🍴 1,842 · 📈 188 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "category": "tech",
+      "excerpt": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "meta": "Rust · ★ 11,806 · 🍴 942 · 📈 533 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "category": "tech",
+      "excerpt": "High performance self-hosted photo and video management solution.",
+      "meta": "TypeScript · ★ 122,986 · 🍴 7,980 · 📈 682 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "category": "tech",
+      "excerpt": "The #1 Open Source Pentest Harness",
+      "meta": "TypeScript · ★ 2,984 · 🍴 545 · 📈 511 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "ZigZagBoi1/V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "category": "tech",
+      "excerpt": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "meta": "Assembly · ★ 946 · 🍴 177 · 📈 42 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "category": "tech",
+      "excerpt": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "meta": "Python · ★ 131,544 · 🍴 14,816 · 📈 659 stars today"
+    }
+  ]
+}

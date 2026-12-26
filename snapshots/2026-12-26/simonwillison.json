@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "simonwillison",
+  "fetchedAt": "2026-12-26T15:11:55.356Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 168,
+  "items": [
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-26T05:10:47.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-25T15:45:33.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-25T11:31:54.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-25T08:57:27.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-24T22:58:15.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-23T23:55:15.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-23T10:29:47.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-22T23:58:27.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-22T23:57:20.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-22T23:53:09.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-22T23:49:26.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-21T23:59:32.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-21T23:47:39.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-21T20:27:51.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-21T04:55:00.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-20T22:50:17.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-19T23:56:01.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-19T21:53:24.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T21:31:00.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T19:58:31.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T19:54:46.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T17:30:39.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T15:33:37.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T08:03:51.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T07:10:13.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-18T00:27:27.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T22:32:19.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T21:14:21.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T01:02:01.000Z"
+    },
+    {
+      "sourceId": "simonwillison",
+      "title": "re2-pyodide v1.1.20261208",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+      "category": "tech",
+      "excerpt": "",
+      "publishedAt": "2026-12-17T00:42:42.000Z"
+    }
+  ]
+}

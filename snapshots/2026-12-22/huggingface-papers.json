@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-22T15:45:31.392Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 229,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "url": "https://huggingface.co/papers/2612.34628",
+      "category": "tech",
+      "excerpt": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a ",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 156"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "category": "tech",
+      "excerpt": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs ",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "meta": "👍 122"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Ichnia: From General to Medical Deep Research",
+      "url": "https://huggingface.co/papers/2612.34550",
+      "category": "tech",
+      "excerpt": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recomm",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 43"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Keep Moving, Robot",
+      "url": "https://huggingface.co/papers/2612.35234",
+      "category": "tech",
+      "excerpt": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 35"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+      "url": "https://huggingface.co/papers/2612.33656",
+      "category": "tech",
+      "excerpt": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "meta": "👍 34"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+      "url": "https://huggingface.co/papers/2612.34071",
+      "category": "tech",
+      "excerpt": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a si",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 34"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+      "url": "https://huggingface.co/papers/2612.34577",
+      "category": "tech",
+      "excerpt": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 32"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "url": "https://huggingface.co/papers/2612.29342",
+      "category": "tech",
+      "excerpt": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinder",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "meta": "👍 32"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+      "url": "https://huggingface.co/papers/2612.32326",
+      "category": "tech",
+      "excerpt": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured.",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "meta": "👍 18"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories",
+      "url": "https://huggingface.co/papers/2612.34082",
+      "category": "tech",
+      "excerpt": "To run quantum experiments autonomously, AI agents must design circuits, adapt them to hardware constraints, and use noisy measurements to decide what to test next. Existing benchmarks rarely assess whether agents that excel at circuit design can also infer physical parameters from experimental data",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
+      "url": "https://huggingface.co/papers/2612.33947",
+      "category": "tech",
+      "excerpt": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction t",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.35146",
+      "category": "tech",
+      "excerpt": "We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot ",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+      "url": "https://huggingface.co/papers/2612.08468",
+      "category": "tech",
+      "excerpt": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, location, and links across recordings. We ",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+      "url": "https://huggingface.co/papers/2612.32252",
+      "category": "tech",
+      "excerpt": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "url": "https://huggingface.co/papers/2612.31362",
+      "category": "tech",
+      "excerpt": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+      "url": "https://huggingface.co/papers/2612.25624",
+      "category": "tech",
+      "excerpt": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream m",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Waifu2D: We Animate Illustrations For You",
+      "url": "https://huggingface.co/papers/2612.20310",
+      "category": "tech",
+      "excerpt": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system tha",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing",
+      "url": "https://huggingface.co/papers/2612.35160",
+      "category": "tech",
+      "excerpt": "In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text. Despite extensive research on AI-generated text detection, existing",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "url": "https://huggingface.co/papers/2612.35038",
+      "category": "tech",
+      "excerpt": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answe",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+      "url": "https://huggingface.co/papers/2612.33569",
+      "category": "tech",
+      "excerpt": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+      "url": "https://huggingface.co/papers/2612.31529",
+      "category": "tech",
+      "excerpt": "Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when the",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+      "url": "https://huggingface.co/papers/2612.33053",
+      "category": "tech",
+      "excerpt": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancin",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Large language models tailor political information to users' stated and inferred beliefs",
+      "url": "https://huggingface.co/papers/2612.29217",
+      "category": "tech",
+      "excerpt": "As LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one random draw from the ma",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "url": "https://huggingface.co/papers/2612.30011",
+      "category": "tech",
+      "excerpt": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devote",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation",
+      "url": "https://huggingface.co/papers/2612.31544",
+      "category": "tech",
+      "excerpt": "Recent advances in generative models and agentic workflows make it increasingly feasible to automate game creation. Existing systems, however, mostly produce isolated assets, scenes, or games built around a single gameplay pattern, and a scene that looks right is often not playable. We present GameC",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Reframing GUI Grounding as Intent-Level Object Detection",
+      "url": "https://huggingface.co/papers/2612.32063",
+      "category": "tech",
+      "excerpt": "Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial de",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+      "url": "https://huggingface.co/papers/2612.34622",
+      "category": "tech",
+      "excerpt": "We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 b",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.33907",
+      "category": "tech",
+      "excerpt": "Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, ye",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+      "url": "https://huggingface.co/papers/2612.35187",
+      "category": "tech",
+      "excerpt": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per q",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://huggingface.co/papers/2612.29781",
+      "category": "tech",
+      "excerpt": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps,",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "meta": "👍 3"
+    }
+  ]
+}

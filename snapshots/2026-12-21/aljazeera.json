@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "aljazeera",
+  "fetchedAt": "2026-12-21T01:30:38.844Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 148,
+  "items": [
+    {
+      "sourceId": "aljazeera",
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "publishedAt": "2026-12-21T00:51:23.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Cyberattack targets Libya’s government websites, disrupts services",
+      "url": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Technical teams are investigating the cyberattack on Libya's servers as its origins and full impact remain unclear.",
+      "publishedAt": "2026-12-21T00:37:47.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Why Mahamid Arabs are fleeing Niger for Nigeria",
+      "url": "https://www.aljazeera.com/news/2026/12/21/why-mahamid-arabs-are-fleeing-niger-for-nigeria?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Families sheltering in northeastern Nigeria say they were forced to abandon their homes and livelihoods.",
+      "publishedAt": "2026-12-21T00:10:26.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait.",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Students narrowly escape university fire in Hama, Syria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+      "publishedAt": "2026-12-20T23:46:22.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+      "publishedAt": "2026-12-20T23:32:15.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+      "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+      "publishedAt": "2026-12-20T23:31:06.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal.",
+      "publishedAt": "2026-12-20T22:28:58.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "What will the end of the UN mission in Lebanon mean?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+      "publishedAt": "2026-12-20T21:16:55.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
+      "publishedAt": "2026-12-20T20:47:08.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Local New York governments sue Trump over Lake Ontario name change",
+      "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
+      "publishedAt": "2026-12-20T20:40:02.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.",
+      "publishedAt": "2026-12-20T20:19:08.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.",
+      "publishedAt": "2026-12-20T20:01:23.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
+      "publishedAt": "2026-12-20T19:32:57.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+      "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.",
+      "publishedAt": "2026-12-20T18:37:44.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.",
+      "publishedAt": "2026-12-20T18:33:17.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.",
+      "publishedAt": "2026-12-20T18:25:29.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.",
+      "publishedAt": "2026-12-20T18:09:55.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+      "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.",
+      "publishedAt": "2026-12-20T17:55:17.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.",
+      "publishedAt": "2026-12-20T17:46:07.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The WHO chief calls for a ceasefire during his visit to an Ebola-hit district in eastern DRC.",
+      "publishedAt": "2026-12-20T17:39:17.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July.",
+      "publishedAt": "2026-12-20T16:46:28.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Jordan has executed nine people convicted of terrorism-related crimes.",
+      "publishedAt": "2026-12-20T16:39:47.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians.",
+      "publishedAt": "2026-12-20T16:17:54.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Fourth baby dies from severe cold in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk.",
+      "publishedAt": "2026-12-20T16:02:09.000Z"
+    }
+  ]
+}

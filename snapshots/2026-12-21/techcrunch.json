@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-21T01:30:38.015Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 128,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "category": "tech",
+      "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "publishedAt": "2026-12-21T01:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "category": "tech",
+      "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
+      "publishedAt": "2026-12-20T21:48:42.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "category": "tech",
+      "excerpt": "The House could take up the bill on Monday.",
+      "publishedAt": "2026-12-20T21:05:06.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The underrated pleasures of an internet radio",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "category": "tech",
+      "excerpt": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "publishedAt": "2026-12-20T18:34:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "category": "tech",
+      "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "publishedAt": "2026-12-20T17:26:34.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "category": "tech",
+      "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "publishedAt": "2026-12-20T17:05:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "category": "tech",
+      "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "publishedAt": "2026-12-20T16:10:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "category": "tech",
+      "excerpt": "NYC passed a separate ban on December 12.",
+      "publishedAt": "2026-12-19T21:26:42.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "category": "tech",
+      "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "publishedAt": "2026-12-19T20:43:28.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "category": "tech",
+      "excerpt": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "category": "tech",
+      "excerpt": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "publishedAt": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "category": "tech",
+      "excerpt": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "publishedAt": "2026-12-19T17:23:18.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Cybersecurity leaders are not alright",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "category": "tech",
+      "excerpt": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "publishedAt": "2026-12-19T02:45:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "category": "tech",
+      "excerpt": "The dire wolf story is coming apart.",
+      "publishedAt": "2026-12-19T01:10:18.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "category": "tech",
+      "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "publishedAt": "2026-12-18T23:43:27.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "category": "tech",
+      "excerpt": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
+      "publishedAt": "2026-12-18T22:30:13.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "category": "tech",
+      "excerpt": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "publishedAt": "2026-12-18T22:19:44.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "category": "tech",
+      "excerpt": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "publishedAt": "2026-12-18T20:48:26.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+      "category": "tech",
+      "excerpt": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
+      "publishedAt": "2026-12-18T19:29:10.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "category": "tech",
+      "excerpt": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "publishedAt": "2026-12-18T17:04:15.000Z"
+    }
+  ]
+}

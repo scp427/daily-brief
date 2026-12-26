@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-22T15:45:32.122Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 207,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "category": "tech",
+      "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "publishedAt": "2026-12-22T15:45:15.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "category": "tech",
+      "excerpt": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "publishedAt": "2026-12-22T15:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "category": "tech",
+      "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "publishedAt": "2026-12-22T13:33:18.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "category": "tech",
+      "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "publishedAt": "2026-12-21T21:55:48.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "category": "tech",
+      "excerpt": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "publishedAt": "2026-12-21T21:46:02.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "category": "tech",
+      "excerpt": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "publishedAt": "2026-12-21T21:41:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "category": "tech",
+      "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "publishedAt": "2026-12-21T21:35:40.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "category": "tech",
+      "excerpt": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "publishedAt": "2026-12-21T21:31:09.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "category": "tech",
+      "excerpt": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "publishedAt": "2026-12-21T20:14:47.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "category": "tech",
+      "excerpt": "Pricing will remain the same for both models.",
+      "publishedAt": "2026-12-21T19:30:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "category": "tech",
+      "excerpt": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "publishedAt": "2026-12-21T18:13:37.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "category": "tech",
+      "excerpt": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "publishedAt": "2026-12-21T18:05:35.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "category": "tech",
+      "excerpt": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "publishedAt": "2026-12-21T17:42:29.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "category": "tech",
+      "excerpt": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "publishedAt": "2026-12-21T17:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "category": "tech",
+      "excerpt": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "publishedAt": "2026-12-21T16:42:11.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "category": "tech",
+      "excerpt": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+      "publishedAt": "2026-12-21T14:56:40.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "category": "tech",
+      "excerpt": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "publishedAt": "2026-12-21T14:52:36.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "category": "tech",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "publishedAt": "2026-12-21T14:34:10.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "category": "tech",
+      "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "publishedAt": "2026-12-21T01:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "category": "tech",
+      "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
+      "publishedAt": "2026-12-20T21:48:42.000Z"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-26T15:11:54.650Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 424,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "category": "tech",
+      "excerpt": "125 points · 56 comments",
+      "publishedAt": "2026-12-26T13:08:10.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "category": "tech",
+      "excerpt": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful!Would anyone recommend another solution?",
+      "publishedAt": "2026-12-26T10:26:18.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "category": "tech",
+      "excerpt": "141 points · 80 comments",
+      "publishedAt": "2026-12-26T13:05:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: Why are phone networks not compromised yet?",
+      "url": "https://news.ycombinator.com/item?id=51061126",
+      "category": "tech",
+      "excerpt": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe &#x2F; how haven&#x27;t we heard of any major incidents yet?",
+      "publishedAt": "2026-12-26T14:04:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "category": "tech",
+      "excerpt": "1285 points · 459 comments",
+      "publishedAt": "2026-12-25T18:01:56.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "url": "https://status.gem.com",
+      "category": "tech",
+      "excerpt": "6 points · 0 comments",
+      "publishedAt": "2026-12-26T14:28:07.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "category": "tech",
+      "excerpt": "702 points · 602 comments",
+      "publishedAt": "2026-12-25T21:29:57.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "category": "tech",
+      "excerpt": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you re",
+      "publishedAt": "2026-12-25T19:53:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "category": "tech",
+      "excerpt": "120 points · 71 comments",
+      "publishedAt": "2026-12-26T06:49:32.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "StarCraft 2 WannaCry Malware: Map Publishing Disabled",
+      "url": "https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305",
+      "category": "tech",
+      "excerpt": "46 points · 22 comments",
+      "publishedAt": "2026-12-26T13:43:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "category": "tech",
+      "excerpt": "43 points · 8 comments",
+      "publishedAt": "2026-12-26T08:55:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "url": "https://9mothers.com/careers",
+      "category": "tech",
+      "excerpt": "1 points · 0 comments",
+      "publishedAt": "2026-12-26T12:00:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "category": "tech",
+      "excerpt": "114 points · 69 comments",
+      "publishedAt": "2026-12-26T00:39:14.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Bitter Lesson of Biology",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "category": "tech",
+      "excerpt": "5 points · 1 comments",
+      "publishedAt": "2026-12-26T14:51:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "category": "tech",
+      "excerpt": "403 points · 136 comments",
+      "publishedAt": "2026-12-25T15:49:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "category": "tech",
+      "excerpt": "13 points · 3 comments",
+      "publishedAt": "2026-12-26T14:19:02.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "category": "tech",
+      "excerpt": "303 points · 150 comments",
+      "publishedAt": "2026-12-25T04:38:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A Year of GrapheneOS",
+      "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+      "category": "tech",
+      "excerpt": "34 points · 17 comments",
+      "publishedAt": "2026-12-26T12:09:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-...",
+      "publishedAt": "2026-12-25T18:32:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "category": "tech",
+      "excerpt": "704 points · 218 comments",
+      "publishedAt": "2026-12-25T13:35:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "category": "tech",
+      "excerpt": "124 points · 135 comments",
+      "publishedAt": "2026-12-26T06:21:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "category": "tech",
+      "excerpt": "61 points · 22 comments",
+      "publishedAt": "2026-12-26T06:32:15.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "150 Years of the Telephone",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "category": "tech",
+      "excerpt": "116 points · 36 comments",
+      "publishedAt": "2026-12-25T22:34:07.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "category": "tech",
+      "excerpt": "248 points · 84 comments",
+      "publishedAt": "2026-12-25T09:12:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "category": "tech",
+      "excerpt": "144 points · 71 comments",
+      "publishedAt": "2026-12-25T17:57:49.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "category": "tech",
+      "excerpt": "154 points · 17 comments",
+      "publishedAt": "2026-12-25T17:44:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "category": "tech",
+      "excerpt": "228 points · 109 comments",
+      "publishedAt": "2026-12-25T18:26:27.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I Built a Ruby Compiler",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "category": "tech",
+      "excerpt": "173 points · 101 comments",
+      "publishedAt": "2026-12-25T20:05:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "category": "tech",
+      "excerpt": "1468 points · 168 comments",
+      "publishedAt": "2026-12-23T17:13:48.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "category": "tech",
+      "excerpt": "1983 points · 707 comments",
+      "publishedAt": "2026-12-23T19:17:45.000Z"
+    }
+  ]
+}

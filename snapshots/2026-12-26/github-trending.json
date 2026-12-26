@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-26T15:11:55.330Z",
+  "ok": true,
+  "itemCount": 14,
+  "durationMs": 1217,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "category": "tech",
+      "excerpt": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "meta": "Python · ★ 19,041 · 🍴 2,667 · 📈 1,295 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "category": "tech",
+      "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "meta": "Python · ★ 7,801 · 🍴 752 · 📈 519 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "tech",
+      "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "meta": "Python · ★ 172,542 · 🍴 17,924 · 📈 1,280 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "category": "tech",
+      "excerpt": "Google's Operations Research tools:",
+      "meta": "C++ · ★ 15,087 · 🍴 2,662 · 📈 127 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "category": "tech",
+      "excerpt": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "meta": "Python · ★ 12,359 · 🍴 1,137 · 📈 1,377 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "category": "tech",
+      "excerpt": "",
+      "meta": "TypeScript · ★ 10,902 · 🍴 2,412 · 📈 251 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "category": "tech",
+      "excerpt": "The Open Standard for Generative UI",
+      "meta": "TypeScript · ★ 26,497 · 🍴 1,740 · 📈 910 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "category": "tech",
+      "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "meta": "Go · ★ 61,636 · 🍴 4,771 · 📈 437 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "category": "tech",
+      "excerpt": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "meta": "JavaScript · ★ 10,597 · 🍴 656 · 📈 736 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "category": "tech",
+      "excerpt": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "meta": "Python · ★ 6,241 · 🍴 793 · 📈 1,180 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "category": "tech",
+      "excerpt": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "meta": "Python · ★ 7,014 · 🍴 1,107 · 📈 33 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "category": "tech",
+      "excerpt": "An open source design system that's fully customizable and agent ready",
+      "meta": "TypeScript · ★ 37,692 · 🍴 2,863 · 📈 271 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "category": "tech",
+      "excerpt": "收录某些奇怪的视频。",
+      "meta": "JavaScript · ★ 6,167 · 🍴 385 · 📈 1,526 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "category": "tech",
+      "excerpt": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "meta": "Python · ★ 85,957 · 🍴 7,053 · 📈 51 stars today"
+    }
+  ]
+}

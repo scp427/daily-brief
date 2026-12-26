@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-26T15:11:54.543Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 305,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T04:30:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T13:41:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Grug Brained AI-Developer: An LLM appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T15:10:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Static site hosting, only slightly overengineered",
+      "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T10:22:50.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T20:11:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "C3 0.8.7 Released",
+      "url": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T09:41:11.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "My vibe-coded Go WiFi supplicant gets me online",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T08:41:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Comparing parallel functional array languages: Programming and performance",
+      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T04:50:51.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T15:02:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How BART works",
+      "url": "https://gaissmai.github.io/bart/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T14:38:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I Got an E-Ink Keychain Thing",
+      "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T22:47:48.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Happy Holidays to you and all of your folks",
+      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+      "category": "tech",
+      "excerpt": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)",
+      "publishedAt": "2026-12-24T15:44:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+      "category": "tech",
+      "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "publishedAt": "2026-12-25T16:41:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T13:56:29.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "10-411: Compilers for Machine Learning",
+      "url": "https://10-411.com/",
+      "category": "tech",
+      "excerpt": "Instructor: George Hotz Comments",
+      "publishedAt": "2026-12-26T11:55:25.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T15:02:29.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
+      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T02:30:13.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "IRC docs and links",
+      "url": "https://ircdocs.horse/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T05:03:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Dev Mystery Hunt",
+      "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+      "category": "tech",
+      "excerpt": "Hey all! I'm excited to announce Dev Mystery Hunt! It is a set of eight leisurely programming puzzles set in a silly retro MMO world, which you can solve in any programming language you want, in any order you want. Difficulty: I hand-crafted the puzzles to be below the difficulty level of Advent of ",
+      "publishedAt": "2026-12-25T18:02:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What makes a Quantum Programming Language?",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T17:32:22.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Distrobox 2.0.0 released (rewritten in Go)",
+      "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T12:41:56.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Futhark 1.0 released",
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T11:49:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T23:17:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Handwritten Digit Recognition",
+      "url": "https://code.jsoftware.com/wiki/Essays/Handwritten_Digit_Recognition",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T04:51:38.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "End Of An Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T14:42:59.000Z"
+    }
+  ]
+}

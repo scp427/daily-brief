@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-23T15:57:44.874Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 273,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "category": "tech",
+      "excerpt": "287 points · 82 comments",
+      "publishedAt": "2026-12-23T13:18:34.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "category": "tech",
+      "excerpt": "110 points · 17 comments",
+      "publishedAt": "2026-12-23T13:43:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "category": "tech",
+      "excerpt": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve develo",
+      "publishedAt": "2026-12-23T08:07:08.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
+      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "category": "tech",
+      "excerpt": "31 points · 38 comments",
+      "publishedAt": "2026-12-23T14:52:28.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "category": "tech",
+      "excerpt": "126 points · 23 comments",
+      "publishedAt": "2026-12-23T14:42:01.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+      "category": "tech",
+      "excerpt": "52 points · 3 comments",
+      "publishedAt": "2026-12-23T12:33:51.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "category": "tech",
+      "excerpt": "45 points · 25 comments",
+      "publishedAt": "2026-12-23T12:36:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "category": "tech",
+      "excerpt": "326 points · 101 comments",
+      "publishedAt": "2026-12-23T06:27:34.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "category": "tech",
+      "excerpt": "175 points · 59 comments",
+      "publishedAt": "2026-12-23T13:19:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "category": "tech",
+      "excerpt": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.AI will become the OS, and the OS will become an AI model that speaks machine",
+      "publishedAt": "2026-12-23T08:57:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "What Claude 3D Builds produces",
+      "url": "https://compilecad.com/claude-3d-builds",
+      "category": "tech",
+      "excerpt": "18 points · 14 comments",
+      "publishedAt": "2026-12-23T14:08:29.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "category": "tech",
+      "excerpt": "295 points · 34 comments",
+      "publishedAt": "2026-12-23T04:44:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Calgary Compression Challenge",
+      "url": "https://mattmahoney.net/dc/calgary.html",
+      "category": "tech",
+      "excerpt": "13 points · 0 comments",
+      "publishedAt": "2026-12-23T14:32:22.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "category": "tech",
+      "excerpt": "222 points · 88 comments",
+      "publishedAt": "2026-12-23T07:10:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "category": "tech",
+      "excerpt": "It got a lot of hype when it was announced, but I haven&#x27;t seen many mentions or opinions about it since then. I&#x27;m wondering if anyone has been using it for a long time and could share their experience.",
+      "publishedAt": "2026-12-23T11:29:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "C Appreciation: Curl",
+      "url": "https://aartaka.me/curl.html",
+      "category": "tech",
+      "excerpt": "45 points · 3 comments",
+      "publishedAt": "2026-12-22T03:05:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "category": "tech",
+      "excerpt": "146 points · 25 comments",
+      "publishedAt": "2026-12-23T07:44:01.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Learn You Galois Fields for Great Good",
+      "url": "https://xorvoid.com/galois_fields_for_great_good_00.html",
+      "category": "tech",
+      "excerpt": "77 points · 1 comments",
+      "publishedAt": "2026-12-22T05:10:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "category": "tech",
+      "excerpt": "13 points · 3 comments",
+      "publishedAt": "2026-12-23T14:00:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "category": "tech",
+      "excerpt": "57 points · 15 comments",
+      "publishedAt": "2026-12-23T12:58:14.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Langlands Lab",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "category": "tech",
+      "excerpt": "112 points · 51 comments",
+      "publishedAt": "2026-12-23T09:36:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Walkable Library of Alexandria (48 BC) in 154 KB of Procedural Three.js",
+      "url": "https://sunfield.dev/alexandria",
+      "category": "tech",
+      "excerpt": "16 points · 7 comments",
+      "publishedAt": "2026-12-23T13:25:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "category": "tech",
+      "excerpt": "On December 8, the page said:&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloud...By December 15 (the",
+      "publishedAt": "2026-12-23T00:28:03.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Cubicles",
+      "url": "https://karimmaassen.com/cubicles/",
+      "category": "tech",
+      "excerpt": "A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi&#x27;s Cookie, for those who remember.",
+      "publishedAt": "2026-12-23T11:58:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "category": "tech",
+      "excerpt": "131 points · 60 comments",
+      "publishedAt": "2026-12-23T07:02:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+      "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+      "category": "tech",
+      "excerpt": "53 points · 3 comments",
+      "publishedAt": "2026-12-21T13:45:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How the Clipboard Works (2022)",
+      "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+      "category": "tech",
+      "excerpt": "55 points · 9 comments",
+      "publishedAt": "2026-12-23T10:34:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xthttps:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-star...Starship Flight 16 - https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50997451 (135 comments)",
+      "publishedAt": "2026-12-22T19:46:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "category": "tech",
+      "excerpt": "97 points · 21 comments",
+      "publishedAt": "2026-12-23T06:36:28.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Building a Flying Whale",
+      "url": "https://uzupan.com/projects/flying-whale/",
+      "category": "tech",
+      "excerpt": "22 points · 7 comments",
+      "publishedAt": "2026-12-23T12:14:13.000Z"
+    }
+  ]
+}

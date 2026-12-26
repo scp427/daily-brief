@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-23T15:57:45.096Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 95,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "https://huggingface.co/papers/2612.36899",
+      "category": "tech",
+      "excerpt": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often requir",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 91"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "category": "tech",
+      "excerpt": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed pri",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 80"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "category": "tech",
+      "excerpt": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with phys",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 74"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "url": "https://huggingface.co/papers/2612.30173",
+      "category": "tech",
+      "excerpt": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberati",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "meta": "👍 53"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "https://huggingface.co/papers/2612.37744",
+      "category": "tech",
+      "excerpt": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruner",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 35"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "url": "https://huggingface.co/papers/2612.36998",
+      "category": "tech",
+      "excerpt": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to ",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 34"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "url": "https://huggingface.co/papers/2612.35410",
+      "category": "tech",
+      "excerpt": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchma",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 33"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "url": "https://huggingface.co/papers/2612.37602",
+      "category": "tech",
+      "excerpt": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each ",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 26"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "url": "https://huggingface.co/papers/2612.31345",
+      "category": "tech",
+      "excerpt": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effect",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "meta": "👍 22"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "url": "https://huggingface.co/papers/2612.37522",
+      "category": "tech",
+      "excerpt": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the rob",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 16"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+      "url": "https://huggingface.co/papers/2612.10888",
+      "category": "tech",
+      "excerpt": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pix",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 16"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+      "url": "https://huggingface.co/papers/2612.33075",
+      "category": "tech",
+      "excerpt": "Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can improve not only the target kernel, but also the optimizer guiding future searches -- and help cons",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+      "url": "https://huggingface.co/papers/2612.36522",
+      "category": "tech",
+      "excerpt": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into one student. However, academic research lags behind industrial practice. Most OPD",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "url": "https://huggingface.co/papers/2612.35527",
+      "category": "tech",
+      "excerpt": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retr",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+      "url": "https://huggingface.co/papers/2612.36781",
+      "category": "tech",
+      "excerpt": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pix",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.37516",
+      "category": "tech",
+      "excerpt": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, le",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "url": "https://huggingface.co/papers/2612.31265",
+      "category": "tech",
+      "excerpt": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication,",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+      "url": "https://huggingface.co/papers/2612.36561",
+      "category": "tech",
+      "excerpt": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-st",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+      "url": "https://huggingface.co/papers/2612.33171",
+      "category": "tech",
+      "excerpt": "AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which evaluates whether agents can improve a model's capabilities in a doma",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+      "url": "https://huggingface.co/papers/2612.34253",
+      "category": "tech",
+      "excerpt": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must ",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "url": "https://huggingface.co/papers/2612.35476",
+      "category": "tech",
+      "excerpt": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox w",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "url": "https://huggingface.co/papers/2612.37697",
+      "category": "tech",
+      "excerpt": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "url": "https://huggingface.co/papers/2612.37754",
+      "category": "tech",
+      "excerpt": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned f",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "url": "https://huggingface.co/papers/2612.34255",
+      "category": "tech",
+      "excerpt": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isola",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "url": "https://huggingface.co/papers/2612.34425",
+      "category": "tech",
+      "excerpt": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supe",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "url": "https://huggingface.co/papers/2612.28209",
+      "category": "tech",
+      "excerpt": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the r",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "url": "https://huggingface.co/papers/2612.37736",
+      "category": "tech",
+      "excerpt": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this prob",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
+      "url": "https://huggingface.co/papers/2612.37373",
+      "category": "tech",
+      "excerpt": "Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent harnesses can now load such workflows as reusable skills. Benchmarks that score only the final video cannot tell whether these mechanisms survive the transfer, or what an agent does on",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+      "url": "https://huggingface.co/papers/2612.36354",
+      "category": "tech",
+      "excerpt": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment. Across seven benchmarks spanning chatbot preferences, summarization and machine translation, we find that six judges agree more with one another than wit",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+      "url": "https://huggingface.co/papers/2612.33016",
+      "category": "tech",
+      "excerpt": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "meta": "👍 2"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-20T14:46:32.636Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 214,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+      "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+      "category": "politics",
+      "excerpt": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+      "publishedAt": "2026-12-20T10:00:16.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+      "category": "politics",
+      "excerpt": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.",
+      "publishedAt": "2026-12-20T13:17:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html",
+      "category": "politics",
+      "excerpt": "The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iran-backed militia’s supporters.",
+      "publishedAt": "2026-12-20T11:34:16.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Mine Blast That Killed Dozens, After Weeks of Warnings From Workers",
+      "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+      "category": "politics",
+      "excerpt": "Many workers remain missing after what is already India’s deadliest mine explosion in decades. Miners told The New York Times they had warned their bosses about dangerous conditions.",
+      "publishedAt": "2026-12-20T14:15:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+      "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+      "category": "politics",
+      "excerpt": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
+      "publishedAt": "2026-12-20T05:01:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+      "category": "politics",
+      "excerpt": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
+      "publishedAt": "2026-12-20T08:53:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "category": "politics",
+      "excerpt": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
+      "publishedAt": "2026-12-19T20:04:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "category": "politics",
+      "excerpt": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "publishedAt": "2026-12-19T18:17:53.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Indigenous Naga Tribe Repatriates Ancestors’ Remains to India for First Time",
+      "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+      "category": "politics",
+      "excerpt": "India’s long-divided Naga people spent years trying to get the skeletal remains of ancestors repatriated from Britain. Their burial was a bright display of unity.",
+      "publishedAt": "2026-12-19T15:37:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
+      "publishedAt": "2026-12-19T19:21:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Germany Gives Vast New Powers to Intelligence Agencies",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "category": "politics",
+      "excerpt": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+      "publishedAt": "2026-12-18T13:58:02.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+      "category": "politics",
+      "excerpt": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+      "publishedAt": "2026-12-18T16:34:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+      "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+      "category": "politics",
+      "excerpt": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+      "publishedAt": "2026-12-20T14:30:55.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canadian Supreme Court Says Random Traffic Stops Constitute Racial Discrimination",
+      "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html",
+      "category": "politics",
+      "excerpt": "The court’s ruling, which overturned a nearly four-decade precedent, could have broad implications across the country.",
+      "publishedAt": "2026-12-20T01:07:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+      "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+      "category": "politics",
+      "excerpt": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
+      "publishedAt": "2026-12-19T23:59:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Short Story",
+      "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+      "category": "politics",
+      "excerpt": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
+      "publishedAt": "2026-12-19T11:23:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Canadian Books We Loved in 2026",
+      "url": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
+      "category": "politics",
+      "excerpt": "From Newfoundland stories to Yukon authors, some of our favorite irresistible reads — and yours.",
+      "publishedAt": "2026-12-19T11:00:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
+      "category": "politics",
+      "excerpt": "Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.",
+      "publishedAt": "2026-12-18T23:02:44.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+      "category": "politics",
+      "excerpt": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. The carnival will not reopen for the rest of its winter season.",
+      "publishedAt": "2026-12-19T16:53:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture",
+      "url": "https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html",
+      "category": "politics",
+      "excerpt": "Lydia Cacho, who fought for her case for decades, finally saw a conviction and prison sentence for a former governor, a rare victory against impunity in Mexico.",
+      "publishedAt": "2026-12-18T19:21:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+      "category": "politics",
+      "excerpt": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
+      "publishedAt": "2026-12-18T18:49:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "2026 in Pictures",
+      "url": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
+      "category": "politics",
+      "excerpt": "New York Times photographers showcase some of their most powerful images of 2026.",
+      "publishedAt": "2026-12-19T01:51:33.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
+      "category": "politics",
+      "excerpt": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
+      "publishedAt": "2026-12-18T16:21:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
+      "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+      "category": "politics",
+      "excerpt": "Although the militant group is at its weakest position in a generation, its forces and supporters have still brought the capital, Beirut, to a halt as the government takes a harder line.",
+      "publishedAt": "2026-12-18T10:27:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
+      "url": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html",
+      "category": "politics",
+      "excerpt": "Hezbollah members have blocked streets and staged protests across Lebanon since early December. Christina Goldbaum, our Beirut bureau chief, breaks down what sparked the unrest.",
+      "publishedAt": "2026-12-19T14:20:43.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.",
+      "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+      "category": "politics",
+      "excerpt": "A wildfire killed 138 people two years ago in Chile. Investigators discovered that those whose job was to fight fires had actually started it.",
+      "publishedAt": "2026-12-19T03:25:47.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+      "category": "politics",
+      "excerpt": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
+      "publishedAt": "2026-12-18T15:35:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+      "category": "politics",
+      "excerpt": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+      "publishedAt": "2026-12-18T22:19:43.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+      "category": "politics",
+      "excerpt": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
+      "publishedAt": "2026-12-18T09:59:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Why Europe Struggles to Stop Russia’s Shadow War",
+      "url": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
+      "category": "politics",
+      "excerpt": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
+      "publishedAt": "2026-12-18T09:41:58.000Z"
+    }
+  ]
+}

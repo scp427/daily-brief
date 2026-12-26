@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-23T15:57:45.001Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 388,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "The Rising Cost of Securing hyper",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T18:05:54.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Please just email me security reports",
+      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+      "category": "tech",
+      "excerpt": "Quick reminder. My profile and our repo's SECURITY.txt have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a sharp increase in reports this year. I take security reports seriously, I try to give credit how people prefer (not at all, in ",
+      "publishedAt": "2026-12-23T14:38:59.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T21:30:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T05:52:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "AI in programming languages theory: a position paper",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T10:59:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+      "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T05:12:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T14:20:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Fast ISO Week Date Algorithms",
+      "url": "https://www.benjoffe.com/fast-iso-week-date",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T03:05:40.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Linn Rekursiv Story",
+      "url": "https://www.merlintec.com/old-self-interest/msg00259.html",
+      "category": "tech",
+      "excerpt": "I am linking to this because there's a new FPGA implementation. The author is looking for any original software, knowledge, expertise, or anything from anyone who used it. Comments",
+      "publishedAt": "2026-12-23T12:30:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Executable PNGs for bare-metal Piet programs",
+      "url": "https://goliath32.com/blog/piet.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T03:02:59.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+      "url": "https://vimeo.com/127605643",
+      "category": "tech",
+      "excerpt": "This short film, documenting the transition from hot-metal typesetting to a computerized photographic production process, felt as relevant as it could ever be as many of us go through grief over what our craft has become. The end of an era. Comments",
+      "publishedAt": "2026-12-22T17:46:14.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T10:13:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T00:26:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Joy of Missing Out",
+      "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T05:42:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "2027 will be a pivotal year for Rust",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T14:51:38.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Bloom: a (wip) design language for agentic development",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/22/bloom/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T05:29:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+      "url": "https://www.alexvear.com/blog/dirigo/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T14:33:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Jiggle physics in Excel",
+      "url": "https://www.youtube.com/watch?v=2v4gI2tIaNg",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T19:23:25.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Only 1024 bytes to reveal your character encoding",
+      "url": "https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T19:15:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Death of Flash",
+      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T23:11:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+      "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T17:10:50.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Tree biasing in the Fidget bytecode interpreter",
+      "url": "https://mattkeeter.com/blog/2026-12-22-tree-biasing",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T12:54:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.youtube.com/watch?v=Cz3uqZJfPNA",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T12:49:15.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms",
+      "url": "https://libcbench.clickhouse.com/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T20:42:13.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Curl 2026 unwrapped with graphs",
+      "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T04:35:02.000Z"
+    }
+  ]
+}

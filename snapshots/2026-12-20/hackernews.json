@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-20T14:46:31.155Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 639,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "category": "tech",
+      "excerpt": "448 points · 223 comments",
+      "publishedAt": "2026-12-20T12:37:23.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "category": "tech",
+      "excerpt": "Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?After a few months of working on this, I&#x27;m sharing my little experiment: https:&#x2F;&#x2F;canvasbrowser.ioIns",
+      "publishedAt": "2026-12-20T09:50:06.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "category": "tech",
+      "excerpt": "300 points · 79 comments",
+      "publishedAt": "2026-12-20T07:48:49.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "category": "tech",
+      "excerpt": "39 points · 4 comments",
+      "publishedAt": "2026-12-17T15:51:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "category": "tech",
+      "excerpt": "124 points · 54 comments",
+      "publishedAt": "2026-12-18T00:31:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "category": "tech",
+      "excerpt": "71 points · 4 comments",
+      "publishedAt": "2026-12-20T10:20:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "category": "tech",
+      "excerpt": "70 points · 16 comments",
+      "publishedAt": "2026-12-17T17:41:40.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Great Stalacpipe Organ",
+      "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+      "category": "tech",
+      "excerpt": "38 points · 6 comments",
+      "publishedAt": "2026-12-18T11:46:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "category": "tech",
+      "excerpt": "17 points · 0 comments",
+      "publishedAt": "2026-12-19T14:15:53.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "category": "tech",
+      "excerpt": "This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.As a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only contai",
+      "publishedAt": "2026-12-17T02:15:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "category": "tech",
+      "excerpt": "229 points · 129 comments",
+      "publishedAt": "2026-12-20T11:13:15.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "category": "tech",
+      "excerpt": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where sci",
+      "publishedAt": "2026-12-19T18:29:30.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
+      "url": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
+      "category": "tech",
+      "excerpt": "8 points · 1 comments",
+      "publishedAt": "2026-12-19T14:32:01.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "What RLHF and human in the loop mean",
+      "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+      "category": "tech",
+      "excerpt": "5 points · 0 comments",
+      "publishedAt": "2026-12-20T13:27:42.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "url": "https://github.com/jordanful/supergif",
+      "category": "tech",
+      "excerpt": "98 points · 25 comments",
+      "publishedAt": "2026-12-18T13:13:40.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "category": "tech",
+      "excerpt": "143 points · 70 comments",
+      "publishedAt": "2026-12-20T10:44:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899...",
+      "publishedAt": "2026-12-20T00:59:15.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Announcing: Login with Bridgy",
+      "url": "https://blog.anew.social/announcing-login-with-bridgy/",
+      "category": "tech",
+      "excerpt": "5 points · 0 comments",
+      "publishedAt": "2026-12-18T17:47:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "category": "tech",
+      "excerpt": "433 points · 52 comments",
+      "publishedAt": "2026-12-19T14:10:05.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "category": "tech",
+      "excerpt": "384 points · 204 comments",
+      "publishedAt": "2026-12-19T03:48:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "category": "tech",
+      "excerpt": "326 points · 110 comments",
+      "publishedAt": "2026-12-18T18:47:10.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "category": "tech",
+      "excerpt": "870 points · 395 comments",
+      "publishedAt": "2026-12-19T22:47:07.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "category": "tech",
+      "excerpt": "30 points · 10 comments",
+      "publishedAt": "2026-12-20T07:51:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "category": "tech",
+      "excerpt": "See also https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256",
+      "publishedAt": "2026-12-19T14:06:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Future of AI",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "category": "tech",
+      "excerpt": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?",
+      "publishedAt": "2026-12-20T14:12:38.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "category": "tech",
+      "excerpt": "420 points · 376 comments",
+      "publishedAt": "2026-12-19T15:15:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "category": "tech",
+      "excerpt": "125 points · 42 comments",
+      "publishedAt": "2026-12-20T02:43:03.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "category": "tech",
+      "excerpt": "81 points · 22 comments",
+      "publishedAt": "2026-12-20T03:36:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "category": "tech",
+      "excerpt": "80 points · 34 comments",
+      "publishedAt": "2026-12-20T10:19:42.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "url": "https://github.com/marcoarment/flame",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;mastodon.social&#x2F;@marcoarment&#x2F;117804529493248057",
+      "publishedAt": "2026-12-18T01:47:45.000Z"
+    }
+  ]
+}

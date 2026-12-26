@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-26T15:11:55.816Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 254,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "category": "finance",
+      "excerpt": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "publishedAt": "2026-12-26T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "category": "finance",
+      "excerpt": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "publishedAt": "2026-12-25T00:22:25.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "category": "finance",
+      "excerpt": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+      "publishedAt": "2026-12-26T13:52:10.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "category": "finance",
+      "excerpt": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "publishedAt": "2026-12-24T14:18:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+      "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+      "category": "finance",
+      "excerpt": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+      "publishedAt": "2026-12-25T01:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "category": "finance",
+      "excerpt": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+      "publishedAt": "2026-12-25T02:26:05.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+      "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+      "category": "finance",
+      "excerpt": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+      "publishedAt": "2026-12-23T13:15:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+      "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+      "category": "finance",
+      "excerpt": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+      "publishedAt": "2026-12-24T13:15:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Business is booming in the year-round Christmas town",
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "category": "finance",
+      "excerpt": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "publishedAt": "2026-12-24T22:35:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "category": "finance",
+      "excerpt": "Bitmine is down about 51% this year, while ether has fallen 48%.",
+      "publishedAt": "2026-12-24T13:43:10.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+      "url": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+      "category": "finance",
+      "excerpt": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
+      "publishedAt": "2026-12-26T14:06:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "category": "finance",
+      "excerpt": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+      "publishedAt": "2026-12-23T22:19:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "category": "finance",
+      "excerpt": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "publishedAt": "2026-12-23T21:55:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Republicans are losing faith in the economy under Trump, surveys show",
+      "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+      "category": "finance",
+      "excerpt": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+      "publishedAt": "2026-12-23T15:03:18.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "category": "finance",
+      "excerpt": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+      "publishedAt": "2026-12-24T06:07:43.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "category": "finance",
+      "excerpt": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "publishedAt": "2026-12-23T22:12:49.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
+      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-24T16:44:04.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "category": "finance",
+      "excerpt": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+      "publishedAt": "2026-12-24T00:27:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "category": "finance",
+      "excerpt": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+      "publishedAt": "2026-12-23T21:37:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "category": "finance",
+      "excerpt": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+      "publishedAt": "2026-12-23T17:10:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "category": "finance",
+      "excerpt": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "publishedAt": "2026-12-24T06:00:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "category": "finance",
+      "excerpt": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+      "publishedAt": "2026-12-23T21:02:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "category": "finance",
+      "excerpt": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "publishedAt": "2026-12-23T15:16:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+      "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+      "category": "finance",
+      "excerpt": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+      "publishedAt": "2026-12-23T13:51:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "category": "finance",
+      "excerpt": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "publishedAt": "2026-12-23T12:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "category": "finance",
+      "excerpt": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "publishedAt": "2026-12-24T06:41:17.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "category": "finance",
+      "excerpt": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+      "publishedAt": "2026-12-23T04:45:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "category": "finance",
+      "excerpt": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "publishedAt": "2026-12-23T05:07:39.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "category": "finance",
+      "excerpt": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "publishedAt": "2026-12-24T16:11:59.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "category": "finance",
+      "excerpt": "Mike Khouw breaks down an options trade in Chewy.",
+      "publishedAt": "2026-12-23T16:22:33.000Z"
+    }
+  ]
+}

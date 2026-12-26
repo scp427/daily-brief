@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-entertainment",
+  "fetchedAt": "2026-12-22T15:45:33.305Z",
+  "ok": true,
+  "itemCount": 16,
+  "durationMs": 66,
+  "items": [
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+      "url": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
+      "publishedAt": "2026-12-22T12:51:13.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.",
+      "publishedAt": "2026-12-22T14:47:42.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Actor 'giddy' at seeing himself in Adrian Mole",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy52jqxydo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "James Eeles, from Kidderminster, shares his excitement at appearing in the new Adrian Mole series.",
+      "publishedAt": "2026-12-22T12:42:37.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Banksy artwork covered by wooden box next to a portable toilet",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
+      "publishedAt": "2026-12-22T11:39:14.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+      "publishedAt": "2026-12-21T13:26:08.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Tina Daheley named as new BBC Breakfast host",
+      "url": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
+      "publishedAt": "2026-12-21T11:00:09.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
+      "publishedAt": "2026-12-21T13:01:36.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The \"big three\" of Japanese comics and animation lead announcements at the fan convention.",
+      "publishedAt": "2026-12-21T12:15:31.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Watch: Tomasz Schafernaker says farewell to BBC Weather",
+      "url": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Meteorologist Tomasz Schafernaker time's at the BBC came to an end on Sunday, after 25 years working for the broadcaster.",
+      "publishedAt": "2026-12-20T23:52:22.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "TV stars inspired by girl, 10, for Christmas song",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Pete Wicks and Sam Thompson feature in their son, Christmassy, with 10-year-old Florrie.",
+      "publishedAt": "2026-12-21T05:45:19.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
+      "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Welsh actor, who has played characters with dementia, reflects on experiences within his own family.",
+      "publishedAt": "2026-12-21T06:31:12.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "publishedAt": "2026-12-20T03:56:01.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+      "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
+      "publishedAt": "2026-12-21T04:50:40.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+      "url": "https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Australian star on recording with a children's choir and her plans to celebrate 40 years in music.",
+      "publishedAt": "2026-12-20T00:51:47.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
+      "url": "https://www.bbc.co.uk/news/articles/c5742pr9g773o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
+      "publishedAt": "2026-12-18T07:13:45.000Z"
+    },
+    {
+      "sourceId": "bbc-entertainment",
+      "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2r3127yr2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
+      "publishedAt": "2026-12-16T15:19:45.000Z"
+    }
+  ]
+}

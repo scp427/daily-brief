@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-25T15:56:43.337Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 476,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T20:11:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Happy Holidays to you and all of your folks",
+      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+      "category": "tech",
+      "excerpt": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)",
+      "publishedAt": "2026-12-24T15:44:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I Got an E-Ink Keychain Thing",
+      "url": "https://abhi.now/blog/an-eink-keychain-thing/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T22:47:48.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Futhark 1.0 released",
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T11:49:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "IRC docs and links",
+      "url": "https://ircdocs.horse/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T05:03:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "My vibe-coded Go WiFi supplicant gets me online",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T08:41:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T23:17:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T02:30:13.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Announcing Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T15:13:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Gram 3.8.0 released",
+      "url": "https://gram-editor.com/posts/release-3.8.0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T13:23:53.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What if I told you Matrix can be 100% metadata private?",
+      "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T22:39:19.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T13:56:29.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Grug Brained AI-Developer: An LLM appendix",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T15:10:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ZeroTier data security incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T07:32:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "mGBA 0.11.0",
+      "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T13:03:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "New Floating Point Parsing/Formatting Implementation",
+      "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T23:47:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Scheme Index (R7RS large + SRFIs)",
+      "url": "https://scheme-index.aartaka.me/r7rs_all.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T03:20:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "AirDrop Me If You Can",
+      "url": "https://calif.io/research/airdrop",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T22:22:00.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Writing an ASan Runtime in Zig #0",
+      "url": "https://dzfrias.dev/blog/asan-zig-0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T04:55:09.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+      "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T08:18:22.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Distrobox 2.0.0 released (rewritten in Go)",
+      "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T12:41:56.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T11:55:38.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T15:02:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Shellvetica Font Operating System",
+      "url": "https://eieio.games/shellvetica/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T20:00:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "AI agents look a lot like malware",
+      "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T22:23:47.000Z"
+    }
+  ]
+}

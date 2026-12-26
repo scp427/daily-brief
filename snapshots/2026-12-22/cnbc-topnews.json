@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-22T15:45:32.397Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 202,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+      "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+      "category": "finance",
+      "excerpt": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
+      "publishedAt": "2026-12-22T13:12:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Chip stocks fall after House passes bill tightening AI export controls",
+      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "category": "finance",
+      "excerpt": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+      "publishedAt": "2026-12-22T15:04:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+      "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "category": "finance",
+      "excerpt": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
+      "publishedAt": "2026-12-22T09:23:27.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "category": "finance",
+      "excerpt": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+      "publishedAt": "2026-12-22T14:59:50.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
+      "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
+      "category": "finance",
+      "excerpt": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
+      "publishedAt": "2026-12-22T12:54:40.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "category": "finance",
+      "excerpt": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+      "publishedAt": "2026-12-22T15:37:27.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "category": "finance",
+      "excerpt": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
+      "publishedAt": "2026-12-22T15:21:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "category": "finance",
+      "excerpt": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "publishedAt": "2026-12-22T03:10:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "category": "finance",
+      "excerpt": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+      "publishedAt": "2026-12-22T15:27:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "category": "finance",
+      "excerpt": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+      "publishedAt": "2026-12-21T21:05:55.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "category": "finance",
+      "excerpt": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+      "publishedAt": "2026-12-22T14:56:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+      "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+      "category": "finance",
+      "excerpt": "Jensen Huang tells Nvidia employees 'I will work tirelessly to earn back your trust.' Here's the full letter.",
+      "publishedAt": "2026-12-21T20:09:14.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+      "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "category": "finance",
+      "excerpt": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+      "publishedAt": "2026-12-22T08:03:00.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "category": "finance",
+      "excerpt": "Semis are getting rocked after the House on Monday passed a package of AI export bills.",
+      "publishedAt": "2026-12-22T14:06:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "category": "finance",
+      "excerpt": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+      "publishedAt": "2026-12-21T23:25:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "category": "finance",
+      "excerpt": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+      "publishedAt": "2026-12-22T00:32:05.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "category": "finance",
+      "excerpt": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+      "publishedAt": "2026-12-22T02:48:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "category": "finance",
+      "excerpt": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+      "publishedAt": "2026-12-22T02:53:49.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "category": "finance",
+      "excerpt": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting 'SNL.' Democrats took the moment to speak out.",
+      "publishedAt": "2026-12-22T12:36:52.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+      "url": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
+      "category": "finance",
+      "excerpt": "Auction houses posted record sales this year, as a surge in millionaires and billionaires boosted demand for everything from whisky to dinosaur fossils.",
+      "publishedAt": "2026-12-21T17:51:04.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "category": "finance",
+      "excerpt": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
+      "publishedAt": "2026-12-21T14:37:49.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "category": "finance",
+      "excerpt": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "publishedAt": "2026-12-21T12:26:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+      "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+      "category": "finance",
+      "excerpt": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+      "publishedAt": "2026-12-21T15:09:00.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "category": "finance",
+      "excerpt": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "publishedAt": "2026-12-20T18:18:29.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+      "category": "finance",
+      "excerpt": "CNBC Make It asked over 500 Gen Zers on the verge of turning 30 about whether “adulthood” looks anything like they thought it would.",
+      "publishedAt": "2026-12-21T20:06:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+      "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+      "category": "finance",
+      "excerpt": "Abbott Laboratories traded twice its average daily call volume last Friday, signaling active upside positioning ahead of the company’s Jan. 22 earnings release.",
+      "publishedAt": "2026-12-21T19:52:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+      "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "category": "finance",
+      "excerpt": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+      "publishedAt": "2026-12-21T18:27:13.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+      "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+      "category": "finance",
+      "excerpt": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
+      "publishedAt": "2026-12-21T13:15:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "category": "finance",
+      "excerpt": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
+      "publishedAt": "2026-12-21T15:16:25.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "category": "finance",
+      "excerpt": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+      "publishedAt": "2026-12-21T16:02:38.000Z"
+    }
+  ]
+}

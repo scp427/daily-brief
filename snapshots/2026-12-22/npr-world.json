@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-22T15:45:33.108Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 181,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "As famine looms, the people of the world's youngest nation are losing hope",
+      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+      "category": "politics",
+      "excerpt": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+      "publishedAt": "2026-12-22T14:43:21.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "category": "politics",
+      "excerpt": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+      "publishedAt": "2026-12-22T13:19:50.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "category": "politics",
+      "excerpt": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+      "publishedAt": "2026-12-22T13:13:23.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "category": "politics",
+      "excerpt": "Officials believe the hackers seek financial gain, not widespread disruption.",
+      "publishedAt": "2026-12-22T13:10:33.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+      "category": "politics",
+      "excerpt": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+      "publishedAt": "2026-12-22T12:16:06.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "UN Security Council backs interim secretary-general",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+      "category": "politics",
+      "excerpt": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+      "publishedAt": "2026-12-22T04:12:42.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "category": "politics",
+      "excerpt": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+      "publishedAt": "2026-12-21T12:00:25.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+      "category": "politics",
+      "excerpt": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+      "publishedAt": "2026-12-21T09:51:22.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "category": "politics",
+      "excerpt": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+      "publishedAt": "2026-12-20T22:28:46.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "category": "politics",
+      "excerpt": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+      "publishedAt": "2026-12-20T14:12:40.000Z"
+    }
+  ]
+}

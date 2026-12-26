@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-26T15:11:55.215Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 246,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "category": "tech",
+      "excerpt": "This holiday season, give the gift of repairability.",
+      "publishedAt": "2026-12-25T11:00:28.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "category": "tech",
+      "excerpt": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "publishedAt": "2026-12-24T18:44:38.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "category": "tech",
+      "excerpt": "Watching Earth from spacecraft to understand what living planets look like.",
+      "publishedAt": "2026-12-24T15:00:23.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "category": "tech",
+      "excerpt": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+      "publishedAt": "2026-12-24T13:00:41.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "category": "tech",
+      "excerpt": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+      "publishedAt": "2026-12-24T12:00:10.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "category": "tech",
+      "excerpt": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "publishedAt": "2026-12-23T23:10:59.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "category": "tech",
+      "excerpt": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+      "publishedAt": "2026-12-23T21:00:50.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "category": "tech",
+      "excerpt": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+      "publishedAt": "2026-12-23T19:00:10.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "category": "tech",
+      "excerpt": "Without good prompts, AI writes too many words too quickly.",
+      "publishedAt": "2026-12-23T18:30:32.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Hundreds of papers include randomly generated data",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "category": "tech",
+      "excerpt": "Only a subset of cases present the random data as genuine, though.",
+      "publishedAt": "2026-12-23T17:50:51.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "category": "tech",
+      "excerpt": "Feared China crackdown on rare earths could slow chip production globally.",
+      "publishedAt": "2026-12-23T17:22:03.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "category": "tech",
+      "excerpt": "Users can opt out of recommendations.",
+      "publishedAt": "2026-12-23T17:20:38.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "category": "tech",
+      "excerpt": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "publishedAt": "2026-12-23T16:01:07.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "category": "tech",
+      "excerpt": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "publishedAt": "2026-12-23T15:34:47.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "category": "tech",
+      "excerpt": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "publishedAt": "2026-12-23T15:30:14.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Slate starts truck production, says deliveries will start in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "category": "tech",
+      "excerpt": "Now it’s time to see how many of those preorders turn into real orders.",
+      "publishedAt": "2026-12-23T14:41:35.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "category": "tech",
+      "excerpt": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "publishedAt": "2026-12-23T12:00:55.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ars Technica's top video games of 2026",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "category": "tech",
+      "excerpt": "Wait, were there games released this year that weren't GTA VI?",
+      "publishedAt": "2026-12-23T12:00:48.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "category": "tech",
+      "excerpt": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "publishedAt": "2026-12-22T23:14:44.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "category": "tech",
+      "excerpt": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "publishedAt": "2026-12-22T22:30:19.000Z"
+    }
+  ]
+}

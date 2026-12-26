@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-23T15:57:45.425Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 97,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "category": "tech",
+      "excerpt": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "publishedAt": "2026-12-23T15:34:47.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
+      "url": "https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/",
+      "category": "tech",
+      "excerpt": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
+      "publishedAt": "2026-12-23T15:30:14.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Slate starts truck production, says deliveries will start in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
+      "category": "tech",
+      "excerpt": "Now it’s time to see how many of those preorders turn into real orders.",
+      "publishedAt": "2026-12-23T14:41:35.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
+      "category": "tech",
+      "excerpt": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
+      "publishedAt": "2026-12-23T12:00:55.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Ars Technica's top video games of 2026",
+      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
+      "category": "tech",
+      "excerpt": "Wait, were there games released this year that weren't GTA VI?",
+      "publishedAt": "2026-12-23T12:00:48.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "category": "tech",
+      "excerpt": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "publishedAt": "2026-12-22T23:14:44.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "category": "tech",
+      "excerpt": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+      "publishedAt": "2026-12-22T22:30:19.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "category": "tech",
+      "excerpt": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+      "publishedAt": "2026-12-22T20:54:28.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "category": "tech",
+      "excerpt": "The privilege escalation flaw dates back to December 2018.",
+      "publishedAt": "2026-12-22T20:30:45.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "category": "tech",
+      "excerpt": "Accused ShinyHunters hackers face decades in prison if convicted.",
+      "publishedAt": "2026-12-22T19:55:05.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "category": "tech",
+      "excerpt": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+      "publishedAt": "2026-12-22T19:30:18.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "category": "tech",
+      "excerpt": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "publishedAt": "2026-12-22T17:20:26.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
+      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
+      "category": "tech",
+      "excerpt": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
+      "publishedAt": "2026-12-22T15:22:25.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "category": "tech",
+      "excerpt": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
+      "publishedAt": "2026-12-22T14:12:21.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "category": "tech",
+      "excerpt": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "publishedAt": "2026-12-22T03:49:39.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "category": "tech",
+      "excerpt": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "publishedAt": "2026-12-21T22:11:56.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "category": "tech",
+      "excerpt": "Developers are turning free data export into shareable cards.",
+      "publishedAt": "2026-12-21T21:44:38.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "category": "tech",
+      "excerpt": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "publishedAt": "2026-12-21T21:31:05.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "category": "tech",
+      "excerpt": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "publishedAt": "2026-12-21T21:08:03.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "category": "tech",
+      "excerpt": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "publishedAt": "2026-12-21T20:29:59.000Z"
+    }
+  ]
+}

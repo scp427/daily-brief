@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-24T15:53:03.944Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 185,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "The Chilean Mining Town Swallowed Up by Its Own Success",
+      "url": "https://www.nytimes.com/2026/12/24/world/americas/chile-mining-chuquicamata.html",
+      "category": "politics",
+      "excerpt": "Chuquicamata was once a thriving town in the Atacama Desert. Now, half of it lies buried beneath a mountain of rocks extracted from a giant copper mine next door.",
+      "publishedAt": "2026-12-24T10:00:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "category": "politics",
+      "excerpt": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+      "publishedAt": "2026-12-24T10:00:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+      "url": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+      "category": "politics",
+      "excerpt": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
+      "publishedAt": "2026-12-24T15:47:45.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+      "category": "politics",
+      "excerpt": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+      "publishedAt": "2026-12-24T14:43:45.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Suicide Bombing Kills at Least 21 at Funeral in Pakistan",
+      "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html",
+      "category": "politics",
+      "excerpt": "There was no immediate claim of responsibility for the attack in the northwest of the country, which came as the Pakistani authorities face a surge in militant violence.",
+      "publishedAt": "2026-12-24T15:05:28.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+      "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+      "category": "politics",
+      "excerpt": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty in her homeland.",
+      "publishedAt": "2026-12-24T13:11:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "category": "politics",
+      "excerpt": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
+      "publishedAt": "2026-12-23T15:47:29.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+      "category": "politics",
+      "excerpt": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
+      "publishedAt": "2026-12-23T15:46:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "category": "politics",
+      "excerpt": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+      "publishedAt": "2026-12-24T08:58:13.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+      "url": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
+      "category": "politics",
+      "excerpt": "Sean Cohan, a Brooklyn-born media executive, is betting that bold productions and Canadian pride can carry Crave through trade and streaming wars.",
+      "publishedAt": "2026-12-24T10:00:21.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump Administration Pulls the Visas of Several Guatemalan Politicians",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/guatemalan-politicians-visas-us.html",
+      "category": "politics",
+      "excerpt": "On Wednesday, the State Department announced the visa revocations of 20 politicians, including four hopefuls for the 2027 presidential elections.",
+      "publishedAt": "2026-12-24T01:19:48.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+      "category": "politics",
+      "excerpt": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+      "publishedAt": "2026-12-23T14:32:16.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+      "category": "politics",
+      "excerpt": "With the Trump administration squeezing Cuba, its deputy prime minister has taken a central role and has been pushed as a potential future leader.",
+      "publishedAt": "2026-12-24T01:09:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+      "category": "politics",
+      "excerpt": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+      "publishedAt": "2026-12-23T20:25:24.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Giant Mosaic Is Unearthed at School Where Aristotle May Have Taught",
+      "url": "https://www.nytimes.com/2026/12/24/world/mosaic-aristotle-alexander-the-great-school.html",
+      "category": "politics",
+      "excerpt": "The ancient artwork, depicting a garden of paradise, adorned the school in northern Greece where Aristotle is said to have tutored the boy who became Alexander the Great.",
+      "publishedAt": "2026-12-24T10:03:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "10 Historic Days",
+      "url": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
+      "category": "politics",
+      "excerpt": "Historians and scholars debated which days of the past 175 years changed the world. These made the cut.",
+      "publishedAt": "2026-12-24T06:42:04.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-novel-killing-author-released.html",
+      "category": "politics",
+      "excerpt": "After a review of the case, Mexican state prosecutors decided to drop their pursuit of charges against the author, Sergio-Jesús Rodríguez.",
+      "publishedAt": "2026-12-23T19:05:01.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Clint Eastwood’s ‘The Good, the Bad and the Ugly’ Put This Spanish Village on the Map",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+      "category": "politics",
+      "excerpt": "Mr. Eastwood filmed “The Good, the Bad and the Ugly” near Salas de los Infantes, and the town has never forgotten it. His death “hit us like a bucket of cold water,” one resident said.",
+      "publishedAt": "2026-12-23T17:23:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Kazuo Odachi, Kamikaze Pilot Who Survived World War II, Dies at 99",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/kazuo-odachi-dead.html",
+      "category": "politics",
+      "excerpt": "As a teenager, he flew seven missions for Japan toward the end of the war. He later wrote a memoir about his “appointment with annihilation.”",
+      "publishedAt": "2026-12-23T16:31:44.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+      "category": "politics",
+      "excerpt": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.",
+      "publishedAt": "2026-12-23T14:35:45.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+      "category": "politics",
+      "excerpt": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
+      "publishedAt": "2026-12-23T16:35:58.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Gadi Eisenkot’s first face-to-face talks with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+      "publishedAt": "2026-12-24T02:24:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+      "category": "politics",
+      "excerpt": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
+      "publishedAt": "2026-12-23T18:31:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+      "category": "politics",
+      "excerpt": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
+      "publishedAt": "2026-12-23T10:19:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "category": "politics",
+      "excerpt": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+      "publishedAt": "2026-12-22T21:00:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "category": "politics",
+      "excerpt": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "publishedAt": "2026-12-23T17:25:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A.I. vs. a Killer Disease",
+      "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+      "category": "politics",
+      "excerpt": "Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.",
+      "publishedAt": "2026-12-23T06:44:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Small Solar Hits a Big Roadblock",
+      "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+      "category": "politics",
+      "excerpt": "New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
+      "publishedAt": "2026-12-22T18:46:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+      "category": "politics",
+      "excerpt": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+      "publishedAt": "2026-12-23T12:39:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+      "category": "politics",
+      "excerpt": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+      "publishedAt": "2026-12-22T19:28:05.000Z"
+    }
+  ]
+}

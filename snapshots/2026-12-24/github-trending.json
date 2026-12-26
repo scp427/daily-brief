@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-24T15:53:01.970Z",
+  "ok": true,
+  "itemCount": 18,
+  "durationMs": 237,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "tech",
+      "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "meta": "Python · ★ 169,470 · 🍴 17,672 · 📈 1,267 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "category": "tech",
+      "excerpt": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "meta": "JavaScript · ★ 9,124 · 🍴 579 · 📈 550 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "google/skills",
+      "url": "https://github.com/google/skills",
+      "category": "tech",
+      "excerpt": "Agent Skills for Google products and technologies",
+      "meta": "Python · ★ 27,289 · 🍴 2,264 · 📈 265 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "category": "tech",
+      "excerpt": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "meta": "Python · ★ 11,934 · 🍴 989 · 📈 1,654 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "category": "tech",
+      "excerpt": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "meta": "TypeScript · ★ 129,254 · 🍴 16,798 · 📈 424 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "category": "tech",
+      "excerpt": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "meta": "TypeScript · ★ 210,186 · 🍴 13,648 · 📈 3,007 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "category": "tech",
+      "excerpt": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "meta": "Python · ★ 9,536 · 🍴 903 · 📈 851 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "category": "tech",
+      "excerpt": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "meta": "MDX · ★ 180,870 · 🍴 22,914 · 📈 146 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "category": "tech",
+      "excerpt": "real time face swap and one-click video deepfake with only a single image",
+      "meta": "Python · ★ 101,686 · 🍴 14,831 · 📈 447 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "category": "tech",
+      "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "meta": "Go · ★ 60,697 · 🍴 4,694 · 📈 440 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "category": "tech",
+      "excerpt": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "meta": "Python · ★ 65,713 · 🍴 14,369 · 📈 80 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "category": "tech",
+      "excerpt": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "meta": "Rust · ★ 13,994 · 🍴 1,044 · 📈 378 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "category": "tech",
+      "excerpt": "Public repository for Agent Skills",
+      "meta": "Python · ★ 211,642 · 🍴 24,687 · 📈 417 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "category": "tech",
+      "excerpt": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "meta": "TypeScript · ★ 110,564 · 🍴 18,299 · 📈 1,050 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "category": "tech",
+      "excerpt": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "meta": "TypeScript · ★ 8,220 · 🍴 746 · 📈 429 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "category": "tech",
+      "excerpt": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "meta": "Rust · ★ 9,784 · 🍴 579 · 📈 124 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "category": "tech",
+      "excerpt": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "meta": "Python · ★ 16,681 · 🍴 2,441 · 📈 360 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "x119/OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "category": "tech",
+      "excerpt": "Take control of your Volvo.",
+      "meta": "Python · ★ 195 · 🍴 49 · 📈 37 stars today"
+    }
+  ]
+}

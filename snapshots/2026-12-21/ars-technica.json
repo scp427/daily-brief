@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ars-technica",
+  "fetchedAt": "2026-12-21T01:30:37.827Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 138,
+  "items": [
+    {
+      "sourceId": "ars-technica",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "category": "tech",
+      "excerpt": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+      "publishedAt": "2026-12-20T12:05:36.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "category": "tech",
+      "excerpt": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "publishedAt": "2026-12-19T21:46:30.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "category": "tech",
+      "excerpt": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "publishedAt": "2026-12-19T12:15:32.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "category": "tech",
+      "excerpt": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "publishedAt": "2026-12-18T23:23:02.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "category": "tech",
+      "excerpt": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "publishedAt": "2026-12-18T22:55:08.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "category": "tech",
+      "excerpt": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "publishedAt": "2026-12-18T21:59:31.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "category": "tech",
+      "excerpt": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "publishedAt": "2026-12-18T21:06:44.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "category": "tech",
+      "excerpt": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "publishedAt": "2026-12-18T20:48:59.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "category": "tech",
+      "excerpt": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "publishedAt": "2026-12-18T19:40:03.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
+      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+      "category": "tech",
+      "excerpt": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
+      "publishedAt": "2026-12-18T18:41:54.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "category": "tech",
+      "excerpt": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+      "publishedAt": "2026-12-18T17:59:32.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
+      "category": "tech",
+      "excerpt": "Help raise a charity haul that's already near $9,000 in just a few days.",
+      "publishedAt": "2026-12-18T17:45:32.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "category": "tech",
+      "excerpt": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "publishedAt": "2026-12-18T17:23:52.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "category": "tech",
+      "excerpt": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "publishedAt": "2026-12-18T17:00:22.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Edible \"battery noodles\" used to power implants",
+      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+      "category": "tech",
+      "excerpt": "A biodegradable battery noodle can link up with devices in the digestive tract.",
+      "publishedAt": "2026-12-18T17:00:17.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "category": "tech",
+      "excerpt": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "publishedAt": "2026-12-18T16:33:45.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
+      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+      "category": "tech",
+      "excerpt": "Is one-handed use obsolete?",
+      "publishedAt": "2026-12-18T15:47:52.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+      "category": "tech",
+      "excerpt": "\"Could there be a spot that could do that without putting the population at risk?\"",
+      "publishedAt": "2026-12-18T12:00:01.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "category": "tech",
+      "excerpt": "OpenAI canceled plans to unveil the gadget this year.",
+      "publishedAt": "2026-12-17T21:45:45.000Z"
+    },
+    {
+      "sourceId": "ars-technica",
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "category": "tech",
+      "excerpt": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "publishedAt": "2026-12-17T20:51:14.000Z"
+    }
+  ]
+}

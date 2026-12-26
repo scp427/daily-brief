@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-24T15:53:03.512Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 500,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
+      "category": "finance",
+      "excerpt": "On this episode of Stock Movers: - Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure (XIFR)for $11 per unit in cash. XPLR Infrastructure shares surged around 95% premarket after a brief trading halt. - SK Hynix (000600 KS) will commit 13.4t won ($10b) to an AI and se",
+      "publishedAt": "2026-12-24T15:41:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "National Sovereignty for Sale",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
+      "category": "finance",
+      "excerpt": "Citizenship by investment and the dream of “Monaco-Dubai of the Caribbean.”",
+      "publishedAt": "2026-12-24T15:30:01.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
+      "category": "finance",
+      "excerpt": "Carlyle Group Inc.-backed Quest Global Ltd. has filed its documents to raise as much as 107.66 billion rupees ($1.2 billion) in an Indian initial public offering.",
+      "publishedAt": "2026-12-24T15:28:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+      "category": "finance",
+      "excerpt": "Rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions.",
+      "publishedAt": "2026-12-24T03:02:48.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "LME Caps Key Aluminum Spread Further to Ease Historic Squeeze",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
+      "category": "finance",
+      "excerpt": "The London Metal Exchange moved for a fourth time to ease a historic squeeze in the aluminum market, further capping a key one-day spread.",
+      "publishedAt": "2026-12-24T15:18:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "S&P 500 Rises as Year-End Tech Recovery Rolls On: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "The S&P 500 is on track for its first back-to-back weekly gains since early September as a rebound in artificial intelligence stocks builds further in the run-up to Christmas.",
+      "publishedAt": "2026-12-23T22:23:07.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
+      "category": "finance",
+      "excerpt": "Mitsubishi UFJ Financial Group Inc. aims to boost revenue from its main brokerage arm’s Japan operations by more than 40% over the next three years by further leveraging its alliance with Morgan Stanley, a senior executive said.",
+      "publishedAt": "2026-12-24T15:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks pare gains after final inflation print of the year",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
+      "category": "finance",
+      "excerpt": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+      "publishedAt": "2026-12-24T14:38:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "The China Show 12/21/2026 (Video)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-china-show-12-21-2026-video",
+      "category": "finance",
+      "excerpt": "",
+      "publishedAt": "2026-12-21T06:26:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "What’s Really the Best Way To Get a Stain Out of A Shirt?",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
+      "category": "finance",
+      "excerpt": "What’s the best way to get a stain out of a shirt? Is it really seltzer water? Zachary Pozniak, Vice President of operations of Jeeves New York, a professional dry cleaner, debunks a common household remedy for stains (Source: Bloomberg)",
+      "publishedAt": "2026-12-24T14:00:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+      "category": "finance",
+      "excerpt": "US stock futures fell as a selloff in chipmakers put a drag on global equities in anticipation of tougher US curbs on semiconductor exports to China, interrupting a recovery in the run-up to Christmas. ASML warned that new US restrictions on exports of chipmaking equipment to China could worsen semi",
+      "publishedAt": "2026-12-24T13:23:26.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
+      "category": "finance",
+      "excerpt": "Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure LP, an owner of renewable energy assets across the US, for about $1 billion.",
+      "publishedAt": "2026-12-24T13:04:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 24",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+      "category": "finance",
+      "excerpt": "Oil slipped slightly, extending Wednesday’s retreat, with Iran’s ongoing attacks on merchant shipping doing little to derail the flow of crude through the Strait of Hormuz.",
+      "publishedAt": "2026-12-23T23:10:41.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
+      "category": "finance",
+      "excerpt": "China agreed to extend a trade truce with the US, steadying ties for now even as its stern warnings over chip controls leave open the risk of a renewed showdown. Imperial Brands says it's inclined to agree to a £30 billion takeover by rivals Altria and Japan Tobacco, in what would be the industry’s ",
+      "publishedAt": "2026-12-24T13:03:23.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nobody Wants to Do an MBA Anymore",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/opinion-nobody-wants-to-do-an-mba-anymore-video",
+      "category": "finance",
+      "excerpt": "The MBA is going to have to change. Applications are falling as AI challenges the value of the degree and government policies make it harder to study in the US explains Bloomberg Opinion Columnist Allison Schrager. (Source: Bloomberg)",
+      "publishedAt": "2026-12-23T15:50:49.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
+      "category": "finance",
+      "excerpt": "The recession signal that’s flaring in one of the riskiest corners of the US corporate-bond market is likely sending a false alarm on the economy, say analysts at firms including Boston Consulting Group.",
+      "publishedAt": "2026-12-24T13:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video",
+      "category": "finance",
+      "excerpt": "US equity futures rise as the S&P 500 is on track for its first back-to-back weekly gains since early September. The US and China have agreed to extend their trade truce by six more months, giving both sides more time to resolve tariff disputes. US retail diesel drops below $5 a gallon for the first",
+      "publishedAt": "2026-12-24T12:53:33.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stock Futures Today: Coinbase, MP Materials, USA Rare Earth",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-stock-futures-today-coinbase-mp-materials-usa-rare-earth",
+      "category": "finance",
+      "excerpt": "US equity-index futures rise as major tech stocks advance. Contracts on the S&P 500 Index are up 0.2% at 7:28 a.m in New York.",
+      "publishedAt": "2026-12-24T12:44:06.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
+      "category": "finance",
+      "excerpt": "European natural gas headed for the longest run of weekly declines in more than three years as mild winter weather and robust supply outweighed persistent concerns about the market’s fragile balance.",
+      "publishedAt": "2026-12-24T07:38:19.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Big Short’s Michael Burry Places a Bet on UK Housing Market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market",
+      "category": "finance",
+      "excerpt": "Michael Burry, the investor who made his name betting against the US housing market ahead of the 2008 financial crisis, is now wagering on a recovery in British homebuilding.",
+      "publishedAt": "2026-12-24T10:32:04.000Z"
+    }
+  ]
+}

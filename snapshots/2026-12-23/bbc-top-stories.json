@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-23T15:57:47.155Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 481,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+      "publishedAt": "2026-12-23T12:30:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Presenter Michael Parkinson asked Clint Eastwood about his introverted personality in 2003.",
+      "publishedAt": "2026-12-23T15:16:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Deadly Russian strike on Kyiv damages residential buildings and a school",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "publishedAt": "2026-12-23T14:08:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Joanne Young praised for 'remarkable' volunteering during court case",
+      "url": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
+      "publishedAt": "2026-12-23T12:48:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "publishedAt": "2026-12-23T00:36:26.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Medals stolen from ex armed forces minister's home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Al Carns has said his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+      "publishedAt": "2026-12-23T15:49:16.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Farage to receive state-funded armed security after increase in threats",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
+      "publishedAt": "2026-12-23T13:33:31.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "publishedAt": "2026-12-23T12:36:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Kiran Kaur, the mother of Vickrum Digwa, has been told she will be deported on 9 January.",
+      "publishedAt": "2026-12-23T13:38:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ex-officer from same Met unit as Sarah Everard's killer jailed for rape",
+      "url": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Mark Tyrrell is jailed for rape, three counts of sexual assault and one count of perverting the course of justice.",
+      "publishedAt": "2026-12-23T13:18:40.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.",
+      "publishedAt": "2026-12-23T05:57:57.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Man With No Name who became a giant of American cinema",
+      "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "publishedAt": "2026-12-23T02:27:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "In pictures: Legendary actor and director's life on screen and off",
+      "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "publishedAt": "2026-12-23T02:35:21.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career",
+      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+      "publishedAt": "2026-12-23T05:21:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+      "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+      "publishedAt": "2026-12-23T00:10:34.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+      "publishedAt": "2026-12-22T21:55:49.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How to enjoy playing family games at Christmas (no arguments necessary)",
+      "url": "https://www.bbc.co.uk/news/articles/c61wr217njx2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Psychologists and board game experts share their tips for keeping the peace at Christmas.",
+      "publishedAt": "2026-12-23T00:44:43.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "publishedAt": "2026-12-23T09:57:01.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Lily Collins hints Emily in Paris could return after final series",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
+      "publishedAt": "2026-12-23T04:06:40.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "publishedAt": "2026-12-23T00:24:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j6j01yn0po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.",
+      "publishedAt": "2026-12-23T06:08:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Cats at Kitty Cafe kept in 'heartbreaking' conditions, former staff say",
+      "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Former staff from a chain of cat cafes have accused the business of mistreating the animals.",
+      "publishedAt": "2026-12-23T04:11:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mistletoe claims world record for its super-sized genome",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+      "publishedAt": "2026-12-23T06:00:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Bolton Wanderers footballer charged with rape",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxx93wrx37o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Defender Richard Taylor, 26, has been suspended by the club while an investigation continues.",
+      "publishedAt": "2026-12-23T12:40:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "publishedAt": "2026-12-23T13:25:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "publishedAt": "2026-12-23T15:14:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Travis Scott teases GTA 6 music video with Lucia actress",
+      "url": "https://www.bbc.co.uk/news/articles/cwdrrj4pyg4yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Travis Scott has teased a video for his GTA 6 track, featuring the actress who plays lead role Lucia.",
+      "publishedAt": "2026-12-23T10:38:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Joey Barton remains in prison as bail refused",
+      "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
+      "publishedAt": "2026-12-23T11:26:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Exceptionally mild weather could break Christmas temperature records",
+      "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+      "publishedAt": "2026-12-23T10:18:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    }
+  ]
+}

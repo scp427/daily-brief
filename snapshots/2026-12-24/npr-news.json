@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-24T15:53:04.145Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 29,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "category": "society",
+      "excerpt": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+      "publishedAt": "2026-12-24T14:40:34.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "category": "society",
+      "excerpt": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+      "publishedAt": "2026-12-24T11:30:18.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "category": "society",
+      "excerpt": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+      "publishedAt": "2026-12-24T11:13:06.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "category": "society",
+      "excerpt": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
+      "publishedAt": "2026-12-24T10:01:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+      "category": "society",
+      "excerpt": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys. Originally broadcast in 2007.",
+      "publishedAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Listen to NPR's favorite student podcasts from fourth graders",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+      "category": "society",
+      "excerpt": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
+      "publishedAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "category": "society",
+      "excerpt": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+      "publishedAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+      "category": "society",
+      "excerpt": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+      "publishedAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+      "category": "society",
+      "excerpt": "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.",
+      "publishedAt": "2026-12-24T09:48:13.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+      "category": "society",
+      "excerpt": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic.",
+      "publishedAt": "2026-12-24T09:47:37.000Z"
+    }
+  ]
+}

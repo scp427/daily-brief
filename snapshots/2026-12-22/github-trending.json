@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-22T15:45:32.072Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 1705,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "category": "tech",
+      "excerpt": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "meta": "Python · ★ 7,763 · 🍴 718 · 📈 2,494 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "category": "tech",
+      "excerpt": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "meta": "Python · ★ 7,914 · 🍴 704 · 📈 2,300 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "category": "tech",
+      "excerpt": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "meta": "C++ · ★ 11,990 · 🍴 1,286 · 📈 568 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "category": "tech",
+      "excerpt": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "meta": "Python · ★ 7,236 · 🍴 744 · 📈 457 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "google/skills",
+      "url": "https://github.com/google/skills",
+      "category": "tech",
+      "excerpt": "Agent Skills for Google products and technologies",
+      "meta": "Python · ★ 26,586 · 🍴 2,229 · 📈 109 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "category": "tech",
+      "excerpt": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "meta": "Python · ★ 54,096 · 🍴 7,767 · 📈 826 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "category": "tech",
+      "excerpt": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "meta": "Python · ★ 42,209 · 🍴 6,737 · 📈 829 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "category": "tech",
+      "excerpt": "the LLM vulnerability scanner",
+      "meta": "Python · ★ 12,349 · 🍴 1,865 · 📈 1,024 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "category": "tech",
+      "excerpt": "",
+      "meta": "Python · ★ 32,101 · 🍴 3,181 · 📈 516 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "category": "tech",
+      "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "meta": "Go · ★ 59,874 · 🍴 4,646 · 📈 55 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "category": "tech",
+      "excerpt": "The #1 Open Source Pentest Harness",
+      "meta": "TypeScript · ★ 4,697 · 🍴 730 · 📈 1,088 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "category": "tech",
+      "excerpt": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "meta": "HTML · ★ 12,959 · 🍴 1,384 · 📈 918 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "category": "tech",
+      "excerpt": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "meta": "Rust · ★ 23,652 · 🍴 2,773 · 📈 336 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "category": "tech",
+      "excerpt": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "meta": "JavaScript · ★ 175,289 · 🍴 78,668 · 📈 16 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "tech",
+      "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "meta": "Python · ★ 166,906 · 🍴 17,481 · 📈 415 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "category": "tech",
+      "excerpt": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "meta": "Rust · ★ 13,033 · 🍴 995 · 📈 803 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "category": "tech",
+      "excerpt": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "meta": "TypeScript · ★ 128,374 · 🍴 16,697 · 📈 310 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Jakubantalik/transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "category": "tech",
+      "excerpt": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "meta": "HTML · ★ 7,303 · 🍴 351 · 📈 110 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "vitejs/vite",
+      "url": "https://github.com/vitejs/vite",
+      "category": "tech",
+      "excerpt": "Next generation frontend tooling. It's fast!",
+      "meta": "TypeScript · ★ 84,691 · 🍴 9,469 · 📈 32 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "category": "tech",
+      "excerpt": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "meta": "TypeScript · ★ 10,053 · 🍴 622 · 📈 1,932 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "category": "tech",
+      "excerpt": "real time face swap and one-click video deepfake with only a single image",
+      "meta": "Python · ★ 100,448 · 🍴 14,734 · 📈 412 stars today"
+    }
+  ]
+}

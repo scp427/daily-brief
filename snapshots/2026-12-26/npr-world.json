@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-26T15:11:56.787Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 225,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+      "category": "politics",
+      "excerpt": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+      "publishedAt": "2026-12-26T12:38:11.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "category": "politics",
+      "excerpt": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "publishedAt": "2026-12-26T11:32:03.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "category": "politics",
+      "excerpt": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "publishedAt": "2026-12-26T09:09:57.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "category": "politics",
+      "excerpt": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+      "publishedAt": "2026-12-25T12:21:37.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+      "category": "politics",
+      "excerpt": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+      "publishedAt": "2026-12-25T10:56:42.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
+      "category": "politics",
+      "excerpt": "The UN names its first female Secretary-General — but only for two months.",
+      "publishedAt": "2026-12-25T09:47:23.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+      "category": "politics",
+      "excerpt": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+      "publishedAt": "2026-12-24T21:27:24.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "category": "politics",
+      "excerpt": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas.",
+      "publishedAt": "2026-12-24T14:40:34.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "category": "politics",
+      "excerpt": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+      "publishedAt": "2026-12-24T11:30:18.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "category": "politics",
+      "excerpt": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+      "publishedAt": "2026-12-24T11:13:06.000Z"
+    }
+  ]
+}

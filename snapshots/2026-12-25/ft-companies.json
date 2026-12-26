@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-25T15:56:44.445Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 301,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+      "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+      "publishedAt": "2026-12-25T11:00:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘Hacking has been democratised’: banks face onslaught of AI-assisted attacks",
+      "url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Financial institutions are under particularly intense fire amid soaring corporate cyber breaches because of the money they hold",
+      "publishedAt": "2026-12-25T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Small businesses fuel rise in AI slop on the high street",
+      "url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
+      "publishedAt": "2026-12-25T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Wine investors toast gains after three years in the red",
+      "url": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
+      "publishedAt": "2026-12-25T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Energy-importing countries paid $680bn extra for fuel in 2026",
+      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+      "publishedAt": "2026-12-25T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Can the Bible teach AI right from wrong?",
+      "url": "https://www.ft.com/content/d3135a3f-b574-4f3e-8936-469bf7c6c26a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Religious AI researchers believe instilling models with a Christian ethos will help prevent harmful actions",
+      "publishedAt": "2026-12-25T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+      "url": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
+      "publishedAt": "2026-12-25T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How the Gulf conflict reshaped the global airline map",
+      "url": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
+      "publishedAt": "2026-12-25T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Suite spot: how 5-star hotels are bucking luxury downturn",
+      "url": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
+      "publishedAt": "2026-12-25T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Trump set to impose export controls on AI chips to China",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+      "publishedAt": "2026-12-24T22:09:34.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "KPMG global bosses approve bailout of scandal-hit Australia business",
+      "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+      "publishedAt": "2026-12-24T18:13:50.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Former BP boss lined up as chair of trading house Mercuria",
+      "url": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
+      "publishedAt": "2026-12-24T16:27:17.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Embattled asset managers notch up record dealmaking streak",
+      "url": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
+      "publishedAt": "2026-12-24T13:00:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "London’s legal poaching slows in sign of market peak",
+      "url": "https://www.ft.com/content/d9e9a6e2-b926-411e-8000-9e6131fdb5e5?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Partner hires fell in 2026 for the first time since 2020 despite the collapse of Weil, Gotshal & Manges",
+      "publishedAt": "2026-12-24T13:00:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Buying a castle — the ultimate ‘Irish dream’",
+      "url": "https://www.ft.com/content/11bfc3a2-ef4f-4993-8c77-193d358d7aa3?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Mark Zuckerberg becomes latest billionaire to snap up a country pile in a nation with a severe housing crisis",
+      "publishedAt": "2026-12-24T10:59:47.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Imperial Brands board ‘minded’ to back £30bn takeover bid",
+      "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Company says it is inclined to recommend latest offer of £40 per share from Altria and Japan Tobacco",
+      "publishedAt": "2026-12-24T07:17:24.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Carlsberg and Pernod chase growth in India with stock market listings",
+      "url": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
+      "publishedAt": "2026-12-24T06:07:06.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The SpaceX moonshot | FT Film",
+      "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "SpaceX’s $1.8tn IPO: can Musk deliver?",
+      "publishedAt": "2026-12-24T05:01:35.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Pimco weighs $300mn football transfer rights deal with Apollo",
+      "url": "https://www.ft.com/content/fb9c3bdf-5310-4535-89e4-04561f4ed188?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Package includes rights to payments owed to Premier League clubs for player purchases",
+      "publishedAt": "2026-12-24T05:00:27.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+      "url": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+      "publishedAt": "2026-12-24T05:00:27.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Novotel owner Accor explores splitting CEO and chair roles",
+      "url": "https://www.ft.com/content/029555c2-d7b5-4089-91a5-fc80ea736a29?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "French hotel group is under pressure from activist investor Parvus to overhaul its leadership and governance",
+      "publishedAt": "2026-12-24T05:00:27.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK imports of prefabricated Chinese steel more than doubled in 2026",
+      "url": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
+      "publishedAt": "2026-12-24T05:00:27.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "National Lottery under pressure to meet giving pledges as ticket sales fall",
+      "url": "https://www.ft.com/content/9535b748-e41b-4100-b731-3aee2c706c10",
+      "category": "finance",
+      "excerpt": "Contributions by UK prize draw operator to ‘good causes’ hit lowest quarterly figure on record this year",
+      "publishedAt": "2026-12-24T05:00:27.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+      "url": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+      "category": "finance",
+      "excerpt": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
+      "publishedAt": "2026-12-24T05:00:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Trump family crypto ventures hard hit in digital assets slump",
+      "url": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+      "publishedAt": "2026-12-24T05:00:18.000Z"
+    }
+  ]
+}

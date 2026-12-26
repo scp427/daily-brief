@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-20T14:46:32.967Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 73,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "category": "society",
+      "excerpt": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+      "publishedAt": "2026-12-20T14:12:40.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "category": "society",
+      "excerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+      "publishedAt": "2026-12-20T13:41:34.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "4 million Americans have no vote in Congress. Who represents them?",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+      "category": "society",
+      "excerpt": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+      "publishedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "What to know about Trump Accounts — and its $1,000 gift",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "category": "society",
+      "excerpt": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+      "publishedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+      "category": "society",
+      "excerpt": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+      "publishedAt": "2026-12-20T08:27:10.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "category": "society",
+      "excerpt": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "publishedAt": "2026-12-20T06:27:11.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "category": "society",
+      "excerpt": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+      "publishedAt": "2026-12-20T00:38:41.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+      "category": "society",
+      "excerpt": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+      "publishedAt": "2026-12-19T22:31:42.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+      "category": "society",
+      "excerpt": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+      "publishedAt": "2026-12-19T21:00:36.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "As in-laws take their property, these widows have no time to mourn",
+      "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+      "category": "society",
+      "excerpt": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+      "publishedAt": "2026-12-19T11:58:09.000Z"
+    }
+  ]
+}

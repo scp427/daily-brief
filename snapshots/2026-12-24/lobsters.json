@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-24T15:53:02.051Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 216,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Futhark 1.0 released",
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T11:49:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Shellvetica Font Operating System",
+      "url": "https://eieio.games/shellvetica/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T20:00:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What the hell happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T17:31:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Gram 3.8.0 released",
+      "url": "https://gram-editor.com/posts/release-3.8.0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T13:23:53.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Hundreds of papers include randomly generated data (follow-up)",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T05:58:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Migrating off Gmail in 14 easy steps",
+      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T21:12:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "mGBA 0.11.0",
+      "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T13:03:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Radicle 1.11.0",
+      "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T18:58:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Please just email me security reports",
+      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+      "category": "tech",
+      "excerpt": "Quick reminder. My profile and our repo's SECURITY.txt have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a sharp increase in reports this year. I take security reports seriously, I try to give credit how people prefer (not at all, in ",
+      "publishedAt": "2026-12-23T14:38:59.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+      "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T08:18:22.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Paged Out! Issue #10",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T19:59:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Announcing Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T15:13:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "If You Give a Module a Subtype",
+      "url": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T01:50:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Rendering HTML with SXML and GNU Guile (2015)",
+      "url": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T13:05:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T14:20:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Standing on the shoulders of giants",
+      "url": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T01:45:53.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Unlocking the power of SQLite with coffi (JDK 22 FFI)",
+      "url": "https://www.youtube.com/watch?v=xZ8RDsTFksg",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T13:19:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Rising Cost of Securing hyper",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T18:05:54.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T05:52:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Idno 2.0: A community platform for the modern open web",
+      "url": "https://werd.io/introducing-idno-2-0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T02:10:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T21:50:56.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Happy Holidays to you and all of your folks",
+      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+      "category": "tech",
+      "excerpt": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)",
+      "publishedAt": "2026-12-24T15:44:49.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+      "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-23T05:12:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Super VGA and the edge of yesterday",
+      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-24T03:27:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T21:30:20.000Z"
+    }
+  ]
+}

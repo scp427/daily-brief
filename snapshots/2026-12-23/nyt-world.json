@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-23T15:57:46.461Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 97,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Russian Intelligence Troops Creep Toward a Ukrainian City in the Kremlin’s Sights",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+      "category": "politics",
+      "excerpt": "The presence of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+      "publishedAt": "2026-12-23T14:32:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "For Decades, He Unclogged Mexico City’s Sewers. No One Wants to Replace Him.",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "category": "politics",
+      "excerpt": "For 43 years, Julio César Cu Cámara has plunged into the Mexican capital’s sewer system. With no successor in sight, he has no plans to retire.",
+      "publishedAt": "2026-12-23T15:47:29.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Syria’s Rich Diversity: A Source of Strength or Strife?",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/syria-population-ethnic-religious-groups.html",
+      "category": "politics",
+      "excerpt": "The country has long been a mosaic of religious and ethnic groups. The civil war in Syria aggravated tensions among them. Now it’s trying to piece society back together.",
+      "publishedAt": "2026-12-23T10:19:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Japanese Women on a Patriotic Mission to Have More Babies",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+      "category": "politics",
+      "excerpt": "With the population in rapid decline, conservative activists want young people to have more children and “preserve Japan’s traditional culture.”",
+      "publishedAt": "2026-12-23T15:46:51.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "category": "politics",
+      "excerpt": "Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+      "publishedAt": "2026-12-23T10:50:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+      "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+      "category": "politics",
+      "excerpt": "The protests, in their third week, are a growing dilemma for the Lebanese government, which is seeking to disarm the militant group without igniting an internal conflict.",
+      "publishedAt": "2026-12-23T14:32:58.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "category": "politics",
+      "excerpt": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+      "publishedAt": "2026-12-23T14:39:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
+      "category": "politics",
+      "excerpt": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
+      "publishedAt": "2026-12-23T13:18:18.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+      "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+      "category": "politics",
+      "excerpt": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+      "publishedAt": "2026-12-22T18:31:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+      "category": "politics",
+      "excerpt": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
+      "publishedAt": "2026-12-22T19:28:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+      "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+      "category": "politics",
+      "excerpt": "The new rules, which also cover speech, strikes and other activities, come months after youth-led protests challenged the governing party’s grip on power.",
+      "publishedAt": "2026-12-22T15:48:40.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+      "category": "politics",
+      "excerpt": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+      "publishedAt": "2026-12-23T12:39:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+      "url": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+      "category": "politics",
+      "excerpt": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
+      "publishedAt": "2026-12-23T15:44:25.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Cambridge Asks Chancellor to Step Back Amid Misconduct Investigation",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/cambridge-chancellor.html",
+      "category": "politics",
+      "excerpt": "Chris Smith, who holds the largely ceremonial position of chancellor at the prestigious British university, has denied accusations of sexual misconduct.",
+      "publishedAt": "2026-12-22T17:41:30.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+      "url": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html",
+      "category": "politics",
+      "excerpt": "News media reports have renewed attention on the condition of Mr. Lai, the 79-year-old Hong Kong media tycoon, who is serving a two-decade sentence under the city’s national security law.",
+      "publishedAt": "2026-12-23T14:35:45.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "category": "politics",
+      "excerpt": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+      "publishedAt": "2026-12-22T21:00:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "category": "politics",
+      "excerpt": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "publishedAt": "2026-12-23T10:16:03.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A.I. vs. a Killer Disease",
+      "url": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+      "category": "politics",
+      "excerpt": "Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.",
+      "publishedAt": "2026-12-23T06:44:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Small Solar Hits a Big Roadblock",
+      "url": "https://www.nytimes.com/2026/12/22/climate/plug-in-solar-new-york.html",
+      "category": "politics",
+      "excerpt": "New York’s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
+      "publishedAt": "2026-12-22T18:46:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Franco Freda, Neo-Fascist Behind 1969 Milan Bank Bombing, Dies at 85",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/franco-freda-dead.html",
+      "category": "politics",
+      "excerpt": "In a 30-year journey through the courts, he was convicted and acquitted several times in the attack, which killed 17 people and injured 88.",
+      "publishedAt": "2026-12-22T18:08:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+      "url": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+      "category": "politics",
+      "excerpt": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
+      "publishedAt": "2026-12-22T21:00:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Icelandic Police Kill Polar Bears That Came Ashore",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/iceland-polar-bears.html",
+      "category": "politics",
+      "excerpt": "Polar bears are not native to Iceland, and sightings are rare. A conservation group said this pair may have drifted south from Greenland on an ice floe.",
+      "publishedAt": "2026-12-22T16:46:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What to Know About the Mysterious New MERS Cases in China",
+      "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+      "category": "politics",
+      "excerpt": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
+      "publishedAt": "2026-12-23T15:10:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+      "category": "politics",
+      "excerpt": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
+      "publishedAt": "2026-12-22T13:26:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+      "category": "politics",
+      "excerpt": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
+      "publishedAt": "2026-12-22T13:04:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
+      "url": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
+      "category": "politics",
+      "excerpt": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
+      "publishedAt": "2026-12-22T10:01:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+      "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+      "category": "politics",
+      "excerpt": "Tech leaders once promoted A.I. as a powerful tool against global warming. But oil companies are now using it to produce fossil fuels faster and more cheaply, threatening to increase emissions.",
+      "publishedAt": "2026-12-22T10:01:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "category": "politics",
+      "excerpt": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+      "publishedAt": "2026-12-22T19:28:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+      "url": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+      "category": "politics",
+      "excerpt": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
+      "publishedAt": "2026-12-22T10:00:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+      "category": "politics",
+      "excerpt": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
+      "publishedAt": "2026-12-22T10:40:42.000Z"
+    }
+  ]
+}

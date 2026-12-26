@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-26T15:11:55.890Z",
+  "ok": true,
+  "itemCount": 7,
+  "durationMs": 404,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+      "category": "finance",
+      "excerpt": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while creating opportunities for women’s sports to attract new fans. Speaking with hosts ",
+      "publishedAt": "2026-12-26T14:43:11.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+      "category": "finance",
+      "excerpt": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms.",
+      "publishedAt": "2026-12-26T13:49:43.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+      "category": "finance",
+      "excerpt": "Petroecuador suspended operations at Ecuador’s largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X.",
+      "publishedAt": "2026-12-26T12:50:24.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+      "category": "finance",
+      "excerpt": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
+      "publishedAt": "2026-12-26T08:46:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+      "category": "finance",
+      "excerpt": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
+      "publishedAt": "2026-12-26T04:13:19.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+      "category": "finance",
+      "excerpt": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of American’s biggest public investments, why most people over-estimate their own tal",
+      "publishedAt": "2026-12-25T22:13:06.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Charley Ellis on the Power of Compounding",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+      "category": "finance",
+      "excerpt": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of American's biggest public investments, why most people over-estimate their own tal",
+      "publishedAt": "2026-12-25T22:01:32.000Z"
+    }
+  ]
+}

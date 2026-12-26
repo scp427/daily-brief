@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-26T15:11:57.084Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 53,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Perspective: Another year, another chat with the man in the big red suit",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+      "category": "society",
+      "excerpt": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
+      "publishedAt": "2026-12-26T13:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "category": "society",
+      "excerpt": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+      "publishedAt": "2026-12-26T11:32:03.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "category": "society",
+      "excerpt": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+      "publishedAt": "2026-12-26T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Ahead of 2028, Vance navigates the VP trap",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "category": "society",
+      "excerpt": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+      "publishedAt": "2026-12-26T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "category": "society",
+      "excerpt": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "publishedAt": "2026-12-26T09:09:57.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "category": "society",
+      "excerpt": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+      "publishedAt": "2026-12-25T22:23:20.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+      "category": "society",
+      "excerpt": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+      "publishedAt": "2026-12-25T18:50:32.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+      "category": "society",
+      "excerpt": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+      "publishedAt": "2026-12-25T17:33:44.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "category": "society",
+      "excerpt": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+      "publishedAt": "2026-12-25T12:21:37.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How AI companies can avoid paying their fair share",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "category": "society",
+      "excerpt": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+      "publishedAt": "2026-12-25T12:00:00.000Z"
+    }
+  ]
+}

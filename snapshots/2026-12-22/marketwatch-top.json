@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "marketwatch-top",
+  "fetchedAt": "2026-12-22T15:45:32.762Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 116,
+  "items": [
+    {
+      "sourceId": "marketwatch-top",
+      "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
+      "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“Her employer does not offer any retirement plan.”",
+      "publishedAt": "2026-12-22T15:31:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "publishedAt": "2026-12-22T15:29:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "publishedAt": "2026-12-22T15:15:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "publishedAt": "2026-12-22T15:00:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "publishedAt": "2026-12-22T14:45:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "You could have over $400 in unused perks hiding in your subscriptions",
+      "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Time to check whether those recurring charges are worth your hard-earned money.",
+      "publishedAt": "2026-12-22T14:45:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?",
+      "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "“We’re both married, and over the decades we’ve raised children.”",
+      "publishedAt": "2026-12-22T14:45:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
+      "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode strong AI server demand to massive outperformance.",
+      "publishedAt": "2026-12-22T14:00:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "publishedAt": "2026-12-22T13:55:00.000Z"
+    },
+    {
+      "sourceId": "marketwatch-top",
+      "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+      "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "category": "finance",
+      "excerpt": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+      "publishedAt": "2026-12-22T13:54:00.000Z"
+    }
+  ]
+}

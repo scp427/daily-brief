@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-24T15:53:04.282Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 237,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "publishedAt": "2026-12-24T13:27:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "publishedAt": "2026-12-24T12:22:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "publishedAt": "2026-12-24T09:11:03.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+      "publishedAt": "2026-12-24T12:08:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Who died in 2026? Notable deaths of the year",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+      "publishedAt": "2026-12-24T00:09:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
+      "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
+      "publishedAt": "2026-12-24T09:11:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "publishedAt": "2026-12-24T11:29:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "publishedAt": "2026-12-24T15:31:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "publishedAt": "2026-12-24T12:52:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "publishedAt": "2026-12-24T12:32:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Medal thieves are scum of the earth, MP Carns says",
+      "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
+      "publishedAt": "2026-12-24T12:32:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "UK could see one of its warmest Christmas Days on record",
+      "url": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+      "publishedAt": "2026-12-24T13:22:02.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+      "publishedAt": "2026-12-24T02:24:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+      "publishedAt": "2026-12-24T10:01:04.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Why the King's Christmas message is coming from Highgrove this year",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
+      "publishedAt": "2026-12-23T22:00:01.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
+      "url": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.",
+      "publishedAt": "2026-12-24T06:01:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Are female athletes being left behind in battle for brand power?",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.",
+      "publishedAt": "2026-12-24T06:15:01.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: Santa takes to the slopes, seas and skies around the world",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
+      "publishedAt": "2026-12-24T02:57:57.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+      "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+      "publishedAt": "2026-12-24T07:51:44.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
+      "publishedAt": "2026-12-24T01:26:32.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
+      "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
+      "publishedAt": "2026-12-15T15:14:24.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "publishedAt": "2026-12-24T14:22:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Warning for Christmas Day swims as large waves and high tides forecast",
+      "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.",
+      "publishedAt": "2026-12-24T09:54:32.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "publishedAt": "2026-12-24T15:28:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'I feel like an alien' says Zoella as she returns to YouTube",
+      "url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will \"have questions\".",
+      "publishedAt": "2026-12-24T11:35:53.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Boys, 15, face attempted murder charges over shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyygxd8w3go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The pair are also accused of several other crimes following the shooting in Alum Rock.",
+      "publishedAt": "2026-12-24T15:13:45.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "publishedAt": "2026-12-24T14:53:43.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "One in four Church of England senior bishop posts vacant at Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
+      "publishedAt": "2026-12-24T06:00:04.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
+      "publishedAt": "2026-12-21T22:01:00.000Z"
+    }
+  ]
+}

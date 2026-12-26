@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-23T15:57:45.912Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 86,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "category": "finance",
+      "excerpt": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "publishedAt": "2026-12-23T15:16:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Republicans are losing faith in the economy under Trump, surveys show",
+      "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+      "category": "finance",
+      "excerpt": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+      "publishedAt": "2026-12-23T15:03:18.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+      "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+      "category": "finance",
+      "excerpt": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+      "publishedAt": "2026-12-23T13:15:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "category": "finance",
+      "excerpt": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
+      "publishedAt": "2026-12-23T15:46:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+      "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+      "category": "finance",
+      "excerpt": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+      "publishedAt": "2026-12-23T13:51:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+      "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+      "category": "finance",
+      "excerpt": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+      "publishedAt": "2026-12-23T12:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "category": "finance",
+      "excerpt": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+      "publishedAt": "2026-12-22T22:38:03.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "category": "finance",
+      "excerpt": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "publishedAt": "2026-12-22T23:56:51.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "category": "finance",
+      "excerpt": "Mike Khouw breaks down an options trade in Chewy.",
+      "publishedAt": "2026-12-23T15:52:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "category": "finance",
+      "excerpt": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+      "publishedAt": "2026-12-23T00:08:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+      "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
+      "category": "finance",
+      "excerpt": "\"It seems you can't erase the human urge to disengage and distract from soul-crushing work. Even for workers without souls,\" writes Ilana Gordon.",
+      "publishedAt": "2026-12-23T14:34:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+      "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+      "category": "finance",
+      "excerpt": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+      "publishedAt": "2026-12-22T18:18:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "category": "finance",
+      "excerpt": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+      "publishedAt": "2026-12-23T03:11:07.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "category": "finance",
+      "excerpt": "The chip giant has been given the nickname the \"central bank of AI.\"",
+      "publishedAt": "2026-12-23T08:46:15.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+      "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+      "category": "finance",
+      "excerpt": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
+      "publishedAt": "2026-12-22T17:03:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Our top 10 things to watch in the stock market Wednesday",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "category": "finance",
+      "excerpt": "The November PCE came in hotter than expected.",
+      "publishedAt": "2026-12-23T14:05:59.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+      "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+      "category": "finance",
+      "excerpt": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
+      "publishedAt": "2026-12-23T09:44:20.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "category": "finance",
+      "excerpt": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+      "publishedAt": "2026-12-23T04:45:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "category": "finance",
+      "excerpt": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+      "publishedAt": "2026-12-23T14:23:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+      "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+      "category": "finance",
+      "excerpt": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed.",
+      "publishedAt": "2026-12-22T19:55:42.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+      "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+      "category": "finance",
+      "excerpt": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+      "publishedAt": "2026-12-22T23:45:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+      "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "category": "finance",
+      "excerpt": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+      "publishedAt": "2026-12-23T13:27:10.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
+      "url": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+      "category": "finance",
+      "excerpt": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
+      "publishedAt": "2026-12-23T07:17:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "category": "finance",
+      "excerpt": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+      "publishedAt": "2026-12-22T23:24:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+      "category": "finance",
+      "excerpt": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
+      "publishedAt": "2026-12-22T18:44:50.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+      "url": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+      "category": "finance",
+      "excerpt": "Here's how to compare Trump Accounts vs. 529 college savings plans vs. custodial accounts for year-end gifts.",
+      "publishedAt": "2026-12-22T16:46:50.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+      "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+      "category": "finance",
+      "excerpt": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
+      "publishedAt": "2026-12-22T13:12:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "category": "finance",
+      "excerpt": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "publishedAt": "2026-12-23T05:07:39.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+      "category": "finance",
+      "excerpt": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+      "publishedAt": "2026-12-23T11:40:56.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "category": "finance",
+      "excerpt": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "publishedAt": "2026-12-22T05:53:00.000Z"
+    }
+  ]
+}

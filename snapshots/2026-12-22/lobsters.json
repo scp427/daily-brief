@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-22T15:45:31.160Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 608,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "AI in programming languages theory: a position paper",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T10:59:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T00:26:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Death of Flash",
+      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T23:11:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Joy of Missing Out",
+      "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T05:42:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T10:13:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Curl 2026 unwrapped with graphs",
+      "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T04:35:02.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I want to write good documentation, how do I become a better technical writer?",
+      "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+      "category": "tech",
+      "excerpt": "As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it. I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?",
+      "publishedAt": "2026-12-21T10:44:11.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Lockfree Programming: A Mental Model (2023)",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T21:50:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T10:14:58.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How well does your favorite database simplify a WHERE filter?",
+      "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T14:10:09.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "More Permissive Assignment Expression Grammar",
+      "url": "https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T02:30:02.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Small Website Discoverability Crisis",
+      "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T08:52:51.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "2027 will be a pivotal year for Rust",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T14:51:38.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+      "url": "https://www.alexvear.com/blog/dirigo/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T14:33:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A working Seiko 7009 mechanical watch in Elm and CAD",
+      "url": "https://arkham.github.io/seiko-7009/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T15:32:50.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "rammux: Why We Wrote Our Own TCP Multiplexer",
+      "url": "https://metalbear.com/blog/rammux/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T04:54:52.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Guix deployed on Top-500 supercomputer Adastra",
+      "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T10:47:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "C Appreciation: curl",
+      "url": "https://aartaka.me/curl.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-22T02:51:18.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "OpenWrt 25.12.7 - Service Release",
+      "url": "https://openwrt.org/releases/25.12/notes-25.12.7",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T18:36:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "We have protobuf at home",
+      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-20T21:15:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T01:56:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The NetBSD Underneath Xen, NVMM and ZFS",
+      "url": "https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T16:32:04.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Temporal v1.0: temporal_rs is now temporal",
+      "url": "https://boajs.dev/blog/2026/12/21/temporal-release-1-0",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T12:20:06.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
+      "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-21T09:56:42.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are you doing this week?",
+      "url": "https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week",
+      "category": "tech",
+      "excerpt": "What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.",
+      "publishedAt": "2026-12-21T10:33:52.000Z"
+    }
+  ]
+}

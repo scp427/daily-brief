@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-23T15:57:46.563Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 178,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+      "category": "politics",
+      "excerpt": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+      "publishedAt": "2026-12-23T12:14:37.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
+      "category": "politics",
+      "excerpt": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
+      "publishedAt": "2026-12-23T09:41:29.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+      "category": "politics",
+      "excerpt": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+      "publishedAt": "2026-12-23T06:11:14.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "As famine looms, the people of the world's youngest nation are losing hope",
+      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+      "category": "politics",
+      "excerpt": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+      "publishedAt": "2026-12-22T14:43:21.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "category": "politics",
+      "excerpt": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+      "publishedAt": "2026-12-22T13:19:50.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "category": "politics",
+      "excerpt": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+      "publishedAt": "2026-12-22T13:13:23.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "category": "politics",
+      "excerpt": "Officials believe the hackers seek financial gain, not widespread disruption.",
+      "publishedAt": "2026-12-22T13:10:33.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+      "category": "politics",
+      "excerpt": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+      "publishedAt": "2026-12-22T12:16:06.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "category": "politics",
+      "excerpt": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+      "publishedAt": "2026-12-21T12:00:25.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific",
+      "category": "politics",
+      "excerpt": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
+      "publishedAt": "2026-12-21T09:51:22.000Z"
+    }
+  ]
+}

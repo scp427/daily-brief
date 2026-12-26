@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-22T15:45:32.671Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 524,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Consumer Confidence Drops, Reversing Post-Election Gains",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains",
+      "category": "finance",
+      "excerpt": "US consumer confidence fell in December as Americans downgraded their view of the economy and the labor market, giving up almost all of the gains that followed last month’s midterm elections.",
+      "publishedAt": "2026-12-22T15:01:35.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
+      "category": "finance",
+      "excerpt": "Canadian stocks are heading toward their fourth straight year of gains — a rare winning streak that may have more room to run — as an unraveling global AI trade and an infrastructure push cause investors to pile into old economy sectors.",
+      "publishedAt": "2026-12-22T15:15:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "S&P 500 Set to Snap Four-Day Advance on Stricter Chip Rules",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+      "category": "finance",
+      "excerpt": "US stocks fell on Wall Street, on track to snap their best four-day rally since April 2025 as Congress moved to restrict China’s ability to access artificial intelligence chips, risking reprisal by Beijing.",
+      "publishedAt": "2026-12-22T09:39:35.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks Decline as AI Chip Crackdown Halts Rally: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "US stocks fell as the prospect of tighter curbs on chip exports to China spurred a selloff in the industry that has powered the bull market.",
+      "publishedAt": "2026-12-21T22:06:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Lloyds Named ‘Irrevocable’ Partner for Giant PNG Copper Mine",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/lloyds-named-irrevocable-partner-for-giant-png-copper-mine",
+      "category": "finance",
+      "excerpt": "Indian iron ore producer Lloyds Metals and Energy Ltd. said it has been appointed as the “exclusive and irrevocable development partner” to restart a giant copper-gold mine in Papua New Guinea that’s been closed for almost 40 years.",
+      "publishedAt": "2026-12-22T15:09:08.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Adnoc Seeks to Purchase Two Older LNG Ships for Hormuz Runs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/adnoc-seeks-to-purchase-two-older-lng-ships-for-hormuz-runs",
+      "category": "finance",
+      "excerpt": "Abu Dhabi National Oil Co. is looking to buy two older liquefied natural gas tankers, according to a tender, as the state-run producer works to keep exports flowing while the Iran war drags on.",
+      "publishedAt": "2026-12-22T15:05:06.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "AI Shopping Goes Mainstream, With a Catch",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/ai-shopping-goes-mainstream-with-a-catch-video",
+      "category": "finance",
+      "excerpt": "Julia Wilson, principal of consumer and retail strategy at KPMG joins Bloomberg TV and Radio to explain why consumers are shifting away from credit cards despite strong holiday spending, how retailers are adapting to increasingly selective shoppers, and why even though AI is transforming the shoppin",
+      "publishedAt": "2026-12-22T14:55:07.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "UK Grid Operator Faces £500 Million Funding Gap as Costs Soar",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-grid-operator-faces-500-million-funding-gap-as-costs-soar",
+      "category": "finance",
+      "excerpt": "Britain’s grid operator warned it may need more government funding as the cost of balancing the electricity system soars.",
+      "publishedAt": "2026-12-22T14:51:53.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "UK Data Strengthens Benign End to Year",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/uk-data-strengthens-benign-end-to-year-video",
+      "category": "finance",
+      "excerpt": "Bloomberg's Morwenna Coniam speaks with Anna Edwards and Tom Mackenzie about the UK third-quarter GDP growth on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
+      "publishedAt": "2026-12-22T14:48:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Caterpillar Heads for Worst Year Since 2018 on AI Bust Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/caterpillar-heads-for-weakest-year-since-2018-on-ai-bust-fears",
+      "category": "finance",
+      "excerpt": "Caterpillar Inc. shares are stumbling toward their weakest year since 2018 as the machinery giant finds itself at the mercy of the artificial intelligence trade.",
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Mozambique Says IMF Deal Held Up by Civil Servant Reforms",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/mozambique-says-imf-deal-held-up-by-civil-servant-reforms",
+      "category": "finance",
+      "excerpt": "Mozambique’s long-awaited deal for a new International Monetary Fund program has been delayed because the Washington-based lender’s reform proposals clash with local legal requirements, with authorities now targeting a deal by March.",
+      "publishedAt": "2026-12-22T14:44:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/stocks-set-to-snap-advance-on-stricter-chip-rules-video",
+      "category": "finance",
+      "excerpt": "US equity futures fell on Wall Street, on track to snap their best four-day rally since April 2025 as Congress moved to restrict China’s ability to access artificial intelligence chips, risking reprisal by Beijing. Phil Orlando, Chief Equity Strategist at Federated Hermes joins to discuss. (Source: ",
+      "publishedAt": "2026-12-22T14:41:39.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India Drops Rule Making Global Funds Reveal Ultimate Owners",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-eases-disclosure-rules-for-foreign-portfolio-investors",
+      "category": "finance",
+      "excerpt": "India’s markets regulator on Tuesday approved the removal of some additional disclosure requirements for foreign portfolio investors, as it steps up efforts to attract overseas flows.",
+      "publishedAt": "2026-12-22T12:57:40.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nigeria to Proceed With $2.5 Billion Floating LNG Project",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/nigeria-to-proceed-with-2-5-billion-floating-lng-project",
+      "category": "finance",
+      "excerpt": "Nigeria’s state-owned oil company and a unit of Nigerian energy company UTM Offshore Ltd reached a final investment decision on a $2.5 billion floating liquefied natural gas project, as Africa’s top crude producer seeks to boost gas exports and curb flaring.",
+      "publishedAt": "2026-12-22T14:26:52.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Italy’s €2 Billion Ukraine Defense Package Includes Eurofighters",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/italy-s-2-billion-ukraine-defense-package-includes-eurofighters",
+      "category": "finance",
+      "excerpt": "Italy’s latest military aid package to Ukraine includes 12 Eurofighter jets and is valued at as much as €2 billion ($2.14 billion), according to people familiar with the matter.",
+      "publishedAt": "2026-12-22T14:17:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "More Software Firms Agree to Higher Funding Costs to Extend Debt",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/more-software-firms-agree-to-higher-funding-costs-to-extend-debt",
+      "category": "finance",
+      "excerpt": "Two more software firms have priced new US leveraged loans at higher rates than the debt they’re replacing, highlighting costlier maturity extensions for junk-rated borrowers.",
+      "publishedAt": "2026-12-22T14:02:33.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 22",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+      "category": "finance",
+      "excerpt": "Oil surged amid thin liquidity as ship attacks in the Middle East continued before a meeting between Israel’s new leader and US President Donald Trump.",
+      "publishedAt": "2026-12-21T23:02:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Funding Market Pros See Year-End Pressures Lifting Repo Costs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
+      "category": "finance",
+      "excerpt": "Wall Street investors are bracing for year-end pressures to push funding costs higher in coming days without significantly disrupting trading.",
+      "publishedAt": "2026-12-22T13:10:38.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Radiant World Founder on Fraud Allegations",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/radiant-world-founder-on-fraud-allegations-video",
+      "category": "finance",
+      "excerpt": "Radiant World Founder Pinkesh Nahar has been accused of being behind one of the biggest commodity frauds since Enron. But in a TV interview with Bloomberg's Francine Lacqua he's claimed that fake invoices aren't fraud, and alleged that Glencore instructed his staff to fabricate documents, a claim al",
+      "publishedAt": "2026-12-22T07:14:46.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "More Australians Selling Homes at Loss as Property Prices Tumble",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/more-australians-selling-homes-at-loss-as-property-prices-tumble",
+      "category": "finance",
+      "excerpt": "More Australians are having to offload their homes at a loss as a plummeting property market slashes the value of houses and apartments.",
+      "publishedAt": "2026-12-22T13:01:00.000Z"
+    }
+  ]
+}

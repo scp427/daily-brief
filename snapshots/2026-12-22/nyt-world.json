@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-22T15:45:33.042Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 136,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+      "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+      "category": "politics",
+      "excerpt": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+      "publishedAt": "2026-12-22T10:57:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
+      "url": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+      "category": "politics",
+      "excerpt": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
+      "publishedAt": "2026-12-22T13:04:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+      "url": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+      "category": "politics",
+      "excerpt": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
+      "publishedAt": "2026-12-22T10:00:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Colombia May be Closing ‘Fragmentos,’ a Peace Monument Made of 9,000 Melted Guns",
+      "url": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
+      "category": "politics",
+      "excerpt": "Doris Salcedo’s “Fragmentos” was made from weapons carried by Latin America’s largest rebel army. The installation commemorates a landmark peace agreement.",
+      "publishedAt": "2026-12-22T10:01:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
+      "category": "politics",
+      "excerpt": "The decision, years after an explosion that killed over 200 people, came despite sustained political pressure that has threatened to delay the investigation.",
+      "publishedAt": "2026-12-22T13:26:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What to Know About the Mysterious New MERS Cases in China",
+      "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+      "category": "politics",
+      "excerpt": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
+      "publishedAt": "2026-12-22T14:28:54.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+      "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+      "category": "politics",
+      "excerpt": "New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.",
+      "publishedAt": "2026-12-21T05:01:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+      "category": "politics",
+      "excerpt": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+      "publishedAt": "2026-12-22T08:46:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+      "category": "politics",
+      "excerpt": "Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+      "publishedAt": "2026-12-22T14:13:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+      "category": "politics",
+      "excerpt": "Avigdor Liberman, the country’s hawkish new defense minister, said that if the militant group were not disarmed in that time, Israel would make it happen using “all the means at its disposal.”",
+      "publishedAt": "2026-12-21T13:33:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
+      "category": "politics",
+      "excerpt": "With more women riding despite a ban on female licenses, the government gave in and will soon offer them. It’s the latest victory for Iranians demanding social freedoms.",
+      "publishedAt": "2026-12-22T10:40:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+      "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+      "category": "politics",
+      "excerpt": "The selection process for a secretary general to lead the world body has been long and fraught, prompting the Security Council to recommend an interim chief.",
+      "publishedAt": "2026-12-21T22:51:03.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What We Know About Iran’s Military Budget",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+      "category": "politics",
+      "excerpt": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+      "publishedAt": "2026-12-22T08:46:47.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+      "category": "politics",
+      "excerpt": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
+      "publishedAt": "2026-12-22T11:25:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Can A.I. Help Save the Climate, or Will It Keep the Oil Flowing?",
+      "url": "https://www.nytimes.com/2026/12/22/climate/artificial-intelligence-ai-oil-production.html",
+      "category": "politics",
+      "excerpt": "Tech leaders once promoted A.I. as a powerful tool against global warming. But oil companies are now using it to produce fossil fuels faster and more cheaply, threatening to increase emissions.",
+      "publishedAt": "2026-12-22T10:01:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+      "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "category": "politics",
+      "excerpt": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+      "publishedAt": "2026-12-22T15:28:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
+      "url": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+      "category": "politics",
+      "excerpt": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+      "publishedAt": "2026-12-22T12:04:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Drone Strike in Iraq Kills Several Iranians",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+      "category": "politics",
+      "excerpt": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
+      "publishedAt": "2026-12-22T03:32:58.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
+      "category": "politics",
+      "excerpt": "He was said to be Sweden’s most notorious serial killer. But in 2008, he revealed an even more unsettling truth. He has died at 76.",
+      "publishedAt": "2026-12-21T22:25:39.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "America’s New Grip on Cuba",
+      "url": "https://www.nytimes.com/2026/12/21/world/americas/cuba-us-fuel-openai.html",
+      "category": "politics",
+      "excerpt": "The Trump administration has turned the trade embargo on its head. The U.S. is now Cuba’s chief supplier of food and fuel.",
+      "publishedAt": "2026-12-22T05:52:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+      "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+      "category": "politics",
+      "excerpt": "Yair Golan, the new police minister, faces “credible threats” of assassination, his office said. Benjamin Netanyahu has called demonstrations against the new Israeli government, and they have turned violent.",
+      "publishedAt": "2026-12-21T20:26:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Irreplaceable Eyewitness",
+      "url": "https://www.nytimes.com/2026/12/21/world/asia/hallett-abend-nyt-china-reporting.html",
+      "category": "politics",
+      "excerpt": "As the Times correspondent in pre-revolutionary China, Hallett Abend filed more than 1,000 stories. He was also beaten, bombed and thrust into coups and revolutions. Not a bad life.",
+      "publishedAt": "2026-12-21T10:03:09.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
+      "url": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
+      "category": "politics",
+      "excerpt": "The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.",
+      "publishedAt": "2026-12-21T10:00:22.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
+      "url": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
+      "category": "politics",
+      "excerpt": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
+      "publishedAt": "2026-12-21T23:49:53.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+      "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+      "category": "politics",
+      "excerpt": "One patient has died and two other cases of Middle East Respiratory Syndrome, which can cause severe pneumonia, have been reported. Extensive contact tracing is underway.",
+      "publishedAt": "2026-12-22T04:31:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+      "category": "politics",
+      "excerpt": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
+      "publishedAt": "2026-12-21T08:45:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+      "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+      "category": "politics",
+      "excerpt": "The Gisèle Pelicot case was initially viewed by many as an aberration. But British authorities say drug-facilitated sexual offenses are more widespread than previously thought.",
+      "publishedAt": "2026-12-21T21:03:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+      "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+      "category": "politics",
+      "excerpt": "There are about 30 million video gamers in Iran and prior versions of the top-selling game have been popular with Iranians, despite restrictions.",
+      "publishedAt": "2026-12-20T23:39:25.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Deadly Virus Nears a Megacity",
+      "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
+      "category": "politics",
+      "excerpt": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
+      "publishedAt": "2026-12-21T06:39:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+      "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+      "category": "politics",
+      "excerpt": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
+      "publishedAt": "2026-12-21T10:14:39.000Z"
+    }
+  ]
+}

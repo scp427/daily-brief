@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-12-21T01:30:38.568Z",
+  "ok": true,
+  "itemCount": 22,
+  "durationMs": 20,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "publishedAt": "2026-12-20T17:57:08.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "publishedAt": "2026-12-20T22:19:15.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "publishedAt": "2026-12-20T11:14:22.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "publishedAt": "2026-12-20T02:00:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "publishedAt": "2026-12-20T13:11:23.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Jordan executes three men over deadly church shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "publishedAt": "2026-12-20T11:32:25.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "publishedAt": "2026-12-20T09:37:08.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+      "publishedAt": "2026-12-20T15:29:13.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "publishedAt": "2026-12-20T05:26:43.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "publishedAt": "2026-12-19T19:12:38.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+      "publishedAt": "2026-12-20T17:12:28.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "publishedAt": "2026-12-19T17:22:40.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+      "publishedAt": "2026-12-20T16:23:27.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "publishedAt": "2026-12-20T00:16:54.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "publishedAt": "2026-12-19T00:16:22.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+      "publishedAt": "2026-12-17T07:52:54.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "publishedAt": "2026-12-18T14:21:37.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "publishedAt": "2026-12-19T23:05:29.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "publishedAt": "2026-12-20T01:15:27.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "publishedAt": "2026-12-20T00:49:44.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+      "publishedAt": "2026-12-19T01:58:10.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "publishedAt": "2026-12-19T01:13:58.000Z"
+    }
+  ]
+}

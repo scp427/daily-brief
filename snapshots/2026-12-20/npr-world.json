@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-20T14:46:32.638Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 182,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "category": "politics",
+      "excerpt": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+      "publishedAt": "2026-12-20T14:12:40.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "category": "politics",
+      "excerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+      "publishedAt": "2026-12-20T13:41:34.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "category": "politics",
+      "excerpt": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "publishedAt": "2026-12-20T06:27:11.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+      "category": "politics",
+      "excerpt": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+      "publishedAt": "2026-12-19T22:27:10.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "As in-laws take their property, these widows have no time to mourn",
+      "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+      "category": "politics",
+      "excerpt": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+      "publishedAt": "2026-12-19T11:58:09.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+      "category": "politics",
+      "excerpt": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+      "publishedAt": "2026-12-18T23:51:57.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world'",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres",
+      "category": "politics",
+      "excerpt": "Outgoing U.N. Secretary-General António Guterres says despite his deep concerns about the state of the world, he leaves office with an \"abiding faith in the power of multilateralism.\"",
+      "publishedAt": "2026-12-18T11:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Data centers are booming in Brazil. A climate fight is brewing",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
+      "category": "politics",
+      "excerpt": "Brazil is a hot spot for U.S. tech companies building data centers. As the government considers tax breaks for data centers powered by fossil fuels, Brazilians worry this could drag the country backwards.",
+      "publishedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account",
+      "category": "politics",
+      "excerpt": "World Central Kitchen founder José Andrés reflects on his latest visit to Gaza and what it will take to rebuild.",
+      "publishedAt": "2026-12-18T09:11:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+      "category": "politics",
+      "excerpt": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+      "publishedAt": "2026-12-18T09:06:24.000Z"
+    }
+  ]
+}

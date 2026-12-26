@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-21T01:30:37.140Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 314,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "category": "tech",
+      "excerpt": "108 points · 66 comments",
+      "publishedAt": "2026-12-20T23:18:37.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "category": "tech",
+      "excerpt": "450 points · 141 comments",
+      "publishedAt": "2026-12-20T19:52:05.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "category": "tech",
+      "excerpt": "26 points · 6 comments",
+      "publishedAt": "2026-12-21T00:22:16.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "category": "tech",
+      "excerpt": "342 points · 45 comments",
+      "publishedAt": "2026-12-18T14:51:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "category": "tech",
+      "excerpt": "- Use lists instead of long paragraphs. - One prediction per list item. Historical:2026: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=462973482025: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=424903432024: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=387771152023: https:&#x2F;&",
+      "publishedAt": "2026-12-20T15:06:01.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "category": "tech",
+      "excerpt": "140 points · 47 comments",
+      "publishedAt": "2026-12-17T14:00:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "category": "tech",
+      "excerpt": "25 points · 2 comments",
+      "publishedAt": "2026-12-20T22:37:03.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "category": "tech",
+      "excerpt": "53 points · 3 comments",
+      "publishedAt": "2026-12-20T20:53:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "category": "tech",
+      "excerpt": "39 points · 13 comments",
+      "publishedAt": "2026-12-21T00:50:08.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "category": "tech",
+      "excerpt": "149 points · 19 comments",
+      "publishedAt": "2026-12-20T18:11:16.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "category": "tech",
+      "excerpt": "Windows NT 4.0&#x27;s AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn&#x27;t find this documented on standard Easter egg indexes.See it in action (GIF): https:&#",
+      "publishedAt": "2026-12-21T00:30:04.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Which way should your coffee lid hole point?",
+      "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+      "category": "tech",
+      "excerpt": "This is one of those fundamentaly important questions I never had time to tackle back when there were no LLMs to do it for me. Whenever I walk or drive with a fresh, hot coffee (before I start drinking it), I instinctively point the sip hole perpendicular to my direction of travel. To find out wheth",
+      "publishedAt": "2026-12-18T14:41:45.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "category": "tech",
+      "excerpt": "Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?After a few months of working on this, I&#x27;m sharing my little experiment: https:&#x2F;&#x2F;canvasbrowser.ioIns",
+      "publishedAt": "2026-12-20T09:50:06.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "What Cosmic Ray Damage Does to Cameras in Space",
+      "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space/",
+      "category": "tech",
+      "excerpt": "35 points · 10 comments",
+      "publishedAt": "2026-12-18T13:48:10.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "category": "tech",
+      "excerpt": "544 points · 140 comments",
+      "publishedAt": "2026-12-20T07:48:49.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "url": "https://loderunner2099.techpique.com",
+      "category": "tech",
+      "excerpt": "72 points · 26 comments",
+      "publishedAt": "2026-12-20T17:41:43.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "category": "tech",
+      "excerpt": "109 points · 19 comments",
+      "publishedAt": "2026-12-20T17:54:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "category": "tech",
+      "excerpt": "252 points · 52 comments",
+      "publishedAt": "2026-12-20T18:22:56.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "category": "tech",
+      "excerpt": "308 points · 115 comments",
+      "publishedAt": "2026-12-18T00:31:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Rome: Rise and Fall – A new C64 strategy game",
+      "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+      "category": "tech",
+      "excerpt": "189 points · 62 comments",
+      "publishedAt": "2026-12-17T15:51:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "category": "tech",
+      "excerpt": "1388 points · 602 comments",
+      "publishedAt": "2026-12-20T12:37:23.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "40C3 – Schedule Calendar",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "category": "tech",
+      "excerpt": "223 points · 40 comments",
+      "publishedAt": "2026-12-20T10:20:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "url": "https://mightycamera.com/pro",
+      "category": "tech",
+      "excerpt": "207 points · 63 comments",
+      "publishedAt": "2026-12-17T17:41:40.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Leo I and Univac I: The Race to Build the First Business Computer",
+      "url": "https://ieeexplore.ieee.org/document/11835877",
+      "category": "tech",
+      "excerpt": "26 points · 3 comments",
+      "publishedAt": "2026-12-15T21:37:43.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "category": "tech",
+      "excerpt": "89 points · 49 comments",
+      "publishedAt": "2026-12-20T15:23:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+      "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+      "category": "tech",
+      "excerpt": "118 points · 15 comments",
+      "publishedAt": "2026-12-19T14:15:53.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "An Unneccessary Number of Alphas",
+      "url": "https://thejpster.org.uk/blog/blog-2026-12-16/",
+      "category": "tech",
+      "excerpt": "20 points · 2 comments",
+      "publishedAt": "2026-12-20T21:04:16.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "category": "tech",
+      "excerpt": "This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.As a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only contai",
+      "publishedAt": "2026-12-17T02:15:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+      "category": "tech",
+      "excerpt": "216 points · 72 comments",
+      "publishedAt": "2026-12-20T16:57:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "category": "tech",
+      "excerpt": "677 points · 339 comments",
+      "publishedAt": "2026-12-20T11:13:15.000Z"
+    }
+  ]
+}

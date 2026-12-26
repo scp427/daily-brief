@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-21T01:30:38.927Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 50,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai",
+      "category": "society",
+      "excerpt": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
+      "publishedAt": "2026-12-21T00:08:55.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+      "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+      "category": "society",
+      "excerpt": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+      "publishedAt": "2026-12-20T17:02:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+      "category": "society",
+      "excerpt": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+      "publishedAt": "2026-12-20T15:23:20.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+      "category": "society",
+      "excerpt": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
+      "publishedAt": "2026-12-20T14:12:40.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "category": "society",
+      "excerpt": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+      "publishedAt": "2026-12-20T13:41:34.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "4 million Americans have no vote in Congress. Who represents them?",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+      "category": "society",
+      "excerpt": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+      "publishedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "What to know about Trump Accounts — and their $1,000 gift",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+      "category": "society",
+      "excerpt": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+      "publishedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+      "category": "society",
+      "excerpt": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+      "publishedAt": "2026-12-20T08:27:10.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "category": "society",
+      "excerpt": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "publishedAt": "2026-12-20T06:27:11.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+      "category": "society",
+      "excerpt": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+      "publishedAt": "2026-12-20T00:38:41.000Z"
+    }
+  ]
+}
