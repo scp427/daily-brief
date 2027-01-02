@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2027-01-01T03:06:56.333Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 101,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+      "category": "finance",
+      "excerpt": "A criminal court in Panama convicted former President Ricardo Martinelli of money laundering in a corruption case centered on a decade-old bribery scandal involving Brazilian construction company Odebrecht.",
+      "publishedAt": "2027-01-01T01:23:40.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+      "category": "finance",
+      "excerpt": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal. (Source: Bloomberg)",
+      "publishedAt": "2026-12-31T23:00:05.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+      "category": "finance",
+      "excerpt": "The “bear market in diversification” continues to live up to its name.",
+      "publishedAt": "2026-12-31T21:44:04.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+      "category": "finance",
+      "excerpt": "An index of emerging-market stocks posted a fourth straight annual gain as 2026 drew to a close, though surging oil prices signaled fresh risks ahead.",
+      "publishedAt": "2026-12-31T10:42:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+      "category": "finance",
+      "excerpt": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027. The S&P 500 Index fell 0.9% to notch a four-month losing streak, tho",
+      "publishedAt": "2026-12-31T21:42:53.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+      "category": "finance",
+      "excerpt": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran. A spike in Treasury yields added to pressures.",
+      "publishedAt": "2026-12-31T12:44:18.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
+      "publishedAt": "2026-12-30T22:16:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+      "category": "finance",
+      "excerpt": "The S&P 500 is on track for a historically weak year-end. The gauge was down about 1.5% month-to-date as of midday; if it closes out the month with a decline, it will be the first time the S&P 500 dropped in September, October, November and December in data back to 1941. Equities were in line for a ",
+      "publishedAt": "2026-12-31T20:43:19.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bloomberg Screentime: Streaming, AI & Creators",
+      "url": "https://www.bloomberg.com/news/videos/2026-10-30/bloomberg-screentime-streaming-ai-creators-video",
+      "category": "finance",
+      "excerpt": "Entertainment leaders examine how streaming, AI, and the creator economy are reshaping Hollywood and the future of media. Guests include Ted Sarandos, Donna Langley, Ben Affleck, & Conan O'Brien. (Source: Bloomberg)",
+      "publishedAt": "2026-10-30T22:05:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+      "category": "finance",
+      "excerpt": "Oil is closing out 2026 with another jolt as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market bracing for more geopolitical tumult even as forecasters predict oversupply in the new year.",
+      "publishedAt": "2026-12-30T23:01:59.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+      "category": "finance",
+      "excerpt": "The drop in stocks Thursday took the S&P 500 down to a large options position that expires at the end of the session, potentially adding volatility to already-thin year-end trading.",
+      "publishedAt": "2026-12-31T15:57:01.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+      "category": "finance",
+      "excerpt": "US Treasury yields jumped on the final trading day of the year as investors faced off against inflationary concerns, with the 10-year rate ending at its highest level in almost three decades.",
+      "publishedAt": "2026-12-31T00:23:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Chanel CEO Leena Nair on Preserving Heritage, AI & Leadership | The David Rubenstein Show",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-10/chanel-ceo-leena-nair-the-david-rubenstein-show-video",
+      "category": "finance",
+      "excerpt": "Chanel Global CEO Leena Nair sits down with David Rubenstein to discuss the iconic luxury brand's heritage, business in Asia and billions invested in boutiques, craftsmanship and creative talent. Nair also reflects on her unconventional path to leading one of the world's most recognizable fashion ho",
+      "publishedAt": "2026-12-10T13:53:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Trump Weighs Additional Iran Strikes",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
+      "category": "finance",
+      "excerpt": "President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it’s not clear what the US or Israel might hit in the event of intensified hostilities, Pickaxe Mountain has long been cit",
+      "publishedAt": "2026-12-31T19:30:40.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "John Travolta on Saturday Night Fever, Grease & 50 Years in Hollywood | The David Rubenstein Show",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-david-rubenstein-show-john-travolta-video",
+      "category": "finance",
+      "excerpt": "Actor, writer, director & producer John Travolta, known for his iconic films including Saturday Night Fever, Grease and Pulp Fiction, sits down with David Rubenstein at the Library of Congress. Ahead of receiving the Opperman Foundation's Excellence in Leadership Award, Travolta reflects on his rise",
+      "publishedAt": "2026-12-03T13:52:35.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Chief Future Officer: Eimear Bonner, Chevron | Patience Sustains Progress",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-12/chief-future-officer-eimear-bonner-chevron-video",
+      "category": "finance",
+      "excerpt": "Chief Financial Officers now play a critical role in shaping corporate strategy and positioning organizations to meet future challenges. This episode profiles Chevron CFO Eimear Bonner, who has helped lead the US energy giant to several of the most profitable quarters in its history -- and has taken",
+      "publishedAt": "2026-11-12T02:36:30.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Are Hedge Funds a Growing Risk to the Financial System?",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
+      "category": "finance",
+      "excerpt": "Hedge funds are playing a bigger role in the US Treasury market, but does better risk management make the financial system safer? Lou Crandall, chief economist at Wrightson ICAP, joins Tracy Alloway and Joe Weisenthal to explain why transferring risk isn’t the same as reducing it and reflects on les",
+      "publishedAt": "2026-12-31T19:02:27.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "CVS CEO David Joyner on Health Care, Drug Costs | The David Rubenstein Show",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/cvs-ceo-david-joyner-the-david-rubenstein-show-video",
+      "category": "finance",
+      "excerpt": "CVS Health President and CEO David Joyner sits down with David Rubenstein to discuss the future of US health care and the evolving role of pharmacists. Joyner explains how CVS is bringing together its pharmacy, insurance and health care businesses and how technology could help simplify the consumer ",
+      "publishedAt": "2026-11-30T18:41:06.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
+      "category": "finance",
+      "excerpt": "The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal Reserve interest-rate increases.",
+      "publishedAt": "2026-12-31T18:54:30.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "The CEO Job Is Being Rewritten",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
+      "category": "finance",
+      "excerpt": "The job of a corporate leader is no longer just about delivering business results. Ivanhoe Electric Executive Chairman Robert Friedland, HealthEquity CEO Scott Cutler and BHS CEO Bess Freedman discuss the rising demands on corporate leaders and what it takes to lead today. (Source: Bloomberg)",
+      "publishedAt": "2026-12-31T18:31:28.000Z"
+    }
+  ]
+}

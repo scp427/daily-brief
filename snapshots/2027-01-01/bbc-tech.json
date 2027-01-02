@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-tech",
+  "fetchedAt": "2027-01-01T03:06:56.259Z",
+  "ok": true,
+  "itemCount": 21,
+  "durationMs": 46,
+  "items": [
+    {
+      "sourceId": "bbc-tech",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "publishedAt": "2026-12-31T07:20:23.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "publishedAt": "2026-12-31T01:52:39.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "publishedAt": "2026-12-30T18:02:06.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "publishedAt": "2026-12-30T15:32:19.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "publishedAt": "2026-12-30T10:47:35.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "publishedAt": "2026-12-29T01:44:59.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "publishedAt": "2026-12-28T03:37:58.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "publishedAt": "2026-12-28T00:20:31.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "publishedAt": "2026-12-26T00:15:05.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "publishedAt": "2026-12-25T14:01:20.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "publishedAt": "2026-12-24T16:40:54.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "publishedAt": "2026-12-24T12:52:12.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "publishedAt": "2026-12-23T12:36:17.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+      "publishedAt": "2026-12-29T20:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "A fictional scenario tests international experts on how to handle an AI emergency.",
+      "publishedAt": "2026-12-22T22:30:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "A music streaming platform is banning fully AI-generated content.",
+      "publishedAt": "2026-12-15T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Life",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "AI is helping to provide essential government services to the people of Ukraine.",
+      "publishedAt": "2026-12-08T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "publishedAt": "2026-12-19T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Tech Now. Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+      "publishedAt": "2026-12-12T01:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+      "publishedAt": "2026-12-05T01:00:17.000Z"
+    },
+    {
+      "sourceId": "bbc-tech",
+      "title": "Tech Now",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00353dd?at_medium=RSS&at_campaign=rss",
+      "category": "tech",
+      "excerpt": "Ammie Sekhon looks at robotics that could one day help spacecraft act independently.",
+      "publishedAt": "2026-11-28T01:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-30T02:56:50.028Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 167,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "url": "https://huggingface.co/papers/2612.44721",
+      "category": "tech",
+      "excerpt": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, genera",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 65"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "url": "https://huggingface.co/papers/2612.45387",
+      "category": "tech",
+      "excerpt": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies tha",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 33"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "url": "https://huggingface.co/papers/2612.41976",
+      "category": "tech",
+      "excerpt": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models ",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "meta": "👍 23"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "url": "https://huggingface.co/papers/2612.45136",
+      "category": "tech",
+      "excerpt": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 18"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+      "url": "https://huggingface.co/papers/2612.44332",
+      "category": "tech",
+      "excerpt": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding ag",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "url": "https://huggingface.co/papers/2612.31986",
+      "category": "tech",
+      "excerpt": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inpu",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "url": "https://huggingface.co/papers/2612.44940",
+      "category": "tech",
+      "excerpt": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce ",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "url": "https://huggingface.co/papers/2612.41890",
+      "category": "tech",
+      "excerpt": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Decision Assistants",
+      "url": "https://huggingface.co/papers/2612.37771",
+      "category": "tech",
+      "excerpt": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural languag",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+      "url": "https://huggingface.co/papers/2612.32309",
+      "category": "tech",
+      "excerpt": "A cooperating population of agents always manifests itself through its actions, even when its communication is hidden: the actions of its agents become correlated rather than independent. Agents do similar things when they are agreeing on goals and acting together, and distinct -- when coordination ",
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "url": "https://huggingface.co/papers/2612.44397",
+      "category": "tech",
+      "excerpt": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transform",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "url": "https://huggingface.co/papers/2612.42483",
+      "category": "tech",
+      "excerpt": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and j",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "category": "tech",
+      "excerpt": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies wid",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "url": "https://huggingface.co/papers/2612.27322",
+      "category": "tech",
+      "excerpt": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple l",
+      "publishedAt": "2026-12-16T16:47:52.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "OMNIVIA Technical Report",
+      "url": "https://huggingface.co/papers/2612.45296",
+      "category": "tech",
+      "excerpt": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a vide",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+      "url": "https://huggingface.co/papers/2612.45079",
+      "category": "tech",
+      "excerpt": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has a",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "url": "https://huggingface.co/papers/2612.42338",
+      "category": "tech",
+      "excerpt": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to th",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "url": "https://huggingface.co/papers/2612.38874",
+      "category": "tech",
+      "excerpt": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, ",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+      "url": "https://huggingface.co/papers/2612.44020",
+      "category": "tech",
+      "excerpt": "Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disab",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+      "url": "https://huggingface.co/papers/2612.44071",
+      "category": "tech",
+      "excerpt": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+      "url": "https://huggingface.co/papers/2612.40707",
+      "category": "tech",
+      "excerpt": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce B",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.37570",
+      "category": "tech",
+      "excerpt": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identi",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "url": "https://huggingface.co/papers/2612.45348",
+      "category": "tech",
+      "excerpt": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench,",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+      "url": "https://huggingface.co/papers/2612.44518",
+      "category": "tech",
+      "excerpt": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. Firs",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+      "url": "https://huggingface.co/papers/2612.45090",
+      "category": "tech",
+      "excerpt": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable sta",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+      "url": "https://huggingface.co/papers/2612.40603",
+      "category": "tech",
+      "excerpt": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these ",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+      "url": "https://huggingface.co/papers/2612.40754",
+      "category": "tech",
+      "excerpt": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many ",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+      "url": "https://huggingface.co/papers/2612.21216",
+      "category": "tech",
+      "excerpt": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, rendering this deviation inv",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+      "url": "https://huggingface.co/papers/2612.42984",
+      "category": "tech",
+      "excerpt": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the s",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+      "url": "https://huggingface.co/papers/2612.37636",
+      "category": "tech",
+      "excerpt": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 2"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-28T02:20:02.874Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 123,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "How Ukraine Is Fighting Russia Around the World",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+      "category": "politics",
+      "excerpt": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+      "publishedAt": "2026-12-27T10:01:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+      "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
+      "category": "politics",
+      "excerpt": "Warm weather disrupted Peru’s potato harvests before Christmas, forcing Lima’s chicken restaurants to alter or ration their fries.",
+      "publishedAt": "2026-12-27T10:01:58.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+      "category": "politics",
+      "excerpt": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+      "publishedAt": "2026-12-28T01:58:20.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html",
+      "category": "politics",
+      "excerpt": "An attack on a Russian plant came as Ukraine has been pushing hard to develop its own ballistic missiles and narrow a gap with Russia.",
+      "publishedAt": "2026-12-27T18:07:13.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "In Yemen, an Ancient Port City Girds for War",
+      "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+      "category": "politics",
+      "excerpt": "Aden has long been prized by empires and traders. Now, as Iranian-allied Houthi fighters draw closer, its residents are on edge.",
+      "publishedAt": "2026-12-27T13:35:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+      "category": "politics",
+      "excerpt": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
+      "publishedAt": "2026-12-27T21:06:46.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Will Serbia’s New Government Take On Russia?",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "category": "politics",
+      "excerpt": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+      "publishedAt": "2026-12-27T21:30:22.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Pope Leo Is Still Sometimes Just Bob Prevost",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
+      "category": "politics",
+      "excerpt": "Pope Leo often refers to himself by his prepapal name, blurring the boundary between spiritual leader and private individual.",
+      "publishedAt": "2026-12-27T05:01:18.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "In Shenzhen’s Electronics Bazaar, a Chinese Dream and a U.S. Headache",
+      "url": "https://www.nytimes.com/2026/12/27/world/asia/china-russia-shenzhen-chips.html",
+      "category": "politics",
+      "excerpt": "The city’s hardware market celebrates grit and self-made fortunes. It is also where parts for Russia’s war machine can change hands.",
+      "publishedAt": "2026-12-27T05:01:11.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "category": "politics",
+      "excerpt": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+      "publishedAt": "2026-12-26T22:26:50.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "category": "politics",
+      "excerpt": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "publishedAt": "2026-12-26T17:51:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "category": "politics",
+      "excerpt": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+      "publishedAt": "2026-12-27T07:17:21.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+      "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+      "category": "politics",
+      "excerpt": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+      "publishedAt": "2026-12-26T05:01:09.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+      "category": "politics",
+      "excerpt": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+      "publishedAt": "2026-12-26T13:32:54.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Quest to Undo Extinction",
+      "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+      "category": "politics",
+      "excerpt": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+      "publishedAt": "2026-12-27T20:31:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
+      "category": "politics",
+      "excerpt": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
+      "publishedAt": "2026-12-27T19:34:21.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "category": "politics",
+      "excerpt": "Saturday’s deaths in Riyadh were the first since 12 people were killed and over 300 injured after the Iran-allied group struck the city’s international airport in October.",
+      "publishedAt": "2026-12-26T20:45:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+      "category": "politics",
+      "excerpt": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+      "publishedAt": "2026-12-26T18:51:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Good Advice",
+      "url": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
+      "category": "politics",
+      "excerpt": "Today, we close out the year with words of wisdom from Morning readers.",
+      "publishedAt": "2026-12-26T11:11:41.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Best of 2026, Canada Edition",
+      "url": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html",
+      "category": "politics",
+      "excerpt": "A look at the Canadians who popped up in The New York Times’s “best of the year” lists.",
+      "publishedAt": "2026-12-26T11:00:09.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "category": "politics",
+      "excerpt": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
+      "publishedAt": "2026-12-26T22:27:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+      "category": "politics",
+      "excerpt": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
+      "publishedAt": "2026-12-26T15:33:20.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+      "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+      "category": "politics",
+      "excerpt": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+      "publishedAt": "2026-12-26T14:20:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "category": "politics",
+      "excerpt": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
+      "publishedAt": "2026-12-26T20:18:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+      "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+      "category": "politics",
+      "excerpt": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.",
+      "publishedAt": "2026-12-26T15:45:54.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "category": "politics",
+      "excerpt": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+      "publishedAt": "2026-12-26T15:53:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "category": "politics",
+      "excerpt": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+      "publishedAt": "2026-12-25T17:47:16.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+      "category": "politics",
+      "excerpt": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
+      "publishedAt": "2026-12-25T15:50:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+      "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+      "category": "politics",
+      "excerpt": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+      "publishedAt": "2026-12-25T10:01:22.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
+      "url": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
+      "category": "politics",
+      "excerpt": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
+      "publishedAt": "2026-12-25T10:01:02.000Z"
+    }
+  ]
+}

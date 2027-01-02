@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2027-01-01T03:06:55.968Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 63,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://huggingface.co/papers/2612.47164",
+      "category": "tech",
+      "excerpt": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0,",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 108"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Omni Agents' Last Exam",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "category": "tech",
+      "excerpt": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question a",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 94"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "url": "https://huggingface.co/papers/2612.45391",
+      "category": "tech",
+      "excerpt": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 79"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "category": "tech",
+      "excerpt": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First,",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 50"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "category": "tech",
+      "excerpt": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts ",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 43"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+      "url": "https://huggingface.co/papers/2612.46430",
+      "category": "tech",
+      "excerpt": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a sca",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 27"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "url": "https://huggingface.co/papers/2612.45939",
+      "category": "tech",
+      "excerpt": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether p",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 21"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "url": "https://huggingface.co/papers/2612.48731",
+      "category": "tech",
+      "excerpt": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples ",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 14"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "url": "https://huggingface.co/papers/2612.46057",
+      "category": "tech",
+      "excerpt": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We i",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+      "url": "https://huggingface.co/papers/2612.48151",
+      "category": "tech",
+      "excerpt": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance ",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "url": "https://huggingface.co/papers/2612.39124",
+      "category": "tech",
+      "excerpt": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "url": "https://huggingface.co/papers/2612.48898",
+      "category": "tech",
+      "excerpt": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geogr",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+      "url": "https://huggingface.co/papers/2612.48799",
+      "category": "tech",
+      "excerpt": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves usef",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Paidex: Dense Interaction Caption is All You Need",
+      "url": "https://huggingface.co/papers/2612.44304",
+      "category": "tech",
+      "excerpt": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduc",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "category": "tech",
+      "excerpt": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring t",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "url": "https://huggingface.co/papers/2612.47800",
+      "category": "tech",
+      "excerpt": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark f",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+      "url": "https://huggingface.co/papers/2612.43824",
+      "category": "tech",
+      "excerpt": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear. A working 3D project is far more than a convincing render: favorable camera angles can hide geometric errors, non-rigid motion, or unintended edi",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "url": "https://huggingface.co/papers/2612.41457",
+      "category": "tech",
+      "excerpt": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models ar",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Weight-Space Programming as Compilation",
+      "url": "https://huggingface.co/papers/2612.46094",
+      "category": "tech",
+      "excerpt": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduc",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+      "url": "https://huggingface.co/papers/2612.45616",
+      "category": "tech",
+      "excerpt": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-histor",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "url": "https://huggingface.co/papers/2612.46643",
+      "category": "tech",
+      "excerpt": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally sup",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Image Generation Is Not Pixel Reconstruction",
+      "url": "https://huggingface.co/papers/2612.49053",
+      "category": "tech",
+      "excerpt": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspe",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+      "url": "https://huggingface.co/papers/2612.36549",
+      "category": "tech",
+      "excerpt": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo s",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+      "url": "https://huggingface.co/papers/2612.46283",
+      "category": "tech",
+      "excerpt": "Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by aligning each contact inde",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+      "url": "https://huggingface.co/papers/2612.44220",
+      "category": "tech",
+      "excerpt": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploi",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "category": "tech",
+      "excerpt": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. Howe",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "url": "https://huggingface.co/papers/2612.48191",
+      "category": "tech",
+      "excerpt": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop ",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+      "url": "https://huggingface.co/papers/2612.35352",
+      "category": "tech",
+      "excerpt": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agen",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Kinvas: Grounding World Action Models with Kinematic Canvases",
+      "url": "https://huggingface.co/papers/2612.44926",
+      "category": "tech",
+      "excerpt": "World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily c",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "url": "https://huggingface.co/papers/2612.45789",
+      "category": "tech",
+      "excerpt": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 0"
+    }
+  ]
+}

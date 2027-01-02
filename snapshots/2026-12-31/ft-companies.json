@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-31T02:58:31.622Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 348,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Top nickel producer Indonesia facing ‘difficult’ choice over output curbs",
+      "url": "https://www.ft.com/content/74505bc9-c973-489b-803c-5b6fa9fcb57a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Quota cuts to try to shore up prices risk hitting investors that have spent billions on processing facilities",
+      "publishedAt": "2026-12-31T00:09:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US urges companies to accelerate efforts to upgrade encryption",
+      "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+      "publishedAt": "2026-12-30T22:27:46.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Law firm fired lawyer accused of targeting US diplomats for China",
+      "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "WilmerHale says it is co-operating with an official investigation",
+      "publishedAt": "2026-12-30T18:43:56.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+      "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’",
+      "publishedAt": "2026-12-30T15:36:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UAE to try Flydubai co-pilot for terrorism",
+      "url": "https://www.ft.com/content/47c1b68c-7286-4cff-a08e-fda5ed9de386?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Aviator who is accused of trying to crash Israel-bound flight in September prepared videos to promote al-Qaeda ideology, investigators say",
+      "publishedAt": "2026-12-30T14:11:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "George Soros gives Open Society Foundations control of family office",
+      "url": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
+      "publishedAt": "2026-12-30T14:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Wall Street’s elite investment banks leave rivals in the dust",
+      "url": "https://www.ft.com/content/bd04fe55-0173-41f9-b2aa-ca587ab2e596?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Goldman Sachs captured a record share of the M&A market during a bumper year for dealmaking",
+      "publishedAt": "2026-12-30T14:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Reckitt settles majority of baby formula claims for $425mn",
+      "url": "https://www.ft.com/content/cbaea65d-0888-4ee0-a5b6-5f30a07244d9?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Consumer group paves way for sale of division after clearing 15,000 US claims over allegations formula caused potentially life-threatening intestinal disease",
+      "publishedAt": "2026-12-30T12:42:45.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+      "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Move aims to end years-long source of friction with Washington over S-400 missile system",
+      "publishedAt": "2026-12-30T12:36:22.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
+      "url": "https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Largest foreign takeover of an Indian lender in history will boost SMFG’s stake to 62%",
+      "publishedAt": "2026-12-30T12:21:46.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "British indie films miss out on £1bn cinema revival",
+      "url": "https://www.ft.com/content/e2ae6b2b-227f-4280-964f-a90ed652b7c6",
+      "category": "finance",
+      "excerpt": "Independent British releases, including Rose of Nevada and I Swear, made up just 6.8% of the UK box office",
+      "publishedAt": "2026-12-30T12:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Germany blames Russia for foiled arson attack on key defence supplier",
+      "url": "https://www.ft.com/content/057767b7-7e3d-4bc8-ad5b-579c58d4658d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Prosecutors say Moscow instructed two Latvian citizens to place explosives near a drone components manufacturer earlier this month",
+      "publishedAt": "2026-12-30T11:51:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Denise Coates payout rises to £275mn even as Bet365 growth stalls",
+      "url": "https://www.ft.com/content/a6081b4c-8b71-4a38-b1d6-4525a47da41d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Pay of gambling group’s boss rises as it swings to operating loss",
+      "publishedAt": "2026-12-30T11:33:28.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US solar industry fights back against Trump’s renewables crackdown",
+      "url": "https://www.ft.com/content/088b64d3-0010-493e-9626-eecb4b45d060?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Companies spend millions to lobby allies and undermine opponents",
+      "publishedAt": "2026-12-30T11:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Tech investors power record year for sports team takeovers",
+      "url": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption",
+      "publishedAt": "2026-12-30T11:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: 2028 campaign impact of Trump’s Cuba strikes",
+      "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: big year for large hedge funds",
+      "publishedAt": "2026-12-30T09:51:29.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+      "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
+      "publishedAt": "2026-12-30T09:21:58.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK house prices fell this year for first time since 2023, says Nationwide",
+      "url": "https://www.ft.com/content/f74a379d-8591-478a-a71c-1516867e243e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Higher mortgage rates and weak consumer confidence hit property market",
+      "publishedAt": "2026-12-30T08:42:41.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Five simple ways to reset your finances in 2027",
+      "url": "https://www.ft.com/content/9dae42c1-66a9-413e-919f-31b0679c217b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Resolving to be better with money in the year ahead? Here’s what Claer Barrett recommends",
+      "publishedAt": "2026-12-30T05:07:42.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Dog days for the pet health market",
+      "url": "https://www.ft.com/content/b45dadd4-3830-44a9-9be7-10f61fcddcd0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Rising prices have curtailed demand and made the US industry a target for lawmakers and regulators",
+      "publishedAt": "2026-12-30T05:00:23.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "How software groups are gearing up for the AI era",
+      "url": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change",
+      "publishedAt": "2026-12-30T05:00:23.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Iran war drags Gulf dealmaking to 8-year low",
+      "url": "https://www.ft.com/content/aadc4c20-fd59-4250-8e6b-76a6b52c15f6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Bankers in UAE optimistic about IPO and M&A activity for year ahead, but bearish on rest of region",
+      "publishedAt": "2026-12-30T05:00:13.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+      "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure in 2027 is expected to surpass the rest of the S&P 500 combined",
+      "publishedAt": "2026-12-30T05:00:13.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+      "url": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+      "publishedAt": "2026-12-30T05:00:13.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Year in a word: Chokepoint",
+      "url": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "A narrow waterway in the Gulf proved to be a source of leverage",
+      "publishedAt": "2026-12-30T05:00:13.000Z"
+    }
+  ]
+}

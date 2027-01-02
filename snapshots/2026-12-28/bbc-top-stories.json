@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-28T02:20:03.363Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 235,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "publishedAt": "2026-12-27T17:51:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "publishedAt": "2026-12-27T22:57:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "publishedAt": "2026-12-27T23:05:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+      "publishedAt": "2026-12-27T23:45:03.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "publishedAt": "2026-12-27T19:16:26.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "publishedAt": "2026-12-27T19:07:14.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "publishedAt": "2026-12-27T21:08:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+      "url": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+      "publishedAt": "2026-12-27T15:45:04.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "publishedAt": "2026-12-27T22:37:54.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Trump says he plans to ban US cash transfers to Somalia",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+      "publishedAt": "2026-12-27T21:44:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+      "publishedAt": "2026-12-27T18:22:24.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "US northeast braces for another powerful winter storm",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "publishedAt": "2026-12-27T22:04:40.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+      "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A first look at what is dominating Monday's front page headlines.",
+      "publishedAt": "2026-12-28T00:53:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Korean food is having a global moment but is struggling at home",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "publishedAt": "2026-12-26T23:05:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Deluxe albums are keeping us hooked - for better or worse",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
+      "publishedAt": "2026-12-27T07:36:04.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Five WSL players we should all know about for 2027",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+      "publishedAt": "2026-12-27T08:35:14.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Man charged with murder of teen stabbed in Eltham",
+      "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+      "publishedAt": "2026-12-27T15:14:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "publishedAt": "2026-12-27T13:34:38.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "publishedAt": "2026-12-27T21:55:31.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Two police motorcyclists seriously injured in M40 crash",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+      "publishedAt": "2026-12-27T19:55:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "publishedAt": "2026-12-27T08:33:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "publishedAt": "2026-12-27T12:01:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Tributes to men killed in Christmas Day house fire",
+      "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
+      "publishedAt": "2026-12-27T19:27:49.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+      "url": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "How much attention did you pay to what happened in the world between July and September?",
+      "publishedAt": "2026-12-26T23:51:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Dolly Parton, Jesse Jackson, Michael Caine and more notable deaths 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+      "publishedAt": "2026-12-24T00:09:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
+      "publishedAt": "2026-12-21T22:01:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+      "publishedAt": "2026-12-27T23:21:56.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "publishedAt": "2026-12-27T23:01:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Greaves makes history with win to reach last 16",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+      "publishedAt": "2026-12-27T23:45:03.000Z"
+    }
+  ]
+}

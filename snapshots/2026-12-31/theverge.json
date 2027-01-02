@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "theverge",
+  "fetchedAt": "2026-12-31T02:58:31.057Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 80,
+  "items": [
+    {
+      "sourceId": "theverge",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "category": "tech",
+      "excerpt": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says i",
+      "publishedAt": "2026-12-30T22:59:07.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "category": "tech",
+      "excerpt": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determine",
+      "publishedAt": "2026-12-30T18:25:25.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "category": "tech",
+      "excerpt": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 s",
+      "publishedAt": "2026-12-30T15:23:46.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "category": "tech",
+      "excerpt": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent",
+      "publishedAt": "2026-12-30T14:28:47.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "category": "tech",
+      "excerpt": "The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light. | Photo: Sheena Vasani / The Verge Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But afte",
+      "publishedAt": "2026-12-30T14:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "category": "tech",
+      "excerpt": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc",
+      "publishedAt": "2026-12-30T13:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "category": "tech",
+      "excerpt": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or d",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "category": "tech",
+      "excerpt": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3",
+      "publishedAt": "2026-12-30T11:00:48.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "category": "tech",
+      "excerpt": "Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The ",
+      "publishedAt": "2026-12-29T23:24:45.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "category": "tech",
+      "excerpt": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are dev",
+      "publishedAt": "2026-12-29T22:44:41.000Z"
+    }
+  ]
+}

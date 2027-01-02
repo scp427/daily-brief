@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "aljazeera",
+  "fetchedAt": "2026-12-30T02:56:51.785Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 213,
+  "items": [
+    {
+      "sourceId": "aljazeera",
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+      "publishedAt": "2026-12-30T02:19:40.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+      "publishedAt": "2026-12-30T01:13:25.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Muslims in German town to lose prayer space after AfD resolution",
+      "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Velten's Muslim and Christian leaders criticise the town council's decision to drop the group's prayer lease.",
+      "publishedAt": "2026-12-30T00:56:56.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+      "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+      "publishedAt": "2026-12-30T00:45:12.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Border residents weigh security concerns against family ties and livelihoods.",
+      "publishedAt": "2026-12-30T00:01:08.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "US president says Iran 'holding out' over Democratic 'retribution' threats once the party takes Congress on January 3.",
+      "publishedAt": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Astronauts complete spacewalk to repair ISS cooling system",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+      "publishedAt": "2026-12-29T23:58:34.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Manchester City draw at Everton to stumble in Premier League title race",
+      "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+      "publishedAt": "2026-12-29T23:52:07.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Both officials play distinct but significant roles in shaping the strategy, diplomacy and consequences of an attack.",
+      "publishedAt": "2026-12-29T23:44:52.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
+      "publishedAt": "2026-12-29T23:42:03.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+      "publishedAt": "2026-12-29T23:24:49.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+      "publishedAt": "2026-12-29T23:12:08.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
+      "publishedAt": "2026-12-29T21:44:57.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+      "publishedAt": "2026-12-29T21:39:58.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Driver rescued alive after four days buried under snow in Kashmir",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
+      "publishedAt": "2026-12-29T21:17:55.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+      "publishedAt": "2026-12-29T21:06:31.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Why a white man is fighting to keep a Caribbean island Black",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
+      "publishedAt": "2026-12-29T20:45:22.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Why has Trump attacked Cuba now?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Western allies say the US strike violates international law.",
+      "publishedAt": "2026-12-29T20:42:46.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+      "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Programme increases price from $350,000 to $500,000 and adds new requirements around residency in the country.",
+      "publishedAt": "2026-12-29T20:10:37.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
+      "publishedAt": "2026-12-29T20:01:36.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "MSF suspends South Sudan clinics after staff attacks",
+      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
+      "publishedAt": "2026-12-29T20:01:23.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+      "publishedAt": "2026-12-29T19:15:05.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Israel joining UNICEF board despite killing over 20,000 children",
+      "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The Israeli military remains on the UN blacklist for grave violations against children.",
+      "publishedAt": "2026-12-29T19:13:28.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+      "publishedAt": "2026-12-29T18:52:52.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+      "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+      "publishedAt": "2026-12-29T18:51:11.000Z"
+    }
+  ]
+}

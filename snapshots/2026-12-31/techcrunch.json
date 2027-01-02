@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2026-12-31T02:58:31.041Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 87,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "category": "tech",
+      "excerpt": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "publishedAt": "2026-12-30T18:49:46.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "category": "tech",
+      "excerpt": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "publishedAt": "2026-12-30T17:05:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "category": "tech",
+      "excerpt": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "publishedAt": "2026-12-30T16:45:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "category": "tech",
+      "excerpt": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "publishedAt": "2026-12-30T15:43:18.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "category": "tech",
+      "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "publishedAt": "2026-12-30T15:27:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "category": "tech",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "publishedAt": "2026-12-30T15:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "category": "tech",
+      "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "publishedAt": "2026-12-30T00:02:26.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "category": "tech",
+      "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "publishedAt": "2026-12-29T23:23:56.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "category": "tech",
+      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "publishedAt": "2026-12-29T20:15:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "category": "tech",
+      "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "publishedAt": "2026-12-29T19:44:30.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "category": "tech",
+      "excerpt": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "publishedAt": "2026-12-29T16:17:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "category": "tech",
+      "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "publishedAt": "2026-12-29T16:05:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "category": "tech",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "publishedAt": "2026-12-29T16:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "category": "tech",
+      "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "publishedAt": "2026-12-29T15:45:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "category": "tech",
+      "excerpt": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+      "publishedAt": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "category": "tech",
+      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "publishedAt": "2026-12-28T22:30:28.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "category": "tech",
+      "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "publishedAt": "2026-12-28T21:27:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "category": "tech",
+      "excerpt": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "publishedAt": "2026-12-28T21:24:37.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "category": "tech",
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "publishedAt": "2026-12-28T20:33:01.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "category": "tech",
+      "excerpt": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "publishedAt": "2026-12-28T19:41:10.000Z"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2027-01-02T02:52:38.524Z",
+  "ok": true,
+  "itemCount": 11,
+  "durationMs": 192,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US and Israel Reignite Iran Conflict",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-and-israel-reignite-iran-conflict-video",
+      "category": "finance",
+      "excerpt": "The US and Israel launched fresh airstrikes across Iran, reigniting a conflict that had thrust the region into turmoil but failed to force the government in Tehran to capitulate after nearly a year. (Source: Bloomberg)",
+      "publishedAt": "2027-01-02T02:18:57.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Odd Lots: The Story of the Year That Was Overblown",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown",
+      "category": "finance",
+      "excerpt": "What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode. Tune in wherever you get your podcasts (Source: Bloomberg)",
+      "publishedAt": "2027-01-01T20:30:26.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+      "category": "finance",
+      "excerpt": "Multistrategy hedge fund giant D.E. Shaw & Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artificial intelligence stocks.",
+      "publishedAt": "2027-01-01T15:16:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+      "category": "finance",
+      "excerpt": "On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What’s one topic Joe and Tracy would love to cover but don’t have the time during the ongoing news cycle? Listen wherever you get your podcasts (Source: Bloomberg)",
+      "publishedAt": "2027-01-01T14:00:17.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+      "category": "finance",
+      "excerpt": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure to spur economic growth.",
+      "publishedAt": "2027-01-01T13:44:10.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+      "category": "finance",
+      "excerpt": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record surge in offshore debt sales.",
+      "publishedAt": "2027-01-01T12:04:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+      "category": "finance",
+      "excerpt": "The Indian Air Force assists with rescue efforts, as the death toll rises from the Kashmir avalanche. (Source: Bloomberg)",
+      "publishedAt": "2027-01-01T11:32:47.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+      "category": "finance",
+      "excerpt": "Indonesia launched a new monitoring system for shipments of palm oil, coal and ferroalloys on Friday as it seeks to strengthen oversight of key commodity exports and capture more revenue.",
+      "publishedAt": "2027-01-01T10:06:54.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "The Odd Lots 2026 AMA Episode",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+      "category": "finance",
+      "excerpt": "Joe and Tracy answer listener questions.",
+      "publishedAt": "2027-01-01T09:00:17.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+      "category": "finance",
+      "excerpt": "Wall Street has plenty of predictions for 2027. It’s the scenarios missing from those forecasts that may prove the most consequential.",
+      "publishedAt": "2027-01-01T06:15:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+      "category": "finance",
+      "excerpt": "A Chinese court declared China Evergrande Group’s main onshore property unit bankrupt, marking another step in the dismantling of what was once one of the country’s largest real estate developers.",
+      "publishedAt": "2027-01-01T04:35:14.000Z"
+    }
+  ]
+}

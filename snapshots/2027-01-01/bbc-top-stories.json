@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2027-01-01T03:06:56.652Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 25,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+      "publishedAt": "2026-12-31T22:01:34.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Energy bills rise for millions as new price cap kicks in",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "publishedAt": "2027-01-01T00:03:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "publishedAt": "2027-01-01T01:43:18.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'They only want change' - One Cuban's hope for the future of the island",
+      "url": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
+      "publishedAt": "2027-01-01T02:05:31.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Lifelong smoking ban for under-18s starts in UK",
+      "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+      "publishedAt": "2027-01-01T00:03:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+      "publishedAt": "2027-01-01T02:07:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "publishedAt": "2026-12-31T23:49:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Child killer Mary Bell has died",
+      "url": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968.",
+      "publishedAt": "2026-12-31T21:54:34.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+      "publishedAt": "2026-12-31T12:34:04.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Murder arrest as Battersea stab victim named",
+      "url": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The victim has been named as Jason Ellington. He was found with stab wounds in Battersea.",
+      "publishedAt": "2026-12-31T21:08:31.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "publishedAt": "2027-01-01T02:52:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Also being recognised are Winter Olympians, comedian Sarah Millican, musician Goldie and footballer Fara Williams.",
+      "publishedAt": "2026-12-31T18:12:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'I started a petition as a worried mum' - honours for social media campaigners",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+      "publishedAt": "2026-12-30T22:32:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Tabby Stoecker and Matt Weston among the sport recipients",
+      "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+      "publishedAt": "2026-12-30T22:31:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
+      "publishedAt": "2026-12-31T11:04:17.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How does the UK honours system work?",
+      "url": "https://www.bbc.co.uk/news/articles/c4g64e1e5xyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "How the New Year, King's Birthday, and other UK honours are decided and awarded.",
+      "publishedAt": "2026-12-30T22:33:01.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Weekly quiz: Which famous location does this puppy call his new home?",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyw01jx87o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "How much attention did you pay to what happened in the world over the past seven days?",
+      "publishedAt": "2026-12-31T17:03:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+      "publishedAt": "2027-01-01T00:15:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Four things to consider as energy prices soar",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "publishedAt": "2027-01-01T01:34:37.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Here is what you need to know about the payment that millions will receive from January.",
+      "publishedAt": "2027-01-01T01:36:19.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
+      "publishedAt": "2026-12-31T23:12:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Why your hangover might feel especially bad - and food swaps to try today",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+      "publishedAt": "2027-01-01T01:43:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.",
+      "publishedAt": "2026-12-30T02:22:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.",
+      "publishedAt": "2026-12-31T22:07:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "publishedAt": "2027-01-01T01:08:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Stop young people being 'left behind', archbishop to say in new year speech",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
+      "publishedAt": "2027-01-01T00:23:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "publishedAt": "2026-12-31T20:15:31.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+      "publishedAt": "2026-12-31T21:46:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "New video games and industry trends to watch in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
+      "publishedAt": "2026-12-30T02:56:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "publishedAt": "2026-12-29T01:44:59.000Z"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-27T15:36:24.680Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 450,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Asahi Linux Progress Report: Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T09:33:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "conflagrate.software",
+      "url": "https://conflagrate.software",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T10:43:16.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T19:56:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T13:49:48.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "40C3: Model Citizens Streaming",
+      "url": "https://streaming.media.ccc.de/40c3",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T12:36:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T13:41:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T15:02:29.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Moonotype, a font that runs Lua",
+      "url": "https://moonotype.jross.dev/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T15:50:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "News/Merry Christmas 2026! NEVER SEEN",
+      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T01:05:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+      "category": "tech",
+      "excerpt": "With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google gemi",
+      "publishedAt": "2026-12-27T14:37:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T16:40:00.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Rust’s LLM policy doesn’t work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T08:19:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Endings and Beginnings of Software Development",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T13:01:36.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Adventures in hipsterland: trying out JJ",
+      "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T13:48:43.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+      "url": "https://sic.pm/about/purpose/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T01:47:06.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
+      "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T09:41:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A protocol for malleable software",
+      "url": "https://stevekrouse.com/fabric",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T19:28:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T04:30:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Static site hosting, only slightly overengineered",
+      "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T10:22:50.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T13:50:58.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How BART works",
+      "url": "https://gaissmai.github.io/bart/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T14:38:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
+      "url": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T22:02:16.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "10-411: Compilers for Machine Learning",
+      "url": "https://10-411.com/",
+      "category": "tech",
+      "excerpt": "Instructor: George Hotz Comments",
+      "publishedAt": "2026-12-26T11:55:25.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-25T15:10:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Comparing parallel functional array languages: Programming and performance",
+      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T04:50:51.000Z"
+    }
+  ]
+}

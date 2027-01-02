@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "youtube-ai-engineer",
+  "fetchedAt": "2026-12-31T02:58:29.976Z",
+  "ok": false,
+  "itemCount": 0,
+  "durationMs": 402,
+  "items": [],
+  "error": "youtube youtube-ai-engineer: HTTP 503"
+}

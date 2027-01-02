@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "dw-chinese",
+  "fetchedAt": "2027-01-02T02:52:39.134Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 171,
+  "items": [
+    {
+      "sourceId": "dw-chinese",
+      "title": "中国芯片产业仍高度依赖国外设备与技术",
+      "url": "https://www.dw.com/zh/中国芯片产业仍高度依赖国外设备与技术/a-80331883?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "美国实施全面且严厉的出口以及服务限制措施后，中国在芯片制造领域的软肋明显暴露出来，同时这也将迫使中国提升半导体本土化的速度。",
+      "publishedAt": "2027-01-01T15:01:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "中国称将反制美国汽车禁令 措施“适时公布”",
+      "url": "https://www.dw.com/zh/中国称将反制美国汽车禁令-措施-适时公布/a-80331844?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "中国商务部周五说，美国禁止中国汽车的法案“性质极其恶劣”，将“坚决采取反制措施”，但没有透露内容。特朗普在跨年夜则说，美中关系“非常好”。汽车之外，芯片法案也在引发争端，中美贸易休战面临考验。",
+      "publishedAt": "2027-01-01T14:55:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "亚洲银行防黑客重启人工审核",
+      "url": "https://www.dw.com/zh/亚洲银行防黑客重启人工审核/a-80324869?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "面对日益严峻的网络安全威胁，中国及东南亚部分金融机构重新启用人工审核、电话交易，并限制网上转账。专家警告，人工智能不仅让网络犯罪更加猖獗，也可能推高金融机构的运营成本。",
+      "publishedAt": "2027-01-01T12:26:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "特朗普签署法案 中国汽车至少15年进不了美国",
+      "url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "特朗普签署法案，禁止中国汽车进入美国市场，至少到2042年，商务部还可延长。支持者说，此举事关国家安全和汽车业就业；批评者说，美国消费者将买不到价廉质优的电动车。中国外交部表示“强烈不满、坚决反对”。",
+      "publishedAt": "2027-01-01T12:26:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑",
+      "url": "https://www.dw.com/zh/美情报未证实古巴研发威胁美国的导弹，特朗普空袭理由再遭质疑/a-80325259?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "特朗普以古巴正在研发威胁美国的导弹为由，下令对古巴发动空袭。然而，据路透社援引三名知情人士的消息报道，美国情报机构的评估并不支持这一说法。专家也表示，卫星图像中没有发现类似导弹生产设施的地点。特朗普政府发动空袭的理由因此受到进一步质疑。",
+      "publishedAt": "2027-01-01T12:26:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "中国拟立法防AI失控 极端情况下可下令销毁",
+      "url": "https://www.dw.com/zh/中国拟立法防ai失控-极端情况下可下令销毁/a-80331458?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "中国公布人工智能法草案并公开征求意见。草案要求企业防范AI失控，包括自主逃逸和操纵人类，违者可能被罚款；极端情况下，政府可下令关闭或销毁AI。草案同时表示支持AI创新。草案还要经过多次审议，可能修改。",
+      "publishedAt": "2027-01-01T12:22:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "新疆MERS患者一名家属抗体阳性 是否人传人待查",
+      "url": "https://www.dw.com/zh/新疆mers患者一名家属抗体阳性-是否人传人待查/a-80330638?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "世界卫生组织说，新疆乌鲁木齐一名中东呼吸综合征（MERS）确诊患者的家属，抗体检测呈阳性。这名家属没有症状，也没有动物接触史。是否属于新增感染、是否存在人传人，仍待调查。中国12月确认三例病例，其中一人死亡。",
+      "publishedAt": "2027-01-01T10:44:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "恒大地产正式破产 碧桂园暂停外债偿还",
+      "url": "https://www.dw.com/zh/恒大地产正式破产-碧桂园暂停外债偿还/a-80330435?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "中国的普通家庭会将很大一部分资产用于购房，因此房地产危机严重影响他们的生活，消费疲软是后果之一。2026年的最后一天，中国房地产领域又传出坏消息。",
+      "publishedAt": "2027-01-01T10:44:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "習近平新年喊「祖國統一」 賴清德駁「台灣製造」非中國",
+      "url": "https://www.dw.com/zh/習近平新年喊「祖國統一」-賴清德駁「台灣製造」非中國/a-80329580?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "2027新年來到，中國國家主席習近平發表賀詞呼籲「更多台灣同胞參與到兩岸和平發展和祖國統一大業」，對台措辭相較去年轉趨柔和；台灣總統賴清德則重申兩岸互不隸屬，追求民主不應被視為挑釁，並強調台灣製造與中國製造「千萬不可混為一談」。",
+      "publishedAt": "2027-01-01T05:16:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "陈吉宁、王忠林等被罢免人大代表资格",
+      "url": "https://www.dw.com/zh/陈吉宁、王忠林等被罢免人大代表资格/a-80326908?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "中国全国人大常委会12月31日发布公告，宣布前上海市委书记陈吉宁、前湖北省委书记王忠林等6人的全国人大代表资格终止。陈吉宁曾被视为有望晋升中共政治局常委的人选之一，今年11月被宣布接受调查。",
+      "publishedAt": "2026-12-31T15:18:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "中國公布《反間諜法實施條例》 納入AI與無人機",
+      "url": "https://www.dw.com/zh/中國公布《反間諜法實施條例》-納入ai與無人機/a-80324205?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "中國自2023年實施新版《反間諜法》，「間諜行為」的定義較2014年的舊版更為擴大；如今又推出《反間諜法實施條例》，首次包含使用AI、無人機且被視為「危害國安」的情況。人權團體擔憂，「危害國安」的範圍恐怕遭過度擴張。",
+      "publishedAt": "2026-12-31T15:02:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "告别动荡的2026 世界盼望和平",
+      "url": "https://www.dw.com/zh/告别动荡的2026-世界盼望和平/a-80326676?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "从中东战火、俄乌冲突，到极端天气和人工智能带来的安全隐忧，2026年在人们的诸多不安中落下帷幕。迎接2027年之际，世界各地的人们期待和平，也希望新的一年能让生活重归平静。",
+      "publishedAt": "2026-12-31T14:50:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "女律师被指受命接近美外交官 本人发帖否认",
+      "url": "https://www.dw.com/zh/女律师被指受命接近美外交官-本人发帖否认/a-80326185?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "美国司法部正在调查一名曾供职于美国顶级律所的中国籍女律师。她被指受中国情报机构指使，与美国驻北京外交官发展关系。她发文否认，说自己从未试图通过私人关系获取敏感信息。目前没有公开的刑事指控，中国外交部说“不了解有关情况”。",
+      "publishedAt": "2026-12-31T14:01:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "德语媒体：特朗普牺牲台湾 德国无力应对",
+      "url": "https://www.dw.com/zh/德语媒体：特朗普牺牲台湾-德国无力应对/a-80325645?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "2026年行将落幕，台海安全却再添变数。德国《焦点》周刊认为，特朗普为了美国自身利益而牺牲台湾，却又不希望台海爆发战争。瑞士媒体则指出，美国对古巴动武可能削弱华盛顿在台湾问题上的可信度，加剧台海局势的不确定性。",
+      "publishedAt": "2026-12-31T12:52:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "豪猪法案生效 对台140亿美元军售仍待批",
+      "url": "https://www.dw.com/zh/豪猪法案生效-对台140亿美元军售仍待批/a-80325269?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "美国总统特朗普签署“豪猪法案”，简化对台军售程序，使台湾在部分军售审批中享有与北约成员国同等的待遇。不过，这并不意味着特朗普已经批准搁置数月、价值约140亿美元的新一批对台军售。",
+      "publishedAt": "2026-12-31T12:48:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+      "url": "https://www.dw.com/zh/前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元/a-80300660?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "根据美国人口普查局（U.S. Census Bureau）官方网页公布的贸易数据，今年前十个月，美国从台湾进口的货物商品总额已经超过2480亿美元，同期从中国进口的货物商品总额超过2470亿美元。台湾对美贸易顺差已累计超过1980亿美元。",
+      "publishedAt": "2026-12-31T11:14:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "德国总理默茨新年致辞：为我们的国家增添一些自豪",
+      "url": "https://www.dw.com/zh/德国总理默茨新年致辞：为我们的国家增添一些自豪/a-80324775?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "尽管面临国内外政策挑战，德国总理默茨对2027年充满信心。他在新年讲话中为他的政府进行了辩护，呼吁人们保持耐心，对未来保持乐观。",
+      "publishedAt": "2026-12-31T11:05:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "蒙古11岁男童坐床成藏传佛教领袖 转世灵童由谁说了算？",
+      "url": "https://www.dw.com/zh/蒙古11岁男童坐床成藏传佛教领袖-转世灵童由谁说了算？/a-80322090?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "蒙古一名11岁男童周二坐床，成为第十世哲布尊丹巴，即蒙古藏传佛教领袖。他由达赖喇嘛认定，北京敦促蒙方抵御“达赖集团插手干预”。转世灵童怎样寻访，由谁批准？这场典礼让外界再度关注达赖喇嘛的继承之争。",
+      "publishedAt": "2026-12-30T15:16:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "中国人口老龄化 为何养老院接二连三关闭？",
+      "url": "https://www.dw.com/zh/中国人口老龄化-为何养老院接二连三关闭？/a-80322117?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "据中国研究者测算，2026年上半年，平均每天就有五家养老院关门。其中一个不可忽视的原因是，许多老年人无法支付养老院的价格。",
+      "publishedAt": "2026-12-30T14:57:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "少一根充电线丢了冠军 赛方事后补改中文清单",
+      "url": "https://www.dw.com/zh/少一根充电线丢了冠军-赛方事后补改中文清单/a-80316226?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "中国选手陈霖在深圳100跑山赛百公里组第一个冲过女子组终点，却因充电宝没有配充电线被取消成绩。她认为中文规则没有提到充电线，已提出申诉。组委会坚持判罚有据，但事后被发现在中文装备清单中补上了充电线。",
+      "publishedAt": "2026-12-29T15:25:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "德语媒体：中国对古巴的太阳能与债务援助，如何成为美国在拉美的地缘政治对手",
+      "url": "https://www.dw.com/zh/德语媒体：中国对古巴的太阳能与债务援助，如何成为美国在拉美的地缘政治对手/a-80313120?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "特朗普政府周一对古巴首都哈瓦那扔下32颗炸弹后，德语媒体从各个角度关注了这个事件。人们担心古巴政治真空带来混乱，批评美国毫不掩饰帝国外交，以及揭示中国在华盛顿的后花园进行地缘政治投资。",
+      "publishedAt": "2026-12-29T15:01:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "AI黑客攻击后 中国政府要求企业提升网络安全",
+      "url": "https://www.dw.com/zh/ai黑客攻击后-中国政府要求企业提升网络安全/a-80316023?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "上周六《财新网》报道了中国首桩金融系统遭遇AI网络攻破的案例，本周二，中国公安部发布声明提出7项提升网络安全的措施。业内人士认为，中国的银行使用的是国产操作系统以及专用的计算机网络，遭受AI攻击的风险低于国外同行。",
+      "publishedAt": "2026-12-29T14:59:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "断油停电、游客骤减：古巴经济是怎样崩溃的？",
+      "url": "https://www.dw.com/zh/断油停电、游客骤减：古巴经济是怎样崩溃的？/a-80315563?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "美军空袭哈瓦那，让深陷数十年来最严重危机的古巴经济雪上加霜。古巴政府预计，今年经济将萎缩12%，近四分之三的酒店已经关闭。美国的燃料封锁加剧了长期积弊，停电、缺药和物价飞涨成为日常。经济学家警告，没有立竿见影的解决办法。",
+      "publishedAt": "2026-12-29T14:18:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "德语媒体：光靠关税挡不住中国竞争",
+      "url": "https://www.dw.com/zh/德语媒体：光靠关税挡不住中国竞争/a-80308050?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "德国工业联合会驻华代表在《商报》撰文指出，欧洲不能仅靠贸易保护应对中国的竞争。《焦点》杂志分析称，中国车企利润大幅下滑，反而可能加剧德国车企面临的竞争压力。",
+      "publishedAt": "2026-12-28T15:22:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "川普證實轟炸古巴：美軍摧毀無人機、飛彈設施",
+      "url": "https://www.dw.com/zh/川普證實轟炸古巴：美軍摧毀無人機、飛彈設施/a-80303568?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "美國總統川普28日稱美軍發動精準打擊，摧毀哈瓦那港「直接威脅美國」的軍備。古巴總統早前表示，不會向侵略行動投降，美方則稱任何報復行動都會招致反擊。",
+      "publishedAt": "2026-12-28T14:23:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "涉转运英伟达芯片：Megaspeed在新加坡被起诉",
+      "url": "https://www.dw.com/zh/涉转运英伟达芯片：megaspeed在新加坡被起诉/a-80306471?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "位于新加坡的Megaspeed公司受到指控，非法转运价值超过1.6亿美元的使用英伟达芯片的服务器。这是该公司首次因涉嫌向中国走私芯片而受到刑事指控。",
+      "publishedAt": "2026-12-28T12:19:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "《沙丘》风波未平，《汉密尔顿》中国巡演又遭拒批",
+      "url": "https://www.dw.com/zh/《沙丘》风波未平，《汉密尔顿》中国巡演又遭拒批/a-80305288?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "继《沙丘：第三部》在中国的首映式被取消后，音乐剧《汉密尔顿》（Hamilton）成为又一部在中国遭遇困境的美国文化产品。该剧原定明年在上海、北京和香港举行的巡演未获中国官方批准。",
+      "publishedAt": "2026-12-28T11:01:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "美国对古巴施压升级 古巴总统誓言绝不投降",
+      "url": "https://www.dw.com/zh/美国对古巴施压升级-古巴总统誓言绝不投降/a-80301523?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "几个月来，美国与古巴的关系日趋紧张。特朗普政府不断加大对古巴的经济制裁力度，并威胁采取军事行动。古巴总统迪亚斯-卡内尔表示，古巴已做好应对军事攻击的准备，绝不会投降。",
+      "publishedAt": "2026-12-27T15:35:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "墙外文摘：一场抢夺习近平认证的竞赛",
+      "url": "https://www.dw.com/zh/墙外文摘：一场抢夺习近平认证的竞赛/a-80300819?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "1128选举之后，国民党内围绕2028年组队权的冲突已表面化。有评论指出，郑丽文能给北京鲜明的统一叙事，蓝白合则能把反民进党情绪变成选票。北京两者兼得固然理想，但取舍的窗口只在2027年第一季。",
+      "publishedAt": "2026-12-27T12:35:00.000Z"
+    },
+    {
+      "sourceId": "dw-chinese",
+      "title": "德国车企为何花大钱请员工离职？",
+      "url": "https://www.dw.com/zh/德国车企为何花大钱请员工离职？/a-80296142?maca=chi-rss-chi-all-1127-rdf",
+      "category": "politics",
+      "excerpt": "德国汽车业正经历转型阵痛。在向电动汽车转型的过程中，不少车企面临人员过剩的问题。为了让更多员工自愿离职，许多企业开出了优厚的补偿条件。这究竟意味着什么？",
+      "publishedAt": "2026-12-27T08:22:00.000Z"
+    }
+  ]
+}

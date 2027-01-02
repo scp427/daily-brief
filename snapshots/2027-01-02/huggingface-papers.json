@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2027-01-02T02:52:37.887Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 78,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "category": "tech",
+      "excerpt": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First,",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 86"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "category": "tech",
+      "excerpt": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly asked not only to answer questions but to operate computers, and existing efforts ",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 46"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "category": "tech",
+      "excerpt": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization para",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "meta": "👍 37"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "category": "tech",
+      "excerpt": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successf",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "meta": "👍 36"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "category": "tech",
+      "excerpt": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification an",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "meta": "👍 27"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "category": "tech",
+      "excerpt": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capabili",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 22"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "category": "tech",
+      "excerpt": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover t",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "meta": "👍 20"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "category": "tech",
+      "excerpt": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 13"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "category": "tech",
+      "excerpt": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. Howe",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+      "url": "https://huggingface.co/papers/2612.46057",
+      "category": "tech",
+      "excerpt": "Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We i",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+      "url": "https://huggingface.co/papers/2612.39124",
+      "category": "tech",
+      "excerpt": "Training corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "meta": "👍 8"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "url": "https://huggingface.co/papers/2612.48898",
+      "category": "tech",
+      "excerpt": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geogr",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+      "url": "https://huggingface.co/papers/2612.48799",
+      "category": "tech",
+      "excerpt": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves usef",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Paidex: Dense Interaction Caption is All You Need",
+      "url": "https://huggingface.co/papers/2612.44304",
+      "category": "tech",
+      "excerpt": "What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduc",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "url": "https://huggingface.co/papers/2612.48191",
+      "category": "tech",
+      "excerpt": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop ",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "category": "tech",
+      "excerpt": "Development teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring t",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Weight-Space Programming as Compilation",
+      "url": "https://huggingface.co/papers/2612.46094",
+      "category": "tech",
+      "excerpt": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduc",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "category": "tech",
+      "excerpt": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challengin",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "url": "https://huggingface.co/papers/2612.41457",
+      "category": "tech",
+      "excerpt": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models ar",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "category": "tech",
+      "excerpt": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct predicti",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+      "url": "https://huggingface.co/papers/2612.45616",
+      "category": "tech",
+      "excerpt": "Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-histor",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+      "url": "https://huggingface.co/papers/2612.36549",
+      "category": "tech",
+      "excerpt": "Reinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo s",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "url": "https://huggingface.co/papers/2612.50249",
+      "category": "tech",
+      "excerpt": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because ever",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "category": "tech",
+      "excerpt": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much t",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+      "url": "https://huggingface.co/papers/2612.46643",
+      "category": "tech",
+      "excerpt": "Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally sup",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Image Generation Is Not Pixel Reconstruction",
+      "url": "https://huggingface.co/papers/2612.49053",
+      "category": "tech",
+      "excerpt": "Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspe",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "url": "https://huggingface.co/papers/2612.49288",
+      "category": "tech",
+      "excerpt": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce Mat",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "url": "https://huggingface.co/papers/2612.48018",
+      "category": "tech",
+      "excerpt": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing m",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "category": "tech",
+      "excerpt": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigi",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 1"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "url": "https://huggingface.co/papers/2612.49042",
+      "category": "tech",
+      "excerpt": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "meta": "👍 1"
+    }
+  ]
+}

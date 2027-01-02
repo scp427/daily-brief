@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-28T02:20:02.362Z",
+  "ok": true,
+  "itemCount": 17,
+  "durationMs": 383,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+      "category": "finance",
+      "excerpt": "Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.",
+      "publishedAt": "2026-12-28T00:41:46.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Asian Stocks, Nasdaq Futures Drop on Chip Concerns: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "category": "finance",
+      "excerpt": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Treasuries rose and crude oil declined.",
+      "publishedAt": "2026-12-27T22:04:48.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+      "category": "finance",
+      "excerpt": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+      "publishedAt": "2026-12-28T01:30:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+      "category": "finance",
+      "excerpt": "Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.",
+      "publishedAt": "2026-12-28T00:06:55.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 28",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+      "category": "finance",
+      "excerpt": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
+      "publishedAt": "2026-12-27T23:05:58.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
+      "category": "finance",
+      "excerpt": "A relatively minor player in the Japan equity deals space is set to become the nation’s second-biggest underwriter of initial public offerings for 2026, beating Wall Street heavyweights like Goldman Sachs Group Inc. and Morgan Stanley, after a tough year for large deals.",
+      "publishedAt": "2026-12-27T23:27:04.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+      "category": "finance",
+      "excerpt": "Malaysia is heading into another week of political uncertainty as a breakdown in relations between Prime Minister Anwar Ibrahim and one-time ally Ahmad Zahid Hamidi strains the ruling coalition, with a push to bring forward national elections adding to the pressure.",
+      "publishedAt": "2026-12-27T23:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+      "category": "finance",
+      "excerpt": "Bangladesh ordered troops into the border district of Jashore amid mounting unrest as the party of ousted leader Sheikh Hasina said she will return from exile in India.",
+      "publishedAt": "2026-12-27T22:59:02.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+      "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+      "category": "finance",
+      "excerpt": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
+      "publishedAt": "2026-12-27T21:00:27.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Japan Life Insurers Revamp Products in Battle for Savings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
+      "category": "finance",
+      "excerpt": "Japan’s life insurers are revamping their product offerings as rising interest rates and the growing popularity of tax-free investment accounts intensify competition for household savings.",
+      "publishedAt": "2026-12-27T21:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
+      "category": "finance",
+      "excerpt": "The US Treasury market’s focus in the final days of the year will turn toward the minutes of the Federal Reserve’s latest policy meeting, as trading winds down in a holiday-shortened week.",
+      "publishedAt": "2026-12-27T20:00:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Christmas Sunday Special",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+      "category": "finance",
+      "excerpt": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner Jes",
+      "publishedAt": "2026-12-27T16:44:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+      "category": "finance",
+      "excerpt": "Bloomberg’s Davey Alba joins Bloomberg This Weekend to discuss her reporting on how ChatGPT’s memory feature retains sensitive personal information, including details about users’ health and relationships, raising questions about privacy and data security. Speaking with hosts David Gura and Christin",
+      "publishedAt": "2026-12-27T14:52:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Food and Dining Trends to Watch in 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
+      "category": "finance",
+      "excerpt": "Bloomberg Pursuits Food Editor Kate Krader joins Bloomberg This Weekend to discuss the food and dining trends expected to shape 2027, including growing demand for protein, fiber and wellness-focused products. Speaking with David Gura, Christina Ruffini and Lisa Mateo, Krader also explores the resurg",
+      "publishedAt": "2026-12-27T13:59:22.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+      "category": "finance",
+      "excerpt": "Russia is struggling to fully restore heating and water supplies to the Arctic port city of Dudinka nearly a week after a major power failure disrupted essential services in freezing temperatures.",
+      "publishedAt": "2026-12-27T08:19:36.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Botswana Minister on De Beers and Diamond Outlook",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+      "category": "finance",
+      "excerpt": "Botswana is seeking to increase its stake in De Beers as the natural diamond industry faces structural changes and growing competition from cheaper lab-grown alternatives. Minerals and Energy Minister Bogolo Joy Kenewendo says the government recognizes that the diamond market will never be the same,",
+      "publishedAt": "2026-12-27T05:00:32.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+      "category": "finance",
+      "excerpt": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during periods of abnormal volatility, Securities Times said Sunday.",
+      "publishedAt": "2026-12-27T04:15:02.000Z"
+    }
+  ]
+}

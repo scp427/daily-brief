@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-31T02:58:32.290Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 163,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+      "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
+      "publishedAt": "2026-12-30T23:56:58.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mums who pushed for online safety changes get New Year Honours",
+      "url": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ruth Moss, Lorin LaFave Gordon and Kim Campbell have been awarded MBEs for their services to children's online safety.",
+      "publishedAt": "2026-12-30T22:32:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "publishedAt": "2026-12-30T21:03:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "publishedAt": "2026-12-31T00:07:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+      "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+      "publishedAt": "2026-12-30T20:19:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The dogs that survived a house of 'horror' and found loving homes",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
+      "publishedAt": "2026-12-31T00:03:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+      "publishedAt": "2026-12-31T00:10:50.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "publishedAt": "2026-12-30T16:12:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+      "publishedAt": "2026-12-31T02:19:56.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "publishedAt": "2026-12-30T16:27:31.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "publishedAt": "2026-12-30T19:17:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "publishedAt": "2026-12-30T15:32:19.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+      "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
+      "publishedAt": "2026-12-30T22:31:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Rabbi who barricaded doors in synagogue attack honoured",
+      "url": "https://www.bbc.co.uk/news/articles/c9vggp5y64yzo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Rabbi Daniel Walker is among the names recognised in the King's New Years Honours list for 2027.",
+      "publishedAt": "2026-12-30T22:31:38.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Commonwealth athlete was diagnosed with inoperable brain tumours at the age of 22 and recently made a powerful plea for more research funding.",
+      "publishedAt": "2026-12-30T22:30:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How does the UK honours system work?",
+      "url": "https://www.bbc.co.uk/news/articles/c4g64e1e5xyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "How the New Year, King's Birthday, and other UK honours are decided and awarded.",
+      "publishedAt": "2026-12-30T22:33:01.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+      "publishedAt": "2026-12-30T18:33:47.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Can the food we eat boost our mood?",
+      "url": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
+      "publishedAt": "2026-12-31T01:18:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+      "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
+      "publishedAt": "2026-12-31T01:57:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Tinder' for art: How a Montreal gallery is using swipes to connect collectors and artists",
+      "url": "https://www.bbc.co.uk/news/videos/crpddqddle68o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The tool aims to make buying and commissioning art more accessible, while helping artists reach new audiences.",
+      "publishedAt": "2026-12-31T01:42:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.",
+      "publishedAt": "2026-12-30T02:22:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+      "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+      "publishedAt": "2026-12-31T02:10:25.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+      "url": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
+      "publishedAt": "2026-12-30T23:00:43.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "publishedAt": "2026-12-30T17:50:01.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "publishedAt": "2026-12-31T01:52:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Man charged with murder of his mother in south-east London",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Tributes are paid after the death of Melanie Carew, 69, who was chair of the local tennis club.",
+      "publishedAt": "2026-12-30T15:34:27.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Three commandos were on an afternoon hike in Eryri National Park, also known as Snowdonia, when they heard a cry of “help”.",
+      "publishedAt": "2026-12-30T13:11:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual £150.",
+      "publishedAt": "2026-12-30T22:00:12.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Fifteen taken to hospital after tower block fire",
+      "url": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.",
+      "publishedAt": "2026-12-30T18:40:02.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mum gives birth on Christmas Day for second year running",
+      "url": "https://www.bbc.co.uk/news/articles/ckn99v0r0z3go?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A Stourport couple welcome their second Christmas Day baby boy in consecutive years.",
+      "publishedAt": "2026-12-30T13:32:16.000Z"
+    }
+  ]
+}

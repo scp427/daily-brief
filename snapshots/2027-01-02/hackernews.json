@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2027-01-02T02:52:37.789Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 347,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "category": "tech",
+      "excerpt": "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendo",
+      "publishedAt": "2027-01-01T14:12:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "category": "tech",
+      "excerpt": "703 points · 236 comments",
+      "publishedAt": "2027-01-01T17:06:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "OpenAudible has been discontinued",
+      "url": "https://openaudible.org/",
+      "category": "tech",
+      "excerpt": "37 points · 17 comments",
+      "publishedAt": "2027-01-02T00:52:42.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "category": "tech",
+      "excerpt": "26 points · 3 comments",
+      "publishedAt": "2027-01-02T01:14:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "category": "tech",
+      "excerpt": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...AI Disclaimer: site was written with heavy AI assistance (https:&#x2F;&#x2F;xania.or",
+      "publishedAt": "2027-01-01T13:29:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets...",
+      "publishedAt": "2026-12-28T19:09:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "category": "tech",
+      "excerpt": "166 points · 54 comments",
+      "publishedAt": "2027-01-01T20:14:16.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "category": "tech",
+      "excerpt": "156 points · 30 comments",
+      "publishedAt": "2027-01-01T20:54:03.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "category": "tech",
+      "excerpt": "80 points · 27 comments",
+      "publishedAt": "2027-01-02T01:59:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "category": "tech",
+      "excerpt": "493 points · 466 comments",
+      "publishedAt": "2027-01-01T15:43:02.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "category": "tech",
+      "excerpt": "896 points · 200 comments",
+      "publishedAt": "2027-01-01T12:46:10.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Is there anything left in the dream of cold fusion?",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "category": "tech",
+      "excerpt": "70 points · 111 comments",
+      "publishedAt": "2027-01-01T22:25:11.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Turn your Mermaid architecture into claymotion",
+      "url": "https://suvirbhargav.github.io/claymaid/",
+      "category": "tech",
+      "excerpt": "25 points · 4 comments",
+      "publishedAt": "2026-12-31T08:43:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What hidden gems did you ship in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51144935",
+      "category": "tech",
+      "excerpt": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped.That&#x27;s unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the la",
+      "publishedAt": "2027-01-01T10:08:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "category": "tech",
+      "excerpt": "I&#x27;ve been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&#x2F;CD solutions.The competitiv",
+      "publishedAt": "2027-01-01T18:48:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "category": "tech",
+      "excerpt": "304 points · 192 comments",
+      "publishedAt": "2027-01-01T15:42:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "category": "tech",
+      "excerpt": "Last time I posted this, 11 months ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779",
+      "publishedAt": "2027-01-01T13:04:49.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "url": "https://www.heliosinc.ai/engineer",
+      "category": "tech",
+      "excerpt": "1 points · 0 comments",
+      "publishedAt": "2027-01-01T21:00:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "category": "tech",
+      "excerpt": "61 points · 5 comments",
+      "publishedAt": "2027-01-01T16:58:18.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Nth Country Experiment",
+      "url": "https://en.wikipedia.org/wiki/Nth_Country_Experiment",
+      "category": "tech",
+      "excerpt": "5 points · 1 comments",
+      "publishedAt": "2026-12-31T02:48:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "category": "tech",
+      "excerpt": "268 points · 95 comments",
+      "publishedAt": "2027-01-01T16:38:30.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Weirdstuff Warehouse Reopens",
+      "url": "https://weirdstuff.com/",
+      "category": "tech",
+      "excerpt": "52 points · 10 comments",
+      "publishedAt": "2027-01-01T22:17:40.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: Print magazines worth supporting?",
+      "url": "https://news.ycombinator.com/item?id=51149801",
+      "category": "tech",
+      "excerpt": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.",
+      "publishedAt": "2027-01-01T18:06:48.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "6K Monitors",
+      "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+      "category": "tech",
+      "excerpt": "60 points · 78 comments",
+      "publishedAt": "2027-01-01T16:26:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Landing below final reserve fuel, Boeing 737-800, Manchester, 3 October 2025",
+      "url": "https://www.gov.uk/aaib-reports/aaib-investigation-to-boeing-737-800-9h-qbd",
+      "category": "tech",
+      "excerpt": "67 points · 43 comments",
+      "publishedAt": "2026-12-31T20:10:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254",
+      "publishedAt": "2026-12-31T18:35:42.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "category": "tech",
+      "excerpt": "211 points · 56 comments",
+      "publishedAt": "2027-01-01T16:32:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "category": "tech",
+      "excerpt": "35 points · 21 comments",
+      "publishedAt": "2027-01-01T23:40:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "They got hooked on farming in videogames. Now they're trying to do it for real",
+      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;unwall.app&#x2F;www.wsj.com&#x2F;business&#x2F;they-got-hooked-on-f...https:&#x2F;&#x2F;archive.is&#x2F;msGf6",
+      "publishedAt": "2027-01-01T16:00:15.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "category": "tech",
+      "excerpt": "138 points · 17 comments",
+      "publishedAt": "2026-12-29T23:25:45.000Z"
+    }
+  ]
+}

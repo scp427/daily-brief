@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "huggingface-papers",
+  "fetchedAt": "2026-12-31T02:58:30.354Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 158,
+  "items": [
+    {
+      "sourceId": "huggingface-papers",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "url": "https://huggingface.co/papers/2612.45408",
+      "category": "tech",
+      "excerpt": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as con",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 200"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "category": "tech",
+      "excerpt": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, rep",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 89"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "category": "tech",
+      "excerpt": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies wid",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "meta": "👍 47"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "url": "https://huggingface.co/papers/2612.43893",
+      "category": "tech",
+      "excerpt": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 36"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+      "url": "https://huggingface.co/papers/2612.45443",
+      "category": "tech",
+      "excerpt": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a s",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 34"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+      "url": "https://huggingface.co/papers/2612.43775",
+      "category": "tech",
+      "excerpt": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, w",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "meta": "👍 25"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "url": "https://huggingface.co/papers/2612.45348",
+      "category": "tech",
+      "excerpt": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench,",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 25"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "url": "https://huggingface.co/papers/2612.47147",
+      "category": "tech",
+      "excerpt": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter th",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 21"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.37570",
+      "category": "tech",
+      "excerpt": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identi",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 18"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+      "url": "https://huggingface.co/papers/2612.46746",
+      "category": "tech",
+      "excerpt": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 16"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "url": "https://huggingface.co/papers/2612.45943",
+      "category": "tech",
+      "excerpt": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and en",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 15"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+      "url": "https://huggingface.co/papers/2612.32781",
+      "category": "tech",
+      "excerpt": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene f",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 12"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+      "url": "https://huggingface.co/papers/2612.46632",
+      "category": "tech",
+      "excerpt": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, su",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 11"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+      "url": "https://huggingface.co/papers/2612.46239",
+      "category": "tech",
+      "excerpt": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes in",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+      "url": "https://huggingface.co/papers/2612.44936",
+      "category": "tech",
+      "excerpt": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 10"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+      "url": "https://huggingface.co/papers/2612.46990",
+      "category": "tech",
+      "excerpt": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings o",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation",
+      "url": "https://huggingface.co/papers/2612.43785",
+      "category": "tech",
+      "excerpt": "Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge. A common approach is Neyman allocation and its variants, which assign more samples to high-variance items. However, the",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "meta": "👍 9"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+      "url": "https://huggingface.co/papers/2612.47029",
+      "category": "tech",
+      "excerpt": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after t",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+      "url": "https://huggingface.co/papers/2612.40754",
+      "category": "tech",
+      "excerpt": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many ",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 7"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+      "url": "https://huggingface.co/papers/2612.46308",
+      "category": "tech",
+      "excerpt": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+      "url": "https://huggingface.co/papers/2612.40603",
+      "category": "tech",
+      "excerpt": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these ",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 6"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://huggingface.co/papers/2612.39754",
+      "category": "tech",
+      "excerpt": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the servic",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 5"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+      "url": "https://huggingface.co/papers/2612.45362",
+      "category": "tech",
+      "excerpt": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learn",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+      "url": "https://huggingface.co/papers/2612.46915",
+      "category": "tech",
+      "excerpt": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target po",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Human-Centered Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.43363",
+      "category": "tech",
+      "excerpt": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, b",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.45377",
+      "category": "tech",
+      "excerpt": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and world-action models (WAMs), entangle 3D geometry and kinematics inside their weights and degrade un",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "meta": "👍 4"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+      "url": "https://huggingface.co/papers/2612.41775",
+      "category": "tech",
+      "excerpt": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to comb",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+      "url": "https://huggingface.co/papers/2609.35806",
+      "category": "tech",
+      "excerpt": "Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework for the Information Age (SFIA) captures exactly this dimension, defining 147 professional skills ac",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "meta": "👍 3"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+      "url": "https://huggingface.co/papers/2612.47118",
+      "category": "tech",
+      "excerpt": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. ",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "meta": "👍 2"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+      "url": "https://huggingface.co/papers/2612.41708",
+      "category": "tech",
+      "excerpt": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points.",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "meta": "👍 2"
+    }
+  ]
+}

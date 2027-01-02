@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2027-01-02T02:52:38.982Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 110,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html",
+      "category": "politics",
+      "excerpt": "Ukraine’s booming defense industry has been looking to recruit more women. Beauticians with their fine motor skills, it turns out, provide a great talent pool.",
+      "publishedAt": "2027-01-01T14:22:17.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+      "category": "politics",
+      "excerpt": "The Lebanese Army said that army personnel and police officers were attacked, as a monthlong standoff between the government and Hezbollah, the Iran-backed militia, intensifies.",
+      "publishedAt": "2027-01-01T18:40:56.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "category": "politics",
+      "excerpt": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+      "publishedAt": "2027-01-01T20:25:15.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "category": "politics",
+      "excerpt": "The death toll was among the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had killed a number of Palestinian militants.",
+      "publishedAt": "2027-01-01T23:38:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "category": "politics",
+      "excerpt": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
+      "publishedAt": "2027-01-01T21:28:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+      "category": "politics",
+      "excerpt": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+      "publishedAt": "2027-01-01T10:08:46.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html",
+      "category": "politics",
+      "excerpt": "The pope celebrated the new year with a call for harmony in a world he described as too often focused on “the worship of power.”",
+      "publishedAt": "2027-01-01T22:47:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "url": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+      "category": "politics",
+      "excerpt": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+      "publishedAt": "2027-01-01T10:02:06.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Israeli Settlers and Soccer ‘Ultras’ Are Stoking Violent Protests",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/israel-settlers-protests-violence.html",
+      "category": "politics",
+      "excerpt": "For three straight weeks, large demonstrations in Israel against the new government have descended into riots, with attacks on Arabs and clashes with the police.",
+      "publishedAt": "2027-01-01T09:59:03.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "category": "politics",
+      "excerpt": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+      "publishedAt": "2027-01-01T20:11:27.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Cambodia Says It Arrested a North Korean Cyber Scammer",
+      "url": "https://www.nytimes.com/2027/01/01/world/asia/cambodia-scam-crypto-north-korea.html",
+      "category": "politics",
+      "excerpt": "North Korea has a vast network of cybercriminals operating around the world, but it is rare that any are caught by a foreign government.",
+      "publishedAt": "2027-01-01T10:41:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+      "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+      "category": "politics",
+      "excerpt": "Under a new law, anyone born after Jan. 1, 2009, will never be able to buy tobacco legally in the U.K. Here’s how that works.",
+      "publishedAt": "2027-01-01T19:13:58.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+      "url": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+      "category": "politics",
+      "excerpt": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+      "publishedAt": "2027-01-01T00:21:34.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+      "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+      "category": "politics",
+      "excerpt": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+      "publishedAt": "2027-01-02T01:53:31.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Kuwait says it is intercepting missile attacks from Iran.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:52:20.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The top Democrat on the House Intelligence Committee raises concerns over escalation.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/top-democrat-on-house-intelligence-committee-raises-concerns-over-escalation",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:47:32.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+      "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html",
+      "category": "politics",
+      "excerpt": "The new prime minister said the attack aimed at “inflicting significant, long-term damage.” He also suggested that the campaign could be a “prolonged effort.”",
+      "publishedAt": "2027-01-02T02:08:44.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump says he will hold a news conference Saturday morning.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/trump-to-hold-a-news-conference-saturday-morning",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:48:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:48:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Democrats threaten to withhold funding over war.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/democrats-threaten-to-withhold-funding-over-war",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:49:13.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Reports of deaths and injuries begin to surface in Iranian media.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:25:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Jordan says it is facing a missile attack.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/jordan-says-it-is-facing-a-missile-attack",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:49:29.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T02:01:44.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iraq’s military command reports attacks on sites belonging to a militia linked to Iran.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iraqs-military-command-reports-attacks-on-sites-belonging-to-a-militia-linked-to-iran",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:20:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Renewed strikes follow a rushed entry into war.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:50:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Saudi Arabia urges de-escalation.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/saudi-arabia-urges-de-escalation",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:50:24.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Iran’s security council tries to reassure its citizens.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-security-council-tries-to-reassure-its-citizens",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:12:38.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Lebanon’s prime minister calls for ‘reason to prevail.’",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/lebanons-prime-minister-calls-for-reason-to-prevail",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:53:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hegseth says intelligence shows Iran’s ‘insatiable appetite for terror.’",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/hegseth-says-intelligence-shows-irans-insatiable-appetite-for-terror",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:50:43.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Central Command says strikes against Iran’s Islamic Revolutionary Guard Corps are ongoing.",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/us-central-command-says-strikes-against-irans-islamic-revolutionary-guard-corps-are-ongoing",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2027-01-02T01:51:09.000Z"
+    }
+  ]
+}

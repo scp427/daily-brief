@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2026-12-30T02:56:52.013Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 216,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "publishedAt": "2026-12-30T01:21:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Cuba backlash at UN meeting puts distance between US and European allies",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "publishedAt": "2026-12-30T01:33:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+      "publishedAt": "2026-12-29T15:51:58.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "publishedAt": "2026-12-30T02:07:18.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
+      "url": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+      "publishedAt": "2026-12-29T16:09:29.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Beau Greaves' record-breaking run at World Darts Championship ends with defeat to ex-champion",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
+      "publishedAt": "2026-12-29T23:45:50.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Giant of Northern Soul' DJ Russ Winstanley dies",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
+      "publishedAt": "2026-12-29T22:12:18.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Newly released government files show concerns over George Best's funeral funding",
+      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
+      "publishedAt": "2026-12-30T01:20:21.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "publishedAt": "2026-12-29T16:44:33.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Harry Potter series reaches 46.8m global viewers, HBO owners say",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggpd4z5dvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers.",
+      "publishedAt": "2026-12-29T11:27:13.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Tribute to dad stabbed outside home on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/crd6653ew5eno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "David Edwards, known as Eddie, was trying to intervene in a disturbance outside his home, police say.",
+      "publishedAt": "2026-12-29T16:06:35.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "US strike on Havana in maps and images",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "publishedAt": "2026-12-29T13:34:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How Americans feel about Cuba strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict.",
+      "publishedAt": "2026-12-29T15:03:20.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+      "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicolás Maduro.",
+      "publishedAt": "2026-12-29T18:35:25.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How the rivalry between the US and Cuba began",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "publishedAt": "2026-12-29T15:02:48.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "publishedAt": "2026-12-29T02:49:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Will shops open on New Year's Day and are trains running? Your festive guide",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.",
+      "publishedAt": "2026-12-30T02:22:06.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+      "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+      "publishedAt": "2026-12-29T05:48:49.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The amateur goalkeepers with millions of online fans",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+      "publishedAt": "2026-12-29T07:32:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "They left the UK for a better life abroad – how did it work out?",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2d0d59pwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Last year, we spoke to three young people who were starting a new life abroad. We caught up with them to see how the year has been, and ask if they'll they ever move home?",
+      "publishedAt": "2026-12-29T06:43:38.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'",
+      "url": "https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.",
+      "publishedAt": "2026-12-30T00:28:54.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Samantha Morton says being in The Odyssey 'has changed my life'",
+      "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "\"I feel like the cat who's got the cream,\" says the actress, who's been nominated for a Golden Globe for her role.",
+      "publishedAt": "2026-12-29T04:56:34.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How my childhood inspired me to become a magistrate",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27q23v55eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Volunteers sitting in judgement are drawing on their experience growing up, from divorce to war.",
+      "publishedAt": "2026-12-29T06:18:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "publishedAt": "2026-12-30T02:28:36.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "publishedAt": "2026-12-30T02:07:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Billionaire's staff cottages plans branded 'feudal'",
+      "url": "https://www.bbc.co.uk/news/articles/cr2kkgql1k2do?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The plans for Chris Rokos' estate are said to be required for staff who \"need to be available 24/7\".",
+      "publishedAt": "2026-12-29T17:03:23.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+      "publishedAt": "2026-12-29T13:57:24.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "publishedAt": "2026-12-29T16:18:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Mum killed at Christmas was kind friend, say family",
+      "url": "https://www.bbc.co.uk/news/articles/cv8ee76r02g9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Claire Harvey's family say they are \"heartbroken\" following her death on Christmas Day.",
+      "publishedAt": "2026-12-29T16:19:05.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Appeal for women sexually assaulted in Canary Wharf",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.",
+      "publishedAt": "2026-12-29T12:49:24.000Z"
+    }
+  ]
+}

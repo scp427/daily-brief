@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "aljazeera",
+  "fetchedAt": "2027-01-02T02:52:39.186Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 204,
+  "items": [
+    {
+      "sourceId": "aljazeera",
+      "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+      "publishedAt": "2027-01-02T02:43:38.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "publishedAt": "2027-01-02T02:06:00.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "publishedAt": "2027-01-02T01:30:16.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "publishedAt": "2027-01-02T01:29:08.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "California hit by flash floods on New Year’s Day",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+      "publishedAt": "2027-01-02T01:07:09.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Uganda’s Mount Elgon families fight to keep their land",
+      "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+      "publishedAt": "2027-01-02T00:55:24.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "publishedAt": "2027-01-02T00:24:43.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "publishedAt": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+      "publishedAt": "2027-01-01T23:42:40.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "publishedAt": "2027-01-01T23:37:25.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+      "publishedAt": "2027-01-01T23:32:57.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Iran fires missiles after new joint US-Israeli attack",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+      "publishedAt": "2027-01-01T23:14:56.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "UK migrant crossings fall to lowest level in six years in 2026",
+      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+      "publishedAt": "2027-01-01T22:52:42.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Did Iran supply Cuba with drones? What we know about US claims",
+      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+      "publishedAt": "2027-01-01T22:32:50.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Several injured after truck explodes in New York",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+      "publishedAt": "2027-01-01T21:49:52.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "New year storm hits California",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+      "publishedAt": "2027-01-01T21:46:06.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "French police investigate new year explosion that injured dozens",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+      "publishedAt": "2027-01-01T21:27:54.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+      "publishedAt": "2027-01-01T20:41:10.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+      "publishedAt": "2027-01-01T20:18:34.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Thousands take part in Dutch new year dive into sea",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+      "publishedAt": "2027-01-01T20:00:43.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+      "publishedAt": "2027-01-01T19:59:05.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "publishedAt": "2027-01-01T19:23:44.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+      "publishedAt": "2027-01-01T19:15:02.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "What might happen if the global cost of living crisis continues?",
+      "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Governments grapple with domestic impact of international crises.",
+      "publishedAt": "2027-01-01T18:37:02.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+      "publishedAt": "2027-01-01T18:19:04.000Z"
+    }
+  ]
+}

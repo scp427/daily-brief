@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-30T02:56:49.532Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 366,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "category": "tech",
+      "excerpt": "791 points · 316 comments",
+      "publishedAt": "2026-12-29T20:01:30.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "category": "tech",
+      "excerpt": "151 points · 7 comments",
+      "publishedAt": "2026-12-29T23:33:38.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "category": "tech",
+      "excerpt": "For example one I came across that I found really great is called The Machinery of LifeIt basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizationsAny other books like this where it’s information dense but short",
+      "publishedAt": "2026-12-29T20:50:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...https:&#x2F;&#x2F;www.nytimes.com&#x2F;2026&#x2F;12&#x2F;29&#x2F;technology&#x2F;google-attacke...",
+      "publishedAt": "2026-12-29T14:16:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "category": "tech",
+      "excerpt": "88 points · 74 comments",
+      "publishedAt": "2026-12-30T01:09:28.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "category": "tech",
+      "excerpt": "188 points · 19 comments",
+      "publishedAt": "2026-12-29T17:06:32.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "category": "tech",
+      "excerpt": "608 points · 246 comments",
+      "publishedAt": "2026-12-29T16:56:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "category": "tech",
+      "excerpt": "339 points · 236 comments",
+      "publishedAt": "2026-12-29T22:09:08.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "category": "tech",
+      "excerpt": "133 points · 55 comments",
+      "publishedAt": "2026-12-29T15:33:56.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "category": "tech",
+      "excerpt": "98 points · 13 comments",
+      "publishedAt": "2026-12-29T03:36:59.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "category": "tech",
+      "excerpt": "167 points · 29 comments",
+      "publishedAt": "2026-12-29T20:17:47.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "category": "tech",
+      "excerpt": "157 points · 77 comments",
+      "publishedAt": "2026-12-29T19:14:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Building a joyful and extensive font-testing machine",
+      "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "category": "tech",
+      "excerpt": "36 points · 2 comments",
+      "publishedAt": "2026-12-29T07:39:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "category": "tech",
+      "excerpt": "383 points · 124 comments",
+      "publishedAt": "2026-12-29T14:34:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "category": "tech",
+      "excerpt": "460 points · 117 comments",
+      "publishedAt": "2026-12-29T15:45:09.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "String operations are evil",
+      "url": "https://boppreh.com/strings",
+      "category": "tech",
+      "excerpt": "92 points · 46 comments",
+      "publishedAt": "2026-12-29T21:29:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;was-maths-grand-u...",
+      "publishedAt": "2026-12-29T11:58:22.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Building a Statically Typed Shell",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "category": "tech",
+      "excerpt": "35 points · 5 comments",
+      "publishedAt": "2026-12-29T13:15:33.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "category": "tech",
+      "excerpt": "This is a port of Windows 3.1 to WebAssembly. No emulation or VM. Well, except for the WASM VM, but you get what I mean.This is a fairly complete port, done with Opus 5.6. Apps, sound, printing, serial communications, and so on mostly work.It&#x27;s still rough around the edges, so don&#x27;t use it",
+      "publishedAt": "2026-12-29T15:16:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+      "url": "https://github.com/Kaiyao-Ge/vg-api",
+      "category": "tech",
+      "excerpt": "Hi HN, I&#x27;m developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.At very begining I was just tormented by CG homework, because I really don&#x27;t like the way GL pass data between CPU and GPU. I want a language which can pass",
+      "publishedAt": "2026-12-30T02:00:08.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "category": "tech",
+      "excerpt": "125 points · 44 comments",
+      "publishedAt": "2026-12-29T19:11:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "category": "tech",
+      "excerpt": "246 points · 27 comments",
+      "publishedAt": "2026-12-29T16:30:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "category": "tech",
+      "excerpt": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attac",
+      "publishedAt": "2026-12-29T11:30:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "TexFont: A font that typesets LaTeX",
+      "url": "https://theblazehen.github.io/texfont/",
+      "category": "tech",
+      "excerpt": "67 points · 11 comments",
+      "publishedAt": "2026-12-29T17:13:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "category": "tech",
+      "excerpt": "83 points · 35 comments",
+      "publishedAt": "2026-12-29T20:13:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "EWM – Emacs Wayland Manager",
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "category": "tech",
+      "excerpt": "114 points · 12 comments",
+      "publishedAt": "2026-12-29T05:16:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Oooops they did it again",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "category": "tech",
+      "excerpt": "27 points · 6 comments",
+      "publishedAt": "2026-12-30T00:04:58.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "category": "tech",
+      "excerpt": "28 points · 4 comments",
+      "publishedAt": "2026-12-29T04:10:38.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How Postgres Gets Developed",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "category": "tech",
+      "excerpt": "43 points · 9 comments",
+      "publishedAt": "2026-12-29T20:16:18.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "url": "https://melb.now/",
+      "category": "tech",
+      "excerpt": "86 points · 34 comments",
+      "publishedAt": "2026-12-29T05:12:17.000Z"
+    }
+  ]
+}

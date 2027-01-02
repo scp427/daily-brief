@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "theverge",
+  "fetchedAt": "2026-12-29T04:22:31.451Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 123,
+  "items": [
+    {
+      "sourceId": "theverge",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "category": "tech",
+      "excerpt": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling ",
+      "publishedAt": "2026-12-28T17:16:06.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "category": "tech",
+      "excerpt": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it inv",
+      "publishedAt": "2026-12-28T15:46:39.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "category": "tech",
+      "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+      "publishedAt": "2026-12-28T15:13:10.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "category": "tech",
+      "excerpt": "The Echo Show 16 is now more tablet than smart display. Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access ",
+      "publishedAt": "2026-12-28T14:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "category": "tech",
+      "excerpt": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Manag",
+      "publishedAt": "2026-12-28T13:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "category": "tech",
+      "excerpt": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
+      "publishedAt": "2026-12-28T12:30:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "category": "tech",
+      "excerpt": "The Pixel Tag is pretty, sleek, and only available in gray. Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a ",
+      "publishedAt": "2026-12-28T12:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "category": "tech",
+      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an",
+      "publishedAt": "2026-12-28T12:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+      "category": "tech",
+      "excerpt": "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed. | Photo: Cameron Faulkner / The Verge The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year",
+      "publishedAt": "2026-12-27T14:00:00.000Z"
+    },
+    {
+      "sourceId": "theverge",
+      "title": "How China’s EVs became an existential threat to the US",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "category": "tech",
+      "excerpt": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of l",
+      "publishedAt": "2026-12-27T12:00:00.000Z"
+    }
+  ]
+}

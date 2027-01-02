@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2027-01-02T02:52:39.143Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 207,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "category": "politics",
+      "excerpt": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "publishedAt": "2027-01-01T23:48:46.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Avalanches kill dozens in the Indian Himalayas",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+      "category": "politics",
+      "excerpt": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+      "publishedAt": "2027-01-01T23:13:48.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
+      "category": "politics",
+      "excerpt": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+      "publishedAt": "2027-01-01T22:42:49.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+      "category": "politics",
+      "excerpt": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+      "publishedAt": "2027-01-01T12:23:19.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+      "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+      "category": "politics",
+      "excerpt": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+      "publishedAt": "2027-01-01T11:50:49.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "The year ahead: What the world can expect in 2027",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "category": "politics",
+      "excerpt": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+      "publishedAt": "2027-01-01T05:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "category": "politics",
+      "excerpt": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+      "publishedAt": "2026-12-31T17:24:51.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "category": "politics",
+      "excerpt": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+      "publishedAt": "2026-12-31T12:23:21.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "category": "politics",
+      "excerpt": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "publishedAt": "2026-12-31T11:13:35.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "category": "politics",
+      "excerpt": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "publishedAt": "2026-12-31T09:56:52.000Z"
+    }
+  ]
+}

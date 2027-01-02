@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-30T02:56:49.715Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 537,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Why is everyone excited to be unemployed?",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T10:21:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T01:08:58.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T15:20:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "niri v26.12 released",
+      "url": "https://mastodon.online/@YaLTeR/117870110467920545",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T17:00:23.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Building a statically typed shell",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T13:14:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "glibc local privilege escalation bug",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T20:41:35.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T17:08:16.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T15:03:43.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "oss-security - CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T22:02:02.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+      "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-28T17:51:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How Quake 3 changed my life",
+      "url": "https://microfox.dev/blog/12-09-btx",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T16:55:25.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "HTML Cheat Sheet",
+      "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T05:58:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "BeanDeck: a Z80 SBC \"cyber deck\"",
+      "url": "https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T21:27:00.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-28T11:08:43.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I'm Leaving GitHub, Personally",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T01:32:46.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T02:54:04.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Birth of 386BSD",
+      "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T20:24:40.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Latch",
+      "url": "https://latch.starlightnet.work/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T01:35:53.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Tips for git e-mail patch workflows in meli",
+      "url": "https://meli-email.org/posts/2026-12-28-Patch-workflow.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T08:43:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "deployhut: Deploy configs for sourcehut pages",
+      "url": "https://deployhut.site/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T13:33:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Lite XL compiled into WebAssembly",
+      "url": "https://lite-xl.com/playground/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T10:44:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”",
+      "url": "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T17:59:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-dolby/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T02:23:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "url": "https://kpdyer.com/publications/dualcoll.pdf",
+      "category": "tech",
+      "excerpt": "Repo: https://github.com/kpdyer/dualcoll Comments",
+      "publishedAt": "2026-12-29T22:27:32.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "File descriptors with strings attached",
+      "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T02:08:21.000Z"
+    }
+  ]
+}

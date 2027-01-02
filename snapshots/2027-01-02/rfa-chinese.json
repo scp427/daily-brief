@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "rfa-chinese",
+  "fetchedAt": "2027-01-02T02:52:39.555Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 412,
+  "items": [
+    {
+      "sourceId": "rfa-chinese",
+      "title": "无前路，没退路：有感于华为员工之死的中国年轻人",
+      "url": "https://rfa.org/mandarin/yataibaodao/2027/01/02/china-huawei-suicide/",
+      "category": "politics",
+      "excerpt": "华为财经一名22岁女员工许艺馨疑遭霸凌，12月21日坠楼轻生引起网民热议。死者父亲控诉，许艺馨在华为三个月培训期内遭到带教老师冷暴力与恶意刁难。网传华为否认霸凌指控，并表示已就谣言报警，然而相关声明并未透过正式管道发布。",
+      "publishedAt": "2027-01-02T02:21:22.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "达赖喇嘛认定的转世灵童在蒙古坐床　触动北京敏感神经",
+      "url": "https://rfa.org/mandarin/yataibaodao/2027/01/01/mongolia-11-year-old-boy-new-spiritual-leader/",
+      "category": "politics",
+      "excerpt": "蒙古国11岁男童A. Altannar 于12月29日成为该国藏传佛教领袖，透过流传数百年的仪式，正式坐床，成为第十世哲布尊丹巴呼图克图，又称“博格多格根”。藏传佛教领袖达赖喇嘛在2023年公开认定，此次让北京与蒙古关系再度紧张。",
+      "publishedAt": "2027-01-01T12:27:57.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "鱿鱼极光：一个艺术家在马祖、福建上岸之后",
+      "url": "https://rfa.org/mandarin/ytbdzhuantixilie/2027/01/01/china-squid-jigging-vessel-light-pollution-environment/",
+      "category": "politics",
+      "excerpt": "每年6至10月，中国捕鱿船的集鱼灯将台海夜空染绿，台湾艺术家苏长庆透过摄影、录像、光装置，以及两岸田野调查，集结成《沉眠之梦》生态艺术计划，追问光害污染、权力结构、地缘政治和生态冲击。",
+      "publishedAt": "2027-01-01T03:52:41.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "赖清德总统新年谈话：两岸都有责任共同维持和平现状",
+      "url": "https://rfa.org/mandarin/xinwenkuaixun/2027/01/01/taiwan-president-laichingte-2027-newyear-speech/",
+      "category": "politics",
+      "excerpt": "赖清德总统发表元旦谈话表示和平是两岸人民共同的期待。两岸都有责任共同维持和平现状，期盼“透过对话减少歧见，透过交流增进了解”，让两岸人民都能在和平稳定中生活。他强调，台湾人民有权利追求自由、民主与人权的生活方式不应被视为挑衅。",
+      "publishedAt": "2027-01-01T02:29:30.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "中国查抓VPN经营者　学者：既堵信息也防资金外流",
+      "url": "https://rfa.org/mandarin/shehui/2026/12/31/china-internet-vpn-circumvention-software-speech-restrictions-capital-flow/",
+      "category": "politics",
+      "excerpt": "旅居荷兰的中国翻墙软件前经营者甘文近日披露，中国境内仍有多名虚拟专用网络（VPN）从业者陆续被抓，有同行据称被罚没上千万元人民币。有学者认为，当局打击VPN经营者，除了管控舆论，还可能涉及政府财政压力及防范资金外流。",
+      "publishedAt": "2026-12-31T06:23:42.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "特朗普总统签署《豪猪法案》加快对台军售程序 另签法案制裁中国强摘器官人士",
+      "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/31/trump-sign-porcupine-act-and-falun-gong-and-victims-of-forced-organ-harvesting-protection-act/",
+      "category": "politics",
+      "excerpt": "白宫12月30日表示，特朗普(Donald Trump)总统签署了加速对台军售的《豪猪法案》(PORCUPINE Act)，还签署了《法轮功与强摘器官受害者保护法案》。",
+      "publishedAt": "2026-12-31T04:31:07.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "回应特朗普近期言论 台外交官员：涉台措辞偏离以往",
+      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/30/taiwan-reacts-to-trump-remarks/",
+      "category": "politics",
+      "excerpt": "美国总统特朗普近日在社媒谈及芯片出口管制时，将台湾制造的芯片称为在“中国（台湾！）”制造。一名台湾资深外交官员告诉自由亚洲电台，特朗普这次的措辞明显偏离历任美国总统谈论台湾的方式，台方已要求美方澄清。",
+      "publishedAt": "2026-12-30T08:38:44.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "台湾两架F-16在美国滑行碰撞起火 台空军：人员均安",
+      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/30/taiwan-f16-fighter-jets-collide-in-arizona/",
+      "category": "politics",
+      "excerpt": "台湾空军司令部12月30日上午证实，两架派驻美国亚利桑那州莫里斯基地的F-16战机，在例行训练期间于图森国际机场滑行时相撞，两架战机均受损。空军指目前人员均安。",
+      "publishedAt": "2026-12-30T06:12:57.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "异议人士季风遭羁押四个多月　突发心脏病一度送医",
+      "url": "https://rfa.org/mandarin/zhengzhi/renquan/2026/12/30/china-1989-student-movement-leader-ji-feng-inciting-subversion-criminal-detention/",
+      "category": "politics",
+      "excerpt": "中国异议人士、八九学运领袖之一季风今年8月在河北燕郊被贵州遵义警方带走，至今已被羁押四个多月。季风的多位友人近日披露，该案仍处于公安机关侦查阶段，尚未移送检察院审查起诉。友人还透露，季风在看守所突发心脏病，一度被送往医院救治。",
+      "publishedAt": "2026-12-30T05:17:53.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "美国发布2026年度《中国军力报告》指北京持续推进武统台湾",
+      "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/30/us-publishes-2026-china-military-power-report/",
+      "category": "politics",
+      "excerpt": "美国五角大楼发布2026年度《中国军力报告》指出，北京持续推进武统台湾的军事选项。报告强调，美国不寻求与中国对抗，但五角大楼有责任维护美国利益，守护太平洋地区的和平与繁荣。",
+      "publishedAt": "2026-12-30T04:51:13.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "回应特朗普“中国台湾”言谈   赖清德：“台湾就是台湾”",
+      "url": "https://rfa.org/mandarin/zhengzhi/waijiao/2026/12/29/lai-trump-china-policy/",
+      "category": "politics",
+      "excerpt": "特朗普向共和党议员发出讯息，称台湾是中国的一部分，并警告限制芯片出口可能引发台海战争。对于特朗普的谈话，台湾总统赖清德12月29日公开回应：“台湾就是台湾”。",
+      "publishedAt": "2026-12-29T17:21:02.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "压迫第一岛链中國公務船取代軍机、舰成主力",
+      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/29/china-governmentvessel-taiwan/",
+      "category": "politics",
+      "excerpt": "“台灣國防研究院”的報告統計顯示，今年一月到十一月，出現在台灣周邊海域的中国公务船达到881艘次，约为去年同期的3.4倍。專家指出，过去多在大型军演或部署前后才出现的公务船规模，已在平日反复出现。",
+      "publishedAt": "2026-12-29T07:17:28.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "北京拟禁二环内放风筝 网民问：到底害怕什么？",
+      "url": "https://rfa.org/mandarin/shehui/2026/12/29/china-beijing-tiananmensecond-ring-kite-flying-prohibited/",
+      "category": "politics",
+      "excerpt": "北京市公安局近日公布一份管理办法征求意见稿，拟禁止市民在二环路以内放风筝，违者最高罚款人民币1000元，举报经查实者可获奖励。北京警方在起草说明中提到，此举旨在贯彻总体国家安全观，加强首都低空治理。",
+      "publishedAt": "2026-12-29T06:09:19.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "特朗普宣布美军打击古巴  称摧毁哈瓦那港军事设施",
+      "url": "https://rfa.org/mandarin/zhengzhi/2026/12/28/cuba-attack-trump/",
+      "category": "politics",
+      "excerpt": "美国总统特朗普12月28日在社媒平台Truth Social发文宣布，他已下令美军对古巴发动“精确打击”，目标是古巴的攻击型无人机和导弹设施。特朗普称，美军摧毁了哈瓦那港的一处军事设施和一座海军造船厂。",
+      "publishedAt": "2026-12-28T09:16:12.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "特朗普称不会签署芯片管制法案  再称台湾为中国一部分",
+      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/28/trump-chip-control-act/",
+      "category": "politics",
+      "excerpt": "美国总统特朗普于美东时间12月27日宣布，他不会签署国会通过的《2026年出口管制现代化法案》，但会让法案继续推进。他并在社媒发文声称，几乎所有芯片都在“中国（台湾！）”制造。",
+      "publishedAt": "2026-12-28T08:33:42.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "网民发布中国翻墙难度榜　新疆西藏同列“地狱级”",
+      "url": "https://rfa.org/mandarin/shehui/2026/12/28/china-internet-xinjiang-tibet-henan-internet-surveillance-circumvention-software/",
+      "category": "politics",
+      "excerpt": "中国多地网民近期反映，访问部分境外网站受阻，一些翻墙软件相继失效。一份近日在社交平台流传的中国大陆翻墙难度排行榜，将新疆、西藏列为翻墙难度最高的地区，河南、福建及江苏紧随其后。",
+      "publishedAt": "2026-12-28T06:41:44.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "异议人士张毅案退回补侦　本人解聘律师",
+      "url": "https://rfa.org/mandarin/zhengzhi/renquan/2026/12/28/human-rights-in-china-dissidents-zhang-yi-and-zhang-hongyuan-subversion-of-state-power/",
+      "category": "politics",
+      "excerpt": "武汉异议人士张毅涉嫌“煽动分裂国家罪”一案，11月12日被拉萨市人民检察院退回公安局补充侦查。12月24日，张毅在拉萨市看守所书面解聘辩护律师郭海跃，并表示不再聘请任何律师。",
+      "publishedAt": "2026-12-28T04:16:02.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "中共二十一大前夕　政治局单列习近平党建思想",
+      "url": "https://rfa.org/mandarin/zhengzhi/2026/12/27/cpc-central-political-bureau-xi-jinping-thought-party-building-thought-constitution-of-the-communist-party-of-china/",
+      "category": "politics",
+      "excerpt": "中共二十一大召开前夕，中共中央政治局本周四、周五（12月24日至25日）举行民主生活会。与过去两年不同的是，新华社此次会议通稿开篇单独列出习近平党建思想。中共总书记习近平还要求领导干部强化政治忠诚，并强调增强中央政治局的向心力。",
+      "publishedAt": "2026-12-27T05:15:15.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "毛泽东诞辰133周年 民众聚集湖南韶山喊“革命无罪、造反有理”",
+      "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/26/crowds-gather-in-shaoshan-hunan-for-133rd-anniversary-mao-zedong-birth/",
+      "category": "politics",
+      "excerpt": "12月26日是中国已故领导人毛泽东诞辰133周年纪念日。在毛泽东故乡湖南韶山的毛泽东广场，25日晚涌入大量人潮，群众高喊“革命无罪、造反有理”等口号。",
+      "publishedAt": "2026-12-26T08:22:27.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "中国年末“欠薪维权”频发 官媒称“经济寒冬论”是流感病毒",
+      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/26/china-economic-downturn/",
+      "category": "politics",
+      "excerpt": "根据X平台帐号“李老师不是你老师”近日发布的贴文可看到，光是12月该平台转发的“欠薪维权”事件就超过十起，工资拖欠时常从数月到数年不等，让网民哀号：“临聘的是机器人不用吃饭、不用生活吗？”",
+      "publishedAt": "2026-12-26T07:19:45.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "黄益梓牧师免费发放圣经播放器遭判六年半 女儿恳请各界为父亲祷告",
+      "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/25/china-christian-pastor-yizihuang-daughter-krystal-ask-for-prayer/",
+      "category": "politics",
+      "excerpt": "浙江温州基督教牧师黄益梓于12月8日被以“非法经营罪”判处有期徒刑六年零六个月。黄益梓的女儿Krystal Huang于圣诞节在社交平台X上传自拍视频为父亲发声。",
+      "publishedAt": "2026-12-25T06:28:52.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "（独家） 中国国防科技大学遭美列管12年  本月仍採購英伟达管制產品",
+      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/24/nudt-nvdia-rtx4090/",
+      "category": "politics",
+      "excerpt": "自由亚洲电台查阅公开采购记录，發現中国人民解放军国防科技大学11月首次招标搭载英伟达RTX 4090显卡的工作站，之後由中瑞博信项目管理集团有限公司，以人民币4万8000元获列为“预成交供应商”。",
+      "publishedAt": "2026-12-24T19:02:44.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "中国各地圣诞树频遭撤除　学者：打压宗教",
+      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/24/china-ban-christmas-tree/",
+      "category": "politics",
+      "excerpt": "圣诞节前夕中国各地发生圣诞树突然被火速拆除、圣诞装饰遭撤除的情况。各商家与学校近日也纷纷贴出的公告，表示将会遵守官方限制，不在圣诞节期间设置、悬挂圣诞节等有关“西方节日”元素的装饰，并宣导应竖立正确节日观念，弘扬中华优秀文化。",
+      "publishedAt": "2026-12-24T10:46:51.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "从地下到流媒体：中国独立电影另探生路",
+      "url": "https://rfa.org/mandarin/ytbdzhuantixilie/2026/12/24/indie-film-cinema-china-ban-cathayplay/",
+      "category": "politics",
+      "excerpt": "中国独立电影和影展频频被打压，公开放映已成奢梦，致力华语独立电影的流媒体CathayPlay问世后，中国独立电影人有了被看见的契机。",
+      "publishedAt": "2026-12-24T08:19:41.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "美中贸易休战延至2027年7月",
+      "url": "https://rfa.org/mandarin/xinwenkuaixun/2026/12/24/us-china-extend-trade-truce/",
+      "category": "politics",
+      "excerpt": "美国财政部长斯科特·贝森特（Scott Bessent）12月23日宣布，美国与中国已同意将根据《釜山协议》达成的贸易休战协议延长六个月，将原定于2027年1月10日到期的期限，延至2027年7月10日。",
+      "publishedAt": "2026-12-24T07:10:59.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "（独家） 709律师周世锋疑因协助教会  遭警方带走",
+      "url": "https://rfa.org/mandarin/zhengzhi/renquan/2026/12/24/china-709lawyer-zhoushifeng-christmas-zion-church/",
+      "category": "politics",
+      "excerpt": "平安夜前夕，原北京锋锐律师事务所主任、709案律师周世锋本周三（23日）再次被警方带走。现居美国的周世锋之女周怡然对自由亚洲电台表示，她听说父亲此次被带走可能与准备帮助一家教会有关，目前仍不清楚父亲的下落。",
+      "publishedAt": "2026-12-24T02:49:15.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "黎智英传住院 照片显示玛丽医院外警力增加",
+      "url": "https://rfa.org/mandarin/yataibaodao/2026/12/23/jimmy-lai-hospitalized/",
+      "category": "politics",
+      "excerpt": "香港壹传媒创办人黎智英据报在服刑期间被送往香港玛丽医院。據无国界记者組織向自由亚洲电台提供的照片显示，医院外有警员驻守。香港《明报》记者也目击有警员陆续抵达。",
+      "publishedAt": "2026-12-23T12:26:00.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "新冠疫苗维权人士钱大龙遭逮捕　家属指其尾椎骨被打骨折",
+      "url": "https://rfa.org/mandarin/zhengzhi/renquan/2026/12/23/china-covid19-vaccines-rights-activist-qiandalong-arrest/",
+      "category": "politics",
+      "excerpt": "北京新冠疫苗受害维权人士钱大龙于12月12日被警方以涉嫌妨害公务罪逮捕。其家属对自由亚洲电台透露，律师会见钱大龙后告知家属，其尾椎骨被打骨折。家属还说，全家低保被冻结，已无力承担律师费用。",
+      "publishedAt": "2026-12-23T07:54:49.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "中国五大经济强省投资失速　年轻人谋生难",
+      "url": "https://rfa.org/mandarin/zhengzhi/2026/12/23/chinas-economy-livelihood-issues-private-sector-youth-unemployment/",
+      "category": "politics",
+      "excerpt": "中国五个经济大省近日陆续公布的经济数据显示，今年前11个月，广东、江苏、山东、浙江及四川的固定资产投资全部出现负增长，其中四个省份降幅超过一成。与此同时，不少年轻人在社交平台上诉说求职困难，交流如何节省日常生活开支。",
+      "publishedAt": "2026-12-23T06:18:28.000Z"
+    },
+    {
+      "sourceId": "rfa-chinese",
+      "title": "北京中学传管控群聊　武汉高校禁翻墙",
+      "url": "https://rfa.org/mandarin/zhengzhi/2026/12/22/china-wuhan-education-beijing-online-chat-surveillance-student-vpn/",
+      "category": "politics",
+      "excerpt": "北京一所中学要求学生将成员超过100人的网络社交群组向学校备案。未备案的群组若涉及意识形态等问题，校方称有权将其取缔。湖北武汉一所高校则公开辅导员约谈翻墙学生的现场照片。",
+      "publishedAt": "2026-12-22T08:14:26.000Z"
+    }
+  ]
+}

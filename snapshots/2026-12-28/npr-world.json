@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-28T02:20:02.982Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 229,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Indian nun who accused a bishop of rape launches a clothing brand",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
+      "category": "politics",
+      "excerpt": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
+      "publishedAt": "2026-12-27T22:01:16.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "category": "politics",
+      "excerpt": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+      "publishedAt": "2026-12-27T21:12:10.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "category": "politics",
+      "excerpt": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "publishedAt": "2026-12-27T19:07:38.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "category": "politics",
+      "excerpt": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+      "publishedAt": "2026-12-27T14:56:47.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+      "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+      "category": "politics",
+      "excerpt": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+      "publishedAt": "2026-12-27T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+      "category": "politics",
+      "excerpt": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+      "publishedAt": "2026-12-27T07:31:29.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "category": "politics",
+      "excerpt": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+      "publishedAt": "2026-12-27T04:25:20.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+      "category": "politics",
+      "excerpt": "The UN names its first female Secretary-General — but only for two months.",
+      "publishedAt": "2026-12-26T22:21:34.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "category": "politics",
+      "excerpt": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+      "publishedAt": "2026-12-26T17:13:16.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list",
+      "category": "politics",
+      "excerpt": "UNESCO has recognized an iconic Jerusalem sesame bread, Ka'ak al-Quds, as a part of world heritage.",
+      "publishedAt": "2026-12-26T12:38:11.000Z"
+    }
+  ]
+}

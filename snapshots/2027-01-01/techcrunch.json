@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "techcrunch",
+  "fetchedAt": "2027-01-01T03:06:56.198Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 30,
+  "items": [
+    {
+      "sourceId": "techcrunch",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "category": "tech",
+      "excerpt": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "publishedAt": "2027-01-01T00:27:13.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "category": "tech",
+      "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "publishedAt": "2026-12-31T19:27:58.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "category": "tech",
+      "excerpt": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "publishedAt": "2026-12-31T18:30:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "category": "tech",
+      "excerpt": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "publishedAt": "2026-12-31T18:13:23.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "category": "tech",
+      "excerpt": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "publishedAt": "2026-12-31T16:10:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "category": "tech",
+      "excerpt": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "publishedAt": "2026-12-31T16:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "category": "tech",
+      "excerpt": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "publishedAt": "2026-12-30T18:49:46.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "category": "tech",
+      "excerpt": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "publishedAt": "2026-12-30T17:05:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "category": "tech",
+      "excerpt": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "publishedAt": "2026-12-30T16:45:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "category": "tech",
+      "excerpt": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "publishedAt": "2026-12-30T15:43:18.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "category": "tech",
+      "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "publishedAt": "2026-12-30T15:27:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "category": "tech",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "publishedAt": "2026-12-30T15:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "category": "tech",
+      "excerpt": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "publishedAt": "2026-12-30T00:02:26.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "category": "tech",
+      "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "publishedAt": "2026-12-29T23:23:56.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "category": "tech",
+      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "publishedAt": "2026-12-29T20:15:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "category": "tech",
+      "excerpt": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "publishedAt": "2026-12-29T19:44:30.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "category": "tech",
+      "excerpt": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "publishedAt": "2026-12-29T16:17:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "category": "tech",
+      "excerpt": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "publishedAt": "2026-12-29T16:05:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "category": "tech",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "publishedAt": "2026-12-29T16:00:00.000Z"
+    },
+    {
+      "sourceId": "techcrunch",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "category": "tech",
+      "excerpt": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "publishedAt": "2026-12-29T15:45:00.000Z"
+    }
+  ]
+}

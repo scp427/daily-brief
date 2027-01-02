@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-31T02:58:30.196Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 548,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T13:00:26.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T00:07:36.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Upgrading SSH keys",
+      "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T12:03:40.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How to install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T23:09:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Drawing 2D SDFs as if they were vector shapes",
+      "url": "https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T22:52:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The story of my reward check from Don Knuth",
+      "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T10:58:40.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T08:26:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "String operations are evil (2025)",
+      "url": "https://boppreh.com/strings",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T03:20:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I'm Leaving GitHub, Personally",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T01:32:46.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Introduction to Hyperdimensional Computing with Gistish",
+      "url": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T02:27:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Break or die",
+      "url": "https://fzakaria.com/2026/12/30/break-or-die",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T20:01:03.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Fonts can do WHAT?",
+      "url": "https://techiavellian.com/fonts-can-do-what/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T17:38:27.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "glibc local privilege escalation bug",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T20:41:35.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Troomi Wireless: \"Military-Grade Security\" for Kids, Zero-Grade Security in Practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T06:40:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What's under VLC's Santa Hat?",
+      "url": "https://priyavr.at/blog/vlc-santa-hat/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T01:31:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "London meetup - 24th Jan 2027",
+      "url": "https://lobste.rs/s/nsavgg/london_meetup_24th_jan_2027",
+      "category": "tech",
+      "excerpt": "Pub Address: The Counting House, 50 Cornhill, London, EC3V 3PD Date: Sunday 24th January 2027. Time: 2pm. Please do send me a direct message if you want to be added to the London Lobsters Signal group.",
+      "publishedAt": "2026-12-30T14:19:12.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "32 of the top 100 Clojure projects have licensing or provenance gaps",
+      "url": "https://tomekw.com/clojure-licensing-gaps/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T15:06:20.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline",
+      "url": "https://kol-ot.org/en/",
+      "category": "tech",
+      "excerpt": "I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping tables could be pushed for an abjad. The main constraint is that Hebrew stacks clitic prefixes (ו/ש/ה/ב/כ/ל/מ and combinatio",
+      "publishedAt": "2026-12-30T12:10:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Why is everyone excited to be unemployed?",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T10:21:24.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "TinyGo on a Macintosh Plus",
+      "url": "https://dave.cheney.net/tinygo-m68k/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T23:12:33.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A deep dive into an NSO zero-click iMessage exploit (2021)",
+      "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T17:33:10.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T15:20:08.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T00:47:14.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "niri v26.12 released",
+      "url": "https://mastodon.online/@YaLTeR/117870110467920545",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-29T17:00:23.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "File descriptors with strings attached",
+      "url": "https://lwn.net/SubscriberLink/1114754/fc455c25ce466a37/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-30T02:08:21.000Z"
+    }
+  ]
+}

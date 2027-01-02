@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-31T02:58:32.249Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 74,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+      "category": "society",
+      "excerpt": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+      "publishedAt": "2026-12-30T22:44:09.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "California will ring in the New Year with heavy rain and snow",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+      "category": "society",
+      "excerpt": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+      "publishedAt": "2026-12-30T19:57:31.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "category": "society",
+      "excerpt": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "publishedAt": "2026-12-30T17:31:40.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+      "category": "society",
+      "excerpt": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
+      "publishedAt": "2026-12-30T17:16:54.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "27 ways to change your life in 2027",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+      "category": "society",
+      "excerpt": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.",
+      "publishedAt": "2026-12-30T15:18:47.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+      "category": "society",
+      "excerpt": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+      "publishedAt": "2026-12-30T12:46:19.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "category": "society",
+      "excerpt": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+      "publishedAt": "2026-12-30T12:19:32.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "In 2026, filmmaking turned to the artifice of storytelling",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+      "category": "society",
+      "excerpt": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all.",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "category": "society",
+      "excerpt": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+      "publishedAt": "2026-12-30T10:45:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "How the social safety net has shrunk under Trump",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+      "category": "society",
+      "excerpt": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+      "publishedAt": "2026-12-30T10:00:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-28T02:20:01.189Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 409,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "category": "tech",
+      "excerpt": "98 points · 43 comments",
+      "publishedAt": "2026-12-28T00:56:44.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "category": "tech",
+      "excerpt": "1077 points · 492 comments",
+      "publishedAt": "2026-12-27T15:02:38.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "category": "tech",
+      "excerpt": "50 points · 10 comments",
+      "publishedAt": "2026-12-28T00:46:43.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "category": "tech",
+      "excerpt": "468 points · 89 comments",
+      "publishedAt": "2026-12-27T16:51:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "category": "tech",
+      "excerpt": "18 points · 2 comments",
+      "publishedAt": "2026-12-28T00:21:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Open Source Is Broken",
+      "url": "https://kerrick.blog/articles/2026/open-source-is-broken/",
+      "category": "tech",
+      "excerpt": "24 points · 12 comments",
+      "publishedAt": "2026-12-28T00:25:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "category": "tech",
+      "excerpt": "555 points · 171 comments",
+      "publishedAt": "2026-12-27T11:10:56.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "category": "tech",
+      "excerpt": "20 points · 3 comments",
+      "publishedAt": "2026-12-28T00:19:36.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "category": "tech",
+      "excerpt": "132 points · 35 comments",
+      "publishedAt": "2026-12-25T02:05:02.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I want my MTV Rewind",
+      "url": "https://wantmymtv.org/",
+      "category": "tech",
+      "excerpt": "7 points · 3 comments",
+      "publishedAt": "2026-12-28T00:54:50.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "category": "tech",
+      "excerpt": "356 points · 284 comments",
+      "publishedAt": "2026-12-27T13:29:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "category": "tech",
+      "excerpt": "335 points · 67 comments",
+      "publishedAt": "2026-12-27T13:45:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "category": "tech",
+      "excerpt": "224 points · 105 comments",
+      "publishedAt": "2026-12-27T15:05:27.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "category": "tech",
+      "excerpt": "465 points · 187 comments",
+      "publishedAt": "2026-12-27T10:13:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "category": "tech",
+      "excerpt": "288 points · 105 comments",
+      "publishedAt": "2026-12-27T18:46:34.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Frequency Modulation Synthesis",
+      "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis/",
+      "category": "tech",
+      "excerpt": "41 points · 0 comments",
+      "publishedAt": "2026-12-24T21:23:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",
+      "url": "https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/",
+      "category": "tech",
+      "excerpt": "31 points · 2 comments",
+      "publishedAt": "2026-12-25T20:38:25.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I built a camera lens that works like the human eye [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "category": "tech",
+      "excerpt": "146 points · 15 comments",
+      "publishedAt": "2026-12-23T14:53:05.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "category": "tech",
+      "excerpt": "53 points · 8 comments",
+      "publishedAt": "2026-12-27T19:02:55.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "category": "tech",
+      "excerpt": "https:&#x2F;&#x2F;www.economist.com&#x2F;interactive&#x2F;1843&#x2F;2026&#x2F;09&#x2F;18&#x2F;cocain...",
+      "publishedAt": "2026-12-27T10:48:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "category": "tech",
+      "excerpt": "596 points · 47 comments",
+      "publishedAt": "2026-12-26T20:01:22.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
+      "category": "tech",
+      "excerpt": "81 points · 12 comments",
+      "publishedAt": "2026-12-27T16:16:26.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "category": "tech",
+      "excerpt": "184 points · 122 comments",
+      "publishedAt": "2026-12-27T19:28:49.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "category": "tech",
+      "excerpt": "349 points · 102 comments",
+      "publishedAt": "2026-12-24T10:27:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "category": "tech",
+      "excerpt": "10 points · 0 comments",
+      "publishedAt": "2026-12-27T22:55:25.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Predictive store forwarding on Zen 3",
+      "url": "https://hexrat.cc/pages/blog/2026_12_23",
+      "category": "tech",
+      "excerpt": "53 points · 14 comments",
+      "publishedAt": "2026-12-23T15:53:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "category": "tech",
+      "excerpt": "130 points · 38 comments",
+      "publishedAt": "2026-12-24T12:27:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Untitled Parquet Joke",
+      "url": "https://blog.leiysky.dev/untitled-parquet-joke/",
+      "category": "tech",
+      "excerpt": "6 points · 1 comments",
+      "publishedAt": "2026-12-24T15:10:29.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "category": "tech",
+      "excerpt": "260 points · 53 comments",
+      "publishedAt": "2026-12-27T06:48:48.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "category": "tech",
+      "excerpt": "42 points · 11 comments",
+      "publishedAt": "2026-12-28T00:07:54.000Z"
+    }
+  ]
+}

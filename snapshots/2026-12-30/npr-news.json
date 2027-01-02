@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-30T02:56:51.923Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 71,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "UN Condemns U.S. Strikes while Miami cheers",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "category": "society",
+      "excerpt": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "publishedAt": "2026-12-29T22:11:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+      "category": "society",
+      "excerpt": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
+      "publishedAt": "2026-12-29T22:08:49.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Texas Landowners push back against the Trump administration's border wall plans",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+      "category": "society",
+      "excerpt": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
+      "publishedAt": "2026-12-29T21:46:38.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "The last working day for Link, the hospital dog",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+      "category": "society",
+      "excerpt": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
+      "publishedAt": "2026-12-29T21:46:35.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Life goes on in Havana the day after",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+      "category": "society",
+      "excerpt": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+      "publishedAt": "2026-12-29T21:41:24.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Spacewalk to replace faulty pump on ISS successful",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+      "category": "society",
+      "excerpt": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
+      "publishedAt": "2026-12-29T20:40:14.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+      "category": "society",
+      "excerpt": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+      "publishedAt": "2026-12-29T20:01:21.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+      "category": "society",
+      "excerpt": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+      "publishedAt": "2026-12-29T17:36:55.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+      "category": "society",
+      "excerpt": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
+      "publishedAt": "2026-12-29T15:52:49.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+      "category": "society",
+      "excerpt": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+      "publishedAt": "2026-12-29T12:28:58.000Z"
+    }
+  ]
+}

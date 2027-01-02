@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "hackernews",
+  "fetchedAt": "2026-12-27T15:36:24.725Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 508,
+  "items": [
+    {
+      "sourceId": "hackernews",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "category": "tech",
+      "excerpt": "261 points · 80 comments",
+      "publishedAt": "2026-12-27T11:10:56.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "category": "tech",
+      "excerpt": "32 points · 20 comments",
+      "publishedAt": "2026-12-27T15:01:07.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "category": "tech",
+      "excerpt": "46 points · 7 comments",
+      "publishedAt": "2026-12-27T13:45:12.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "category": "tech",
+      "excerpt": "36 points · 13 comments",
+      "publishedAt": "2026-12-27T13:29:24.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "category": "tech",
+      "excerpt": "218 points · 100 comments",
+      "publishedAt": "2026-12-27T10:13:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "category": "tech",
+      "excerpt": "28 points · 7 comments",
+      "publishedAt": "2026-12-24T12:27:54.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "category": "tech",
+      "excerpt": "159 points · 51 comments",
+      "publishedAt": "2026-12-24T10:27:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "category": "tech",
+      "excerpt": "202 points · 39 comments",
+      "publishedAt": "2026-12-27T06:48:48.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "category": "tech",
+      "excerpt": "94 points · 33 comments",
+      "publishedAt": "2026-12-27T10:48:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "category": "tech",
+      "excerpt": "Intro:Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you&#x27;ve taken for granted becomes profoundly interesting.It could be a",
+      "publishedAt": "2026-12-27T12:48:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "category": "tech",
+      "excerpt": "455 points · 33 comments",
+      "publishedAt": "2026-12-26T20:01:22.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Verified optimization for Doppio, a Lean proof checker",
+      "url": "https://leanprover.github.io/doppio/",
+      "category": "tech",
+      "excerpt": "15 points · 0 comments",
+      "publishedAt": "2026-12-25T07:53:13.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "category": "tech",
+      "excerpt": "288 points · 179 comments",
+      "publishedAt": "2026-12-27T09:16:39.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "How Does the P-85 EPiano2 Bark?",
+      "url": "https://www.jefftk.com/p/how-does-the-p-85-epiano2-bark",
+      "category": "tech",
+      "excerpt": "5 points · 0 comments",
+      "publishedAt": "2026-12-24T12:00:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "category": "tech",
+      "excerpt": "150 points · 231 comments",
+      "publishedAt": "2026-12-27T03:47:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "category": "tech",
+      "excerpt": "115 points · 39 comments",
+      "publishedAt": "2026-12-24T09:07:27.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Unraveling the Iridescence of Bird Feathers",
+      "url": "https://www.fau.eu/2026/12/news/dem-schillern-der-vogelfedern-auf-der-spur/",
+      "category": "tech",
+      "excerpt": "18 points · 1 comments",
+      "publishedAt": "2026-12-24T07:08:17.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Full Birch and Swinnerton-Dyer Conjecture",
+      "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+      "category": "tech",
+      "excerpt": "45 points · 10 comments",
+      "publishedAt": "2026-12-27T10:10:21.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Ask HN: What software is made by humans?",
+      "url": "https://news.ycombinator.com/item?id=51073954",
+      "category": "tech",
+      "excerpt": "I can&#x27;t find a list of software made entirely without the help of AI. All I can find are lists of software that doesn&#x27;t integrate AI features, but when you check their github, they have AGENTS.md or LLM commits.",
+      "publishedAt": "2026-12-27T14:08:15.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "category": "tech",
+      "excerpt": "6 points · 0 comments",
+      "publishedAt": "2026-12-27T14:29:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "category": "tech",
+      "excerpt": "143 points · 35 comments",
+      "publishedAt": "2026-12-27T03:57:34.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "category": "tech",
+      "excerpt": "68 points · 4 comments",
+      "publishedAt": "2026-12-23T14:53:05.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "category": "tech",
+      "excerpt": "93 points · 50 comments",
+      "publishedAt": "2026-12-27T04:46:00.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Neural nets, fluids and splats on a 1988 console [video]",
+      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560",
+      "category": "tech",
+      "excerpt": "14 points · 3 comments",
+      "publishedAt": "2026-12-26T16:54:35.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "category": "tech",
+      "excerpt": "342 points · 82 comments",
+      "publishedAt": "2026-12-26T00:31:37.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "category": "tech",
+      "excerpt": "97 points · 10 comments",
+      "publishedAt": "2026-12-27T04:36:46.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "ClassicTraffic – traffic camera timelapses from across the United States",
+      "url": "https://classictraffic.fyi/",
+      "category": "tech",
+      "excerpt": "22 points · 0 comments",
+      "publishedAt": "2026-12-25T00:23:52.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "category": "tech",
+      "excerpt": "1114 points · 440 comments",
+      "publishedAt": "2026-12-26T16:19:19.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "category": "tech",
+      "excerpt": "214 points · 72 comments",
+      "publishedAt": "2026-12-26T20:44:20.000Z"
+    },
+    {
+      "sourceId": "hackernews",
+      "title": "Revisiting Windows NT circa April 1991",
+      "url": "https://www.pcjs.org/blog/2026/12/21/",
+      "category": "tech",
+      "excerpt": "92 points · 36 comments",
+      "publishedAt": "2026-12-24T05:09:37.000Z"
+    }
+  ]
+}

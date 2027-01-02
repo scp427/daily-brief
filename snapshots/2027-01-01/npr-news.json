@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2027-01-01T03:06:56.684Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 41,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "category": "society",
+      "excerpt": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+      "publishedAt": "2026-12-31T23:16:36.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+      "category": "society",
+      "excerpt": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+      "publishedAt": "2026-12-31T22:52:55.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+      "category": "society",
+      "excerpt": "What the latest tariffs on Canadian imports will mean for the American car industry.",
+      "publishedAt": "2026-12-31T22:50:49.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "category": "society",
+      "excerpt": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+      "publishedAt": "2026-12-31T17:31:03.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "category": "society",
+      "excerpt": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+      "publishedAt": "2026-12-31T17:24:51.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "category": "society",
+      "excerpt": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+      "publishedAt": "2026-12-31T12:23:21.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "category": "society",
+      "excerpt": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "publishedAt": "2026-12-31T11:13:35.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "4 tiny tweaks to help you get back into an old hobby",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby",
+      "category": "society",
+      "excerpt": "Flirting with the idea of restarting an old hobby this year? Try these small-but-mighty, science-backed tips. They can help you finally hit that target you've been aiming for.",
+      "publishedAt": "2026-12-31T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Jazz historian Kevin Whitehead remembers a few musicians who died in 2026",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6088781/fa-kevin-whitehead-jazz-remembrance-2026",
+      "category": "society",
+      "excerpt": "We already covered the passing of Sonny Rollins, Abdullah Ibrahim and Cassandra Wilson. Now Whitehead remembers nine more, including three guitarists and the saxophone voice of The Pink Panther.",
+      "publishedAt": "2026-12-31T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "category": "society",
+      "excerpt": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "publishedAt": "2026-12-31T09:56:52.000Z"
+    }
+  ]
+}

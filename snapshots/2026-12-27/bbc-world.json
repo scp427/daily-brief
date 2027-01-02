@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2026-12-27T15:36:26.497Z",
+  "ok": true,
+  "itemCount": 26,
+  "durationMs": 23,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "publishedAt": "2026-12-27T12:53:59.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "publishedAt": "2026-12-27T08:33:11.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "publishedAt": "2026-12-27T09:13:58.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "publishedAt": "2026-12-27T12:01:12.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "publishedAt": "2026-12-27T13:34:38.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "publishedAt": "2026-12-27T15:04:29.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "publishedAt": "2026-12-27T09:18:03.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "publishedAt": "2026-12-27T07:26:19.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "publishedAt": "2026-12-26T20:45:16.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "publishedAt": "2026-12-26T19:03:59.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "publishedAt": "2026-12-26T16:48:08.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "publishedAt": "2026-12-26T16:14:23.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "publishedAt": "2026-12-26T15:19:58.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "publishedAt": "2026-12-26T13:05:14.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "publishedAt": "2026-12-26T05:10:00.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "publishedAt": "2026-12-26T12:10:29.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "publishedAt": "2026-12-26T00:02:20.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
+      "publishedAt": "2026-12-27T07:58:57.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "publishedAt": "2026-12-26T23:06:43.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
+      "publishedAt": "2026-12-26T20:33:37.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "publishedAt": "2026-12-24T19:53:56.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "publishedAt": "2026-12-27T00:03:03.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "publishedAt": "2026-12-26T23:05:52.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+      "publishedAt": "2026-12-26T02:46:24.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "publishedAt": "2026-12-26T17:10:46.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "The Nairobi roundabout home to 50 churches",
+      "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "publishedAt": "2026-12-25T00:09:13.000Z"
+    }
+  ]
+}

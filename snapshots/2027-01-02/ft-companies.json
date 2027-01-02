@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2027-01-02T02:52:38.784Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 260,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Hakeem Jeffries calls for pause of advanced AI models",
+      "url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+      "publishedAt": "2027-01-01T15:45:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "AI giants must rapidly report safety breaches under US states’ new laws",
+      "url": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+      "publishedAt": "2027-01-01T11:17:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Fiji to turn cemeteries into solar farms",
+      "url": "https://www.ft.com/content/aa8f8209-6896-411e-b60c-175417ec71b2?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "City graveyards offer promising sites for power generation for industry, says minister",
+      "publishedAt": "2027-01-01T11:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+      "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+      "publishedAt": "2027-01-01T11:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The promise of AI in 2027",
+      "url": "https://www.ft.com/content/5e1d8142-226a-4f84-bcd9-d4bc7c91a498?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Frontier models are transforming science, if we can manage the risks",
+      "publishedAt": "2027-01-01T11:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "China calls on AI developers to ‘control extreme risks’",
+      "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Beijing publishes draft of its first comprehensive law governing the technology",
+      "publishedAt": "2027-01-01T09:18:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Chinese court declares Evergrande onshore unit bankrupt",
+      "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Property developer, which defaulted on its offshore bonds in 2021, came to embody struggles of sector that drove much of China’s economy",
+      "publishedAt": "2027-01-01T08:16:17.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Kering chief’s comments could breach code of ethics, experts say",
+      "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall",
+      "publishedAt": "2027-01-01T05:00:19.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
+      "url": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers",
+      "publishedAt": "2027-01-01T05:00:19.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
+      "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Experts question the scale of the threat cited by Donald Trump to justify US strikes on Havana",
+      "publishedAt": "2027-01-01T05:00:19.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Robotaxis to arrive in London in 2027",
+      "url": "https://www.ft.com/content/db1fcb3c-c373-4a75-8dc1-585df36610e9?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Long-awaited Transport for London guidance will pave the way for commercial driverless services early in the new year",
+      "publishedAt": "2027-01-01T05:00:19.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "What’s next in fashion in 2027?",
+      "url": "https://www.ft.com/content/74521407-4af8-4424-a1e5-5a9f74e3291c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "From the race to dress AI’s newly minted billionaires to the return of the knee-length skirt and analogue, our writers on the big shifts set to define the year ahead",
+      "publishedAt": "2027-01-01T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Switzerland’s surplus bankers: unemployment in sector hits record high",
+      "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+      "publishedAt": "2027-01-01T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The world in business for 2027",
+      "url": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Where power, profits and pressure points are likely to emerge across key sectors",
+      "publishedAt": "2027-01-01T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Can AI defence hotshot Helsing keep up its impressive altitude?",
+      "url": "https://www.ft.com/content/348db46b-bfc7-4cfd-bcd9-645ad410cf29?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The European ‘neo prime’ looks expensive for a defence company, even for a maker of intelligent hardware",
+      "publishedAt": "2027-01-01T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "British households on track to use just 6% less gas in 10 years in net zero blow",
+      "url": "https://www.ft.com/content/94a616ab-68a1-4012-b120-a9d334687a01?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Forecast poses questions for government’s strategy on heating and security of gas supplies",
+      "publishedAt": "2027-01-01T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Pay for top cyber security chiefs surges 50% as AI threats mount",
+      "url": "https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Salaries stretch into millions of dollars as demand soars for protection against attacks",
+      "publishedAt": "2027-01-01T05:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
+      "publishedAt": "2027-01-01T03:19:36.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Why China is worried about AI’s encryption threat",
+      "url": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model",
+      "publishedAt": "2027-01-01T01:00:17.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Lighter beer hits the spot as Australians cut back on booze",
+      "url": "https://www.ft.com/content/c6202b73-e23b-44e2-831e-3607ac971c2f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Coopers, the country’s biggest locally owned brewer, is thriving despite a decline in alcohol consumption",
+      "publishedAt": "2027-01-01T00:55:13.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Law firm fired lawyer accused of targeting US diplomats for China",
+      "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "WilmerHale says it is co-operating with an official investigation",
+      "publishedAt": "2027-01-01T00:09:43.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+      "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+      "publishedAt": "2026-12-31T17:32:38.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+      "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
+      "publishedAt": "2026-12-31T12:09:40.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Happy families make better businesses",
+      "url": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
+      "publishedAt": "2026-12-31T12:00:08.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+      "url": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
+      "publishedAt": "2026-12-31T11:00:07.000Z"
+    }
+  ]
+}

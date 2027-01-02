@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "reddit-chinastocks",
+  "fetchedAt": "2026-12-29T04:22:32.302Z",
+  "ok": false,
+  "itemCount": 0,
+  "durationMs": 100,
+  "items": [],
+  "error": "Unable to parse XML."
+}

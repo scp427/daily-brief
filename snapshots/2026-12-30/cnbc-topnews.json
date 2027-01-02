@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-30T02:56:51.182Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 283,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "category": "finance",
+      "excerpt": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "publishedAt": "2026-12-29T21:31:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "category": "finance",
+      "excerpt": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "publishedAt": "2026-12-30T01:46:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "category": "finance",
+      "excerpt": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "publishedAt": "2026-12-29T21:08:46.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "category": "finance",
+      "excerpt": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "publishedAt": "2026-12-29T23:59:49.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "category": "finance",
+      "excerpt": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "publishedAt": "2026-12-29T21:53:43.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "category": "finance",
+      "excerpt": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+      "publishedAt": "2026-12-29T14:03:05.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "category": "finance",
+      "excerpt": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+      "publishedAt": "2026-12-28T19:56:55.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Here's when it may make sense to reduce your 401(k) contributions",
+      "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "category": "finance",
+      "excerpt": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+      "publishedAt": "2026-12-28T15:15:10.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Amazon shares are doing something unusual",
+      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "category": "finance",
+      "excerpt": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+      "publishedAt": "2026-12-29T16:55:33.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+      "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+      "category": "finance",
+      "excerpt": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+      "publishedAt": "2026-12-29T14:12:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+      "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+      "category": "finance",
+      "excerpt": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+      "publishedAt": "2026-12-29T18:28:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "category": "finance",
+      "excerpt": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "publishedAt": "2026-12-29T13:00:11.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+      "url": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+      "category": "finance",
+      "excerpt": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
+      "publishedAt": "2026-12-29T14:51:07.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "category": "finance",
+      "excerpt": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "publishedAt": "2026-12-29T13:11:50.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
+      "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-29T19:27:36.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+      "category": "finance",
+      "excerpt": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+      "publishedAt": "2026-12-29T17:56:37.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "category": "finance",
+      "excerpt": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
+      "publishedAt": "2026-12-29T16:56:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "category": "finance",
+      "excerpt": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "publishedAt": "2026-12-29T03:44:43.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "category": "finance",
+      "excerpt": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+      "publishedAt": "2026-12-29T11:19:30.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "category": "finance",
+      "excerpt": "Nvidia could be the surprise 'contrarian' pick of 2027",
+      "publishedAt": "2026-12-28T16:59:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "category": "finance",
+      "excerpt": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "publishedAt": "2026-12-28T13:00:41.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "category": "finance",
+      "excerpt": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "publishedAt": "2026-12-28T22:02:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "category": "finance",
+      "excerpt": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+      "publishedAt": "2026-12-29T10:23:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "category": "finance",
+      "excerpt": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "publishedAt": "2026-12-28T14:33:25.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "category": "finance",
+      "excerpt": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "publishedAt": "2026-12-28T14:21:13.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "category": "finance",
+      "excerpt": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+      "publishedAt": "2026-12-29T12:03:33.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+      "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+      "category": "finance",
+      "excerpt": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
+      "publishedAt": "2026-12-28T11:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "category": "finance",
+      "excerpt": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "publishedAt": "2026-12-28T17:16:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "category": "finance",
+      "excerpt": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "publishedAt": "2026-12-28T17:31:11.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "category": "finance",
+      "excerpt": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+      "publishedAt": "2026-12-29T04:42:42.000Z"
+    }
+  ]
+}

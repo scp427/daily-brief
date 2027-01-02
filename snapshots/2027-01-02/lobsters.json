@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2027-01-02T02:52:37.809Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 353,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "Agents Don’t Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "category": "tech",
+      "excerpt": "I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful. Comments",
+      "publishedAt": "2027-01-01T15:22:21.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Doing more with less in the age of AI",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2027-01-01T18:20:05.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Mac I Want is Linux",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T22:35:04.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Qubes virtio-gpu Technical Preview",
+      "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2027-01-01T15:49:15.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+      "category": "tech",
+      "excerpt": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!",
+      "publishedAt": "2027-01-01T11:16:13.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Functor, Applicative, Monad",
+      "url": "https://vitez.me/functor-applicative-monad",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2027-01-01T14:13:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Lisp interpreter in SQL",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2027-01-01T18:54:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I send HTML email, and you probably should, too",
+      "url": "https://roblillack.net/write-html-email",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T13:38:29.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The synthesis of algorithmic systems (1966)",
+      "url": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+      "category": "tech",
+      "excerpt": "The very first Turing Award lecture. (ACM open access) Comments",
+      "publishedAt": "2027-01-02T00:23:53.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Sysadmins: Just use RSA-4096 and stop caring",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T16:04:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+      "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+      "category": "tech",
+      "excerpt": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3. Comments",
+      "publishedAt": "2026-12-31T16:48:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A Lean introduction to dependent types",
+      "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2027-01-01T21:08:58.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Cookies refreshed: RFC 10025",
+      "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2027-01-01T00:34:36.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T16:52:31.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "How software development lost its way, and how we can continue to make serious software",
+      "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2027-01-01T08:33:43.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Building a tiny proof checker",
+      "url": "https://bernsteinbear.com/blog/tiny-proof/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T17:51:55.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "The Contract Is the DRM, or, That One Time I Was an Expert Witness",
+      "url": "https://zyghost.com/articles/expert-witness.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T20:13:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Contributing to Firefox in 2026",
+      "url": "https://sajidanwar.com/blog/2026/contributing-to-firefox/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T21:55:45.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Maybe We're All A Bit Liable?",
+      "url": "https://leejo.github.io/2026/12/31/liability/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T14:24:59.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "category": "tech",
+      "excerpt": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs fr",
+      "publishedAt": "2026-12-31T07:19:44.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Lobsters Interview with Doug Moen",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "category": "tech",
+      "excerpt": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: how computers could serve their users, like Alan Kay's STEPS sought document-oriented systems, where you can se",
+      "publishedAt": "2026-12-31T10:02:48.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Solving Advent of Code “Amplification Circuit” in Co",
+      "url": "https://abhinavsarkar.net/posts/solving-aoc19-amp-circuit/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2027-01-01T11:47:46.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "pg_statement_rollback v1.7 has been released",
+      "url": "https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2027-01-01T20:22:54.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T19:55:40.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-31T00:07:36.000Z"
+    }
+  ]
+}

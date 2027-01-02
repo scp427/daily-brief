@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bloomberg-markets",
+  "fetchedAt": "2026-12-29T04:22:31.869Z",
+  "ok": true,
+  "itemCount": 20,
+  "durationMs": 428,
+  "items": [
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks Advance on Tech; Treasuries and Dollar Slip: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+      "category": "finance",
+      "excerpt": "Asian equities rose along with Nasdaq futures as investors looked past concerns over US chip-export restrictions and geopolitical tensions surrounding the airstrikes on Cuba. Treasuries and the dollar declined.",
+      "publishedAt": "2026-12-28T22:17:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+      "category": "finance",
+      "excerpt": "Treasuries declined across the curve as the US attack on Cuba added to concerns over America’s fiscal health and inflation.",
+      "publishedAt": "2026-12-29T03:58:23.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 29",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+      "category": "finance",
+      "excerpt": "Oil gained as US-Iran diplomacy remained deadlocked against a backdrop of sustained attacks on shipping in the Middle East.",
+      "publishedAt": "2026-12-28T23:08:52.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
+      "category": "finance",
+      "excerpt": "Indian sugar millers and refiners are increasingly turning to imports after a drop in global prices, as concerns mount over the outlook for the domestic crop.",
+      "publishedAt": "2026-12-29T03:29:04.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
+      "category": "finance",
+      "excerpt": "Soybeans edged higher in Chicago, as strong US export inspections and unstable weather in top competitor Brazil supported prices.",
+      "publishedAt": "2026-12-29T03:19:56.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+      "category": "finance",
+      "excerpt": "Aluminum slumped alongside other industrial metals as trading resumed in London after the Christmas break, with US military strikes on Cuba adding to investor caution.",
+      "publishedAt": "2026-12-29T02:46:48.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+      "category": "finance",
+      "excerpt": "Hong Kong railway operator MTR Corp. is considering seeking about 15 billion yuan ($2.2 billion) in what would be its first sale of panda bonds, according to people familiar with the matter, joining a growing list of offshore borrowers tapping China’s debt market for cheaper funding.",
+      "publishedAt": "2026-12-29T02:37:28.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Nifty Likely to be Sideways Till March, Emkay Says",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
+      "category": "finance",
+      "excerpt": "Renewed weakness in the rupee could add to the pressure.",
+      "publishedAt": "2026-12-29T02:32:37.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Cuban President Warns of Being Dragged Into War",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video",
+      "category": "finance",
+      "excerpt": "President Trump in a news conference has threatened further action if Havana responded militarily to the US airstrikes, which targeted what the administration said were drone and weapons facilities. Cuban President Miguel Díaz-Canel has called the attack “unjustified,” and denied American assertions",
+      "publishedAt": "2026-12-29T02:19:31.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+      "category": "finance",
+      "excerpt": "Japanese authorities will likely wait for the yen to weaken further before stepping in to support it, according to strategists, even after Monday’s slide brought the currency close to levels that prompted intervention by Japan and the US over the summer.",
+      "publishedAt": "2026-12-29T02:14:44.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+      "category": "finance",
+      "excerpt": "Gold rose modestly as the dollar slipped, with traders expecting limited near-term repercussions from US military strikes on Cuba.",
+      "publishedAt": "2026-12-29T00:07:45.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Trump Says “We’re Not Finished” After US Strikes",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
+      "category": "finance",
+      "excerpt": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration’s push to weaken — and potentially topple — the country’s Communist government. Kate Sullivan has more",
+      "publishedAt": "2026-12-28T21:40:11.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+      "category": "finance",
+      "excerpt": "The yen slid to its weakest level since July on Monday, as US airstrikes against Cuba sparked a rush into the dollar.",
+      "publishedAt": "2026-12-28T07:02:37.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
+      "category": "finance",
+      "excerpt": "The dollar rose against major currencies, holding on to gains from earlier in the day as a US airstrike against Cuba fueled demand for havens and sank riskier emerging-market assets.",
+      "publishedAt": "2026-12-28T08:29:24.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+      "category": "finance",
+      "excerpt": "Flaring geopolitical hostilities jolted markets, with a US airstrike on Cuba and escalating trade tensions between the world’s two biggest economies sending stocks, emerging assets and cryptocurrencies lower while lifting the dollar.",
+      "publishedAt": "2026-12-27T22:04:48.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+      "category": "finance",
+      "excerpt": "US stocks were dragged down on Monday by escalating geopolitical tensions after President Donald Trump said he won’t block new legislation that crimps China’s access to artificial-intelligence chips. The US attack on a naval shipyard in Cuba added to investors’ concerns.",
+      "publishedAt": "2026-12-28T09:37:00.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "World is in a transitional moment: NASDAQ’s Friedman",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
+      "category": "finance",
+      "excerpt": "As she marks ten years leading the NASDAQ, CEO Adena Friedman discusses the acquisitions and strategies that have grown the trading venue. She talks with Bloomberg’s Dani Burger about how she has led NASDAQ through change, her plans to navigate AI, and her thoughts on the years to come. (Source: Blo",
+      "publishedAt": "2026-12-28T20:39:35.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
+      "category": "finance",
+      "excerpt": "Brazil’s public debt is projected to reach 92% of gross domestic product by the end of President Luiz Inácio Lula da Silva’s fourth term even if his government meets its fiscal targets, underscoring the challenge facing his incoming finance minister.",
+      "publishedAt": "2026-12-28T20:21:17.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 28",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+      "category": "finance",
+      "excerpt": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that included a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East.",
+      "publishedAt": "2026-12-27T23:05:58.000Z"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
+      "category": "finance",
+      "excerpt": "US natural gas futures plunged by as much as 15%, the biggest one-day decline since early February as forecasts shifted to show substantially warmer weather in the coming weeks.",
+      "publishedAt": "2026-12-28T14:58:45.000Z"
+    }
+  ]
+}

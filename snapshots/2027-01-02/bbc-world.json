@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-world",
+  "fetchedAt": "2027-01-02T02:52:38.871Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 6,
+  "items": [
+    {
+      "sourceId": "bbc-world",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "publishedAt": "2027-01-01T17:37:50.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "publishedAt": "2027-01-01T17:12:38.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "publishedAt": "2027-01-01T18:18:02.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "publishedAt": "2027-01-01T22:20:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "publishedAt": "2027-01-01T15:21:46.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "publishedAt": "2027-01-01T23:42:46.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "publishedAt": "2027-01-01T11:47:07.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "publishedAt": "2027-01-01T20:38:39.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "publishedAt": "2027-01-01T19:52:32.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "publishedAt": "2027-01-01T04:10:27.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "publishedAt": "2027-01-01T01:08:55.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+      "publishedAt": "2027-01-01T21:48:47.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "publishedAt": "2026-12-31T20:15:31.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "publishedAt": "2026-12-31T12:33:17.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+      "publishedAt": "2026-12-31T17:09:13.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "publishedAt": "2026-12-31T07:20:23.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "publishedAt": "2026-12-31T11:08:35.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "publishedAt": "2026-12-31T10:52:37.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "publishedAt": "2026-12-31T10:11:44.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "publishedAt": "2026-12-31T01:52:39.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "publishedAt": "2026-12-31T06:48:52.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "publishedAt": "2026-12-31T10:26:02.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "publishedAt": "2026-12-30T16:27:31.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "publishedAt": "2026-12-30T18:02:06.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The latest attacks have drawn condemnation from countries around the world.",
+      "publishedAt": "2026-12-31T01:16:09.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "publishedAt": "2026-12-30T16:12:12.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "publishedAt": "2027-01-01T02:43:08.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations.",
+      "publishedAt": "2027-01-01T12:16:53.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "publishedAt": "2026-12-31T21:09:02.000Z"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "category": "politics",
+      "excerpt": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "publishedAt": "2027-01-01T14:39:55.000Z"
+    }
+  ]
+}

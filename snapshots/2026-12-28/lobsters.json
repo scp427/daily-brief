@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "lobsters",
+  "fetchedAt": "2026-12-28T02:20:01.094Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 301,
+  "items": [
+    {
+      "sourceId": "lobsters",
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T13:49:48.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Asahi Linux Progress Report: Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T09:33:17.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Windows 3.1 source code leaked",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T16:16:47.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Dither Programming Language",
+      "url": "https://dither-lang.netlify.app/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T21:14:02.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "url": "https://chunkofcoal.com/posts/gpu-json/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T16:49:14.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T18:09:04.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "conflagrate.software",
+      "url": "https://conflagrate.software",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T10:43:16.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T13:50:58.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "40C3: Model Citizens Streaming",
+      "url": "https://streaming.media.ccc.de/40c3",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T12:36:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T19:56:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Spooky False Sharing at a Distance",
+      "url": "https://orlp.net/blog/spooky-false-sharing/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T17:05:54.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T18:10:59.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "News/Merry Christmas 2026! NEVER SEEN",
+      "url": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T01:05:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T13:41:39.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T15:02:29.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Adventures in hipsterland: trying out JJ",
+      "url": "https://rmpr.xyz/Adventures-in-hipsterland-trying-out-JJ/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T13:48:43.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Moonotype, a font that runs Lua",
+      "url": "https://moonotype.jross.dev/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T15:50:37.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Vistara: Making CXL Real",
+      "url": "https://assets.kad8.com/vistara_camera_ready.pdf",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T21:23:09.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Rust’s LLM policy doesn’t work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T08:19:01.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T16:40:00.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+      "url": "https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/",
+      "category": "tech",
+      "excerpt": "With Anna's Archive going down, I was enraged at the nature of the publishing houses, IP monopolies and their violence(not direct, but indirect I still remember Aaron Swartz) once again. Only this time even though I still hadn't had bandwidth for developing something, I had Gen. AI and a google gemi",
+      "publishedAt": "2026-12-27T14:37:41.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+      "url": "https://sic.pm/about/purpose/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T01:47:06.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Self-study - CMU Intro to Database Systems Project 2 BPlusTree",
+      "url": "https://abhinavomprakash.com/posts/cmu-15445-intro-to-database-systems-project-2/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-27T09:41:57.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "A protocol for malleable software",
+      "url": "https://stevekrouse.com/fabric",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T19:28:34.000Z"
+    },
+    {
+      "sourceId": "lobsters",
+      "title": "Static site hosting, only slightly overengineered",
+      "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+      "category": "tech",
+      "excerpt": "Comments",
+      "publishedAt": "2026-12-26T10:22:50.000Z"
+    }
+  ]
+}

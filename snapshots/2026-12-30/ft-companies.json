@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-30T02:56:51.309Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 404,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "Chinese companies expand R&D despite ‘involution’ crackdown",
+      "url": "https://www.ft.com/content/140fafa8-09cf-4947-909d-e0c228be55a0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Cleantech groups double down on research spending despite government campaign against overcapacity",
+      "publishedAt": "2026-12-30T00:26:53.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+      "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
+      "publishedAt": "2026-12-29T23:02:55.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+      "url": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Sherritt International’s interim chief executive says group is eyeing approval from the US Treasury ‘as soon as possible’",
+      "publishedAt": "2026-12-29T22:53:18.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+      "url": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test",
+      "publishedAt": "2026-12-29T22:00:17.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+      "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
+      "publishedAt": "2026-12-29T19:28:17.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FBI investigates theft of Google’s state of the art AI model",
+      "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+      "publishedAt": "2026-12-29T19:11:29.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+      "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
+      "publishedAt": "2026-12-29T18:15:47.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+      "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
+      "publishedAt": "2026-12-29T17:50:04.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘Doomspending’ gives the US economy a bittersweet boost",
+      "url": "https://www.ft.com/content/98d1ac2a-1195-48ec-a2e2-8180fc6a2ab8?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Lower-income households now lead total credit and debit card spending growth despite consumer pessimism",
+      "publishedAt": "2026-12-29T17:28:31.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "What airlines can do to fix the sputtering engine market",
+      "url": "https://www.ft.com/content/f82a2127-aba1-4671-a93d-dc51c44a3930?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Insourcing by the likes of Ryanair and IndiGo marks an attempt to redraw the boundaries between airlines and their biggest suppliers",
+      "publishedAt": "2026-12-29T14:14:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+      "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
+      "publishedAt": "2026-12-29T14:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "AI-driven megadeals push global M&A above $5tn",
+      "url": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record",
+      "publishedAt": "2026-12-29T14:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+      "url": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+      "category": "finance",
+      "excerpt": "Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn",
+      "publishedAt": "2026-12-29T13:28:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Billionaire trader Chris Rokos paid himself £132mn this year",
+      "url": "https://www.ft.com/content/cfae96eb-024c-42cd-9f24-e0a87fdfa625?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Hedge fund manager’s payout fell 72% compared with previous year as overall profit pool available for firm’s partners dropped",
+      "publishedAt": "2026-12-29T13:19:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Discount retailer Poundstretcher on brink of collapse",
+      "url": "https://www.ft.com/content/e125e56b-3634-4773-a733-35924e84f175?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "UK chain says it is close to appointing administrators while efforts to find a buyer continue",
+      "publishedAt": "2026-12-29T12:58:04.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Brazil’s corporate defaults reach highest level in a decade",
+      "url": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Elevated interest rates put pressure on companies",
+      "publishedAt": "2026-12-29T11:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US takes record share of private capital fundraising despite Trump turbulence",
+      "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
+      "publishedAt": "2026-12-29T11:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: A look at Cuban drones Trump claims threatened the US",
+      "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Shell’s court challenges",
+      "publishedAt": "2026-12-29T09:57:39.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Indonesia levy on miners’ profits hits shares",
+      "url": "https://www.ft.com/content/e8cc4d48-c9f2-4b89-bcbe-70c8c79df759?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "President Prabowo Subianto has sought to squeeze commodities export industries for state revenue",
+      "publishedAt": "2026-12-29T08:30:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK banks fight their version of the £100k tax trap",
+      "url": "https://www.ft.com/content/a925e432-f829-4aee-ade6-5eee5fa96fbc?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Rules designed to keep lenders safe are deterring mergers that might otherwise help boost business",
+      "publishedAt": "2026-12-29T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "European IPOs buck global trend to shrink in 2026",
+      "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+      "publishedAt": "2026-12-29T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Everyone wants airport lounge access. That’s a big problem",
+      "url": "https://www.ft.com/content/784be7ae-08ba-4531-9038-fcc58a6fc6cc?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Credit cards are mass-marketing exclusivity",
+      "publishedAt": "2026-12-29T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+      "url": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit critical shipping routes",
+      "publishedAt": "2026-12-29T05:00:04.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "UK urged to stockpile critical minerals from old batteries",
+      "url": "https://www.ft.com/content/2b059305-76d0-4a0a-991a-94e54a2a46c1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "‘Black mass’ from discarded power sources contains metals such as lithium and cobalt and is essential to a range of industries",
+      "publishedAt": "2026-12-29T05:00:03.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Shell targeted in series of climate legal test cases",
+      "url": "https://www.ft.com/content/91002361-0c18-452a-bb6f-4acc71f083eb?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Oil and gas group has become ‘central character’ in litigation, say experts",
+      "publishedAt": "2026-12-29T05:00:03.000Z"
+    }
+  ]
+}

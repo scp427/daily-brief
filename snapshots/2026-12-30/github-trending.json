@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2026-12-30T02:56:50.143Z",
+  "ok": true,
+  "itemCount": 11,
+  "durationMs": 1079,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "category": "tech",
+      "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "meta": "Python · ★ 13,294 · 🍴 1,089 · 📈 2,086 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "category": "tech",
+      "excerpt": "Autonomous Hacking Agent for Red Team",
+      "meta": "Python · ★ 30,567 · 🍴 5,374 · 📈 2,508 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "category": "tech",
+      "excerpt": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "meta": "Python · ★ 23,925 · 🍴 3,086 · 📈 1,197 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "category": "tech",
+      "excerpt": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "meta": "Rust · ★ 5,261 · 🍴 2,169 · 📈 1,877 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "category": "tech",
+      "excerpt": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "meta": "TypeScript · ★ 7,991 · 🍴 605 · 📈 295 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "category": "tech",
+      "excerpt": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "meta": "Go · ★ 96,749 · 🍴 11,862 · 📈 280 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "category": "tech",
+      "excerpt": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "meta": "Python · ★ 130,429 · 🍴 11,707 · 📈 1,676 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "tech",
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "meta": "Shell · ★ 360,990 · 🍴 30,550 · 📈 1,134 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "category": "tech",
+      "excerpt": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "meta": "Rust · ★ 133,124 · 🍴 8,153 · 📈 561 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "category": "tech",
+      "excerpt": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "meta": "JavaScript · ★ 17,708 · 🍴 1,701 · 📈 692 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "tech",
+      "excerpt": "The agent that grows with you",
+      "meta": "Python · ★ 277,580 · 🍴 63,835 · 📈 390 stars today"
+    }
+  ]
+}

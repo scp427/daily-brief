@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-top-stories",
+  "fetchedAt": "2027-01-02T02:52:39.201Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 8,
+  "items": [
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "publishedAt": "2027-01-01T23:42:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'We're hearing sirens sound' - BBC reporter in Jerusalem",
+      "url": "https://www.bbc.co.uk/news/videos/cw8dd17gjn0jo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC's Shaimaa Khalil says alerts have been sent to people in Israel, warning of the possibility of incoming missiles.",
+      "publishedAt": "2027-01-02T00:42:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "publishedAt": "2027-01-02T00:36:58.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
+      "publishedAt": "2027-01-01T10:43:50.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Inside the Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "publishedAt": "2027-01-01T17:12:38.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "publishedAt": "2027-01-01T17:37:50.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Nigel Farage marries long-term partner Laure Ferrari",
+      "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+      "publishedAt": "2027-01-01T19:33:30.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
+      "publishedAt": "2027-01-01T21:47:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Teen dies after car carrying seven people crashes",
+      "url": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
+      "publishedAt": "2027-01-01T12:26:53.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "publishedAt": "2027-01-01T22:20:53.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Littler to face Humphries in huge semi-final clash",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "publishedAt": "2027-01-02T00:03:42.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "publishedAt": "2027-01-01T20:38:39.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "How Pepsi lost its fizz in the soda wars",
+      "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+      "publishedAt": "2027-01-02T01:07:52.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "I kept my new year's resolution all year - here's how I did it",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
+      "publishedAt": "2027-01-02T01:12:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "publishedAt": "2027-01-02T01:47:25.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "publishedAt": "2027-01-02T01:17:07.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+      "url": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.",
+      "publishedAt": "2027-01-01T23:21:41.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "publishedAt": "2027-01-01T15:21:46.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "publishedAt": "2027-01-01T14:39:55.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+      "publishedAt": "2027-01-01T21:48:58.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+      "publishedAt": "2027-01-01T13:48:33.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Man arrested over attempted rape of girl, 14",
+      "url": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
+      "publishedAt": "2027-01-01T15:33:11.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Brazilian footballer dies after suffering head injury in training",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "publishedAt": "2027-01-01T19:08:26.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
+      "publishedAt": "2027-01-01T06:39:10.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "New video games and industry trends to watch in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
+      "publishedAt": "2026-12-30T02:56:15.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "publishedAt": "2026-12-29T01:44:59.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Download now",
+      "url": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
+      "category": "society",
+      "excerpt": "Top stories, breaking news, live reporting, and follow news topics that match your interests",
+      "publishedAt": "2025-04-30T14:04:28.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "The hidden psychology behind The Traitors' twists and betrayals",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035ykc?at_mid=TeeI7uUiLi&at_campaign=The_Secret_Genius_of_The_Traitors&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035ykc&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Secret_Genius_of_The_Traitors&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "Professor Hannah Fry goes behind the scenes to reveal the science driving every dramatic curveball",
+      "publishedAt": "2026-12-30T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Jason Manford hosts a spectacular celebration of musical theatre",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0033hk0?at_mid=NH2PTpcoBh&at_campaign=Biggest_Night_of_Musicals_by_the_National_Lottery&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m001kjm5&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Biggest_Night_of_Musicals_by_the_National_Lottery&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "It’s a showstopper! Spectacular performances and a previously unseen treat from Les Mis",
+      "publishedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
+      "sourceId": "bbc-top-stories",
+      "title": "Paul Mescal and Denzel Washington star in Ridley Scott’s epic sequel",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m00359jb?at_mid=O6k2YyDNkx&at_campaign=Gladiator_II&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m00359jb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Gladiator_II&at_bbc_team=BBC",
+      "category": "society",
+      "excerpt": "A new legacy of rebellion rises. In the Colosseum, Lucius fights to restore Rome’s glory",
+      "publishedAt": "2026-12-11T23:18:20.000Z"
+    }
+  ]
+}

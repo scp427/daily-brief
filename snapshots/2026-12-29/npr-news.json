@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-news",
+  "fetchedAt": "2026-12-29T04:22:32.764Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 71,
+  "items": [
+    {
+      "sourceId": "npr-news",
+      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "category": "society",
+      "excerpt": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+      "publishedAt": "2026-12-28T23:12:47.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Cuba vows defiance after U.S. military strikes",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "category": "society",
+      "excerpt": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+      "publishedAt": "2026-12-28T21:59:07.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+      "category": "society",
+      "excerpt": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+      "publishedAt": "2026-12-28T21:56:21.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+      "category": "society",
+      "excerpt": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+      "publishedAt": "2026-12-28T19:34:09.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+      "category": "society",
+      "excerpt": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could change that.",
+      "publishedAt": "2026-12-28T19:30:58.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+      "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+      "category": "society",
+      "excerpt": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
+      "publishedAt": "2026-12-28T16:42:44.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+      "category": "society",
+      "excerpt": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
+      "publishedAt": "2026-12-28T15:00:24.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+      "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
+      "category": "society",
+      "excerpt": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+      "publishedAt": "2026-12-28T12:24:34.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+      "category": "society",
+      "excerpt": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
+      "publishedAt": "2026-12-28T11:48:20.000Z"
+    },
+    {
+      "sourceId": "npr-news",
+      "title": "Remembering the actors, writers and artists we lost in 2026",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+      "category": "society",
+      "excerpt": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
+      "publishedAt": "2026-12-28T11:00:00.000Z"
+    }
+  ]
+}

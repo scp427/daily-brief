@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-29T04:22:31.746Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 295,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "category": "finance",
+      "excerpt": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "publishedAt": "2026-12-29T02:47:37.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "category": "finance",
+      "excerpt": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "publishedAt": "2026-12-29T03:59:33.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "category": "finance",
+      "excerpt": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+      "publishedAt": "2026-12-29T03:55:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "category": "finance",
+      "excerpt": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "publishedAt": "2026-12-29T03:44:43.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "category": "finance",
+      "excerpt": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+      "publishedAt": "2026-12-28T19:56:55.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "category": "finance",
+      "excerpt": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "publishedAt": "2026-12-28T14:33:25.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "category": "finance",
+      "excerpt": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "publishedAt": "2026-12-28T22:02:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+      "url": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+      "category": "finance",
+      "excerpt": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+      "publishedAt": "2026-12-28T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "category": "finance",
+      "excerpt": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+      "publishedAt": "2026-12-27T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+      "category": "finance",
+      "excerpt": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+      "publishedAt": "2026-12-28T19:49:20.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "category": "finance",
+      "excerpt": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+      "publishedAt": "2026-12-28T13:00:41.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "category": "finance",
+      "excerpt": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "publishedAt": "2026-12-28T17:16:45.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "category": "finance",
+      "excerpt": "Nvidia could be the surprise 'contrarian' pick of 2027",
+      "publishedAt": "2026-12-28T16:59:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "category": "finance",
+      "excerpt": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "publishedAt": "2026-12-28T14:21:13.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "category": "finance",
+      "excerpt": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "publishedAt": "2026-12-28T17:31:11.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-28T20:02:19.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Here's when it may make sense to reduce your 401(k) contributions",
+      "url": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
+      "category": "finance",
+      "excerpt": "While saving as much as you can for retirement is important, there are times when it might be wise to direct some of that money toward other financial goals.",
+      "publishedAt": "2026-12-28T15:15:10.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "category": "finance",
+      "excerpt": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "publishedAt": "2026-12-27T13:42:06.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+      "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+      "category": "finance",
+      "excerpt": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
+      "publishedAt": "2026-12-28T11:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "category": "finance",
+      "excerpt": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+      "publishedAt": "2026-12-26T13:52:10.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Business is booming in the year-round Christmas town",
+      "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+      "category": "finance",
+      "excerpt": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+      "publishedAt": "2026-12-24T22:35:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "category": "finance",
+      "excerpt": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "publishedAt": "2026-12-24T16:34:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+      "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+      "category": "finance",
+      "excerpt": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+      "publishedAt": "2026-12-23T13:15:02.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "category": "finance",
+      "excerpt": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+      "publishedAt": "2026-12-25T02:26:05.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "category": "finance",
+      "excerpt": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "publishedAt": "2026-12-28T02:01:54.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "category": "finance",
+      "excerpt": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "publishedAt": "2026-12-25T12:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+      "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+      "category": "finance",
+      "excerpt": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+      "publishedAt": "2026-12-24T13:15:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "category": "finance",
+      "excerpt": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+      "publishedAt": "2026-12-25T00:22:25.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "url": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+      "category": "finance",
+      "excerpt": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+      "publishedAt": "2026-12-28T01:54:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "category": "finance",
+      "excerpt": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "publishedAt": "2026-12-26T06:00:01.000Z"
+    }
+  ]
+}

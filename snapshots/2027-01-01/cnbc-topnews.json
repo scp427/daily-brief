@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2027-01-01T03:06:56.297Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 43,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "category": "finance",
+      "excerpt": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "publishedAt": "2026-12-31T23:22:08.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "category": "finance",
+      "excerpt": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+      "publishedAt": "2026-12-31T17:03:21.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "category": "finance",
+      "excerpt": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "publishedAt": "2026-12-31T21:18:13.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Energy investing outlook for 2027: Four themes to watch",
+      "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "category": "finance",
+      "excerpt": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+      "publishedAt": "2026-12-31T17:02:05.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "category": "finance",
+      "excerpt": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "publishedAt": "2026-12-31T17:45:33.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "category": "finance",
+      "excerpt": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "publishedAt": "2026-12-31T20:07:56.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "category": "finance",
+      "excerpt": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+      "publishedAt": "2026-12-31T19:21:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "category": "finance",
+      "excerpt": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "publishedAt": "2026-12-30T23:13:14.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+      "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+      "category": "finance",
+      "excerpt": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
+      "publishedAt": "2026-12-31T15:23:57.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+      "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+      "category": "finance",
+      "excerpt": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+      "publishedAt": "2026-12-31T16:20:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "category": "finance",
+      "excerpt": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+      "publishedAt": "2026-12-31T17:37:44.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+      "category": "finance",
+      "excerpt": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+      "publishedAt": "2026-12-31T18:06:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Nike: Just buy it — for less, says Mike Khouw",
+      "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+      "category": "finance",
+      "excerpt": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
+      "publishedAt": "2026-12-31T13:28:05.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "category": "finance",
+      "excerpt": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "publishedAt": "2026-12-30T18:24:15.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-31T19:29:07.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "category": "finance",
+      "excerpt": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+      "publishedAt": "2026-12-31T06:00:01.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "category": "finance",
+      "excerpt": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "publishedAt": "2026-12-30T19:43:41.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "category": "finance",
+      "excerpt": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "publishedAt": "2026-12-30T17:39:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "category": "finance",
+      "excerpt": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "publishedAt": "2026-12-31T12:27:24.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "category": "finance",
+      "excerpt": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "publishedAt": "2026-12-30T13:48:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+      "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+      "category": "finance",
+      "excerpt": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+      "publishedAt": "2026-12-31T03:26:20.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Where investors see opportunity in commercial real estate in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/2027-commercial-real-estate-outlook-for-investors.html",
+      "category": "finance",
+      "excerpt": "CNBC's Property Play surveys where investors see opportunity in commercial real estate in 2027.",
+      "publishedAt": "2026-12-30T16:02:34.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "category": "finance",
+      "excerpt": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "publishedAt": "2026-12-30T18:14:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "category": "finance",
+      "excerpt": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "publishedAt": "2026-12-30T19:47:49.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China's factory activity contracts for a third straight month",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "category": "finance",
+      "excerpt": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "publishedAt": "2026-12-31T02:42:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "category": "finance",
+      "excerpt": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+      "publishedAt": "2026-12-30T10:13:40.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "category": "finance",
+      "excerpt": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "publishedAt": "2026-12-30T07:50:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "category": "finance",
+      "excerpt": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "publishedAt": "2026-12-30T10:31:09.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "category": "finance",
+      "excerpt": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "publishedAt": "2026-12-30T04:51:27.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "category": "finance",
+      "excerpt": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "publishedAt": "2026-12-30T16:39:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-31T02:58:32.026Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 227,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "category": "politics",
+      "excerpt": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "publishedAt": "2026-12-30T17:31:40.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+      "category": "politics",
+      "excerpt": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+      "publishedAt": "2026-12-30T12:46:19.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "category": "politics",
+      "excerpt": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+      "publishedAt": "2026-12-30T12:19:32.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+      "category": "politics",
+      "excerpt": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+      "publishedAt": "2026-12-30T12:02:58.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "category": "politics",
+      "excerpt": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+      "publishedAt": "2026-12-30T10:45:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Historian shares what Cubans want for the island's future",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
+      "category": "politics",
+      "excerpt": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
+      "publishedAt": "2026-12-30T09:42:29.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "UN Condemns U.S. Strikes while Miami cheers",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "category": "politics",
+      "excerpt": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "publishedAt": "2026-12-29T22:11:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Life goes on in Havana the day after",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+      "category": "politics",
+      "excerpt": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+      "publishedAt": "2026-12-29T21:41:24.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+      "category": "politics",
+      "excerpt": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+      "publishedAt": "2026-12-29T20:01:21.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+      "category": "politics",
+      "excerpt": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+      "publishedAt": "2026-12-29T17:36:55.000Z"
+    }
+  ]
+}

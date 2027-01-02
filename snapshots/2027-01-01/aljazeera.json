@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "aljazeera",
+  "fetchedAt": "2027-01-01T03:06:56.550Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 34,
+  "items": [
+    {
+      "sourceId": "aljazeera",
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+      "publishedAt": "2027-01-01T02:47:11.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+      "publishedAt": "2027-01-01T02:45:44.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "publishedAt": "2027-01-01T02:18:25.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "publishedAt": "2027-01-01T01:41:26.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Nigeria recalls UN ambassador over Cuba remarks",
+      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+      "publishedAt": "2027-01-01T01:34:18.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "European leaders address war, economic challenges in New Year messages",
+      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "publishedAt": "2027-01-01T01:05:39.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Betting on the Cuba strike: What we know",
+      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+      "publishedAt": "2027-01-01T00:58:06.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Kenya aid cuts deepen refugee hunger",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+      "publishedAt": "2027-01-01T00:32:37.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+      "publishedAt": "2027-01-01T00:17:15.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+      "publishedAt": "2027-01-01T00:16:17.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Danes brave icy North Sea for New Year’s Eve swim",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea.",
+      "publishedAt": "2027-01-01T00:06:57.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
+      "publishedAt": "2027-01-01T00:00:00.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+      "publishedAt": "2026-12-31T23:47:25.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+      "publishedAt": "2026-12-31T23:45:46.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+      "publishedAt": "2026-12-31T22:27:48.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "publishedAt": "2026-12-31T21:17:56.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Lula excludes former environment minister from new cabinet",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+      "publishedAt": "2026-12-31T20:56:00.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "publishedAt": "2026-12-31T20:46:16.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+      "publishedAt": "2026-12-31T20:34:16.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+      "publishedAt": "2026-12-31T20:28:53.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Cities across the world are welcoming 2027",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
+      "publishedAt": "2026-12-31T20:14:31.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
+      "publishedAt": "2026-12-31T19:53:38.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+      "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
+      "publishedAt": "2026-12-31T19:42:42.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+      "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+      "publishedAt": "2026-12-31T19:25:01.000Z"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Could the war in Sudan spread beyond its borders?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "category": "politics",
+      "excerpt": "Tensions between Khartoum and Addis Ababa are surging.",
+      "publishedAt": "2026-12-31T19:24:50.000Z"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2026-12-30T02:56:51.632Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 127,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "UN Condemns U.S. Strikes while Miami cheers",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "category": "politics",
+      "excerpt": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "publishedAt": "2026-12-29T22:11:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Life goes on in Havana the day after",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
+      "category": "politics",
+      "excerpt": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+      "publishedAt": "2026-12-29T21:41:24.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+      "category": "politics",
+      "excerpt": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
+      "publishedAt": "2026-12-29T20:01:21.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+      "category": "politics",
+      "excerpt": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+      "publishedAt": "2026-12-29T17:36:55.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+      "category": "politics",
+      "excerpt": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+      "publishedAt": "2026-12-29T12:28:58.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "category": "politics",
+      "excerpt": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
+      "publishedAt": "2026-12-29T11:20:54.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+      "category": "politics",
+      "excerpt": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+      "category": "politics",
+      "excerpt": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+      "publishedAt": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+      "category": "politics",
+      "excerpt": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+      "publishedAt": "2026-12-29T09:44:54.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "U.S. strike on Cuba draws global criticism",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+      "category": "politics",
+      "excerpt": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
+      "publishedAt": "2026-12-29T09:44:45.000Z"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "github-trending",
+  "fetchedAt": "2027-01-01T03:06:55.747Z",
+  "ok": true,
+  "itemCount": 11,
+  "durationMs": 154,
+  "items": [
+    {
+      "sourceId": "github-trending",
+      "title": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "category": "tech",
+      "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "meta": "Python · ★ 16,025 · 🍴 1,299 · 📈 1,260 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "category": "tech",
+      "excerpt": "Skills for Real Engineers. Straight from my .agents directory.",
+      "meta": "Shell · ★ 363,672 · 🍴 30,753 · 📈 1,489 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "category": "tech",
+      "excerpt": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "meta": "TypeScript · ★ 56,037 · 🍴 6,614 · 📈 207 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "category": "tech",
+      "excerpt": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "meta": "Python · ★ 90,647 · 🍴 7,274 · 📈 968 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "category": "tech",
+      "excerpt": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "meta": "Python · ★ 43,009 · 🍴 3,577 · 📈 152 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "category": "tech",
+      "excerpt": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "meta": "TypeScript · ★ 227,444 · 🍴 11,860 · 📈 1,189 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "category": "tech",
+      "excerpt": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "meta": "TypeScript · ★ 9,662 · 🍴 691 · 📈 318 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "category": "tech",
+      "excerpt": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "meta": "Go · ★ 8,797 · 🍴 601 · 📈 35 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "category": "tech",
+      "excerpt": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "meta": "Python · ★ 88,341 · 🍴 12,656 · 📈 376 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "category": "tech",
+      "excerpt": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "meta": "Rust · ★ 7,895 · 🍴 559 · 📈 1,774 stars today"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "category": "tech",
+      "excerpt": "See, listen, and speak while thinking and acting.",
+      "meta": "Python · ★ 28,084 · 🍴 2,214 · 📈 213 stars today"
+    }
+  ]
+}

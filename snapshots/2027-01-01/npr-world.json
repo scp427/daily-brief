@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "npr-world",
+  "fetchedAt": "2027-01-01T03:06:56.536Z",
+  "ok": true,
+  "itemCount": 10,
+  "durationMs": 43,
+  "items": [
+    {
+      "sourceId": "npr-world",
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+      "category": "politics",
+      "excerpt": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+      "publishedAt": "2026-12-31T17:24:51.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+      "category": "politics",
+      "excerpt": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
+      "publishedAt": "2026-12-31T12:23:21.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "category": "politics",
+      "excerpt": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "publishedAt": "2026-12-31T11:13:35.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "category": "politics",
+      "excerpt": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "publishedAt": "2026-12-31T09:56:52.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "category": "politics",
+      "excerpt": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "publishedAt": "2026-12-30T17:31:40.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+      "category": "politics",
+      "excerpt": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+      "publishedAt": "2026-12-30T12:46:19.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "category": "politics",
+      "excerpt": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+      "publishedAt": "2026-12-30T12:19:32.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+      "category": "politics",
+      "excerpt": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+      "publishedAt": "2026-12-30T12:02:58.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "category": "politics",
+      "excerpt": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+      "publishedAt": "2026-12-30T10:45:00.000Z"
+    },
+    {
+      "sourceId": "npr-world",
+      "title": "Historian shares what Cubans want for the island's future",
+      "url": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
+      "category": "politics",
+      "excerpt": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
+      "publishedAt": "2026-12-30T09:42:29.000Z"
+    }
+  ]
+}

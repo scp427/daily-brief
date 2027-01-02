@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "nyt-world",
+  "fetchedAt": "2026-12-31T02:58:31.922Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 124,
+  "items": [
+    {
+      "sourceId": "nyt-world",
+      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+      "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+      "category": "politics",
+      "excerpt": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+      "publishedAt": "2026-12-30T13:33:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+      "category": "politics",
+      "excerpt": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
+      "publishedAt": "2026-12-30T12:55:52.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "category": "politics",
+      "excerpt": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+      "publishedAt": "2026-12-30T21:07:10.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+      "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+      "category": "politics",
+      "excerpt": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
+      "publishedAt": "2026-12-30T20:05:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks",
+      "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+      "category": "politics",
+      "excerpt": "Officials denied that any data was stolen in a cyberattack that halted Ecuador’s ID and passport services. But amid a surge in A.I.-driven hacks, lawmakers and security firms raised alarms.",
+      "publishedAt": "2026-12-30T22:31:23.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+      "category": "politics",
+      "excerpt": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+      "publishedAt": "2026-12-30T12:31:35.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+      "category": "politics",
+      "excerpt": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+      "publishedAt": "2026-12-30T19:59:42.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+      "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+      "category": "politics",
+      "excerpt": "The North Korean leader said the American attack on Cuba provided his country with a fresh incentive to defend his country with a nuclear arsenal against U.S. “savagery.”",
+      "publishedAt": "2026-12-30T21:25:28.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
+      "url": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
+      "category": "politics",
+      "excerpt": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.",
+      "publishedAt": "2026-12-30T10:00:07.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Many Cubans Worry More About Daily Survival Than Further Attacks",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+      "category": "politics",
+      "excerpt": "Some were shocked and some were thrilled by the U.S. military action. But afterward, it was day-to-day worries that preoccupied people in Havana.",
+      "publishedAt": "2026-12-29T13:03:00.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "2026 Was a Year of Gold-Fueled Chaos",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
+      "category": "politics",
+      "excerpt": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
+      "publishedAt": "2026-12-30T12:28:57.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Award-Winning Australian Writer Denies Using A.I.",
+      "url": "https://www.nytimes.com/2026/12/30/world/australia/kailum-graves-writer-ai.html",
+      "category": "politics",
+      "excerpt": "Kailum Graves, who has won several literary awards this year, is under scrutiny for possible A.I. use in his writing. “I wrote my stories myself,” he said.",
+      "publishedAt": "2026-12-30T13:42:03.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+      "category": "politics",
+      "excerpt": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+      "publishedAt": "2026-12-29T15:51:46.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Who’s in Charge in Cuba",
+      "url": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
+      "category": "politics",
+      "excerpt": "Our correspondent Jack Nicas explains the potential complications of regime change in Cuba.",
+      "publishedAt": "2026-12-31T01:57:12.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump Considers Blocking Somalis From Sending Money Home",
+      "url": "https://www.nytimes.com/2026/12/30/world/africa/somalia-trump-remittances-cash.html",
+      "category": "politics",
+      "excerpt": "President Trump announced plans to ban U.S. cash transfers to Somalia, arguing without evidence that the money benefited terrorists.",
+      "publishedAt": "2026-12-30T23:24:58.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Lives They Lived",
+      "url": "https://www.nytimes.com/2026/12/30/world/notable-deaths-2026-cuba-north-korea.html",
+      "category": "politics",
+      "excerpt": "Remembering six people we lost in 2026 who changed how we see, hear and live.",
+      "publishedAt": "2026-12-30T20:39:53.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+      "url": "https://www.nytimes.com/2026/12/30/world/europe/philomena-lee-dead-ireland-adoption.html",
+      "category": "politics",
+      "excerpt": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
+      "publishedAt": "2026-12-30T17:00:40.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Long Before Castro, Dictators Ruled Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/castro-batista-dictator-cuba.html",
+      "category": "politics",
+      "excerpt": "The U.S. strike on Cuba was celebrated by some Cuban Americans who recalled a time before the rise of the Communist government. Historians say those days were not great for many Cubans.",
+      "publishedAt": "2026-12-30T20:43:14.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html",
+      "category": "politics",
+      "excerpt": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
+      "publishedAt": "2026-12-30T03:55:37.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "He Was Injured in the Cuba Strike. He’s Feeling Better Now",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-attack-injured-man.html",
+      "category": "politics",
+      "excerpt": "The man, Armando Iznaga Pérez, is a security guard at the naval facility that was hit in Havana. He suffered an injury to his right leg and was hospitalized for a day.",
+      "publishedAt": "2026-12-30T07:20:55.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+      "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+      "category": "politics",
+      "excerpt": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+      "publishedAt": "2026-12-30T01:13:03.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Behind Trump’s Western Hemisphere Power Play",
+      "url": "https://www.nytimes.com/video/world/americas/100000011368705/behind-trumps-western-hemisphere-power-play.html",
+      "category": "politics",
+      "excerpt": "The Monroe Doctrine once aimed to keep European powers out of the Americas. David E. Sanger, our White House and national security correspondent, explains how President Trump’s “Donroe Doctrine” expands that rationale to justify U.S. military action in Cuba and elsewhere.",
+      "publishedAt": "2026-12-30T20:39:46.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+      "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+      "category": "politics",
+      "excerpt": "",
+      "publishedAt": "2026-12-29T22:45:09.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+      "category": "politics",
+      "excerpt": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
+      "publishedAt": "2026-12-30T01:42:01.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
+      "category": "politics",
+      "excerpt": "The Trump administration accused Havana of amassing offensive weapons, while Cuba said it posed no threat. Much of the world criticized the attack but offered Cuba little beyond words.",
+      "publishedAt": "2026-12-30T13:05:19.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Ripple Effects From the Cuba Strikes",
+      "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
+      "category": "politics",
+      "excerpt": "President Trump is claiming the U.S. right to dominate the Western Hemisphere. Experts say that could embolden China to assert its power in Asia.",
+      "publishedAt": "2026-12-30T06:26:08.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "The Pope Got a Surprise Present: A Puppy",
+      "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+      "category": "politics",
+      "excerpt": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
+      "publishedAt": "2026-12-29T22:46:05.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Dirtier Air, Dirtier Water",
+      "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+      "category": "politics",
+      "excerpt": "The final Climate Forward newsletter of 2026 highlights our yearlong series on pollution, plus some positive news.",
+      "publishedAt": "2026-12-29T19:53:49.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Several Cuban Activists Arrested After U.S. Strike",
+      "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
+      "category": "politics",
+      "excerpt": "Human rights monitors said a monthslong wave of repression in Cuba continued this week as five people were arrested and more saw their houses surrounded by the police.",
+      "publishedAt": "2026-12-29T19:54:01.000Z"
+    },
+    {
+      "sourceId": "nyt-world",
+      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+      "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+      "category": "politics",
+      "excerpt": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
+      "publishedAt": "2026-12-29T19:39:46.000Z"
+    }
+  ]
+}

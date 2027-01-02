@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "bbc-business",
+  "fetchedAt": "2027-01-02T02:52:38.766Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 21,
+  "items": [
+    {
+      "sourceId": "bbc-business",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "publishedAt": "2027-01-01T10:43:50.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "publishedAt": "2027-01-01T04:10:27.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why has the US banned Chinese cars?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "publishedAt": "2026-12-31T15:16:36.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "publishedAt": "2026-12-31T12:06:55.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "publishedAt": "2026-12-31T07:20:23.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "publishedAt": "2026-12-31T08:11:04.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+      "publishedAt": "2026-12-31T00:07:05.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "publishedAt": "2026-12-31T09:21:59.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "publishedAt": "2026-12-30T15:32:19.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "publishedAt": "2026-12-31T01:52:39.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+      "publishedAt": "2026-12-30T16:27:31.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "publishedAt": "2026-12-30T10:47:35.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "publishedAt": "2026-12-30T01:03:49.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "publishedAt": "2026-12-29T16:18:28.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "publishedAt": "2026-12-30T01:40:10.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "publishedAt": "2026-12-28T09:25:52.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "publishedAt": "2026-12-28T08:29:23.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "publishedAt": "2026-12-28T03:37:58.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "publishedAt": "2026-12-27T19:16:26.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+      "publishedAt": "2026-12-26T18:08:04.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "publishedAt": "2026-12-27T16:09:39.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "publishedAt": "2026-12-26T09:50:53.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Record rush to court before no-fault evictions ended",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "publishedAt": "2026-12-27T08:03:38.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "publishedAt": "2026-12-24T15:28:06.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "publishedAt": "2026-12-24T19:16:27.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "publishedAt": "2026-12-24T16:40:54.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "publishedAt": "2026-12-24T03:20:17.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "publishedAt": "2026-12-21T00:27:51.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "publishedAt": "2026-12-15T00:03:13.000Z"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "category": "finance",
+      "excerpt": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "publishedAt": "2026-12-13T00:03:30.000Z"
+    }
+  ]
+}

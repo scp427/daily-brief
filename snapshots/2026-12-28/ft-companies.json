@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-28T02:20:02.629Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 450,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "HSBC cracks down on property loans in Hong Kong",
+      "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+      "publishedAt": "2026-12-28T01:31:51.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "publishedAt": "2026-12-27T17:00:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Hydropower crunch opens new faultline in US-Canada relations",
+      "url": "https://www.ft.com/content/7a1ebfe1-5561-4f42-8595-1e59945a259f?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "New England utilities cry foul after prolonged drought and extreme cold hit Canadian supplies of electricity",
+      "publishedAt": "2026-12-27T11:00:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "What if we all lived to 120?",
+      "url": "https://www.ft.com/content/9263e865-9b86-4fd0-880d-8b740f11b4a0?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Four extra decades would reshape work, wealth — and the family Christmas",
+      "publishedAt": "2026-12-27T11:00:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Cow monitoring and a ‘chief vibes officer’: how companies are embracing AI",
+      "url": "https://www.ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+      "category": "finance",
+      "excerpt": "Businesses spent the year boasting about their use of the technology, from happier chickens to friendlier staff",
+      "publishedAt": "2026-12-27T05:00:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+      "url": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+      "publishedAt": "2026-12-27T05:00:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Puddles, pucks and a probe at Britain’s biggest ice rink chain",
+      "url": "https://www.ft.com/content/dbceabdf-a0af-4e94-8b5f-786b9f096476?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Planet Ice’s facilities are used by children and professionals. Behind them is a tax-efficient network of charities and related companies",
+      "publishedAt": "2026-12-27T05:00:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "‘Rome did not want this’: how Italy’s banking plan backfired",
+      "url": "https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The Italian government tried to create a new national banking champion but instead unleashed a dealmaking frenzy",
+      "publishedAt": "2026-12-27T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Private equity deal with corporate climate data group causes investor disquiet",
+      "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information",
+      "publishedAt": "2026-12-27T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Gazans repay loans for destroyed homes",
+      "url": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Palestinian banks are deducting payments for assets that often no longer exist",
+      "publishedAt": "2026-12-27T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+      "url": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
+      "publishedAt": "2026-12-27T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "EU refuses to surrender frontier AI race to US and China",
+      "url": "https://www.ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Some warn that by focusing on application, Europe risks repeating its experience with other technologies such as cloud computing",
+      "publishedAt": "2026-12-27T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+      "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+      "publishedAt": "2026-12-27T02:00:10.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Global real house prices suffer longest losing streak since 2008",
+      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
+      "publishedAt": "2026-12-26T14:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The evolution of music mogul Lyor Cohen",
+      "url": "https://www.ft.com/content/5be29965-2974-4f91-8f26-a9d2ac86b12d?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Former Def Jam boss says proliferation of AI-generated content could make musician-fan relationship more valuable",
+      "publishedAt": "2026-12-26T11:00:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Long waits for UK travellers at German airports spark claims of treaty breach",
+      "url": "https://www.ft.com/content/87c3e9a1-ca48-45a8-8078-ebc11a9b2fcc?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Maximum time spent waiting in line in Frankfurt reached 120 minutes in the summer travel rush, up from 60 minutes the year before",
+      "publishedAt": "2026-12-26T05:00:29.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "German winemakers go teetotal as drinkers shy away from alcohol",
+      "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
+      "publishedAt": "2026-12-26T05:00:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
+      "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters",
+      "publishedAt": "2026-12-26T05:00:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
+      "url": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Fintechs have been battling to combat financial crime after winning millions of customers",
+      "publishedAt": "2026-12-26T05:00:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "China dominates DR Congo mining despite US drive for share of spoils",
+      "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
+      "publishedAt": "2026-12-26T05:00:19.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The noisiest London Underground journeys, measured",
+      "url": "https://www.ft.com/content/895989dd-1629-40e1-915b-329ff8c81bda?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Experts say that regular trips on some Tube lines pose a danger to passengers’ hearing",
+      "publishedAt": "2026-12-26T05:00:10.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Mexico’s drive to build a chip sector on back of AI boom",
+      "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+      "publishedAt": "2026-12-26T05:00:10.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The designer bags reimagined for the rodeo",
+      "url": "https://www.ft.com/content/43d78a2f-876c-42df-8603-87ea2c1f6244",
+      "category": "finance",
+      "excerpt": "Texas-based Leatherandvodka has built a cult following for its Western-style makeovers of Louis Vuitton and Chanel designs, but the upcycling trend has put lawyers on alert",
+      "publishedAt": "2026-12-26T05:00:10.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Amazon falls further behind Starlink in satellite internet race",
+      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
+      "publishedAt": "2026-12-26T05:00:10.000Z"
+    }
+  ]
+}

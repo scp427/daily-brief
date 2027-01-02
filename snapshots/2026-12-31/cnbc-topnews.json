@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "cnbc-topnews",
+  "fetchedAt": "2026-12-31T02:58:31.393Z",
+  "ok": true,
+  "itemCount": 30,
+  "durationMs": 173,
+  "items": [
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+      "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "category": "finance",
+      "excerpt": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+      "publishedAt": "2026-12-30T23:13:14.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China's factory activity contracts for a third straight month",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "category": "finance",
+      "excerpt": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "publishedAt": "2026-12-31T02:42:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Restaurant bankruptcies hit record high in 2026",
+      "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "category": "finance",
+      "excerpt": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+      "publishedAt": "2026-12-30T17:39:28.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+      "category": "finance",
+      "excerpt": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+      "publishedAt": "2026-12-31T00:24:13.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Google says the Gemini hack was material. It hasn’t said why",
+      "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "category": "finance",
+      "excerpt": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+      "publishedAt": "2026-12-30T18:24:15.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Prediction market traders are split on rate outlook for 2027",
+      "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "category": "finance",
+      "excerpt": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+      "publishedAt": "2026-12-30T19:47:49.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+      "category": "finance",
+      "excerpt": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+      "publishedAt": "2026-12-30T16:35:48.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "category": "finance",
+      "excerpt": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+      "publishedAt": "2026-12-30T13:25:09.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "category": "finance",
+      "excerpt": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+      "publishedAt": "2026-12-30T13:48:53.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "category": "finance",
+      "excerpt": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "publishedAt": "2026-12-30T10:31:09.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "category": "finance",
+      "excerpt": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "publishedAt": "2026-12-30T04:51:27.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "category": "finance",
+      "excerpt": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "publishedAt": "2026-12-30T16:39:00.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "category": "finance",
+      "excerpt": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+      "publishedAt": "2026-12-30T22:21:39.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "category": "finance",
+      "excerpt": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "publishedAt": "2026-12-30T06:44:35.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "category": "finance",
+      "excerpt": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "publishedAt": "2026-12-30T07:50:23.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "url": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "category": "finance",
+      "excerpt": "As college students vie for internships and entry-level jobs, they're increasingly willing to wait in long lines to speak with humans at in-person career fairs.",
+      "publishedAt": "2026-12-30T18:14:38.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "category": "finance",
+      "excerpt": "Investors weighed the minutes from the Federal Reserve's December meeting.",
+      "publishedAt": "2026-12-30T21:17:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "category": "finance",
+      "excerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "publishedAt": "2026-12-30T19:43:26.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "category": "finance",
+      "excerpt": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "publishedAt": "2026-12-30T13:33:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+      "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html",
+      "category": "finance",
+      "excerpt": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
+      "publishedAt": "2026-12-29T18:28:32.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "category": "finance",
+      "excerpt": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+      "publishedAt": "2026-12-30T10:13:40.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+      "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+      "category": "finance",
+      "excerpt": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+      "publishedAt": "2026-12-29T21:31:47.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "category": "finance",
+      "excerpt": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "publishedAt": "2026-12-29T21:08:46.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "category": "finance",
+      "excerpt": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+      "publishedAt": "2026-12-29T14:03:05.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "After years of waiting, some rare disease patients got first treatments this year",
+      "url": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "category": "finance",
+      "excerpt": "Roughly half of the rare disease drugs the FDA approved in 2026 were the first treatments for their conditions.",
+      "publishedAt": "2026-12-30T14:07:31.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "category": "finance",
+      "excerpt": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "publishedAt": "2026-12-29T21:53:43.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+      "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+      "category": "finance",
+      "excerpt": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+      "publishedAt": "2026-12-29T17:56:37.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+      "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+      "category": "finance",
+      "excerpt": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
+      "publishedAt": "2026-12-29T16:56:12.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "category": "finance",
+      "excerpt": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "publishedAt": "2026-12-29T22:24:58.000Z"
+    },
+    {
+      "sourceId": "cnbc-topnews",
+      "title": "Amazon shares are doing something unusual",
+      "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "category": "finance",
+      "excerpt": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+      "publishedAt": "2026-12-29T16:55:33.000Z"
+    }
+  ]
+}

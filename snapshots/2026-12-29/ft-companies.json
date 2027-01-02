@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "ft-companies",
+  "fetchedAt": "2026-12-29T04:22:32.329Z",
+  "ok": true,
+  "itemCount": 25,
+  "durationMs": 872,
+  "items": [
+    {
+      "sourceId": "ft-companies",
+      "title": "How an Aussie digger became a test case down under",
+      "url": "https://www.ft.com/content/9a76f9fb-48b5-483c-b9ee-180e1e4322c1?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "A geopolitical wrangle over a rare earths miner might now be heading for a precedent-setting resolution",
+      "publishedAt": "2026-12-29T00:01:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: How Trump’s strikes against Cuba unfolded",
+      "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Also in today’s newsletter: Singapore brings criminal charges against Megaspeed and China puts brakes on infrastructure spending splurge",
+      "publishedAt": "2026-12-28T21:28:34.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Putin admits Russian missile strayed into Finnish airspace",
+      "url": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
+      "publishedAt": "2026-12-28T17:37:09.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
+      "url": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
+      "publishedAt": "2026-12-28T17:30:29.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Cutting the digital cord in 2027",
+      "url": "https://www.ft.com/content/c5abe597-b1d3-4995-904a-f801b75dfbed?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "One person on social media jokingly compared daily emails about compromised personal data to an Advent calendar",
+      "publishedAt": "2026-12-28T17:00:35.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The Cuban drones that the US claimed were a threat",
+      "url": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+      "publishedAt": "2026-12-28T15:46:07.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "What the UK’s gin distillers can learn from Scotch",
+      "url": "https://www.ft.com/content/36cc2f04-02ce-429a-a26c-c89f18b24462?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Reinvention is a time-honoured trick for alcoholic drinks makers",
+      "publishedAt": "2026-12-28T12:00:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+      "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+      "publishedAt": "2026-12-28T05:54:20.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Private equity is coming for your pension pot",
+      "url": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The idea of funnelling more of the UK’s defined contribution schemes into private assets appeals to lots of different constituencies",
+      "publishedAt": "2026-12-28T05:46:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Tories plan pension overhaul to ‘unleash’ investment in UK stocks",
+      "url": "https://www.ft.com/content/093f20a8-586c-462e-8c21-f03f5028ea5e?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Party wants to give individual pension savers greater choice",
+      "publishedAt": "2026-12-28T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Liquidity is not everything in markets",
+      "url": "https://www.ft.com/content/316e35fa-4968-472d-bfae-c5560dc9dea4",
+      "category": "finance",
+      "excerpt": "Is the ease of reshuffling assets between investors really that vital in economic terms?",
+      "publishedAt": "2026-12-28T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "London house prices set to fall further in 2027, according to FT poll",
+      "url": "https://www.ft.com/content/9038969f-1aec-44cf-a1e8-52c6a3c5db9b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "High mortgage rates could weigh on demand in the capital, which other UK regions have outperformed for years",
+      "publishedAt": "2026-12-28T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Botched mis-selling redress harms UK reputation",
+      "url": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
+      "category": "finance",
+      "excerpt": "FCA must be seen to be holding those responsible for car finance compensation fiasco to account",
+      "publishedAt": "2026-12-28T05:00:21.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Amazon AI health assistant duped into helping list own bugs and errors",
+      "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+      "publishedAt": "2026-12-28T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The silent epidemic unleashed by heat",
+      "url": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body",
+      "publishedAt": "2026-12-28T05:00:12.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "OpenAI’s rocky road to IPO",
+      "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its investors say",
+      "publishedAt": "2026-12-28T05:00:11.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Drinks groups ditch or dilute goals for water use as world gets thirstier",
+      "url": "https://www.ft.com/content/3ce99487-1458-4f55-bf0c-ce84cee092ba",
+      "category": "finance",
+      "excerpt": "Targets are recast or revoked as consumption rises and areas of high risk for water receive more attention",
+      "publishedAt": "2026-12-28T05:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Grid delays threaten UK’s switch to electric buses and trucks",
+      "url": "https://www.ft.com/content/acf05267-6296-4b58-9af2-e6f9c1c47da8?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Transport companies want to be prioritised alongside other heavy industries in net zero push",
+      "publishedAt": "2026-12-28T05:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+      "url": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+      "category": "finance",
+      "excerpt": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
+      "publishedAt": "2026-12-28T05:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The year the UK’s hottest retirement trade cooled",
+      "url": "https://www.ft.com/content/6fe2e0e5-6612-485b-ab2c-5d618b9a4ded?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Pension risk transfer deals have looked less appetising to US private capital giants facing higher prices and squeezed profit margins",
+      "publishedAt": "2026-12-28T05:00:02.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Why sleep is a leadership superpower",
+      "url": "https://www.ft.com/content/5fde4b2c-3ccf-4a11-9dc5-293219dd1b50?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Expensive coaching and courses often overlook the simplest way to boost health and judgment: more rest",
+      "publishedAt": "2026-12-28T04:00:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+      "url": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
+      "publishedAt": "2026-12-28T02:39:01.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "HSBC cracks down on property loans in Hong Kong",
+      "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Bank pursues winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals",
+      "publishedAt": "2026-12-28T01:31:51.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+      "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
+      "publishedAt": "2026-12-27T19:00:00.000Z"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+      "category": "finance",
+      "excerpt": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+      "publishedAt": "2026-12-27T17:00:00.000Z"
+    }
+  ]
+}
